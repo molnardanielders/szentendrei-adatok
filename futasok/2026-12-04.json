@@ -1,0 +1,22 @@
+{
+  "befejezes": "2026-12-04T03:42:47+00:00",
+  "kezdes": "2026-12-04T03:42:45+00:00",
+  "lepesek": {
+    "epites": {
+      "api_valtozott": false,
+      "dokumentumok": 32
+    },
+    "rendeletek": {
+      "modositott": [],
+      "osszes": 32,
+      "uj": []
+    },
+    "szovegek": {
+      "frissitett": [],
+      "hibas": [],
+      "szkennelt": []
+    }
+  },
+  "siker": true,
+  "verzio": "0.3.0"
+}
