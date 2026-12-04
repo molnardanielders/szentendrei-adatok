@@ -1,4 +1,60 @@
 {
+  "hatalyos-2001-20": {
+    "karakter": 4705,
+    "sha256": "e811d83fb6f7cef67b25a38f0e844ff4c8cf61204c77c14bcc03fa8043450ef7"
+  },
+  "hatalyos-2003-22": {
+    "karakter": 3378,
+    "sha256": "cd213f226378de0a868794563aad92e3ddc1cf571c9ee22bee528e7a0f2af9f7"
+  },
+  "hatalyos-2003-27": {
+    "karakter": 3666,
+    "sha256": "466da556c8f1e1e1d056feee9593e7bfe8658bcb64cb20755d67c8ce549c549d"
+  },
+  "hatalyos-2003-37": {
+    "karakter": 7056,
+    "sha256": "b9c8eaf34cce9e37fcabc8c345fcd86d926d678411a0164e984a15532ae080ed"
+  },
+  "hatalyos-2004-21": {
+    "karakter": 2090,
+    "sha256": "47914256a37f0f8d40cde7902ced4578fd2b000dcf71ca94c265d8ab51b270b1"
+  },
+  "hatalyos-2007-03": {
+    "karakter": 7177,
+    "sha256": "070a6aafdfa6c048297265b2685deb4c3185eb9c5fc8cdc4339fcfb90bd6ef6c"
+  },
+  "hatalyos-2007-32": {
+    "karakter": 20572,
+    "sha256": "f97d109ed31f37a8cfa265e7759dd0a84c0c9de026887cc34c20338cc0f156b2"
+  },
+  "hatalyos-2007-33": {
+    "karakter": 4365,
+    "sha256": "9803c7758337752fe9ed5b220232c1937739bad5b857210647ba5c652a33a618"
+  },
+  "hatalyos-2007-41": {
+    "karakter": 19896,
+    "sha256": "0d86b4a169103564cbbb708d0ce2df29c56f0eb8f95eae2f009f93bdffec00a4"
+  },
+  "hatalyos-2009-36": {
+    "karakter": 5768,
+    "sha256": "419bf3ce9f6c9e08c5a56d77d31aa3183c3bad01a0659c56fbdc245ff848bc76"
+  },
+  "hatalyos-2011-11": {
+    "karakter": 2221,
+    "sha256": "21869ee67b0c1c3ff13aa2dc5e1744b6d25e0ef48293a02f024548717bca65c4"
+  },
+  "hatalyos-2011-39": {
+    "karakter": 16341,
+    "sha256": "87b6adea11badfd39ac582a69e14e243b6080666ff69d7257cb3efabe9aea825"
+  },
+  "hatalyos-2013-15": {
+    "karakter": 3265,
+    "sha256": "965de676af02d6d12e85a23e7bd4679d247f59b440da3d2e54bf6f8269610b47"
+  },
+  "hatalyos-egyeb-eN4BpRqGEPZMFp6": {
+    "karakter": 840,
+    "sha256": "3628db547f92ebd580ec224e2c22e2500fb819b85fbbd36c93cf6bf47262e2b2"
+  },
   "hatarozat-2026-001": {
     "karakter": 2172,
     "sha256": "8cca4fb4e5d7e8bcac8dfd210ca3caaf2fda9689621f85a21e927d2fda49f915"
