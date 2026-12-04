@@ -1,9 +1,10 @@
 {
   "forrasok": [
     "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
-    "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/2026-os-rendeletek"
+    "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/2026-os-rendeletek",
+    "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/tarsadalmi-vitara-bocsatott-rendelettervezetek"
   ],
-  "frissitve": "2026-12-04T23:02:42+00:00",
+  "frissitve": "2026-12-04T23:10:03+00:00",
   "hatarozatok": 174,
   "hatarozatok_szoveggel": 61,
   "licenc": "Az adattár adatai CC BY 4.0 licenccel, a forrás megjelölésével szabadon felhasználhatók; a kód licence EUPL-1.2.",
@@ -11,5 +12,6 @@
   "licenc_kod": "EUPL-1.2",
   "rendeletek": 32,
   "teljes_szoveggel": 26,
+  "tervezetek": 2,
   "verzio": "0.3.0"
 }

@@ -346,5 +346,13 @@
   "rendelet-2026-32": {
     "karakter": 2384,
     "sha256": "0195d8d24453f75b5955dbfdf954fa863ae1abef2521632561a53f1e06c490ce"
+  },
+  "tervezet-2026-11-26-a-jarmuvel-torteno-behajtas-es-varakozas-rendjen": {
+    "karakter": 51974,
+    "sha256": "625c92dbf8c966d254eb1a3732c82dc48154ecdd823f089184a186346f051728"
+  },
+  "tervezet-2026-12-17-szorakoztato-celu-pirotechnikai-eszkozok-felhasz": {
+    "karakter": 1775,
+    "sha256": "1a316abd18bca53fa24e3ea00c73472b5539511fd8e3739b2fba980c85a68675"
   }
 }
