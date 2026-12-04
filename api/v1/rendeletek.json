@@ -314,6 +314,7 @@
     "mellekletek": [],
     "szam": "22/2026",
     "temak": [
+      "képviselő-testület",
       "tiszteletdíj"
     ],
     "tipus": "rendelet",
@@ -383,7 +384,9 @@
     "id": "rendelet-2026-27",
     "mellekletek": [],
     "szam": "27/2026",
-    "temak": [],
+    "temak": [
+      "képviselő-testület"
+    ],
     "tipus": "rendelet",
     "url": "",
     "van_szoveg": false
@@ -421,7 +424,9 @@
     "id": "rendelet-2026-30",
     "mellekletek": [],
     "szam": "30/2026",
-    "temak": [],
+    "temak": [
+      "képviselő-testület"
+    ],
     "tipus": "rendelet",
     "url": "",
     "van_szoveg": false

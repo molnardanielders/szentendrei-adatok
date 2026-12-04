@@ -1,8 +1,11 @@
 {
   "forrasok": [
+    "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/2026-os-rendeletek"
   ],
-  "frissitve": "2026-12-03T22:02:05+00:00",
+  "frissitve": "2026-12-04T23:02:42+00:00",
+  "hatarozatok": 174,
+  "hatarozatok_szoveggel": 61,
   "licenc": "Az adattár adatai CC BY 4.0 licenccel, a forrás megjelölésével szabadon felhasználhatók; a kód licence EUPL-1.2.",
   "licenc_adat": "CC-BY-4.0",
   "licenc_kod": "EUPL-1.2",
