@@ -38,9 +38,7 @@ E rendelet alkalmazásában:
 1. diák-alpolgármester: Szentendre Város közigazgatási területén működő alapfokú oktatást is ellátó  
 intézmények jelöltjeiből, az intézmények delegáltjai által választott, az intézmények valamelyikében  
 1.-8. évfolyamon tanulói jogviszonnyal rendelkező tanuló(k);
-1
-
-2. diákpolgármester: Szentendre Város közigazgatási területén működő alapfokú oktatást is ellátó  
+12. diákpolgármester: Szentendre Város közigazgatási területén működő alapfokú oktatást is ellátó  
 intézmények jelöltjeiből, az intézmények delegáltjai által választott, az intézmények valamelyikében  
 1.-8. évfolyamon tanulói jogviszonnyal rendelkező tanuló(k); 
 3. Ifjúságnak tekintjük azon 14-35 év közötti személyeket, akik Szentendre Város közigazgatási  
@@ -84,9 +82,7 @@ kapcsolatos feladatokat;
 (4) kapcsolódási pontokat teremt a DPÖTKT Iroda közreműködésével a kistérség ifjúságot érintő  
 tevékenységei között; 
 (5) biztosítja az elért eredmények és a finanszírozási források egyértelmű beazonosíthatóságát.
-2
-
-Az önkormányzat ifjúsági feladatainak finanszírozása
+2Az önkormányzat ifjúsági feladatainak finanszírozása
 7. §
 (1) Az  ifjúsági  korosztályt  szolgáló  tevékenységek  feltételeinek  megteremtéséhez  forrásként  a 
 működésüket az ifjúsági munka területén kifejtő civil szervezetek és magánszemélyek saját pénzügyi  
@@ -131,9 +127,7 @@ ifjúság bevonására építő városi ünnepségeket;
 h) közcélú és közösségi szintű tevékenységekben vesz részt a városban, melyeken képviseli az  
 ifjúságot; 
 i) részt vesz a városi szintű nemzetközi ifjúsági kapcsolatok koordinálásában; 
-3
-
-j) diákprogramokat szervez, együttműködve a városi kulturális intézményekkel;
+3j) diákprogramokat szervez, együttműködve a városi kulturális intézményekkel;
 k) javaslatot tesz a városi kitüntető díjak és az ifjúság részére biztosított ösztöndíjak odaítélésére; 
 l) elfogadja saját Szervezeti és Működési Szabályzatát;
 (2) Az Önkormányzat hivatalos honlapján megjelenő a Képviselő-testületi ülés meghívóján ifjúságot  
@@ -179,9 +173,7 @@ V. fejezet
 Szentendrei Ifjúsági Fórum
 12. §
 (1) A Szentendrei Ifjúsági Fórum:
-4
-
-a) tagjai tájékoztatják a szentendrei ifjúságot a városi ifjúsági ügyekről, rendezvényekről;
+4a) tagjai tájékoztatják a szentendrei ifjúságot a városi ifjúsági ügyekről, rendezvényekről;
 b) részt  vesz  az  önkormányzat  kötelező  ifjúsággal  kapcsolatos  munkájában,  javaslatokat, 
 véleményt  fogalmaz  meg,  különböző  szakigazgatási  és  szakmai  döntések  kialakításánál, 
 képviseli az ifjúság érdekeit;
@@ -230,9 +222,7 @@ javaslat megjelölésével kezdeményezi. Ez esetben az ülést a kérelem beér
 munkanapon belül össze kell hívni.
 (3) Az ülés idejéről a tagokat az ülés előtt tíz munkanappal, rendkívüli ülés esetén az ülés előtt öt  
 nappal értesíteni kell. A meghívás elektronikus formában is lehetséges.
-5
-
-(4) Az ülésekről emlékeztető készül. Az emlékeztetőt a levezető elnök és az emlékeztetőt készítő írja  
+5(4) Az ülésekről emlékeztető készül. Az emlékeztetőt a levezető elnök és az emlékeztetőt készítő írja  
 alá és hitelesíti. Az emlékeztetőt az ülés utáni 10 munkanapon belül meg kell küldeni a tagok  
 részére.
 (5) A Szentendrei Ifjúsági Fórum napirend szerint tárgyalja az ügyeket, üléseit az elnök vezeti. 

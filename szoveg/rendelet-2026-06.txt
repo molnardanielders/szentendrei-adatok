@@ -35,9 +35,7 @@ helyiség, közös fürdőszoba, közös WC, a zárt folyosó;
 f) önkormányzat: Szentendre Város Önkormányzat;
 g) nem  lakás  céljára  szolgáló  helyiség:  az  üzlet,  műhely,  rendelő,  iroda,  barkácsműhely,  
 klubszoba, gondnoki iroda, valamint a lakások rendeltetésszerű használatához szükséges egyéb 
-célra hasznosított helyiség.
-
-2
+célra hasznosított helyiség.2
 (2) Egyebekben a rendeletben használt fogalmakon a távhőszolgáltatásról szóló 2005. évi XVIII.  
 törvényben (a továbbiakban: Tszt.) és a távhőszolgáltatásról szóló 2005. évi XVIII. törvény egyes  
 rendelkezéseinek végrehajtásáról szóló 157/2005. (VIII. 15.) Korm. rendeletben (a továbbiakban:  
@@ -73,9 +71,7 @@ szerinti távhőszolgáltatói kezdeményezést a döntések előtt legalább 20
 (2)  A  távhőszolgáltatással  kapcsolatos  képviselő-testületi  előterjesztésekhez  mellékelni  kell  a  
 felhasználói érdekképviseletek írásos véleményét.
 (3) A felhasználói érdekképviseletek véleménye az önkormányzatot döntésének meghozatalában nem 
-köti, késedelme vagy a vélemény elmaradása a döntés érvényességét nem befolyásolja.
-
-3
+köti, késedelme vagy a vélemény elmaradása a döntés érvényességét nem befolyásolja.3
 6. §
 A távhőszolgáltató köteles együttműködni a lakossági felhasználókat, illetve a természetes személy  
 díjfizetőket  érintő  kérdésekben  a  fogyasztóvédelmi  szervekkel,  továbbá  a  felhasználói  
@@ -113,9 +109,7 @@ az azokba történő bejutást köteles biztosítani.
 távhővezetéknek (összekötő vezetéknek) az egyes épületeken átmenő szakaszai által az épületekből  
 elfoglalt térrészlet után a távhőszolgáltatót fizetési kötelezettség nem terhelheti, és a távhőszolgáltató 
 sem számíthat fel az érintett felhasználók részére az ilyen vezetékek fenntartásáért és üzemeltetéséért 
-költséget.
-
-4
+költséget.4
 (3) A fűtési vezetékhálózat hőhordozó közegének, valamint a használati melegvíznek a felhasználói  
 cirkulációs vezetékben történő keringtetése a távhőszolgáltató feladata.
 8. A felhasználói berendezés létesítése és működtetése
@@ -149,9 +143,7 @@ műszaki-gazdasági  feltételeiről  előzetes  tájékoztatást  adni,  és  a
 meghatározásában az igénylővel együttműködni.
 (2)  A  csatlakozási  díj  összegét  a  képviselő-testület  e  rendeletben  állapítja  meg  az  árak  
 megállapításáról szóló 1990. évi LXXXVII. törvény 7. § (5) bekezdése alapján, melynek mértéke a  
-mindenkori éves alapdíj 50%-a.
-
-5
+mindenkori éves alapdíj 50%-a.5
 (3) A bejelentett új vagy növekvő hőigény kielégítésére és a csatlakozási díj fizetésének módjára a  
 feleknek  külön  szerződést  kell  kötniük,  amelyben  meg  kell  jelölni a  távhőszolgáltató  rendszer  
 létesítésének (bővítésének, átalakításának), valamint a csatlakozási díj fizetésének a határidejét.
@@ -187,9 +179,7 @@ megszüntette.  Ebben  az  esetben  a  közszolgáltatási  szerződés  felmond
 (4) Ha a felhasználói berendezés kikapcsolása bármely okból megtörtént, a felhasználó az átmenő  
 vezeték vagy bármely más távfűtési berendezés meglétét és karbantartását köteles tűrni, elősegíteni,  
 azokon beavatkozást, átalakítást nem végezhet.
-15. §
-
-6
+15. §6
 (1) A távhőszolgáltató az általános közszolgáltatási szerződés megkötését feltételhez kötheti, ha az  
 azt kezdeményező felhasználóval korábban fennálló közszolgáltatási szerződését szerződésszegés,  
 illetve e rendelet 19. § (12) bekezdésében foglalt okokból mondta fel.
@@ -225,9 +215,7 @@ bekezdésben foglalt feltételek teljesülése esetén.
 (3) A szolgáltatás helyét, mértékét és tartalmát, valamint a mért távhő díjának épületrészenkénti  
 megosztásának és kiegyenlítésének módját a felhasználó és a távhőszolgáltató megállapodása rögzíti. 
 A távhő-szolgáltatási díj kiegyenlítése a Tszt. 44. § (1) bekezdésében foglaltak szerint együttesen  
-vagy épületrészenként külön-külön is történhet. Külön történő díjfizetés esetén a díj épületrészenkénti
-
-7
+vagy épületrészenként külön-külön is történhet. Külön történő díjfizetés esetén a díj épületrészenkénti7
 megosztása  és  a  megosztás  szerinti  számlázás  –  a  Korm.r.-ben  meghatározottak,  valamint  a  
 tulajdonosok által meghatározott arányok szerint – a távhőszolgáltató feladata. Költségmegosztók  
 alkalmazása esetén a Korm.r. 3. melléklet 18.7.1. pontja alapján a tulajdonosi közösség képviselője a 
@@ -268,9 +256,7 @@ kell venni a fűtés egyedi szabályozhatóvá történő átalakításának kö
 (1)  A  szolgáltatás  díjának  megfizetése  a  távhőszolgáltatóval  jogviszonyban  álló  felhasználó  
 kötelessége.
 (2) Amennyiben a felhasználó a szolgáltatási díj épületrészenkénti megosztását kéri, úgy a díj  
-megfizetésére a Tszt. 3. § 2. pontjában meghatározott díjfizető köteles.
-
-8
+megfizetésére a Tszt. 3. § 2. pontjában meghatározott díjfizető köteles.8
 (3) A távhőszolgáltatásért a felhasználó (díjfizető) a jogszabályban megállapított díjakat köteles  
 megfizetni.
 (4) A távhőszolgáltató a szolgáltatási díjat kizárólag a Tszt. 44. § (3) bekezdésébe foglalt feltételek  
@@ -309,9 +295,7 @@ ingatlantulajdonos pedig ennek tűrésére köteles.
 neki felróható okból nem vagy nem megfelelően tesz eleget, úgy a Tszt. 51. § (1) bekezdésében  
 meghatározott jogkövetkezményeket kell alkalmazni úgy, hogy a Tszt. 51. § (1) bekezdésének b)  
 pontjában meghatározott kötbér mértéke a közszolgáltatási szerződésben meghatározott éves alapdíj  
-szerződésszegés mértékével arányos része.
-
-9
+szerződésszegés mértékével arányos része.9
 (7) Amennyiben a szolgáltatás folyamatosan 24 órát meghaladóan a távhőszolgáltatónak felróható  
 okból  csökkent  mértékű,  a  távhőszolgáltató  az  alapdíj  –  csökkentett  szolgáltatás  időtartamával 
 arányos részének – kétszeresét fizeti vissza. A szolgáltatás csökkent mértékű, ha valamely fűtött  
@@ -352,9 +336,7 @@ tulajdonosok megbízottjával) kötött szerződés alapján elláthatja a tulaj
 üzemeltetését, karbantartását, felújítását. A távhőszolgáltató ezt a tevékenységet ellenszolgáltatásért  
 végzi, melynek mértékét szerződésben kell rögzíteni.
 (2) A felhasználói hőközpont és a hőfogadó állomást, valamint az összekötő vezetéket magába foglaló 
-helyiség használatáért a tulajdonos a távhőszolgáltatótól térítésre nem tarthat igényt.
-
-10
+helyiség használatáért a tulajdonos a távhőszolgáltatótól térítésre nem tarthat igényt.10
 (3) A szolgáltatói hőközpont helyiségére a Tszt. 28. §-ában meghatározottakat kell alkalmazni.
 V . Fejezet
 A távhőszolgáltatás szüneteltetése, korlátozása
@@ -391,9 +373,7 @@ költségeket, valamint a megfizetés módját az üzletszabályzat részletezi.
 ha a szüneteltetés időtartama hosszabb 1 évnél.
 (3)  Tulajdonosváltozás  esetén  vagy  a  felhasználó  kérelmére  a  távhőszolgáltató  köteles  a  
 távhőszolgáltatást visszaállítani. A felmerülő költségek a felhasználót terhelik.
-16. A távhőszolgáltatás korlátozása
-
-11
+16. A távhőszolgáltatás korlátozása11
 23. §
 (1) A Kormány döntése alapján, országos tüzelőanyag-hiány miatt vagy környezetvédelmi okokból a 
 képviselő-testület a távhőszolgáltatás korlátozását a korlátozási fokozat megállapításával rendelheti  
@@ -432,9 +412,7 @@ rendeletben foglaltakon túlmenő szabályokat a távhőszolgáltató üzletszab
 (2) Az üzletszabályzatot és annak módosítását a jegyző hagyja jóvá.
 (3) Az üzletszabályzat módosítása nem hagyható jóvá, ha az felhasználói érdeket sért.
 (4)  A mindenkor  hatályos  üzletszabályzatot  a  távhőszolgáltató  köteles  a  felhasználók  részére  
-elérhetővé tenni az ügyfélszolgálatán és a honlapján.
-
-12
+elérhetővé tenni az ügyfélszolgálatán és a honlapján.12
 25. §
 (1)  Az  üzletszabályzat  e  rendeletben  foglaltak  szerint  határozza  meg  a  távhőszolgáltatónak  a  
 jogszabályok által meghatározott működési kereteit, valamint azokat a legfontosabb feltételeket,  
@@ -469,9 +447,7 @@ mennyiségi egységekre vonatkozóan kell megállapítani.
 rendelet 4. melléklete tartalmazza.
 (5)  A  legmagasabb  hatósági  ár  változása  automatikus  szerződésmódosítást  jelent  az  árak  
 vonatkozásában.
-19. A szolgáltatási díj és annak tartalma
-
-13
+19. A szolgáltatási díj és annak tartalma13
 28. §
 (1) A távhőszolgáltatásért a felhasználó vagy a díjfizető alapdíjat és hődíjat (a továbbiakban együtt:  
 szolgáltatási díj) fizet.
@@ -514,9 +490,7 @@ Az alapdíj
 a) a  távhőszolgáltató  saját  hőtermelő  létesítményének  tüzelőanyag  nélküli  üzemeltetési  és  
 karbantartási költségeit, ideértve a személyi jellegű ráfordításokat és az értékcsökkenést,
 b) a  távhőszolgáltató  távhővezetékének  és  tartozékainak,  valamint  az  általa  üzemeltetett  
-hőközpontoknak, hőfogadó állomásoknak üzemeltetési és karbantartási költségeit,
-
-14
+hőközpontoknak, hőfogadó állomásoknak üzemeltetési és karbantartási költségeit,14
 c) az  üzemeltetés  és  fenntartás  során  szükségszerűen  elfolyt  víz  (tágulási  tartály  feltöltése,  
 karbantartás és javítás miatti szerelésből adódó leengedések) díját,
 d) az adókat, illetékeket, egyéb ráfordításokat és
@@ -554,9 +528,7 @@ visszamenőleges hatálya nincs.
 (1) A távhőellátás keretében nyújtott fűtési szolgáltatás esetében a fűtési idényben úgy kell fűteni,  
 hogy megfelelően működő felhasználói rendszer mellett az emberi tartózkodás céljára szolgáló fűtött 
 helyiségeknek  legalább  a  közszolgáltatási  szerződésben  rögzített  belső  hőmérséklete  mindig  
-biztosítható legyen.
-
-15
+biztosítható legyen.15
 (2) Amennyiben nem jön létre írásbeli közszolgáltatási szerződés a felhasználói közösség hibájából,  
 akkor a távhőszolgáltatónak a fűtési idényben úgy kell fűteni, hogy megfelelően működő felhasználói 
 rendszer mellett az emberi tartózkodás céljára szolgáló fűtött helyiségek legalább 20 ˚C-os belső  
@@ -589,15 +561,11 @@ Hatályát veszti a távhő-szolgáltatásról, és a szolgáltatási díjak alk
 Ez a rendelet a kihirdetését követő napon lép hatályba.
 Szentendre, 2026. február 26.
 Fülöp Zsolt dr. Ignácz Dávid
-polgármester jegyző
-
-16
+polgármester jegyző16
 Záradék:
 A rendelet 2026. március 3-án került kihirdetésre.
 dr. Ignácz Dávid
-jegyző
-
-17
+jegyző17
  
 1. melléklet a 6/2026. (III. 3.) önkormányzati rendelethez
 Hőközponti mérési helyek
@@ -637,9 +605,7 @@ Társasház címe Lakások szám
 31 C2 Károly u. 2-14. 99
 32 R (M, N,O) 13 Radnóti u. 1. 6
 33 14 Radnóti u. 1/7. 1
-34 15 Radnóti u. 2. 6
-
-18
+34 15 Radnóti u. 2. 618
 35 16 Radnóti u. 2/1/7. 1
 36 17 Radnóti u. 3. 9
 37 18 Radnóti u. 4. 9
@@ -657,9 +623,7 @@ Társasház címe Lakások szám
 49 30 Radnóti u. 15. 9
 50 E2 Fehérvíz 2-8. 60
 51 F2 Fehérvíz utca 20-30. 83
-52 D3 Fehérvíz utca 10-18. 70
-
-19
+52 D3 Fehérvíz utca 10-18. 7019
  
 2. melléklet a 6/2026. (III. 3.) önkormányzati rendelethez
 Távhőszolgáltató üzletszabályzatában szabályozandó kérdések, főbb tartalmi követelmények:
@@ -701,9 +665,7 @@ melegvíz készítéséhez felhasznált ivóvíz- és csatornahasználati díj e
 10. Kapcsolatok
 felhasználói érdekképviseletekkel
 11. A szolgáltatás minőségi paraméterei
-12. A társaság nevében eljáró személyek azonosításának rendje
-
-20
+12. A társaság nevében eljáró személyek azonosításának rendje20
  
 3. melléklet a 6/2026. (III. 3.) önkormányzati rendelethez
 A távhőszolgáltatási díjak meghatározásának számítási elveiről
@@ -746,9 +708,7 @@ konstans, fűtőmű felosztott költségek %-a divíziónkénti eredménykimutat
 3. Hődíj számítása:
 HDi= ( [GKi/((100-HV)/100)] x (1+(FT/100)) ) x C
 ahol: HDi: időszakra érvényes hődíj
-GKi: időszakra érvényes gázköltség
-
-21
+GKi: időszakra érvényes gázköltség21
 Az alapdíj-kalkulációnál:
 A  költségek-ráfordítások  tekintetében  a  távhőszolgáltatónak  az  adott  év  divíziónkénti  
 eredménykimutatásának távfűtési üzletága vonatkozó adataiból kell kiindulni (E Ft). A kalkuláció  
@@ -761,9 +721,7 @@ használati melegvíz: 23%
  
 HV: hálózati veszteség %-ban (rendelet szerint 20%)
 FT: fedezeti tartalék: a gázköltség 5%-a
-C: konstans, GJ-m3 váltószám, értéke: 29,41
-
-22
+C: konstans, GJ-m3 váltószám, értéke: 29,4122
  
 4. melléklet a 6/2026. (III. 3.) önkormányzati rendelethez
 A távhőszolgáltatási díjak egységeiről

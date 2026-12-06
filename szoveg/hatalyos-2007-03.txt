@@ -32,9 +32,7 @@ hozzá (a továbbiakban: támogatás).
 (3) A (2) bekezdésben foglalt esetben az Önkormányzat nyilvános pályázati felhívást (a  
 továbbiakban:  önkormányzati  pályázat)  tesz  közzé  az  e  rendelet  hatálya  alá  tartozó 
 személyi kör részére.
-1
-
-(4) A  (3)  bekezdés  szerinti  pályázati  felhívást  a  Képviselő-testület  vagyongazdálkodási 
+1(4) A  (3)  bekezdés  szerinti  pályázati  felhívást  a  Képviselő-testület  vagyongazdálkodási 
 kérdésekkel foglalkozó szakbizottsága1 fogadja el.
 (5) A (3) bekezdés szerinti pályázati felhívás pályázati feltételei megegyeznek az állami  
 pályázat  pályázati  felhívásában  foglalt  pályázati  feltételekkel.  Az  önkormányzati 
@@ -73,9 +71,7 @@ c) amennyiben a panelrehabilitációs munkák finanszírozása céljából hitel
 Önkormányzat e hitel törlesztéséhez kamattámogatást nyújt, köteles a hitelszerződés  
 másolatát annak aláírását követő 8 napon belül az Önkormányzathoz benyújtani.
 1 Módosította a 38/2010. (XII.15.) Önk. sz. rendelet 10. §-a, hatályos: 2010. december 15-től.2 Módosította a 38/2010. (XII.15.) Önk. sz. rendelet 10. §-a, hatályos: 2010. december 15-től.
-2
-
-(3) A támogatott panelrehabilitációs munka (részmunka) befejezése után, a műszaki átadás-
+2(3) A támogatott panelrehabilitációs munka (részmunka) befejezése után, a műszaki átadás-
 átvételi eljárást követően kerülhet sor a támogatás folyósítására a kivitelezést végző  
 vállalkozó igazolt végszámlája (részszámlája) alapján.
 (4) A  végszámla  (részszámla)  akkor  tekinthető  igazoltnak,  ha  azt  az  Önkormányzat 

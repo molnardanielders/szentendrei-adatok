@@ -1,9 +1,9 @@
 {
-  "befejezes": "2026-12-06T03:36:36+00:00",
-  "kezdes": "2026-12-06T03:36:28+00:00",
+  "befejezes": "2026-12-06T07:52:50+00:00",
+  "kezdes": "2026-12-06T07:52:42+00:00",
   "lepesek": {
     "epites": {
-      "api_valtozott": false,
+      "api_valtozott": true,
       "dokumentumok": 264
     },
     "hatalyos": {

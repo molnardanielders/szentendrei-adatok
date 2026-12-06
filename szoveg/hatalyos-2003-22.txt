@@ -29,9 +29,7 @@ díj mértékének figyelembevételével.
 A díj megfizetése
 3. §
 (1) A bérlő a díj megtérítést a lakbérrel (helyiségbérrel) egyidőben köteles megfizetni.
-1
-
-(2) Az (1) bekezdés alatti kötelezettség nem teljesítése esetén a bérleti szerződés felmondására  
+1(2) Az (1) bekezdés alatti kötelezettség nem teljesítése esetén a bérleti szerződés felmondására  
 vonatkozó rendelkezéseket kell alkalmazni.
 Jogorvoslat
 4. §
@@ -53,9 +51,7 @@ Miakich Gábor     Dr. Drobilisch Erzsébet
 Záradék: A rendelet 2003. május 19-én kihirdetésre került.
    Dr. Drobilisch Erzsébet
                  mb. jegyző
-2
-
-1. számú melléklet az 22/2003. (V.19.) Önk. sz. rendelethez
+21. számú melléklet az 22/2003. (V.19.) Önk. sz. rendelethez
 Víz, csatorna normál m3/év (mennyiség liter)
 A lakás 
 komfortfokozata

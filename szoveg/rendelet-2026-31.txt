@@ -34,9 +34,7 @@ d) IV . zóna.
 (5) A 2. mellékletben megállapított területek „Parkolj és utazz” (P+R) területként kerülnek kijelölésre. 
 (6) A kijelölt taxiállomáson taxival történő várakozás feltételeiről külön jogszabály rendelkezik. 
 2. § 
-(1) A várakozási övezetben minden nap 9 óra és 20 óra között áll fenn díjfizetési kötelezettség.
-
-2 
+(1) A várakozási övezetben minden nap 9 óra és 20 óra között áll fenn díjfizetési kötelezettség.2 
 (2) A IV . zónában a várakozás megengedett leghosszabb időtartama két óra. 
 3. § 
 (1) A zónában díjfizetési kötelezettség időtartama alatt járművel várakozni kizárólag 
@@ -76,9 +74,7 @@ irányuló jogviszonyban álló személy,
 c) intézményi ellátott: szociális vagy köznevelési intézménnyel szociális ellátotti vagy köznevelési 
 jogviszonnyal rendelkező személy, 
 d) jármű üzembentartója: a közúti közlekedési nyilvántartásról szóló 1999. évi LXXXIV . törvény 
-2. § 9. pontjában meghatározott személyi kör,
-
-3 
+2. § 9. pontjában meghatározott személyi kör,3 
 e) védett övezet: a közúti közlekedés szabályairól szóló 1/1975. (II. 5.) KPM-BM együttes rendelet 
 (a továbbiakban KRESZ) 14. § (1) bekezdés n) pontjában meghatározott, „Mindkét irányból 
 behajtani tilos” jelzőtáblákkal határolt közutak területe, amelyen belül a behajtás és a várakozás 
@@ -117,9 +113,7 @@ Díjak és mentességek
 négykerekű motorkerékpár, három - vagy négykerekű segédmotoros kerékpár, személygépkocsival 
 vontatott pót - vagy lakókocsi és 3,5 tonna megengedett legnagyobb ös sztömeget meg nem haladó 
 tehergépkocsi esetében: 
-a) a védett övezetben: 600 forint óránként,
-
-4 
+a) a védett övezetben: 600 forint óránként,4 
 b) a II. zónában: 600 forint óránként, 
 c) a III. zónában: 780 forint óránként, 
 d) a IV . zónában: 600 forint óránként. 
@@ -162,9 +156,7 @@ téren, a Malom utcában vagy a Munkácsy utcában van a lakcíme.
 9. § 
 (1) A mentességet regisztráció nélkül veheti igénybe a 8. § 1-6. pontjaiban meghatározott jármű. 
 (2) A 8. § 7-12. pontjában meghatározott jogosult mentességének a kezdeményezésére a polgármester 
-jogosult. Ebben az esetben a jármű regisztrációja díjmentes.
-
-5 
+jogosult. Ebben az esetben a jármű regisztrációja díjmentes.5 
 (3) A 8. § 11. pontja alapján egyidejűleg legfeljebb harminc, a 12. pontja alapján egyidejűleg legfeljebb 
 tíz, a 15. pontja alapján önálló rendeltetési egységenként egy gépjármű részesülhet regisztráció alapján 
 mentesítésben. 
@@ -201,9 +193,7 @@ d) a negyedik járműre 80 000 forint évente.
 7. A bérletek közös szabályai 
 12. § 
 A várakozási övezetben személygépjárműre és legfeljebb 3,5 tonna össztömegű tehergépjárműre a 
-rendszeres várakozás érdekében bérlet váltható.
-
-6 
+rendszeres várakozás érdekében bérlet váltható.6 
 13. § 
 (1) A bérlet fajtái a személyi jogosultság szempontjából 
 a) általános, 
@@ -240,9 +230,7 @@ vagy IV . zónában való várakozásra jogosít.
 16. § 
 (1) Lakossági bérletre jogosult 
 a) akinek a lakcíme várakozási zónában van, és 
-b) a lakcíméül szolgáló ingatlanon belül nincs lehetősége személygépkocsi tárolására.
-
-7 
+b) a lakcíméül szolgáló ingatlanon belül nincs lehetősége személygépkocsi tárolására.7 
 (2) Lakossági bérlet önálló rendeltetési egységenként egy személygépkocsira váltható ki. 
 (3) A lakossági bérlet egy zónára érvényes. 
 (4) A lakossági bérlet a védett övezetben vagy a III. zónában lakcímmel rendelkező jogosult esetén 
@@ -280,9 +268,7 @@ rendelkező munkavállalója, köztisztviselője, közalkalmazottja veheti igén
 két óraként, a III. zónába tartozó területen egy óra tényleges várakozás három óraként kerül a 
 kontingensből levonásra. 
 11. Egészségügyi szolgáltatói bérlet 
-18. §
-
-8 
+18. §8 
 (1) A várakozási övezetben egészségügyi ellátást végző házi - és gyermekorvos, valamint 
 alkalmazásában álló ápoló, védőnő, szociális gondozó a használatában lévő személygépkocsira 
 egészségügyi szolgáltatói bérletre jogosult. 
@@ -316,9 +302,7 @@ szálláshely-szolgáltatói bérlete érvényét veszti, és a következő év 
 IV . Fejezet 
 Eljárási szabályok 
 14. A regisztráció 
-22. §
-
-9 
+22. §9 
 (1) A várakozási övezetben a mentesség vagy kedvezmény igénybevételéhez a jármű 
 üzembentartójának a járművet regisztrálnia kell. 
 (2) Regisztrálni elektronikus úton vagy személyesen benyújtott kérelemmel lehet az Üzemeltető által 
@@ -355,9 +339,7 @@ kell.
 15. A kedvezményt vagy mentességet érintő változás bejelentése 
 25. § 
 (1) Ha a regisztrált jármű üzembentartójának üzembentartói jogosultsága megszűnik, köteles ezt a 
-tényt a megszűnést követő tizenöt napon belül az Üzemeltető részére bejelenteni.
-
-10 
+tényt a megszűnést követő tizenöt napon belül az Üzemeltető részére bejelenteni.10 
 (2) Az igénybe nem vett kedvezményes időszakra a jármű korábbi üzembentartója a bérlet díjának 
 arányos visszafizetésre lehet jogosult, vagy kérheti a visszafizetés felfüggesztését annak érdekében, 
 hogy azt más, az üzemeltetésében lévő jármű kérelméhez felhasználja. 
@@ -393,9 +375,7 @@ meghatározott pótdíjat kell fizetni.
 a) a jogosulatlan várakozás indokát, 
 b) a jogosulatlan várakozás helyét, az ellenőrzés pontos időpontját, 
 c) az ellenőrzött jármű hatósági azonosítóját, 
-d) a pótdíj megfizetésének a módját.
-
-11 
+d) a pótdíj megfizetésének a módját.11 
 30. § 
 Jogosulatlan várakozásnak minősül különösen 
 a) a Kktv. 15/C. § (1) bekezdésében meghatározott várakozás, 
@@ -435,9 +415,7 @@ A védett és a korlátozott forgalmú övezetre vonatkozó közös szabályok
 18. Közös szabályok 
 33. § 
 (1) A védett és a korlátozott forgalmú övezetre a VI–VIII. Fejezetben meghatározott szabályokat kell 
-alkalmazni.
-
-12 
+alkalmazni.12 
 (2) A védett és korlátozott forgalmú övezetre vonatkozó hozzájárulás kiadása iránti kérelmet a 
 polgármesterhez kell benyújtani, a védett és a korlátozott forgalmú övezetre vonatkozó hozzájárulást 
 a polgármester adja ki. 
@@ -475,9 +453,7 @@ d) az érvényesség időtartamát,
 e) egyéb, a hozzájárulást érintő feltételeket. 
 (2) A védett övezetre vonatkozó hozzájárulás legfeljebb a kérelem benyújtását követő három évig 
 érvényes. 
-20. Behajtási hozzájárulás
-
-13 
+20. Behajtási hozzájárulás13 
 37. § 
 (1) A behajtási hozzájárulás a védett övezeten belül magántulajdonban lévő önálló parkolóterület 
 védett övezeten keresztüli 3,5 tonna megengedett össztömeget meg nem haladó járművel történő 
@@ -515,9 +491,7 @@ Központban regisztrált szálláshelye
 a védett övezet területén van, és nem rendelkezik olyan jármű tárolására alkalmas magántulajdonban 
 lévő parkolóterülettel, amelyet kizárólagosan használ. 
 (3) A (2) bekezdés a) –c) pontja alapján a védett övezeti várakozási hozzájárulás önálló rendeltetési 
-egységenként legfeljebb a jogosult kettő, az üzemeltetésében álló járművére adható ki.
-
-14 
+egységenként legfeljebb a jogosult kettő, az üzemeltetésében álló járművére adható ki.14 
 (4) A védett övezeti várakozási hozzájárulás területi érvényessége a védett övezet egészére vagy 
 korlátozott területre terjedhet ki. 
 (5) A védett övezeti várakozási hozzájárulás a védett övezetbe való díjmentes behajtásra is feljogosít. 
@@ -553,9 +527,7 @@ A korlátozott forgalmú övezet különös szabályai
 43. § 
 (1) Korlátozott forgalmú övezetbe a megengedett legnagyobb össztömeget meghaladó tehergépkocsi, 
 vontató, mezőgazdasági vontató és lassú jármű – az e rendeletben meghatározott kivételekkel - 
-hozzájárulási díj megfizetését követően kiadott behajtási hozzájár ulás birtokában hajthat be. A
-
-15 
+hozzájárulási díj megfizetését követően kiadott behajtási hozzájár ulás birtokában hajthat be. A15 
 hozzájárulási díj a 4. § (4) bekezdésében meghatározott regisztrációs díjat és a 46. § alapján fizetendő 
 behajtási díjat tartalmazza. 
 (2) A korlátozott forgalmú övezetbe behajtási hozzájárulás adható: 
@@ -597,9 +569,7 @@ a) a megengedett legnagyobb össztömeget,
 b) a 43. § (5) bekezdés a) és b) pontja alapján kiadott hozzájárulás esetén az övezetben 
 megközelíteni kívánt ingatlan címét. 
 (4) Az egyedi elbírálást követően kiadott hozzájárulásban az övezeten belül az útvonalra és időtartamra 
-további feltételek állapíthatóak meg.
-
-16 
+további feltételek állapíthatóak meg.16 
 (5) A 43. § (5) bekezdés a) és b) pontjában meghatározott behajtási hozzájárulásra vonatkozóan a 
 behajtás időpontja vagy a gépjármű rendszáma a jogosultság napját megelőző napig egy alkalommal 
 díjmentesen módosítható. 
@@ -636,9 +606,7 @@ Hatályát veszti a Szentendre védett és korlátozott forgalmú övezeteibe t�
 49. § 
 Hatályát veszti a Szentendre védett és korlátozott forgalmú övezeteibe történő behajtás rendjéről szóló 
 2/2019. (I.22.) önkormányzati rendelet módosításáról szóló 2/2021. (II.1) önkormányzati rendelet 
-egyes rendelkezéseinek a hatályba nem lépéséről szóló 17/2021. (IV .29.) önkormányzati rendelet.
-
-17 
+egyes rendelkezéseinek a hatályba nem lépéséről szóló 17/2021. (IV .29.) önkormányzati rendelet.17 
 50. § 
 A Szentendre Város Önkormányzat Szervezeti és Működési Szabályzatáról szóló 15/2025. (VI. 3.) 
 önkormányzati rendelet 7. melléklete a 6. melléklet szerint módosul. 
@@ -662,9 +630,7 @@ A rendelet 2026. november 30-án kihirdetésre került.
  
  
 dr. Ignácz Dávid 
-jegyző
-
-18 
+jegyző18 
   
 1. melléklet a 31/2026. (XI. 30.) önkormányzati rendelethez 
 A várakozási övezet és az egyes zónák területi meghatározása 
@@ -705,9 +671,7 @@ tér között
 30  Munkácsy Mihály utca  
 31  Batthyány utca  
 32  Kör utca  
-33  Janicsár utca
-
-19 
+33  Janicsár utca19 
 34  Hunyadi utca  
 35  Arany János utca  
 36  Piac köz  
@@ -759,9 +723,7 @@ között
  
 65  Áprily Lajos tér  
 66  Martinovics utca a Pásztor köz Fulcó Deák utca 
-között
-
-20 
+között20 
 67  Pátriárka utca  
 68  Dobozi utcai parkoló  
 69  Kölcsey Ferenc utca (teljes útszakasz)  
@@ -804,9 +766,7 @@ között
 100 IV . zóna   
 101  Bolgár utca 2 órás időkorlát 
 102  Kossuth Lajos utca  2 órás időkorlát 
-103  Római sánc köz 2 órás időkorlát
-
-21 
+103  Római sánc köz 2 órás időkorlát21 
   
 2. melléklet a 31/2026. (XI. 30.) önkormányzati rendelethez 
 P+R terület meghatározása 
@@ -819,9 +779,7 @@ P+R terület meghatározása
 6 P+R VSZ parkoló 1. 
 7 P+R VSZ parkoló 2. 
 8 P+R MOL kút melletti parkoló 
-9 P+R Spar parkoló
-
-22 
+9 P+R Spar parkoló22 
   
 3. melléklet a 31/2026. (XI. 30.) önkormányzati rendelethez 
 Az egyes bérletek díjai 
@@ -851,9 +809,7 @@ Az egyes bérletek díjai
 11 Oktatási két félévre érvényes bérlet 22 000 Ft 
 12 Bérlet módosítására, visszafizetésére vagy a visszafizetés felfüggesztésére 
 irányuló eljárás 
-2 400 Ft
-
-23 
+2 400 Ft23 
   
 4. melléklet a 31/2026. (XI. 30.) önkormányzati rendelethez 
 A 3,5 tonnás korlátozott forgalmú övezetre szóló engedélyek díja 
@@ -874,9 +830,7 @@ legnagyobb
 5 az engedélyezhető 
 legnagyobb 
 össztömegig 
-45 000 Ft 94 000 Ft 202 000 Ft 486 000 Ft 821 000 Ft
-
-24 
+45 000 Ft 94 000 Ft 202 000 Ft 486 000 Ft 821 000 Ft24 
   
 5. melléklet a 31/2026. (XI. 30.) önkormányzati rendelethez 
 A 7,5 tonnás korlátozott forgalmú övezetre szóló engedélyek díja 
@@ -893,9 +847,7 @@ legnagyobb
 4 az engedélyezhető 
 legnagyobb 
 össztömegig 
-37 000 Ft 77 000 Ft 166 000 Ft 399 000 Ft 675 000 Ft
-
-25 
+37 000 Ft 77 000 Ft 166 000 Ft 399 000 Ft 675 000 Ft25 
   
 6. melléklet a 31/2026. (XI. 30.) önkormányzati rendelethez 
 1. A Szentendre Város Önkormányzat Szervezeti és Működési Szabályzatáról szóló 15/2025. (VI. 3.) 

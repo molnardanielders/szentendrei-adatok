@@ -41,9 +41,7 @@ kapcsolatos ügyek intézése;
 - méhekre veszélyes növényvédőszer alkalmazása esetén a méhészek értesítése;
 - marhalevél kiadása;
 - tévesen befizetett adók visszautalása.
-1
-
-3. §
+13. §
 3 nap alatt intézendő ügyek
 - anyakönyvi okiratok megküldése;
 - hazai anyakönyvvezetés iratainak felterjesztése, honosítás;
@@ -81,9 +79,7 @@ kiadása;
 - bölcsődei elhelyezés iránti kérelem elbírálása;
 - megkeresésre történő környezettanulmány felvétele;
 - rendszeres szociális segélyre való jogosultság megállapítása;
-2
-
-6. §
+26. §
 (1) Jelen  rendelet  2007.  július  01-jén  lép  hatályba  és  ezzel  egyidejűleg  a  30  napnál 
 rövidebb határidő alatt intézendő ügyekről szóló 5/2004. (II.13.) Önk. számú rendelet  
 hatályát veszti.

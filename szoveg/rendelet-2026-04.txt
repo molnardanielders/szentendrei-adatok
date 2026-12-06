@@ -33,9 +33,7 @@ együttesen,  egyensúlyban,  kötelező,  nem  kötelező  feladatok  szerinti 
 tartalmazza.
 (3) A költségvetési bevételi és kiadási előirányzatokat címenként, mérlegszerűen, kötelező és nem  
 kötelező feladatok szerinti bontásban a 2. mellékletek tartalmazzák az 1. mellékletben meghatározott 
-címrend szerint.
-
-2
+címrend szerint.2
 (4) A beruházási és felújítási kiadási előirányzatokat feladatonként a 3. melléklet tartalmazza.
 (5)  A Képviselő-testület  a  gazdálkodás  biztonsága  érdekében  a  4.  melléklet  szerinti  általános  
 tartalékot és céltartalékokat képezi.
@@ -72,9 +70,7 @@ felhalmozási egyenlegét -400.932 EFt-os állapítja meg, melyek fedezetét a f
 4. A Környezetvédelmi Alap felhasználása
 5. §
 (1)  A  Környezetvédelmi  Alap  (a  továbbiakban:  Alap)  felhasználásáról  a  Városfejlesztési,  
-Városüzemeltetési és Környezetvédelmi Bizottság dönt.
-
-3
+Városüzemeltetési és Környezetvédelmi Bizottság dönt.3
 (2)  Az  Alapból  csak  azon  szerveknek  lehet  pénzügyi  támogatást  nyújtani,  amelyek  az  
 Önkormányzattal  kötött  támogatási  szerződésben  vállalják,  hogy  az  Önkormányzattól  kapott  
 támogatás szerződés szerinti felhasználásáról pénzügyi beszámolót készítenek, továbbá nyilatkozatot 
@@ -111,9 +107,7 @@ tervezettől történő elmaradása esetén azokat csökkenteni kell a soron kö
 (5) Amennyiben év közben a gazdálkodás feltételeiben olyan kedvezőtlen változások következnek  
 be,  amelyek  a  költségvetés  végrehajtását  alapvetően  veszélyeztetik,  a  Polgármester  a  Város  
 költségvetési gazdálkodásának stabilizálása, a likviditás megőrzése érdekében – a Képviselő-testület 
-utólagos  jóváhagyása  mellett  –  valamennyi  előirányzat  tekintetében  a  kötelezettségvállalási,
-
-4
+utólagos  jóváhagyása  mellett  –  valamennyi  előirányzat  tekintetében  a  kötelezettségvállalási,4
 pénzgazdálkodási jogköröket felfüggesztheti vagy korlátozhatja, az elfogadott költségvetés keretein  
 belül a szükséges átmeneti, pénzügyi folyamatokat szigorító intézkedéseket megteheti.
 10. §
@@ -148,9 +142,7 @@ A Képviselő-testület felhatalmazza a Polgármestert, hogy két Képviselő-te
 EFt egyedi értékhatárig kötelezettséget vállaljon. A polgármester a kötelezettségvállalásról és a  
 kapcsolódó saját hatáskörű előirányzat módosításról a Képviselő-testületet a soron következő ülésen 
 tájékoztatja.
-7. A költségvetési szervek gazdálkodására vonatkozó részletes szabályok
-
-5
+7. A költségvetési szervek gazdálkodására vonatkozó részletes szabályok5
 15. §
 (1)  A Képviselő-testület  felhatalmazza  a  Polgármestert  és  a  költségvetési  szervek  vezetőit  az  
 Önkormányzat költségvetésében elfogadott, előírt bevételek beszedésére, kiadások teljesítésére, a  
@@ -192,9 +184,7 @@ kifizetésének fedezetére.
 (3) A költségvetési szervek költségvetésében 2026. évben jutalom, céljuttatás címén megtervezett  
 előirányzat  nem  haladhatja  meg  az  egységes  rovatrend  K1101.  Törvény  szerinti  illetmények,  
 munkabérek  rovat  eredeti  előirányzatának  12  %-át,  melynek  kifizetése  a  Polgármester  
-jóváhagyásával történhet.
-
-6
+jóváhagyásával történhet.6
 18. §
 (1) Pénzügyi fedezet, előirányzat hiányában a költségvetési szerv, intézmény vezetője kötelezettséget 
 nem vállalhat, feladat végrehajtását nem kezdheti el.
@@ -230,9 +220,7 @@ előirányzatainak  növelésére,  kivéve,  ha  a  Képviselő-testület  azt 
 jóváhagyásakor még nem ismert jogszabályváltozás miatt.
 (7)  Előirányzat  módosítás,  átcsoportosítás  esetében  mindig  meg  kell  jelölni  a  költségvetési  
 előirányzatokba véglegesen beépülő (tartós) előirányzat módosításokat.
-20. §
-
-7
+20. §7
 (1) A költségvetési szerv a közhatalmi bevételek, az intézményi működési bevételek és a felhalmozási 
 bevételek  eredeti,  vagy  –  ha  a  bevételek  tervezettől  történő  elmaradása  miatt  csökkentették  – 
 módosított  bevételi  előirányzatán  felüli  többletbevételét  csak  a  Képviselő-testület  jóváhagyását 
@@ -269,9 +257,7 @@ nyilvántartást szükséges vezetni, mennyiségben és értékben.
 (3) Kötelező a fordulónappal (a megszűnés napjával) a leltározást végrehajtani, amennyiben az  
 intézmény átszervezés vagy jogutód nélküli megszűnés következtében megszűnik.
 (4) Leltározást a Hivatalban a jegyző, az egyéb költségvetési szerveknél a Gazdasági vezető rendelhet 
-el.
-
-8
+el.8
 8. A Szentendrei Közös Önkormányzati Hivatalban foglalkoztatott köztisztviselők 2026. évi 
 illetményalapjának, illetménykiegészítésének és béren kívüli juttatásának megállapítása
 23. §
@@ -307,9 +293,7 @@ szerint adhat felhatalmazást.
 kötelezettség melletti bevonása az önkormányzati működés biztonsága érdekében.
 (4) A gazdálkodási feladatok, finanszírozási problémák elkerülése érdekében ideiglenesen bevont  
 költségvetési intézményi pénzeszközök, kizárólag működési célokat szolgáló kiadások fedezetéül  
-szolgálhatnak.
-
-9
+szolgálhatnak.9
 (5) Az ideiglenesen gazdálkodási körbe vont pénzeszközt legkésőbb a tárgyévi költségvetési év utolsó 
 munkanapjáig kötelező visszapótolni.
 (6) Az intézmények és a gazdasági társaságok kötelesek a részükre megállapított előirányzatból az  
@@ -349,9 +333,7 @@ c) a  368/2011.  (XII.31.)  Korm.  rendelet  eltérő  rendelkezése  hiányába
 elvégzéséhez  megfelelő  szakértelemmel,  szakképzettséggel  és  gyakorlattal,  vagy  egyéb  
 megfelelő sajátos szakmai adottságokkal, képességekkel rendelkező személyt a megrendelő  
 nem foglalkoztat, vagy az alaptevékenység részeként felmerülő, a szerződés tárgyát képező  
-szolgáltatás egyedi, időszakos, vagy időben rendszertelenül ellátandó feladat.
-
-10
+szolgáltatás egyedi, időszakos, vagy időben rendszertelenül ellátandó feladat.10
 (3) A költségvetési szervek állományába tartozó személy részére megbízási díj vagy más szerződés  
 alapján járó díjazás munkakörébe tartozó, munkaköri leírása szerint számára előírható feladatra nem 
 fizethető. A megbízási szerződésben ki kell kötni, hogy a díj kizárólag abban az esetben illeti meg a  
