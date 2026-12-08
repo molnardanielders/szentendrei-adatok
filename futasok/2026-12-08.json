@@ -1,0 +1,63 @@
+{
+  "befejezes": "2026-12-08T03:31:52+00:00",
+  "kezdes": "2026-12-08T03:31:43+00:00",
+  "lepesek": {
+    "epites": {
+      "api_valtozott": false,
+      "dokumentumok": 264
+    },
+    "hatalyos": {
+      "hibas": [],
+      "letoltve": [],
+      "njt_nelkul": [
+        "20/2001",
+        "22/2003",
+        "27/2003",
+        "37/2003",
+        "21/2004",
+        "3/2007",
+        "32/2007",
+        "33/2007",
+        "41/2007",
+        "36/2009",
+        "11/2011",
+        "39/2011",
+        "15/2013",
+        ""
+      ],
+      "osszes": 56
+    },
+    "hatarozatok": {
+      "hiba": "Egyetlen határozatot sem találtam itt: https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok – lehet, hogy megváltozott az oldal szerkezete."
+    },
+    "hulladeknaptar": {
+      "naptarak": 3,
+      "uj": []
+    },
+    "kozteruletek": {
+      "csak_jegyzekben": 50,
+      "letoltve": false,
+      "osm": 742,
+      "osszes": 792,
+      "valtozott": false,
+      "varosi_jegyzek": 666
+    },
+    "rendeletek": {
+      "modositott": [],
+      "osszes": 32,
+      "uj": []
+    },
+    "szovegek": {
+      "frissitett": [],
+      "hibas": [],
+      "szkennelt": []
+    },
+    "tervezetek": {
+      "oldalon": 2,
+      "osszes": 2,
+      "uj": []
+    }
+  },
+  "siker": true,
+  "verzio": "0.3.0"
+}
