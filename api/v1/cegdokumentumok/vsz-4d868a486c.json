@@ -1,0 +1,23 @@
+{
+  "ceg": "vsz",
+  "ceg_nev": "Városi Szolgáltató Nonprofit Zrt.",
+  "cim": "VSZ: Hőfogyasztás 2018. április (Hőfogyasztás 2017-2018)",
+  "datum": "",
+  "ev": "2018",
+  "forras": "vszzrt.hu",
+  "id": "vsz-4d868a486c",
+  "kategoria": "Távhő-közzététel",
+  "mellekletek": [],
+  "oldal": "https://www.vszzrt.hu/kozerdeku-adatok/gazdalkodasi-adatok/tavho-kozzetetel/hofogyasztas-2017-2018/",
+  "oldal_modositva": "2020-07-30",
+  "pont": "távhő",
+  "szam": "2018",
+  "szoveg": "",
+  "temak": [
+    "VSZ",
+    "távhő"
+  ],
+  "tipus": "cegdok",
+  "url": "https://www.vszzrt.hu/wp-content/uploads/2020/07/Hőfogyasztás-2018.-április.xls",
+  "van_szoveg": false
+}

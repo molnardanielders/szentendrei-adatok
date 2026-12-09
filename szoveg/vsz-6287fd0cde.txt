@@ -1,0 +1,86 @@
+Sorszám Megnevezés Mértékegy
+ség 2021.évi 2022.évi
+1. A fűtési időszak 
+átlaghőmérséklete °C 14,18 14,06
+2. Lakossági felhasználók számára 
+értékesített fűtési célú hő GJ 36 122 33 207
+3.
+Lakossági felhasználók számára 
+értékesített használati melegvíz 
+felmelegítésére felhasznált hő
+GJ 12 318 11 585
+5. Egyéb felhasználók számára 
+értékesített hő GJ 9 643 10 042
+6. Értékesített villamos energia 
+mennyisége, MWh 0 0
+7.
+Lakossági felhasználók 
+legalacsonyabb éves fűtési 
+hőfogyasztással rendelkező 
+tizedének átlagos éves fajlagos 
+fogyasztása
+MJ/légm3 149 116
+8.
+Lakossági felhasználók 
+legmagasabb éves fűtési 
+hőfogyasztással rendelkező 
+tizedének átlagos éves fajlagos 
+fogyasztása
+MJ/légm3 291 253
+9.
+Lakossági felhasználók számára 
+kiszámlázott fűtési célú hő 
+értékesítéséből származó fűtési 
+és melegvíz együttes alapdíj
+ezer Ft 70 004 70 005
+10.
+Lakossági felhasználók számára 
+kiszámlázott használati 
+melegvíz alapdíj
+ezer Ft 0,0 0,0
+11.
+Lakossági felhasználóktól 
+származó, fűtési célra 
+értékesített hő mennyiségétől 
+függő árbevétel
+ezer Ft 103 996 95 669
+12.
+Lakossági felhasználóktól, 
+használati melegvíz 
+értékesítésből származó, az 
+értékesített hő mennyiségétől 
+függő árbevétel, víz- és 
+csatornadíj nélkül
+ezer Ft 35 114 33 353
+13.
+Egyéb felhasználóktól, hő 
+értékesítésből származó, az 
+értékesített hő mennyiségétől 
+független árbevétel
+ezer Ft 25 560 25 560
+Az előző két üzleti évben távhőszolgáltatással kapcsolatban elért, az eredmény-
+kimutatásban szereplő árbevételre és egyéb bevételekre vonatkozó információk (a 
+felhasználóhoz legközelebb eső felhasználási mérő alapján):
+I. táblázat14.
+Egyéb felhasználóktól, hő 
+értékesítésből származó, az 
+értékesített hő mennyiségétől 
+függő árbevétel
+ezer Ft 36 789 185 142
+15. Villamosenergia-értékesítésből 
+származó árbevétel ezer Ft 0 0
+16.
+A távhőszolgáltató nevén 
+nyilvántartott, vízmérőn mért 
+víz- és csatornadíjból származó 
+árbevétel (továbbszámlázott)
+ezer Ft 23 506 22 409
+17. Központi költségvetésből 
+származó állami támogatások ezer Ft 94 161 992 120
+18. Helyi önkormányzattól kapott 
+támogatások ezer Ft 0 0
+19. Egyéb támogatások (távhő) ezer Ft 0 0
+20. Egyéb árbevétel és egyéb 
+bevétel ezer Ft 17 890 15 878
+21. Árbevétel és egyéb bevétel 
+összesen ezer Ft 407 020 1 440 135

@@ -1,0 +1,443 @@
+[
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő- testületének 1/2014. (II.4.) önkormányzati rendelete Szentendre Város Helyi Építési Szabályzatáról, valamint Szabályozási Tervének jóváhagyásáról szóló többször módosított 21/2002. (VIII. 15.) Önk. sz. rendeletének módosításáról",
+    "datum": "2014-02-04",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2014-2/",
+    "id": "rendelet-2014-01",
+    "mellekletek": [
+      "https://archiv.szentendre.hu/wp-content/uploads/2017/08/1.-Hész-módosítás-melléklet.pdf"
+    ],
+    "szam": "1/2014",
+    "temak": [
+      "építés"
+    ],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/1.-Hész-módosítás.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzata Képviselő-testületének 2/2014. (II.4.) önkormányzati rendelete a Város 2014. évi költségvetéséről",
+    "datum": "2014-02-04",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2014-2/",
+    "id": "rendelet-2014-02",
+    "mellekletek": [
+      "https://archiv.szentendre.hu/wp-content/uploads/2017/08/Költségvetés-scannelve.pdf"
+    ],
+    "szam": "2/2014",
+    "temak": [
+      "költségvetés"
+    ],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/2.-költségvetési-rendelet-2014.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 3/2014 (II.4.) önkormányzati rendelete a hulladékgazdálkodási közszolgáltatásról",
+    "datum": "2014-02-04",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2014-2/",
+    "id": "rendelet-2014-03",
+    "mellekletek": [],
+    "szam": "3/2014",
+    "temak": [
+      "közszolgáltatás"
+    ],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/3.-hulladékgazdálkodási-közszolg.-rendelet.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzata Képviselő-testületének 4/2014. (II.4.) önkormányzati rendelete A parkoló-építés pénzbeli megváltásáról szóló 50/2011. (XII.15.) Önk. sz. rendelet hatályon kívül helyezéséről",
+    "datum": "2014-02-04",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2014-2/",
+    "id": "rendelet-2014-04",
+    "mellekletek": [],
+    "szam": "4/2014",
+    "temak": [
+      "parkolás"
+    ],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/4.-parkoló-épírés-pénzbeli-megváltás-hatályon-kívül-helyezés.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 5/2014. (I.31.) önkormányzati rendelete az állattartásról szóló 12/2010. (IV. 15.) Önk. sz. rendelet módosításáról",
+    "datum": "2014-01-31",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2014-2/",
+    "id": "rendelet-2014-05",
+    "mellekletek": [],
+    "szam": "5/2014",
+    "temak": [],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/5.-állattartás.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 6/2014. (II.4.) önkormányzati rendelete a temetőkről és a temetkezésről szóló 48/2013. (XII.16.) önkormányzati rendelet módosításáról",
+    "datum": "2014-02-04",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2014-2/",
+    "id": "rendelet-2014-06",
+    "mellekletek": [],
+    "szam": "6/2014",
+    "temak": [],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/6.-Temető-rendelet-módosítás.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 7/2014. (II.4.) önkormányzati rendelete az önkormányzat tulajdonában álló lakások és nem lakás céljára szolgáló helyiségek bérletéről, valamint elidegenítésükről szóló 2/2011. (I. 20.) önkormányzati rendelet módosításáról",
+    "datum": "2014-02-04",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2014-2/",
+    "id": "rendelet-2014-07",
+    "mellekletek": [],
+    "szam": "7/2014",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/7.-Lakásrendelet.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 8/2014. (II.4.) önkormányzati rendelete a 2014. évi igazgatási szünet elrendeléséről",
+    "datum": "2014-02-04",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2014-2/",
+    "id": "rendelet-2014-08",
+    "mellekletek": [],
+    "szam": "8/2014",
+    "temak": [],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/8.-igazgatási-szünet.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 9/2014. (II.4.) önkormányzati rendelete Szentendre Város Önkormányzatának Szervezeti és Működési Szabályzatáról szóló, többször módosított 27/2008. (IX.10.) Önk sz. rendeletének módosításáról",
+    "datum": "2014-02-04",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2014-2/",
+    "id": "rendelet-2014-09",
+    "mellekletek": [],
+    "szam": "9/2014",
+    "temak": [
+      "képviselő-testület"
+    ],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/9.-Szmsz-módosítás.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 10/2014. (II.18.) önkormányzati rendelete a településképi véleményezési eljárásról szóló 10/2013. (V.14.) önkormányzati rendelet módosításáról",
+    "datum": "2014-02-18",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2014-2/",
+    "id": "rendelet-2014-10",
+    "mellekletek": [],
+    "szam": "10/2014",
+    "temak": [],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/10-2014.-II.18.-településképi-vélemányeési-eljárásról.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének az Önkormányzat, az egyházak, a helyi társadalmi és civil szervezetek, valamint alapítványok kapcsolatrendszerének egyes kérdéseiről, és az egységes pályázati-támogatási rendszerről szóló 34/2009. (X. 26.) Önk. sz. rendelet módosításáról szóló 11/2014. (II.18.) önkormányzati rendelete",
+    "datum": "2014-02-18",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2014-2/",
+    "id": "rendelet-2014-11",
+    "mellekletek": [],
+    "szam": "11/2014",
+    "temak": [
+      "pályázat"
+    ],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/11-2014.-II.18.-civil-rendelet_mód.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 12/2014. (III.18.) önkormányzati rendelete a Város 2013. évi költségvetéséről szóló 3/2013. (II.20.) önkormányzati rendelet módosításáról",
+    "datum": "2014-03-18",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2014-2/",
+    "id": "rendelet-2014-12",
+    "mellekletek": [],
+    "szam": "12/2014",
+    "temak": [
+      "költségvetés"
+    ],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/12.-eirendmód05.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 13/2014. (IV.22.) önkormányzati rendelete az Önkormányzat 2013. évi zárszámadásáról",
+    "datum": "2014-04-22",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2014-2/",
+    "id": "rendelet-2014-13",
+    "mellekletek": [
+      "https://archiv.szentendre.hu/wp-content/uploads/2017/08/13-2014-2013-evi-zarszamadas-rendelet-scan.pdf"
+    ],
+    "szam": "13/2014",
+    "temak": [
+      "költségvetés"
+    ],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/13.-Az-Önkormányzat-2013.-évi-végrehajtásáról-1.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 14/2014. (IV.22.) önkormányzati rendelete az Önkormányzat 2014. évi költségvetéséről szóló 2/2014. (II.4.) önkormányzati rendelet módosításáról",
+    "datum": "2014-04-22",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2014-2/",
+    "id": "rendelet-2014-14",
+    "mellekletek": [
+      "https://archiv.szentendre.hu/wp-content/uploads/2017/08/14-2014-koltsegvetes-melléklet-scan.pdf"
+    ],
+    "szam": "14/2014",
+    "temak": [
+      "költségvetés"
+    ],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/14.-költségvetési-rend01.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 15/2014. (IV.22.) önkormányzati rendelete Szentendre Város Önkormányzatának Szervezeti és Működési Szabályzatáról szóló, többször módosított 27/2008. (IX.10.) Önk sz. rendeletének módosításáról",
+    "datum": "2014-04-22",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2014-2/",
+    "id": "rendelet-2014-15",
+    "mellekletek": [
+      "https://archiv.szentendre.hu/wp-content/uploads/2017/08/15.-15-2014.-IV.22.-szmsz-8.-sz.-melléklete.pdf"
+    ],
+    "szam": "15/2014",
+    "temak": [
+      "képviselő-testület"
+    ],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/15.-Szmsz-módosítás.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 16/2014. (IV.22.) önkormányzati rendelete Szentendre Város Önkormányzat Képviselő-testületének a közterület-használat rendjének szabályozásáról szóló 13/2005. (IV.15.) Önk. sz. rendelete módosításáról",
+    "datum": "2014-04-22",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2014-2/",
+    "id": "rendelet-2014-16",
+    "mellekletek": [],
+    "szam": "16/2014",
+    "temak": [],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/16.-közter-rendelet-módosítás.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 17/2014. (VI.17.) önkormányzati rendelete a Város 2014. évi költségvetéséről szóló 2/2014. (II.4.) önkormányzati rendelet módosításáról",
+    "datum": "2014-06-17",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2014-2/",
+    "id": "rendelet-2014-17",
+    "mellekletek": [
+      "https://archiv.szentendre.hu/wp-content/uploads/2017/08/17-2014-VI.17.-önkormányzati-rendelet-mellekletei-scan.pdf"
+    ],
+    "szam": "17/2014",
+    "temak": [
+      "költségvetés"
+    ],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/17.-költségvetési-rendelet02-jav.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő- testületének 18/2014. (VIII.15.) önkormányzati rendelete Szentendre Város Helyi Építési Szabályzatáról, valamint Szabályozási Tervének jóváhagyásáról szóló többször módosított 21/2002. (VIII. 15.) Önk. sz. rendeletének módosításáról",
+    "datum": "2014-08-15",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2014-2/",
+    "id": "rendelet-2014-18",
+    "mellekletek": [],
+    "szam": "18/2014",
+    "temak": [
+      "építés"
+    ],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/18.-Tofenek-HESZ-mod.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 19/2014. (IX.16.) önkormányzati rendelete a Város 2014. évi költségvetéséről szóló 2/2014. (II.4.) önkormányzati rendelet módosításáról",
+    "datum": "2014-09-16",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2014-2/",
+    "id": "rendelet-2014-19",
+    "mellekletek": [
+      "https://archiv.szentendre.hu/wp-content/uploads/2017/08/19-melléklet-2.pdf"
+    ],
+    "szam": "19/2014",
+    "temak": [
+      "költségvetés"
+    ],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/19.-költségvetési-rend03.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 20/2014. (IX.16.) önkormányzati rendelete az önkormányzat vagyonáról és az önkormányzati vagyon feletti tulajdonosi jogok gyakorlásáról szóló 34/2003. (VI.18.) Önk. sz. rendelet egyes rendelkezéseinek hatályon kívül helyezéséről, valamint a vagyonkezelői jog alapításáról szóló 23/2010. (VII.23.) önkormányzati rendelet hatályon kívül helyezéséről",
+    "datum": "2014-09-16",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2014-2/",
+    "id": "rendelet-2014-20",
+    "mellekletek": [],
+    "szam": "20/2014",
+    "temak": [
+      "vagyon"
+    ],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/20.-vagyonkezelői-jog..doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 21/2014. (IX.16.) önkormányzati rendelete a településképi véleményezési eljárásról szóló 10/2013. (V.14.) önkormányzati rendelet és a településképi bejelentési eljárásról és településképi kötelezésről szóló 11/2013. (V.14.) önkormányzati rendelet módosításáról",
+    "datum": "2014-09-16",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2014-2/",
+    "id": "rendelet-2014-21",
+    "mellekletek": [],
+    "szam": "21/2014",
+    "temak": [],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/21.-településképi-módosító-rendelet.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 22/2014. (IX.16.) önkormányzati rendelete Szentendre Város Önkormányzat Képviselő-testületének a városi kitüntető díjak alapításáról és adományozásának rendjéről szóló 10/2008. (II.20.) önkormányzati rendeletének módosításáról",
+    "datum": "2014-09-16",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2014-2/",
+    "id": "rendelet-2014-22",
+    "mellekletek": [],
+    "szam": "22/2014",
+    "temak": [],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/22.-Kitüntető-módosító-rendelet.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 23/2014. (IX.16.) önkormányzati rendelete Szentendre Város Semmelweis Díjáról",
+    "datum": "2014-09-16",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2014-2/",
+    "id": "rendelet-2014-23",
+    "mellekletek": [],
+    "szam": "23/2014",
+    "temak": [],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/23.-Semmelweis-díj-alapítása-1.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 24/2014. (X.22.) önkormányzati rendelete Szentendre Város Önkormányzatának Szervezeti és Működési Szabályzatáról szóló, többször módosított 27/2008. (IX.10.) Önk sz. rendeletének módosításáról",
+    "datum": "2014-10-22",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2014-2/",
+    "id": "rendelet-2014-24",
+    "mellekletek": [
+      "https://archiv.szentendre.hu/wp-content/uploads/2017/08/24.-Mellékletek.pdf"
+    ],
+    "szam": "24/2014",
+    "temak": [
+      "képviselő-testület"
+    ],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/24.-Szentendre-szmsz-mód.-2014.-október.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 25/2014. (XI.18.) önkormányzati rendelete a Város 2014. évi költségvetéséről szóló 2/2014. (II.4.) önkormányzati rendelet módosításáról",
+    "datum": "2014-11-18",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2014-2/",
+    "id": "rendelet-2014-25",
+    "mellekletek": [],
+    "szam": "25/2014",
+    "temak": [
+      "költségvetés"
+    ],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/25.-kv-i-rend04.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 26/2014. (XI.18.) önkormányzati rendelete az önkormányzat tulajdonában álló lakások és nem lakás céljára szolgáló helyiségek bérletéről, valamint elidegenítésükről szóló 2/2011. (I. 20.) önkormányzati rendelet módosításáról",
+    "datum": "2014-11-18",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2014-2/",
+    "id": "rendelet-2014-26",
+    "mellekletek": [],
+    "szam": "26/2014",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/26.-Lakásrendelet-mód.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő- testületének 27/2014. (XI.18.) önkormányzati rendelete Szentendre Város Helyi Építési Szabályzatáról, valamint Szabályozási Tervének jóváhagyásáról szóló többször módosított 21/2002. (VIII. 15.) Önk. sz. rendeletének módosításáról",
+    "datum": "2014-11-18",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2014-2/",
+    "id": "rendelet-2014-27",
+    "mellekletek": [],
+    "szam": "27/2014",
+    "temak": [
+      "építés"
+    ],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/27.-HÉSZ-OMV-vel-szemben_mod.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 28/2014. (XI.18.) önkormányzati rendelete a településképi bejelentési eljárásról és településképi kötelezésről szóló 11/2013. (V.14.) önkormányzati rendelet módosításáról",
+    "datum": "2014-11-18",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2014-2/",
+    "id": "rendelet-2014-28",
+    "mellekletek": [],
+    "szam": "28/2014",
+    "temak": [],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/28.Rendelet-TKB-rendelet.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 29/2014. (XI.14.) önkormányzati rendelete Szentendre Város Önkormányzatának Szervezeti és Működési Szabályzatáról szóló, többször módosított 27/2008. (IX.10.) Önk sz. rendeletének módosításáról melléklet_1 melléklet_2",
+    "datum": "2014-11-14",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2014-2/",
+    "id": "rendelet-2014-29",
+    "mellekletek": [
+      "https://archiv.szentendre.hu/wp-content/uploads/2017/08/29.-szmsz-1.-sz.-melléklet.pdf",
+      "https://archiv.szentendre.hu/wp-content/uploads/2017/08/29.-szmsz-2.-sz.-melléklet_szervezeti-ábra.pdf"
+    ],
+    "szam": "29/2014",
+    "temak": [
+      "képviselő-testület"
+    ],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/29.-szmsz-módosító.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 30/2014. (XII.12.) önkormányzati rendelete Szentendre Város Önkormányzata Képviselő-testületének Szervezeti és Működési Szabályzatáról szóló 27/2008. (IX.10.) Önk. sz. rendelet módosításáról és az azzal összefüggő egyes önkormányzati rendeletek módosításáról",
+    "datum": "2014-12-12",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2014-2/",
+    "id": "rendelet-2014-30",
+    "mellekletek": [],
+    "szam": "30/2014",
+    "temak": [
+      "képviselő-testület"
+    ],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/30.-SZMSZ-módosítás.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 31/2014. (XII.12.) önkormányzati rendelete a Város 2014. évi költségvetéséről szóló 2/2014. (II.4.) önkormányzati rendelet módosításáról",
+    "datum": "2014-12-12",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2014-2/",
+    "id": "rendelet-2014-31",
+    "mellekletek": [
+      "https://archiv.szentendre.hu/wp-content/uploads/2017/08/31.-mellékletek-Költségvetési-rendelet-mód.-táblázatok.pdf"
+    ],
+    "szam": "31/2014",
+    "temak": [
+      "költségvetés"
+    ],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/31.-költségvetés-rend05.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének az Önkormányzat 2015. évi átmeneti finanszírozásról és költségvetési gazdálkodásáról szóló 32/2014. (XII.16.) önkormányzati rendelete",
+    "datum": "2014-12-16",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2014-2/",
+    "id": "rendelet-2014-32",
+    "mellekletek": [],
+    "szam": "32/2014",
+    "temak": [
+      "költségvetés"
+    ],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/32.-2015.-évi-Átmeneti-finanszírozás.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 33/2014. (XII.16.) önkormányzati rendelete a 2015. évi igazgatási szünet elrendeléséről valamint a 2015. évi munkaszüneti napok körüli ügyfélfogadási rendről",
+    "datum": "2014-12-16",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2014-2/",
+    "id": "rendelet-2014-33",
+    "mellekletek": [],
+    "szam": "33/2014",
+    "temak": [],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/33.-Igazgatási-szünet.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 34/2014. (XII.16.) önkormányzati rendelete a házasságkötések, a bejegyzett élettársi kapcsolatok és a családi események szolgáltatási díjairól szóló 16/2011. (III.16.) Önk. sz. rendelet (a továbbiakban: R.) módosításáról",
+    "datum": "2014-12-16",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2014-2/",
+    "id": "rendelet-2014-34",
+    "mellekletek": [],
+    "szam": "34/2014",
+    "temak": [],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/34.-Esküvő-rendelet-módosítás.doc"
+  }
+]

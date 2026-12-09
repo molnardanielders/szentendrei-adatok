@@ -1,9 +1,15 @@
 {
   "cim": "66/2026. Kt. határozat – Sürgősségi indítvány a „Versenyképes Járások Program megvalósításához szükséges orvostechnikai és egyéb eszközök beszerzése a Szentendre Város Önkormányzat fenntartásában lévő Szentendre Város Egészségügyi Intézményei részére II. ütem” tárgyú közbeszerzési eljárás megindításáról",
-  "datum": "",
+  "datum": "2026-04-30",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
   "id": "hatarozat-2026-066",
-  "mellekletek": [],
+  "mellekletek": [
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/066-2026-Melleklet-01-utem-KEF-ESZKOZOK-VJP-2-CikkszAm.pdf",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/066-2026-Melleklet-02-utem-KM01-ASZ04-DBR-EUMOB21-kivonva.pdf",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/066-2026-Melleklet-03-utem-KM05-ASZ07-DBR-RONTGEN21-1-kivonva.pdf",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/066-2026-Melleklet-04-utem-KM09-ASZ07-DBR-RONTGEN21-kivonva.pdf",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/066-2026-Melleklet-05-utem-KM12-ASZ07-DBR-RONTGEN21-kivonva.pdf"
+  ],
   "szam": "66/2026",
   "szoveg": "",
   "temak": [
@@ -12,6 +18,6 @@
     "pályázat"
   ],
   "tipus": "hatarozat",
-  "ures_link": true,
-  "url": ""
+  "ures_link": false,
+  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/066-2026-Hatarozat-Surg-ind-SZEI-kozbesz-KEF-2-utem-2026-04-30.pdf"
 }

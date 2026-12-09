@@ -1,0 +1,342 @@
+Városi Szolgáltató Nonprofit Zrt.  2024. évi összefoglaló jelentés 
+ 
+ 
+ Comfort Consulting Mérnöki Tanácsadó Kft. 
+ 1
+ 
+ 
+Energetikai szakreferensi összefoglaló jelentés 
+2024. év 
+Készült a 2015. évi LVII. törvény és a 122/2015. (V. 26.) Kormányrendeletnek 
+megfelelően 
+a Városi Szolgáltató Nonprofit Zrt.-re vonatkozóan 
+2000 Szentendre, Szabadkai utca 9. 
+ 
+ 
+Készítette:    
+ 
+ 
+Comfort Consulting Kft. 
+2310 Szigetszentmiklós, Deák Ferenc u. 2. fszt. 3. 
+MEKH névjegyzéki szám EASZ-01-64/2016 
+ 
+ 
+ Dr. Magyar Zoltán 
+ügyvezető igazgató 
+ 
+ 
+    
+Szigetszentmiklós, 2025. május 9.Városi Szolgáltató Nonprofit Zrt.  2024. évi összefoglaló jelentés 
+ 
+ Comfort Consulting Mérnöki Tanácsadó Kft. 
+ 2 
+ 
+Tartalomjegyzék 
+1 Előzmények .................................................................................................................................. 3 
+2 A Városi Szolgáltató Nonprofit Zrt. általános bemutatása .......................................................... 4 
+3 Éves összefoglaló jelentés ............................................................................................................ 5 
+3.1 A 2024. évi energiafogyasztás ............................................................................................... 5 
+3.1.1 Földgáz fogyasztás ......................................................................................................... 5 
+3.1.2 Helyi megújuló hőenergia termelés ............................................................................... 8 
+3.1.3 Villamos energia fogyasztás .......................................................................................... 8 
+3.1.3.1 Közműhálózati villamos energia fogyasztás .......................................................... 8 
+3.1.3.2 Helyi megújuló villamos energia termelés ............................................................. 9 
+3.1.4 Diesel fogyasztás............................................................................................................ 9 
+3.1.5 Benzin fogyasztás ........................................................................................................ 10 
+3.1.6 Energiamérleg (közműhálózati) ................................................................................... 10 
+3.2 Energiahatékonysági fejlesztés............................................................................................ 12 
+3.3 Szemléletformálás ............................................................................................................... 12Városi Szolgáltató Nonprofit Zrt.  2024. évi összefoglaló jelentés 
+ 
+ Comfort Consulting Mérnöki Tanácsadó Kft. 
+ 3 
+1 Előzmények 
+ 
+A Városi Szolgáltató Nonprofit Zrt. (Székhely: 2000 Szentendre, Szabadkai utca 9. 
+cégjegyzékszám: 13-10-040159, adószám: 10822612-2-13) megbízta a Comfort Consulting 
+Mérnöki Tanácsadó Kft.-t (Székhely: 2310. Szigetszentmiklós, Deák Ferenc u. 2. fszt. 3., 
+cégjegyzékszám: 13-09-098463, adószám: 13248486-2-13, MEKH névjegyzéki szám EASZ-01-
+64/2016) a Városi Szolgáltató Nonprofit Zrt-re vonatkozó energetikai szakreferens szolgáltatás 
+elvégzésére az energiahatékonyságról szóló 2015. évi LVII. törvény (továbbiakban: Ehat.) és az 
+energiahatékonyságról szóló törvény végrehajtásáról szóló 122/2015. (V. 26.) Kormány rendelet 
+valamint a nagyvállalatok és az energetikai szakreferens igénybevételére köteles gazdálkodó 
+szervezetek energiafelhasználásának mértékére, valamint energiamegtakarítására vonatkozó 
+adatszolgáltatás rendjéről szóló 2/2017. (II. 16.) MEKH rendelet szerint. 
+Az energetikai szakreferens feladata az energiafogyasztás és az energiahatékonysági 
+intézkedések nyomonkövetése, az energiahatékonysági szemléletmód és energiahatékony 
+magatartásminták meghonosításának elősegítése a vállalat működésében és döntéshozatalában.  
+ 
+Az energetikai szakreferensi jelentést készítette: 
+Comfort Consulting Kft.  MEKH névjegyzéki szám: EASZ-01-64/2016Városi Szolgáltató Nonprofit Zrt.  2024. évi összefoglaló jelentés 
+ 
+ Comfort Consulting Mérnöki Tanácsadó Kft. 
+ 4 
+2 A Városi Szolgáltató Nonprofit Zrt. általános bemutatása 
+A Városi Szolgáltató Nonprofit Zrt. (továbbiakban VSZ) több divízióbál áll, amelyek különböző 
+feladatokat látnak el. A vállalat divíziói és szakfeladatai: 
+1. Fűtőmű divízió 
+ Fűtési és használati melegvíz ellátás a Fűtőműből négycsöves távhő 
+vezetékrendszeren keresztül 
+2. Gondnoksági és Ingatlan-fenntartási divízió 
+ Ingatlan-fenntartási aldivízió: ácsmunkák, épületbádogos munkák, kőműves 
+munkák, padló és falburkolat javítás, vasipari munkák, hegesztés, hideg és meleg 
+burkolás, kémények javítása és bélelése, festés, mázolás, elektromos hálózattal 
+kapcsolatos munkálatok, épületasztalos munkák, gépészeti szerelések, kazánok 
+felülvizsgálata, kerti munkálatok, havária események kezelése  
+ Gondnoksági aldivízió: A közszolgáltatási szerződésben rögzített önkormányzati 
+ingatlanok napi rendszeres takarítása, nagytakarítása, intézmények előtti járdarészek 
+takarítása, portaszolgálat, az intézményekben bérbe adott helyiségek rendben 
+tartása. 
+3. Hulladékgazdálkodási és köztisztasági divízió 
+ Hulladékgazdálkodási tevékenység 
+ Köztisztasági tevékenységek 
+ Téli útüzemeltetés 
+ Gyepmesteri szolgáltatás 
+ Nyilvános toalett üzemeltetése 
+4. Közétkeztetési divízió 
+ Önkormányzati intézmények étkeztetése 
+ Egyéb intézmények, társzervezetek étkeztetése 
+5. Városgazdálkodási divízió 
+ Közterület-fenntartás, Közútfenntartás, Parkfenntartás,Vízkárelhárítás 
+6. Parkolási divízió 
+ A díjfizetés ellenőrzése. KRESZ táblák, valamint a forgalmi rend ellenőrzéseVárosi Szolgáltató Nonprofit Zrt.  2024. évi összefoglaló jelentés 
+ 
+ Comfort Consulting Mérnöki Tanácsadó Kft. 
+ 5 
+3 Éves összefoglaló jelentés 
+3.1 A 2024. évi energiafogyasztás 
+3.1.1 Földgáz fogyasztás 
+Földgáz fogyasztás a Fűtőműben, a VSZ központjában és a Bajcsy-Zsilinszky u. 6. sz. alatti 
+konyhában történik. A vizsgált időszakban a földgáz fogyasztás és annak költsége az alábbi: 
+Fűtőmű 
+2024. év 
+Földgáz 
+fogyasztás 
+Földgáz 
+energia költség 
+Földgáz 
+kapacitásdíj 
+Földgáz 
+összköltség 
+kWh Ft + ÁFA Ft + ÁFA Ft + ÁFA 
+Január 3 358 045 109 536 234 3 131 302 112 667 536 
+Február 2 240 275 73 075 639 3 131 302 76 206 941 
+Március 2 125 875 69 344 021 3 131 302 72 475 323 
+Április 1 481 409 48 322 153 3 131 302 51 453 455 
+Május 700 530 22 850 621 3 131 302 25 981 923 
+Június 455 972 14 873 372 3 131 302 18 004 674 
+Július 357 636 11 665 745 3 131 302 14 797 047 
+Augusztus 360 717 11 766 246 3 131 302 14 897 548 
+Szeptember 529 514 17 272 244 3 131 302 20 403 546 
+Október 1 860 585 38 942 714 3 187 345 42 130 059 
+November 2 754 119 57 644 702 3 187 345 60 832 047 
+December 3 139 340 65 707 517 3 187 345 68 894 862 
+Összesen 19 364 017 541 001 208 37 743 753 578 744 961 
+ 
+A fűtőmű földgázfogyasztása az előző évhez képest 1%-kal csökkent, illetve a földgáz 
+költsége 49%-kal csökkent.Városi Szolgáltató Nonprofit Zrt.  2024. évi összefoglaló jelentés 
+ 
+ Comfort Consulting Mérnöki Tanácsadó Kft. 
+ 6 
+VSZ Központ 
+2024. év 
+Földgáz 
+fogyasztás 
+Földgáz 
+energia 
+költség 
+Földgáz 
+kapacitásdíj 
+Földgáz 
+összköltség 
+kWh Ft + ÁFA Ft + ÁFA Ft + ÁFA 
+Január 80 905 1 843 251 226 179 2 069 430 
+Február 41 580 853 714 226 179 1 079 893 
+Március 42 147 812 342 226 179 1 038 521 
+Április 34 453 682 257 226 179 908 436 
+Május 14 954 305 359 226 179 531 538 
+Június 4 590 98 814 226 179 324 993 
+Július 3 615 82 184 226 179 308 363 
+Augusztus 3 786 83 638 226 179 309 817 
+Szeptember 4 812 116 822 226 179 343 001 
+Október 31 247 579 427 240 533 819 960 
+November 62 871 1 165 845 240 533 1 406 378 
+December 79 989 1 483 271 240 533 1 723 804 
+Összesen 404 949  8 106 924 2 757 210 10 864 134 
+ 
+A VSZ Központ földgázfogyasztása az előző évhez képest 7%-kal nőtt, ugyanakkor a 
+földgáz költsége 27%-kal csökkent. 
+Bajcsy-Zsilinszky u. 6. sz. alatti konyha 
+Az épületben főzőkonyha üzemel. Az épületben található gázkazánok szolgálják ki a konyha 
+fűtését és használati melegvíz termelését, illetve az épülettel szomszédos Szent András Iskola ésVárosi Szolgáltató Nonprofit Zrt.  2024. évi összefoglaló jelentés 
+ 
+ Comfort Consulting Mérnöki Tanácsadó Kft. 
+ 7 
+az épülettel szemben a Bajcsy-Zsilinszky u. másik odalán található II. Rákóczi Ferenc Iskola 
+fűtési hőigényét.  
+A konyha saját gázfogyasztása (főzés, fűtés, használati melegvíz): 
+2024. év 
+Földgáz 
+fogyasztás 
+Földgáz 
+energia 
+költség 
+kWh Ft + ÁFA 
+Január 52 488 1 252 010 
+Február 27 558 610 010 
+Március 22 244 475 707 
+Április 10 115 242 051 
+Május 8 550 242 941 
+Június 7 340 228 551 
+Július 4 077 139 356 
+Augusztus 4 734 151 154 
+Szeptember 4 409 180 043 
+Október 23 005 486 744 
+November 36 492 724 969 
+December 34 035 671 452 
+Összesen 235 046  5 404 990 
+ 
+A konyha saját földgázfogyasztása az előző évhez képest 9%-kal csökkent, illetve a földgáz 
+költség 37%-kal csökkent. 
+Földgáz fogyasztás összesen 
+A földgáz fogyasztás összesen 20 004 012 kWh, melynek költsége nettó 595 014 085 Ft/év.Városi Szolgáltató Nonprofit Zrt.  2024. évi összefoglaló jelentés 
+ 
+ Comfort Consulting Mérnöki Tanácsadó Kft. 
+ 8 
+3.1.2 Helyi megújuló hőenergia termelés 
+Napelemes-napkollektoros hibrid és napelemes energia termelő rendszer található a VSZ 
+Központ irodában. A napkollektoros hőtermelési adatok: 
+2024. év Hőtermelés, MJ 
+VSZ Központ 7 114 
+ 
+3.1.3 Villamos energia fogyasztás 
+3.1.3.1 Közműhálózati villamos energia fogyasztás 
+Villamos energiafogyasztás a Fűtőműben, a VSZ központban, a hőközpontokban és a napközi 
+konyhában történik. A vizsgált időszakban az összesített villamos energia fogyasztás és annak 
+költsége az alábbi: 
+2024. év 
+Villamos energia 
+fogyasztás 
+Villamos energia 
+költség 
+kWh Ft + ÁFA 
+Január 82 188  7 581 433 
+Február 69 398  6 600 226 
+Március 66 701 6 531 188 
+Április 57 299 5 884 619 
+Május 42 224  4 423 879 
+Június 34 344  3 564 299 
+Július 33 698  3 457 805 
+Augusztus 33 508  3 415 343 
+Szeptember 39 877  3 974 528 
+Október 56 359  5 438 976 
+November 77 126  7 123 903 
+December 79 855  7 185 856 
+Összesen 672 577  65 182 055Városi Szolgáltató Nonprofit Zrt.  2024. évi összefoglaló jelentés 
+ 
+ Comfort Consulting Mérnöki Tanácsadó Kft. 
+ 9 
+ 
+Az összes villamos energia fogyasztás 672 577 kWh, melynek költsége mindösszesen nettó 
+65 182 055 Ft. Az éves villamos energia fogyasztás az előző évhez képest 1%-kal nőtt. 
+ 
+3.1.3.2 Helyi megújuló villamos energia termelés 
+Napelemes villamos energia termelő rendszer található a Fűtőműben, valamint napelemes-
+napkollektoros hibrid energia termelő rendszer található a VSZ Központ irodában és a Hamvas 
+Béla u. 6. sz. alatti lakóépületben. 
+A napelemes villamos energiatermelési adatok: 
+2024. év Villamos energia 
+termelés, kWh 
+Fűtőmű 36 000 
+VSZ Központ 42 276 
+Hamvas Béla u. 6. lakóépület 9 340 
+Összesen 87 616 
+ 
+ 
+3.1.4 Diesel fogyasztás 
+A diesel üzemű gépjárművek tankolása a VSZ központban történik. A VSZ központban található 
+töltőállomásba vásárolt gázolaj mennyisége:Városi Szolgáltató Nonprofit Zrt.  2024. évi összefoglaló jelentés 
+ 
+ Comfort Consulting Mérnöki Tanácsadó Kft. 
+ 10 
+2024. év Mennyiség 
+liter 
+Költség  
+Ft + ÁFA 
+Összesen 90 476 40 315 115 
+Az összes gázolaj fogyasztás 2024-ben 90 476 l, azaz 885 128 kWh, melynek költsége 
+mindösszesen nettó 40 315 115 Ft. A gázolaj fogyasztás az előző évhez képest 9%-kal csökkent, 
+illetve a költsége 5%-kal csökkent. 
+3.1.5 Benzin fogyasztás 
+A benzin üzemű gépjárművek tankolása töltő állomásokon történik.  
+2024. év Mennyiség 
+liter 
+Költség 
+Ft + ÁFA 
+Összesen 9 190 4 338 850 
+Az összes benzin fogyasztás 2024-ben 9 190 l, azaz 89 915 kWh, melynek költsége 
+mindösszesen nettó 4 338 850 Ft. A benzin fogyasztás az előző évhez képest 5%-kal nőtt, illetve 
+a költsége szintén 5%-kal nőtt. 
+3.1.6 Energiamérleg (közműhálózati) 
+A Vállalat összesített energiafelhasználása: 
+Közműhálózati energiamérleg [kWh] 
+földgáz - fűtőmű 19 364 017  
+földgáz - központi telephely 404 949  
+földgáz - napközi konyha 235 046  
+villamos energia - fűtőmű 373 771  
+villamos energia - központi telephely 117 688 
+villamos energia - napközi konyha 48 666  
+villamos energia - fogadó 
+hőközpontok és egyéb telephelyek 132 452 
+diesel üzemanyag fogyasztás 885 128  
+benzin üzemanyag fogyasztás 89 915  
+Összesen 21 651 632Városi Szolgáltató Nonprofit Zrt.  2024. évi összefoglaló jelentés 
+ 
+ Comfort Consulting Mérnöki Tanácsadó Kft. 
+ 11 
+ 
+Az energiamérlegből jól látszik, hogy az éves energiafogyasztás döntő hányadát a Fűtőmű 
+földgáz fogyasztása képviseli, mely 89,4%-a a teljes éves energiafogyasztásnak. A VSZ Központ 
+földgázfogyasztása 1,9%-ot, a Napközi konyháé 1,1%-ot képvisel. A Fűtőmű villamos energia 
+fogyasztása 1,7%, a VSZ Központ villamos energia fogyasztása 0,5%, a Napközi konyha 
+villamos energia fogyasztása 0,2%, a hőközpontok és egyéb telephelyek villamos energia 
+fogyasztása 0,6%, míg a diesel üzemű gépjárművek üzemanyag fogyasztása 4,1%, a benzin 
+üzemű gépjárműveké 0,4%. 
+A Vállalat összesített energiaköltsége a vizsgált időszakban: 
+Közműhálózati energiaköltség [eFt+ÁFA] 
+földgáz - fűtőmű 578 745  
+földgáz - központi telephely 10 864  
+földgáz - napközi konyha 5 405  
+villamos energia - fűtőmű 35 174  
+villamos energia - központi telephely 12 128 
+villamos energia - napközi konyha 5 916  
+villamos energia - fogadó 
+hőközpontok és egyéb telephelyek 11 964 
+diesel üzemanyag fogyasztás 40 315  
+benzin üzemanyag fogyasztás 4 339  
+Összesen 704 850Városi Szolgáltató Nonprofit Zrt.  2024. évi összefoglaló jelentés 
+ 
+ Comfort Consulting Mérnöki Tanácsadó Kft. 
+ 12 
+ 
+Az energiamérleg költségben kifejezve kissé eltérő képet mutat a különböző energia árak miatt. 
+A fenti diagram alapján az éves energiaköltség döntő hányadát a Fűtőmű földgáz költsége 
+képviseli, mely 82,1%-a a teljes éves energiafogyasztásnak. A VSZ Központ földgáz költsége 
+1,5%-ot, a Napközi konyháé 0,8%-ot képvisel. A Fűtőmű villamos energia költsége 5,0%, a VSZ 
+Központ villamos energia költsége 1,7%, a Napközi konyha villamos energia költsége 0,8%, a 
+hőközpontok és egyéb telephelyek villamos energia költsége 1,7%, míg a diesel üzemű 
+gépjárművek üzemanyag költsége 5,7%, a benzin üzemű gépjárműveké 0,6%. 
+ 
+3.2 Energiahatékonysági fejlesztés 
+2024-ben nem történt energiahatékonysági fejlesztés. 
+ 
+3.3 Szemléletformálás 
+Az energiahatékonysággal kapcsolatos szemléletformálás az alábbiak szerint valósult meg 2024-
+ben: 
+- A lakosság felé tájékoztató kiadása az év során egy alkalommal a távfűtés-
+energiamegtakarítással kapcsolatban.Városi Szolgáltató Nonprofit Zrt.  2024. évi összefoglaló jelentés 
+ 
+ Comfort Consulting Mérnöki Tanácsadó Kft. 
+ 13 
+- A Városi Szolgáltató Nonprofit Zrt. fűtőmű karbantartóinak és fűtőinek tartott energetikai 
+tájékoztató előadás az év során két alkalommal, melynek témája a munkakörben előforduló 
+energiahatékonysági lehetőségek és azok alkalmazásai volt. A résztvevők száma 10 fő volt.

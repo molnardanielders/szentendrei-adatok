@@ -1,0 +1,94 @@
+1 
+ 
+A Városi Szolgáltató Nonprofit Zrt. által üzemeltetett távhőtermelő és elosztó rendszerre 
+vonatkozóan a primerenergia-átalakítási tényező és a megújuló primer energia 
+részarány számítása 2021. évi adatok alapján a 7/2006. (V.24.) TNM Rendelet 7. 
+mellékletének megfelelően 
+ 
+Primer energia átalakítási tényező számítása 
+ 
+ahol: 
+etávhő: Eredő primer energia átalakítási tényező (kWh/kWh). 
+evill: A hőtermeléshez és keringtetéshez felhasznált villamos energia primerenergia -átalakítási 
+tényezője (kWh/kWh). 
+αvill: A távhő termeléséhez és keringtetéséhez a hőtermelő által felhasznált villamos energia 
+aránya az adott távhőrendszerben távhőhálózatra kiadott hőmennyiségre vetítve (kWh/kWh). 
+h: A vizsgált távhőrendszerben távhőhálózatra kiadott hőmennyiségre vetített (fajlagos)  
+hálózati hőveszteség (kWh/kWh). 
+ei: A távfűtőrendszer hőtermelőinél alkalmazott i -edik hőtermelő technológia primerenergia -
+átalakítási tényezője (kWh/kWh), (i = 1...14).  
+αi: Az i -edik hőtermelő technológiával termelt távhő aránya az adott távhőrendszerbe n 
+távhőhálózatra kiadott összes hőmennyiséghez viszonyítva (kWh/kWh), (i = 1...14). 
+ 
+1. A hőtermeléshez és keringtetéshez felhasznált villamos energia primerenergia -átalakítási 
+tényezőjének számítása (evill) 
+Energiaforrás Energia fogyasztás Villamos energia, 
+primerenergia-átalakítási tényező 
+Közhálózat 456 015 kWh e = 2,5 
+Napelemes rendszer   38 746 kWh e = 0 
+A villamos energia primerenergia-átalakítási tényezője a fentiek súlyozott átlaga evill = 2,30. 
+ 
+2. A távhő  termeléséhez és keringtetéséhez a hőtermelő által felhasznált villamos  energia 
+arányának számítása az adott távhőrendszerben távhőhálózatra kiadott hőmennyiségre vetítve  
+(α vill) 
+A távhő termeléséhez és keringtetéséhez a hőtermelő által felhasznált villamos energia 
+mindösszesen: 494 761 kWh 
+A távhőhálózatra kiadott hőmennyiség: 65 794 GJ = 18 276 150 kWh2 
+ 
+α vill = 494 761 kWh / 18 276 150 kWh = 0,02707 
+3. A távhőhálózatra kiadott hőmennyiségre vetített hálózati hőveszteség (kWh/kWh) 
+számítása (h) 
+A távhőhálózatra kiadott hőmennyiség: 65 794 GJ (18 276 150 kWh) 
+Az értékesített hőmennyiség:                 58 078 GJ 
+A hálózati hőveszteség a távhőhálózatra kiadott hőmennyiség és az értékesített hőmennyiség 
+különbsége 7 716 GJ (2 143 372 kWh) 
+h = 2 143 372 kWh / 18 276 150 kWh = 0,117 
+ 
+4. A távfűtőrendszer hőtermelőinél alkalmazott hőtermelő technológia primerenergia-
+átalakítási tényezője és részaránya 
+A hőenergia előállítása egy fajta hőtermelővel, földgáz üzemű gázkazánokkal történik. A 
+7/2006. (V.24.) TNM Rendelet 7.  melléklet 1.9 táblázata alapján a hőtermelő primere nergia 
+átalakítási tényezője e = 1,12 (k apcsolt energia termelés nélküli távhőtermelés  fűtőműben, 
+földgáz energiahordozóval). A gázkazánokon kívül más hőtermelő nincs, ezért a gázkazános 
+hőtermelő aránya 100%, α = 1, i=1. 
+ 
+5. Eredő primer energia átalakítási tényező számítása 
+A fentiekben számított tényezőket figyelembe véve: etávhő = 1,34 
+ 
+Primer energia megújuló részarány számítása 
+ 
+ahol: 
+eSUS,távhő: A távhő megújuló energia részaránya (kWh/kWh). 
+αi: Az i -edik primerenergia-forrásból termelt távhő aránya az adott távhőrendszerben 
+távhőhálózatra kiadott összes hőmennyiséghez viszonyítva (kWh/kWh). 
+eSUS,i Az i-edik hőtermelő technológiában felhasznált megújuló energiaforrások részaránya. 
+αvill: A távhő  termeléséhez és keringtetéséhez a hőtermelő által felhasznált villamos energia 
+aránya az adott távhőrendszerben távhőhálózatra kiadott összes hőmennyiségre vetítve 
+(kWh/kWh). 
+eSUS,vill: A távhő termeléséhez és keringtetéséhez felhasznált villamos energia megújuló 
+részaránya.3 
+ 
+1. A hőtermelő technológiában felhasznált megújuló energiaforrások részaránya 
+A hőenergia előállítása gázkazánokkal történik, ezért a 7/2006. (V.24.) TNM Rendelet 7. 
+melléklet alapján eSUS,i=0. A gázkazánokon kívül más hőtermelő nincs, ezért a gázkazános 
+hőtermelő aránya 100%, α = 1, i=1. 
+ 
+2. A távhő termeléséhez és keringtetéséhez a hőtermelő által felhasznált villamos  energia 
+arányának számítása az adott távhőrendszerben távhőhálózatra kiadott hőmennyiségre vetítve  
+(α vill) 
+A távhő termeléséhez és keringtetéséhez a hőtermelő által felhasznált villamos energia 
+mindösszesen: 494 761 kWh 
+A távhőhálózatra kiadott hőmennyiség: 65 794 GJ = 18 276 150 kWh 
+α vill = 494 761 kWh / 18 276 150 kWh = 0,02707 
+ 
+3. A távhő termeléséhez és keringtetéséhez felhasznált villamos energia megújuló 
+részarányának számítása 
+Energiaforrás Energia fogyasztás Megújuló részarány 
+Közhálózat 456 015 kWh eSUS,vill,közhálózat = 0,1 
+Napelemes rendszer   38 746 kWh eSUS,vill,PV = 1 
+ 
+A villamos energia primerenergia-átalakítási tényezője a fentiek súlyozott átlaga: 
+eSUS,vill = 0,170 
+ 
+4. A távhő megújuló energia részaránya 
+A fentiekben számított tényezőket figyelembe véve eSUS,távhő = 0,00449

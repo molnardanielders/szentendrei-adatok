@@ -1,0 +1,116 @@
+Szentendre Város Önkormányzat Képviselő-testületének
+31/2009. (X.15.) Önk. sz. rendelete
+
+a távhőszolgáltatásról, és a szolgáltatási díjak alkalmazásáról szóló
+29/2008. (IX. 11.) Önk. sz. rendelet módosításáról
+
+
+Szentendre Város Önkormányzat Képviselő-testülete a távhőszolgáltatásról szóló 2005. évi XVIII. törvény (továbbiakban Tszt.) 60.§.(3) bekezdésében és a törvény egyes rendelkezéseinek végrehajtásáról szóló 157/2005. (VIII. 15.) Kormány rendelet (továbbiakban R.), valamint az árak megállapításáról szóló 1990. évi. LXXXVII törvény (továbbiakban Ámt.)7.§.(5) bekezdésében kapott felhatalmazás alapján a távhőszolgáltatás szabályainak, hatósági díjainak megállapítására és a díjalkalmazás feltételeire vonatkozóan a alkotott 29/2008.(IX.11.) Önk. sz. rendeletet (továbbiakban: R) az alábbiak szerint módosítja:
+
+
+
+1. §
+
+
+
+A R. 31.§-a helyébe az alábbi rendelkezés lép:
+
+ (1)      Az alapdíj
+    a) a távhőszolgáltató saját hőtermelő létesítményének (fűtőmű) tüzelőanyag nélküli üzemeltetési és karbantartási költségéből;
+     b) a távhőszolgáltató távhővezetékének és tartozékainak, valamint az általa üzemeltetett hőközpontoknak, hőfogadó állomásoknak üzemeltetési és karbantartási költségeiből;
+     c) az üzemeltetés és fenntartás során szükségszerűen elfolyt víz (tágulási tartály feltöltés, karbantartás és javítás miatti szerelésből adódó leengedések) díjából;
+     d) az államot és az önkormányzatot megillető adók, illetékek fűtőmű divízióra eső összegéből áll;
+     e) a fűtőmű divízión megjelenő közvetett költségek alapdíjra számított értéke (a mindenkor hatályos önköltségszámítási szabályzat alapján)
+
+
+2. §
+
+A R. 32.§-a  helyébe az alábbi rendelkezés lép
+
+(1)      A hődíj
+    a) a távhőszolgáltató által előállított távhő tüzelőanyag árából;
+     b) rendszerhasználati díj (teljesítmény-lekötési, szagosítási, és forgalmi díjak együttesen)
+     c) a fűtőmű divízión megjelenő közvetett költségek hődíjra számított értéke (a mindenkor hatályos önköltségszámítási szabályzat alapján)
+     d) a számítással meghatározott hálózati hőveszteségből (20%);
+     e) a szükségszerűen elfolyt víz hőtartamának ellenértékéből áll.
+    f) a hődíj  5% fedezeti tartalékot tartalmaz.
+
+
+(2)	Az elszámolás alapját képező hőmennyiségmérőn mért hődíj épületrészek közötti felosztásának, és a kiszámlázásnak az alapja az épület, épületrész fűtött légtérfogata – kivéve a közös használatú helyiségek légtérfogata. Költségmegosztók alkalmazása esetén e rendelet 18.§ (4) bekezdés szerint kell eljárni.
+
+3. §
+
+A R. 2. számú melléklete helyébe az alábbi rendelkezés lép:
+2. számú melléklet.
+Szentendre Város Önkormányzat Képviselő-testületének
+29/2008. (IX. 11.) Önk.sz. rendeletéhez
+
+A táv-hőszolgáltatási díjak meghatározásának számítási elveiről:
+
+
+A díjak meghatározásánál az alábbiak szerint kell eljárni a kalkuláció során:
+
+Az alapdíj kalkulációnál:
+
+A költségek-ráfordítások tekintetében a szolgáltatónak az adott év divíziónkénti eredmény kimutatásának Fűtőműre vonatkozó adataiból kell kiindulni (E Ft ). A kalkuláció során együtt kell tekintettel lenni a KSH által az adott évre vonatkozó vagy várható árindexváltozás, valamint az előre tervezett  felújítási munkák költségeire.
+
+Az összevont alapdíj megosztása a fűtés és a használati melegvíz között:
+					fűtés: 				77%
+					használati melegvíz:		23%
+			(az arányt a szolgáltatónak évente számítással igazolni kell)
+A hődíj kalkulációnál:
+
+|1. Földgáz molekula árának képletes ármeghatározása:                                                                    |               |               |               |
+|          |             |                                                                                               |               |               |               |
+|          |             |                                                                                               |               |               |               |
+|ahol:     |P0:          |Szerződéses alapár   USD/1.000 gnm3                                                         |  |               |               |               |
+|          |Pn:          |Havi szerződéses ár HUF/em3-ben 34,00 MJ/gnm3 (15 ˚C-on) névleges fűtőérték mellett                                            |               |
+|          |A:           |1 %-os kéntartalmú fűtőolaj havi árainak számtani középértéke USD-ben metrikus tonnánként,                                     |               |
+|          |             |a tárgyhavi szállítást közvetlenül megelőző 3 naptári negyedév során                                           |               |               |
+|          |A0:          |bázisérték, értéke: USD/tonna                                                            |  |  |               |               |               |
+|          |G:           |0,2 %-os kéntartalmú gázolaj havi árainak számtani középértéke USD-ben metrikus tonnánként,                                                     |
+|          |             |a tárgyhavi szállítást közvetlenül megelőző 3 naptári negyedév során                                           |               |               |
+|          |G0 :         |bázisérték, értéke: USD/tonna                                                            |  |  |               |               |               |
+|          |Fx:          |A hatályos törvényeknek megfelelően az Eladó által választott, számlázás napján érvényes                                       |               |
+|          |             |HUF/USD MNB deviza árfolyam                                                              |  |  |               |               |               |
+|          |M:           |a mindenkori földgáz-készletezési hozzájárulásnak megfelelő összeg HUF/em3-ben                                                 |               |
+|          |             |34,00 MJ/gnm3 (15 ˚C-on) névleges fűtőérték mellett                                         |  |               |               |               |
+|                                                                                                            |  |  |  |  |               |               |               |
+|          |             |                                                                                         |  |  |               |               |               |
+|          |             |                                                                                            |  |               |               |               |
+|          |RHDi:        |(((Gázf.laki-4+...+Gázf.laki-1)/4) /(Gázf.∑i-4+...+Gázf.∑i-1)/4))*RHDTelj/12)+(RHDForg/1000m3)                                 |               |
+|          |             |tárgyévi lakossági gázfelhasználást megelőző 4 év gázfogyasztás átlagának és a tárgyévi összes                                                  |
+|          |             |gázfelhasználást megelőző 4 év összes gázfogyasztás átlagának hányadosa szorozva a szerződéses                                                  |
+|          |             |teljesítménydíj 1/12 részével és a jogszabályban rögzített forgalmi díj m3-re számított értékének összege                                       |
+|          |FK:          |konstans, fűtőmű felosztott költségek %-a divíziónkénti eredménykimutatás alapján, jelenlegi értéke 30%                                         |
+|          |             |                                                                                         |  |  |               |               |               |
+|          |HV:          |hálózati veszteség %-ban (rendelet szerint 20%)                                             |  |               |               |               |
+|          |FT:          |fedezeti tartalék: a gázköltség 5 %-a                                                    |  |  |               |               |               |
+|          |C:           |konstans, GJ-m3 váltószám, értéke: 29,41                                                    |  |               |               |               |
+
+
+
+
+4. §
+
+
+(1) 	E   rendelet 2009. október 15. napján lép hatályba.
+(2)	A 2006/123/EK irányelvvel nincsen ellentétes §-a.
+(3)	A rendelet kihirdetéséről a Jegyző gondoskodik.
+
+
+Szentedre, 2009. október 8.
+
+
+
+
+	dr. Dietz Ferenc	dr. Molnár Ildikó
+	polgármester	jegyző
+
+
+
+
+Záradék: A rendelet 2009. október 15-én  kihirdetésre került
+
+	dr. Molnár Ildikó
+	jegyző

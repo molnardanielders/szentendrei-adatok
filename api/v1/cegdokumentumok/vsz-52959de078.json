@@ -1,0 +1,23 @@
+{
+  "ceg": "vsz",
+  "ceg_nev": "Városi Szolgáltató Nonprofit Zrt.",
+  "cim": "VSZ: Energetikai auditorok (Energiahatékonyság, tanúsítók)",
+  "datum": "",
+  "ev": "",
+  "forras": "vszzrt.hu",
+  "id": "vsz-52959de078",
+  "kategoria": "Távhő-közzététel",
+  "mellekletek": [],
+  "oldal": "https://www.vszzrt.hu/kozerdeku-adatok/gazdalkodasi-adatok/tavho-kozzetetel/energiahatekonysag-tanusitok/",
+  "oldal_modositva": "2026-05-29",
+  "pont": "távhő",
+  "szam": "",
+  "szoveg": "",
+  "temak": [
+    "VSZ",
+    "távhő"
+  ],
+  "tipus": "cegdok",
+  "url": "https://www.vszzrt.hu/wp-content/uploads/2020/01/Energetikai-auditorok.xlsx",
+  "van_szoveg": false
+}

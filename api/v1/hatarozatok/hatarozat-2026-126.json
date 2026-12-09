@@ -1,15 +1,17 @@
 {
   "cim": "126/2026. Kt. határozat – Sürgősségi indítvány a 0002. számú házi gyermekorvosi körzet betöltéséről",
-  "datum": "",
+  "datum": "2026-06-24",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
   "id": "hatarozat-2026-126",
-  "mellekletek": [],
+  "mellekletek": [
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/126-2026-Melleklet-01-hazi-gy-orvosi-eloszerzodes-tervezet.pdf"
+  ],
   "szam": "126/2026",
   "szoveg": "",
   "temak": [
     "egészségügy"
   ],
   "tipus": "hatarozat",
-  "ures_link": true,
-  "url": ""
+  "ures_link": false,
+  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/126-2026-Hatarozat-Surg-ind-0002-sz-hazi-gyermekorvosi-korzet-2026-06-24.pdf"
 }

@@ -1,15 +1,17 @@
 {
   "cim": "104/2026. Kt. határozat – Előterjesztés a Pilisszentlászló Község Önkormányzatával kötendő együttműködési megállapodásról az óvodai nevelés biztosításáról a Pilisszentlászlói Vadvirág Óvoda nyári zárása ideje alatt",
-  "datum": "",
+  "datum": "2026-05-20",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
   "id": "hatarozat-2026-104",
-  "mellekletek": [],
+  "mellekletek": [
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/104-2026-Melleklet-01-egyuttmukodesi-megallapodas-Vadvirag-Ovoda.pdf"
+  ],
   "szam": "104/2026",
   "szoveg": "",
   "temak": [
     "oktatás"
   ],
   "tipus": "hatarozat",
-  "ures_link": true,
-  "url": ""
+  "ures_link": false,
+  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/104-2026-Hatarozat-Pilisszentlaszlo-onk-ovodai-egyuttm-2026-05-20.pdf"
 }

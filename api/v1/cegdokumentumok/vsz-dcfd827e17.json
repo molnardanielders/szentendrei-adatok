@@ -1,0 +1,23 @@
+{
+  "ceg": "vsz",
+  "ceg_nev": "Városi Szolgáltató Nonprofit Zrt.",
+  "cim": "VSZ: eves_jelentes_2025 (Közérdekű adatok nyilvánossága)",
+  "datum": "",
+  "ev": "2025",
+  "forras": "vszzrt.hu",
+  "id": "vsz-dcfd827e17",
+  "kategoria": "Közérdekű adatok nyilvánossága (éves jelentés)",
+  "mellekletek": [],
+  "oldal": "https://www.vszzrt.hu/kozerdeku-adatok-nyilvanossaga/",
+  "oldal_modositva": "2026-02-04",
+  "pont": "Infotv. 71/D. §",
+  "szam": "2025",
+  "szoveg": "",
+  "temak": [
+    "VSZ",
+    "adatigénylés"
+  ],
+  "tipus": "cegdok",
+  "url": "https://www.vszzrt.hu/wp-content/uploads/2026/02/eves_jelentes_2025.pdf",
+  "van_szoveg": false
+}

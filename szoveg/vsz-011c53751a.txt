@@ -1,0 +1,51 @@
+Sorszám Mértékegység 2021. év 2022. év
+1.
+Távhőtermelő 
+létesítmények 
+beruházásainak 
+aktivált értéke
+ezer Ft
+73 70
+2.
+Felhasználói 
+hőközpontok 
+beruházásainak 
+aktivált értéke
+ezer Ft
+0 0
+3.
+Szolgáltatói 
+hőközpontok 
+beruházásainak 
+aktivált értéke
+ezer Ft
+0 0
+4.
+Termelői hőközpont 
+beruházások aktivált 
+értéke
+ezer Ft
+0 0
+5.
+Aktivált beruházások 
+keretében beszerzett 
+hőközpontok száma
+db
+0 0
+6.
+Távvezeték 
+beruházások aktivált 
+értéke
+ezer Ft
+0 0
+7. Egyéb beruházások 
+aktivált értéke ezer Ft 1 223 710
+8.
+Beruházások 
+aktivált értéke 
+összesen
+ezer Ft
+1 296 780
+Az előző két üzleti évben aktivált, a szolgáltató tulajdonában lévő beruházásokra 
+vonatkozó információk:
+V. táblázat

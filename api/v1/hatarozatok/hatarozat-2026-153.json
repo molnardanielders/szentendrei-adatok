@@ -1,13 +1,15 @@
 {
   "cim": "153/2026. Kt. határozat – Előterjesztés a közétkeztetési szolgáltatási szerződés módosításáról",
-  "datum": "",
+  "datum": "2026-09-24",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
   "id": "hatarozat-2026-153",
-  "mellekletek": [],
+  "mellekletek": [
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/153-2026-Melleklet-01-kozetkeztetesi-szolg-szerzodes-2026.pdf"
+  ],
   "szam": "153/2026",
   "szoveg": "",
   "temak": [],
   "tipus": "hatarozat",
-  "ures_link": true,
-  "url": ""
+  "ures_link": false,
+  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/153-2026-Hatarozat-Kozetkeztetesi-szerzodes-modositas-2026-09-24.pdf"
 }

@@ -1,0 +1,23 @@
+{
+  "ceg": "vsz",
+  "ceg_nev": "Városi Szolgáltató Nonprofit Zrt.",
+  "cim": "VSZ: Síkosságmentesítés összegzés (Közbeszerzés)",
+  "datum": "",
+  "ev": "",
+  "forras": "vszzrt.hu",
+  "id": "vsz-932e45a168",
+  "kategoria": "Közbeszerzés",
+  "mellekletek": [],
+  "oldal": "https://www.vszzrt.hu/kozbeszerzes/",
+  "oldal_modositva": "2023-05-12",
+  "pont": "III.8",
+  "szam": "",
+  "szoveg": "",
+  "temak": [
+    "VSZ",
+    "közbeszerzés"
+  ],
+  "tipus": "cegdok",
+  "url": "https://www.vszzrt.hu/wp-content/uploads/2023/03/Sikossagmentesites-osszegzes.pdf",
+  "van_szoveg": false
+}

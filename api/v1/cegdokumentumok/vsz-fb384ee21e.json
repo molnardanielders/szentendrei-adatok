@@ -1,0 +1,23 @@
+{
+  "ceg": "vsz",
+  "ceg_nev": "Városi Szolgáltató Nonprofit Zrt.",
+  "cim": "VSZ: X. Elszámolási mérések helyét jelentő hőközpontokban elszámolt fogyasztás 2021 (2021-2022)",
+  "datum": "",
+  "ev": "2021",
+  "forras": "vszzrt.hu",
+  "id": "vsz-fb384ee21e",
+  "kategoria": "Adatszolgáltatás a 157/2005. Korm. rendelet szerint",
+  "mellekletek": [],
+  "oldal": "https://www.vszzrt.hu/adatszolgaltatas-157-2005-korm-rendelet/adatszolgaltatas-157-2005-korm-rendelet/",
+  "oldal_modositva": "2024-04-16",
+  "pont": "távhő",
+  "szam": "2021",
+  "szoveg": "Hőközpont egyéni \nazonosító jele Hőközpontok címe\nTeljes elszámolt \nhő fehasználás\nElszámolt fűtési \ncélú hő \nfelhasználás\nFűtéshez használt \n1 légköbméter \nátlagos \nhőmennyiség\nFűtési költségosztó \n(vagy mérő) alapján \nelszámolt díjfizetők \nszáma\nMelegvíz \nköltségosztó (vagy \nmérő) alapján \nelszámolt díjfizetők \nszáma\nGJ GJ MJ/lm3/év db db\nA Széchenyi tér 29-30-31 1540 1158 229,89 41 41\nB Széchenyi tér 32-33 1448 1263 349,33 28 28\nC Széchenyi tér 19-20-21 1046 776 104,37 42 42\nD I Széchenyi tér 16-17-18 1128 830 130,51 42 42\nD II Széchenyi tér 13-14-15 1193 794 176,17 42 42\nE Széchenyi tér 11-12 762 490 121,64 28 28\nF Széchenyi tér 8-9-10 1599 1089 157,12 42 42\nG Széchenyi tér 2-7 3286 2533 248,83 78 78\nH Hamvas Béla u. 11-15 1168 931 199,90 33 33\nI Hamvas Béla u.  3-9 2260 1870 250,96 56 56\nJ Hamvas Béla u. 20-30 2405 1949 248,18 60 60\nK Hamvas Béla u. 42-48 1146 898 209,19 32 32\nL Hamvas Béla u. 32-40 1374 952 248,18 55 55\nM Hamvas Béla u. 12-18 1160 710 75,53 56 56\nN Hamvas Béla u.  2-10 1650 987 138,07 80 80\nÓvoda (almérő) 349 274 177,5762 1 1\nÓvoda (konténer) 85 69 333,3333 1 1\nBölcsöde (főmérő) 723 601 153,0430 1 1\nKondor Béla u. 26 1090 804 189,56 23 23\nKondor Béla u. 3. 290 183 204,78 8 8\nKondor Béla u. 5. 240 167 117,81 8 8\nKondor Béla u. 7. 304 210 146,27 8 8\nKondor Béla u. 9. 263 186 121,76 8 8\nKondor Béla u. 11. 304 206 142,31 8 8\nKondor Béla u. 13. 259 201 134,41 8 8\nKálvária u. 57. 341 245 163,66 8 8\nKálvária u. 59 450 350 261,70 8 8\nKálvária u. 61. 359 277 182,63 8 8\nKálvária u. 65. 341 180 127,29 8 8\nKálvária u. 67. 249 172 115,43 8 8\nA2 Károly u. 24-34. 3306 2719 201,35 85 85\nB2 Károly u. 16-22. 1369 770 94,08 60 60\nC2 Károly u. 2-14. 4257 3377 215,69 99 99\nRadnóti u. 1. 246 171 100,35 7 7\nRadnóti u. 2. 373 294 234,27 7 7\nRadnóti u. 3. 255 160 176,16 9 9\nRadnóti u. 4. 252 166 110,91 9 9\nRadnóti u. 5. 391 323 200,34 9 9\nRadnóti u. 6. 377 288 160,31 8 8\nRadnóti u. 7. 239 152 110,09 9 9\nRadnóti u. 8. 301 215 140,17 9 9\nRadnóti u. 9. 465 385 241,86 0 9\nRadnóti u. 10. 435 320 184,86 10 10\nRadnóti u. 11. 268 180 136,18 9 9\nRadnóti u. 12. 318 252 177,23 9 9\nRadnóti u. 13 261 182 110,33 9 9\nRadnóti u. 14. 260 192 99,28 9 9\nRadnóti u. 15. 284 229 136,07 9 9\nE2 Fehérviz 2-8 1504 1074 171,68 60 60\nF2 Fehérvíz utca 20-30 2593 1951 152,67 84 84\nD3 Fehérvíz utca 10-18 2899 2311 205,13 70 70\n2316 2034 109,99 1 1\n586 398 139,15 1 1\n5281 5281 346,59 1 0\nBölcsőde, \nÓvoda\nX. Elszámolási mérések helyét jelentő hőközpontokban elszámolt fogyasztás 2021\nLászlótelepi Óvoda (Forfa)\nR   (M,N,O)\nV8 uszoda\nA32\nBarcsay Általános Iskola\n",
+  "temak": [
+    "VSZ",
+    "távhő"
+  ],
+  "tipus": "cegdok",
+  "url": "https://www.vszzrt.hu/wp-content/uploads/2023/07/X.-Elszamolasi-meresek-helyet-jelento-hokozpontokban-elszamolt-fogysztas-2021.pdf",
+  "van_szoveg": true
+}

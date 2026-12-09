@@ -1,0 +1,23 @@
+{
+  "ceg": "vsz",
+  "ceg_nev": "Városi Szolgáltató Nonprofit Zrt.",
+  "cim": "VSZ: Hőközpont szolgáltató 2022. Február (Hőfogyasztás 2020-2021)",
+  "datum": "",
+  "ev": "2022",
+  "forras": "vszzrt.hu",
+  "id": "vsz-5176de4a74",
+  "kategoria": "Távhő-közzététel",
+  "mellekletek": [],
+  "oldal": "https://www.vszzrt.hu/kozerdeku-adatok/gazdalkodasi-adatok/tavho-kozzetetel/hofogyasztas-2020-2021/",
+  "oldal_modositva": "2022-03-16",
+  "pont": "távhő",
+  "szam": "2022",
+  "szoveg": "",
+  "temak": [
+    "VSZ",
+    "távhő"
+  ],
+  "tipus": "cegdok",
+  "url": "https://www.vszzrt.hu/wp-content/uploads/2022/03/Hőközpont-szolgáltató-2022.-Február.pdf",
+  "van_szoveg": false
+}

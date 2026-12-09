@@ -1,0 +1,23 @@
+{
+  "ceg": "vsz",
+  "ceg_nev": "Városi Szolgáltató Nonprofit Zrt.",
+  "cim": "VSZ: Hőfogyasztás 2014.10-2015.04 között Ft nélkül (Hőfogyasztás fűtési idényenként)",
+  "datum": "",
+  "ev": "2015",
+  "forras": "vszzrt.hu",
+  "id": "vsz-5b1bb2b536",
+  "kategoria": "Távhő-közzététel",
+  "mellekletek": [],
+  "oldal": "https://www.vszzrt.hu/kozerdeku-adatok/gazdalkodasi-adatok/tavho-kozzetetel/hofogyasztas-futesi-idenyenkent/",
+  "oldal_modositva": "2020-07-30",
+  "pont": "távhő",
+  "szam": "2015",
+  "szoveg": "",
+  "temak": [
+    "VSZ",
+    "távhő"
+  ],
+  "tipus": "cegdok",
+  "url": "https://www.vszzrt.hu/wp-content/uploads/2020/01/Hïfogyasztás_2014.10-2015.04_között-Ft-nélkül.xls",
+  "van_szoveg": false
+}

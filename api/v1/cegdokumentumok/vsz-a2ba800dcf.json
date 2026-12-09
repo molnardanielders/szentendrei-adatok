@@ -1,0 +1,23 @@
+{
+  "ceg": "vsz",
+  "ceg_nev": "Városi Szolgáltató Nonprofit Zrt.",
+  "cim": "VSZ: Hőfogyasztás 2011.10-2012.04 között intézmények (Hőfogyasztás fűtési idényenként)",
+  "datum": "",
+  "ev": "2012",
+  "forras": "vszzrt.hu",
+  "id": "vsz-a2ba800dcf",
+  "kategoria": "Távhő-közzététel",
+  "mellekletek": [],
+  "oldal": "https://www.vszzrt.hu/kozerdeku-adatok/gazdalkodasi-adatok/tavho-kozzetetel/hofogyasztas-futesi-idenyenkent/",
+  "oldal_modositva": "2020-07-30",
+  "pont": "távhő",
+  "szam": "2012",
+  "szoveg": "",
+  "temak": [
+    "VSZ",
+    "távhő"
+  ],
+  "tipus": "cegdok",
+  "url": "https://www.vszzrt.hu/wp-content/uploads/2020/01/Hïfogyasztás_2011.10-2012.04_között-intézmények.xls",
+  "van_szoveg": false
+}

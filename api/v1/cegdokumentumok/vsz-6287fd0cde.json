@@ -1,0 +1,23 @@
+{
+  "ceg": "vsz",
+  "ceg_nev": "Városi Szolgáltató Nonprofit Zrt.",
+  "cim": "VSZ: I. Az előző két üzleti évben távhő szolgáltatással kapcsolatban elért, az eredmény-kimutatás 2022 (2021-2022)",
+  "datum": "",
+  "ev": "2022",
+  "forras": "vszzrt.hu",
+  "id": "vsz-6287fd0cde",
+  "kategoria": "Adatszolgáltatás a 157/2005. Korm. rendelet szerint",
+  "mellekletek": [],
+  "oldal": "https://www.vszzrt.hu/adatszolgaltatas-157-2005-korm-rendelet/adatszolgaltatas-157-2005-korm-rendelet/",
+  "oldal_modositva": "2024-04-16",
+  "pont": "távhő",
+  "szam": "2022",
+  "szoveg": "Sorszám Megnevezés Mértékegy\nség 2021.évi 2022.évi\n1. A fűtési időszak \nátlaghőmérséklete °C 14,18 14,06\n2. Lakossági felhasználók számára \nértékesített fűtési célú hő GJ 36 122 33 207\n3.\nLakossági felhasználók számára \nértékesített használati melegvíz \nfelmelegítésére felhasznált hő\nGJ 12 318 11 585\n5. Egyéb felhasználók számára \nértékesített hő GJ 9 643 10 042\n6. Értékesített villamos energia \nmennyisége, MWh 0 0\n7.\nLakossági felhasználók \nlegalacsonyabb éves fűtési \nhőfogyasztással rendelkező \ntizedének átlagos éves fajlagos \nfogyasztása\nMJ/légm3 149 116\n8.\nLakossági felhasználók \nlegmagasabb éves fűtési \nhőfogyasztással rendelkező \ntizedének átlagos éves fajlagos \nfogyasztása\nMJ/légm3 291 253\n9.\nLakossági felhasználók számára \nkiszámlázott fűtési célú hő \nértékesítéséből származó fűtési \nés melegvíz együttes alapdíj\nezer Ft 70 004 70 005\n10.\nLakossági felhasználók számára \nkiszámlázott használati \nmelegvíz alapdíj\nezer Ft 0,0 0,0\n11.\nLakossági felhasználóktól \nszármazó, fűtési célra \nértékesített hő mennyiségétől \nfüggő árbevétel\nezer Ft 103 996 95 669\n12.\nLakossági felhasználóktól, \nhasználati melegvíz \nértékesítésből származó, az \nértékesített hő mennyiségétől \nfüggő árbevétel, víz- és \ncsatornadíj nélkül\nezer Ft 35 114 33 353\n13.\nEgyéb felhasználóktól, hő \nértékesítésből származó, az \nértékesített hő mennyiségétől \nfüggetlen árbevétel\nezer Ft 25 560 25 560\nAz előző két üzleti évben távhőszolgáltatással kapcsolatban elért, az eredmény-\nkimutatásban szereplő árbevételre és egyéb bevételekre vonatkozó információk (a \nfelhasználóhoz legközelebb eső felhasználási mérő alapján):\nI. táblázat\f14.\nEgyéb felhasználóktól, hő \nértékesítésből származó, az \nértékesített hő mennyiségétől \nfüggő árbevétel\nezer Ft 36 789 185 142\n15. Villamosenergia-értékesítésből \nszármazó árbevétel ezer Ft 0 0\n16.\nA távhőszolgáltató nevén \nnyilvántartott, vízmérőn mért \nvíz- és csatornadíjból származó \nárbevétel (továbbszámlázott)\nezer Ft 23 506 22 409\n17. Központi költségvetésből \nszármazó állami támogatások ezer Ft 94 161 992 120\n18. Helyi önkormányzattól kapott \ntámogatások ezer Ft 0 0\n19. Egyéb támogatások (távhő) ezer Ft 0 0\n20. Egyéb árbevétel és egyéb \nbevétel ezer Ft 17 890 15 878\n21. Árbevétel és egyéb bevétel \nösszesen ezer Ft 407 020 1 440 135\n",
+  "temak": [
+    "VSZ",
+    "távhő"
+  ],
+  "tipus": "cegdok",
+  "url": "https://www.vszzrt.hu/wp-content/uploads/2023/07/I.-Az-elozo-ket-uzleti-evben-tavhoszolgaltatassal-kapcsolatban-elert-az-eredmeny-kimutatas-2022.pdf",
+  "van_szoveg": true
+}

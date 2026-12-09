@@ -1,0 +1,74 @@
+Szentendre Város Önkormányzata Képviselő-testületének 8/2023. (II. 27.) önkormányzati rendelete
+az önkormányzat tulajdonában álló lakások és nem lakás céljára szolgáló helyiségek bérletéről, valamint elidegenítésükről szóló 24/2018. (X. 16.) önkormányzati rendelet módosításáról
+Szentendre Város Önkormányzat Képviselő-testülete Magyarország Alaptörvényének 32. cikk (2) bekezdésében biztosított eredeti jogalkotói hatáskörében, az Alaptörvény 32. cikk (1) bekezdés a) pontjában és Magyarország helyi önkormányzatairól szóló 2011. évi CLXXXIX. törvény 13. § (1) bekezdés 9. pontjában meghatározott feladatkörében eljárva az alábbi rendeletet alkotja.
+1. §
+Az önkormányzat tulajdonában álló lakások és nem lakás céljára szolgáló helyiségek bérletéről, valamint elidegenítésükről szóló 24/2018. (X.16.) önkormányzati rendelet 11. §-a a következő (6b) bekezdéssel egészül ki:
+„(6b) A bérlő köteles minden év január 31. napjáig nyilatkozni, hogy a közüzemi szolgáltatók felé fizetendő közüzemi díj tartozása nem áll fenn, valamint benyújtani a nyilatkozatát alátámasztó igazolásokat.”
+2. §
+Az önkormányzat tulajdonában álló lakások és nem lakás céljára szolgáló helyiségek bérletéről, valamint elidegenítésükről szóló 24/2018. (X.16.) önkormányzati rendelet 1. melléklete helyébe az 1. melléklet lép.
+3. §
+Ez a rendelet a kihirdetését követő 31. napon lép hatályba.
+
+
+Szentendre, 2023. február 22.
+
+
+
+Fülöp Zsoltdr. Schramm Gábor
+polgármesterjegyző
+
+
+Záradék:
+A rendelet 2023. február 27-én került kihirdetésre.
+
+dr. Schramm Gábor 
+            jegyző
+1. melléklet a 8/2023. (II.27.) önkormányzati rendelethez
+
+1. Övezeti besorolás:
+1.1 „A” övezet: Dunakanyar krt. (11-es főút), a Dunakorzó, valamint az Ady Endre út közé zárt terület
+1.2 „B” övezet: az „A” övezeten kívül eső terület
+2. Lakbér mértéke
+2.1. Szociális helyzet alapján történő bérbeadás lakbérének mértéke a lakás, komfortfokozata és övezeti besorolása alapján:
+"A" Övezet
+"B" Övezet
+A lakás komfortfokozata
+Ft/m2/hónap
+Ft/m2/hónap
+Összkomfortos
+639,10
+„A” övezeti összkomfortos lakás lakbérének 70%-a447,37
+Komfortos
+”A” övezeti összkomfortos lakás lakbérének 70%-a447,37
+„B” övezeti összkomfortos lakás lakbérének 70%-a313,16
+Félkomfortos
+„A” övezeti összkomfortos lakás lakbérének 60%-a383,46
+„B” övezeti összkomfortos lakás lakbérének 60%-a268,42
+Komfort nélküli
+„A” övezeti összkomfortos lakás lakbérének 50%-a319,55
+„B” övezeti összkomfortos lakás lakbérének 50%-a223,69
+2.2. szociális alapú lakbér emelése A jövedelemnövekedéssel arányban nő a fizetendő bérleti díj. A lakbér emelkedése az alábbi táblázat szerint emelkedik a nettó jövedelem függvényében:
+Bérleti díj megnevezésejogosultság szerint
+Több együtt lakó esetén(maximálisan megengedett 1 főre eső nettó jövedelem Ft / hó)
+Egyedülálló vagy gyermekét egyedül nevelő bérlő esetén(maximálisan megengedett 1 főre eső nettó jövedelem Ft / hó)
+Szociális
+ÖNYM x 2(tárgyévet megelőző évben az 1 főre eső nettó jövedelem:max. 57.000 Ft)
+ÖNYM x 4(tárgyévet megelőző évben az 1 főre eső nettó jövedelem:max. 114.000 Ft)
+Emelt I.
+ÖNYM x 2 < Y < ÖNYM x 4(tárgyévet megelőző évben az 1 főre eső nettó jövedelem 57.000 és 114.000 Ft közé esik)
+ÖNYM x 4 < Y < ÖNYM x 6(tárgyévet megelőző évben az 1 főre eső nettó jövedelem 114.000 és 171.000 Ft közé esik)
+Emelt II.
+Y > ÖNYM x 4(tárgyévet megelőző évben az 1 főre eső nettó jövedelem meghaladja a 114.000 Ft-ot)
+Y > ÖNYM x 6(tárgyévet megelőző évben az 1 főre eső nettó jövedelem meghaladja a 171.000 Ft-ot)
+Az Emelt I. lakbér az alábbi képlettel képződik:
+Fizetendő bérleti díj (Ft/m2/hó) = X + ((1,5X/2*ÖNYM) * (Y – 2*ÖNYM))
+Egyedülálló bérlő esetén fizetendő bérleti díj (Ft/m2/hó) = X + ((1,5X/2*ÖNYM) * (Y – 4*ÖNYM))
+Ahol
+X: a szociális helyzet alapján történő bérbeadás lakbérének mértéke a lakás komfortokozata és övezeti besorolása alapján
+ÖNYM: mindenkori saját jogú öregségi nyugdíjminimum összege (a 2022. évben 28.500,- Ft/hó)
+Y: az egy főre eső havi nettó átlagjövedelem
+Az Emelt II. lakbér a 2.1. pontba foglalt táblázat alapján számított szociális alapú lakbér két és félszerese.
+3. Lakás nem lakás céljára történő bérbeadása esetén alkalmazandó bérleti díj legkisebb összege: 2.500,- Ft/m2/hó
+4. A piaci alapú lakbér pályázati, induló licit összegének mértéke:
+4.1. „A” övezeti lakás esetén: 1.800,- Ft/m2/hó.
+4.2. „B” övezeti lakás esetén: 1.500,- Ft/m2/hó.

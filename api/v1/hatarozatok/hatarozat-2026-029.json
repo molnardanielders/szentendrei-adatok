@@ -3,7 +3,9 @@
   "datum": "2026-02-26",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
   "id": "hatarozat-2026-029",
-  "mellekletek": [],
+  "mellekletek": [
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/029-2026-Melleklet-01-TDM-uzleti-terv-2026-20260126-v2.pdf"
+  ],
   "szam": "29/2026",
   "szoveg": "KIVONAT\nSzentendre Város Önkormányzat Képviselő-testületének\n2026. február 26-i üléséről készült jegyzőkönyvéből\n  \n13. Előterjesztés a Szentendre és Térsége TDM Nonprofit Kft. 2026. évi üzleti tervének  \nelfogadásáról\nE  lőadó:   Fülöp Zsolt polgármester\nSzentendre Város Önkormányzat Képviselő-testületének\n29/2026. (II.26.) Kt. sz. határozata:\nSzentendre Város Önkormányzat Képviselő-testülete úgy dönt, hogy \n1. a Szentedre és Térsége TDM Nonprofit Kft. 2026. évre vonatkozó üzleti tervét  a határozat \nmelléklete szerinti tartalommal elfogadja;\n2. felkéri a Szentedre és Térsége TDM Nonprofit Kft. Ügyvezetőjét az üzleti tervben foglaltak \nvégrehajtására.\nFelelős: 1. pont: Polgármester\n  2. pont: Szentendre és Térsége TDM Nonprofit Kft. Ügyvezető\nHatáridő: folyamatos\nA végrehajtásért közvetlenül felelős: Szentendre és Térsége TDM Nonprofit Kft. Ügyvezető,  \nPénzügyi Iroda\n K. m. f.\nFülöp Zsolt s. k. dr. Ignácz Dávid s. k.\npolgármester jegyző\nKapja:\n1. Jogi Iroda – irattár\n2. A Képviselő-testület tagjai\n3.Szentendre és Térsége TDM NKft., Ügyvezető - intézkedésre\n4. Pénzügyi Iroda, Irodavezető - intézkedésre\nKözzétéve az L/Testületi anyagok/Határozatok mappában és a Weboldalon.\nA kiadmány hiteléül:\nSzentendre, 2026. február 27.\nSimor Györgyné\fjegyzőkönyvvezető\n2\n",
   "temak": [
@@ -11,5 +13,5 @@
   ],
   "tipus": "hatarozat",
   "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/index.php/s/GgfRCPFbsDi8XDF"
+  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/029-2026-Hatarozat-TDM-NKft-uzleti-terv-2026-02-26.pdf"
 }

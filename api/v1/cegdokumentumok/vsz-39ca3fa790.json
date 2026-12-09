@@ -1,0 +1,23 @@
+{
+  "ceg": "vsz",
+  "ceg_nev": "Városi Szolgáltató Nonprofit Zrt.",
+  "cim": "VSZ: 92023 V.25. ÉKM rendelet 8. § szerinti, 2024. évi adat (Energiahatékonyság, tanúsítók)",
+  "datum": "",
+  "ev": "2024",
+  "forras": "vszzrt.hu",
+  "id": "vsz-39ca3fa790",
+  "kategoria": "Távhő-közzététel",
+  "mellekletek": [],
+  "oldal": "https://www.vszzrt.hu/kozerdeku-adatok/gazdalkodasi-adatok/tavho-kozzetetel/energiahatekonysag-tanusitok/",
+  "oldal_modositva": "2026-05-29",
+  "pont": "távhő",
+  "szam": "2024",
+  "szoveg": "2000 Szentendre, Szabadkai u. 9. \nTelefon: 26/816-631     E-mail: vszzrt@szentendre.hu \nFax: 26/501-022     www.vszzrt.hu \n \nA Városi Szolgáltató Nonprofit Zrt. 9/2023 (V.25.) ÉKM rendelet 8. § szerinti, 2024. évi \nadatszolgáltatását, ami a 2023. évi termelési adatok alapján készült. \n \nA távhőszolgáltató adatai: \nRövid név VSZN Zrt. \nTeljes név Városi Szolgáltató Nonprofit Zrt. \nSzékhely címe \n \n2000 Szentendre, Szabadkai utca 9. \nHonlap címe https://www.vszzrt.hu/ \n \nA távhőszolgáltatás egyes energetikai adatai településeként, hidraulikailag egységes \ntávhőrendszerre vonatkozóan, a 2023. évi termelési adatok alapján: \n \nTelepülésnév A távhőrendszer megnevezése \n ftávhő nren ftávhő ren ftávhő tot ftávhő CO2 \nSzentendre Püspökmajori lakótelep 1,43 0,01 1,44 380 \n \n \n9/2023 (V.24.) ÉKM rendelet 7. melléklet, kiemelés:  \n1. A súlyozott energetikai teljesítményt négyféle súlyozó tényezővel lehet megadni: \n• 1.1. nem megújuló primerenergia átalakítási tényező: fnren \n• 1.2. megújuló primerenergia átalakítási tényező: fren \n• 1.3. teljes primerenergia átalakítási tényező: ftot \n• 1.4. szén-dioxid-kibocsátás átalakítási tényező: fCO2 \n \n \n \nSzentendre, 2024.01.31.\n",
+  "temak": [
+    "VSZ",
+    "távhő"
+  ],
+  "tipus": "cegdok",
+  "url": "https://www.vszzrt.hu/wp-content/uploads/2024/03/92023-V.25.-EKM-rendelet-8.-§-szerinti-2024.-evi-adat.pdf",
+  "van_szoveg": true
+}

@@ -1,0 +1,23 @@
+{
+  "ceg": "vsz",
+  "ceg_nev": "Városi Szolgáltató Nonprofit Zrt.",
+  "cim": "VSZ: Hőközpont szolgáltató 2024. május (Hőfogyasztás 2023-2024)",
+  "datum": "",
+  "ev": "2024",
+  "forras": "vszzrt.hu",
+  "id": "vsz-d6e75a5933",
+  "kategoria": "Hőfogyasztás 2023–2024",
+  "mellekletek": [],
+  "oldal": "https://www.vszzrt.hu/hofogyasztas-2023-2024/",
+  "oldal_modositva": "2025-01-07",
+  "pont": "távhő",
+  "szam": "2024",
+  "szoveg": "",
+  "temak": [
+    "VSZ",
+    "hőfogyasztás"
+  ],
+  "tipus": "cegdok",
+  "url": "https://www.vszzrt.hu/wp-content/uploads/2024/06/Hokozpont-szolgaltato-2024.-majus.pdf",
+  "van_szoveg": false
+}

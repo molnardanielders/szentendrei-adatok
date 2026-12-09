@@ -1,0 +1,663 @@
+[
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének az állattartásról szóló 12/2010. (IV.15.) Önk. sz. rendeletének módosításáról szóló 1/2013. (I.29.) önkormányzati rendelet",
+    "datum": "2013-01-29",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2013-2/",
+    "id": "rendelet-2013-01",
+    "mellekletek": [],
+    "szam": "1/2013",
+    "temak": [],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/1-állattartás-mód..doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 2/2013. (I.29.) önkormányzati rendelete Szentendre Város Önkormányzatának Szervezeti és Működési Szabályzatáról szóló, többször módosított 27/2008. (IX.10.) Önk sz. rendeletének módosításáról",
+    "datum": "2013-01-29",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2013-2/",
+    "id": "rendelet-2013-02",
+    "mellekletek": [],
+    "szam": "2/2013",
+    "temak": [
+      "képviselő-testület"
+    ],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/2-SZMSZ-mód-január.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzata Képviselő-testületének 3/2013. (II.20.) önkormányzati rendelete a Város 2013. évi költségvetéséről",
+    "datum": "2013-02-20",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2013-2/",
+    "id": "rendelet-2013-03",
+    "mellekletek": [
+      "https://archiv.szentendre.hu/wp-content/uploads/2017/08/3-2013-költségvetés.7z"
+    ],
+    "szam": "3/2013",
+    "temak": [
+      "költségvetés"
+    ],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/3.-költségvetési-rendelet.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 4/2013. (III. 20.) önkormányzati rendelete az Önkormányzat 2012. évi költségvetéséről szóló 13/2012. (II.20.) önkormányzati rendelet módosításáról",
+    "datum": "2013-03-20",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2013-2/",
+    "id": "rendelet-2013-04",
+    "mellekletek": [],
+    "szam": "4/2013",
+    "temak": [
+      "költségvetés"
+    ],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/4-ktgv-mód..doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 5/2013. (III.28.) önkormányzati rendelete Szentendre Város Önkormányzatának Szervezeti és Működési Szabályzatáról szóló, többször módosított 27/2008. (IX.10.) Önk sz. rendeletének módosításáról",
+    "datum": "2013-03-28",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2013-2/",
+    "id": "rendelet-2013-05",
+    "mellekletek": [
+      "https://archiv.szentendre.hu/wp-content/uploads/2017/08/5-szmsz-melléklet.pdf"
+    ],
+    "szam": "5/2013",
+    "temak": [
+      "képviselő-testület"
+    ],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/5-Szmsz-mód.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 6/2013. (IV. 18.) önkormányzati rendelete az Önkormányzat 2012. évi zárszámadásáról",
+    "datum": "2013-04-18",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2013-2/",
+    "id": "rendelet-2013-06",
+    "mellekletek": [
+      "https://archiv.szentendre.hu/wp-content/uploads/2017/08/6-Melléklet.pdf"
+    ],
+    "szam": "6/2013",
+    "temak": [
+      "költségvetés"
+    ],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/6-2012.zárszám-1.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 7/2013. (IV. 18.) önkormányzati rendelete a személyes gondoskodás körébe tartozó szociális és gyermekjóléti ellátásokról, valamint a fizetendő térítési díjakról szóló 24/2003. (V.19.) Önk. sz. rendelet módosításáról",
+    "datum": "2013-04-18",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2013-2/",
+    "id": "rendelet-2013-07",
+    "mellekletek": [],
+    "szam": "7/2013",
+    "temak": [
+      "szociális"
+    ],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/7-térítési-mós-20130501től.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 8/2013. (IV. 18.) önkormányzati rendelete Szentendre Város Önkormányzatának a temetőkről és a temetkezésről szóló, többször módosított 7/2006. (II.17.) Önk. sz. rendeletének módosításáról",
+    "datum": "2013-04-18",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2013-2/",
+    "id": "rendelet-2013-08",
+    "mellekletek": [],
+    "szam": "8/2013",
+    "temak": [],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/8-temető-r.-mód.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 9/2013. (IV. 18.) önkormányzati rendelete a partnerségi egyeztetés szabályairól",
+    "datum": "2013-04-18",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2013-2/",
+    "id": "rendelet-2013-09",
+    "mellekletek": [],
+    "szam": "9/2013",
+    "temak": [],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/9-Partnerségi.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő- testületének 10/2013. (V.14.) önkormányzati rendelete a településképi véleményezési eljárásról",
+    "datum": "2013-05-14",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2013-2/",
+    "id": "rendelet-2013-10",
+    "mellekletek": [],
+    "szam": "10/2013",
+    "temak": [],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/10.-településképi-véleményezési-jav.-1.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő- testületének 11/2013. (V.14.) önkormányzati rendelete a településképi bejelentési eljárásról és településképi kötelezésről",
+    "datum": "2013-05-14",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2013-2/",
+    "id": "rendelet-2013-11",
+    "mellekletek": [],
+    "szam": "11/2013",
+    "temak": [],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/11.-településképi-bejelentési-eljárás.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő- testületének 12/2013. (V.14.) önkormányzati rendelete a helyi építészeti-műszaki tervtanács létrehozásáról és működési rendjéről",
+    "datum": "2013-05-14",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2013-2/",
+    "id": "rendelet-2013-12",
+    "mellekletek": [],
+    "szam": "12/2013",
+    "temak": [],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/12.-építészeti-műszaki-tervtanács.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 13/2013. (V.14.) önkormányzati rendelete az önkormányzat vagyonáról és az önkormányzati vagyon feletti tulajdonosi jogok gyakorlásáról szóló 34/2003. (VI.18.) Önk. sz. rendelet módosításáról",
+    "datum": "2013-05-14",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2013-2/",
+    "id": "rendelet-2013-13",
+    "mellekletek": [],
+    "szam": "13/2013",
+    "temak": [
+      "vagyon"
+    ],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/13-vagyonrendelet-mód..doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének a közterület-használat rendjének szabályozásáról szóló 13/2005. (IV.15.) Önk. sz. rendeletének módosításáról szóló 14/2013. (V.14.) önkormányzati rendelet",
+    "datum": "2013-05-14",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2013-2/",
+    "id": "rendelet-2013-14",
+    "mellekletek": [],
+    "szam": "14/2013",
+    "temak": [],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/14-Közterület-használat-módosító.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 15/2013. (V.14.) önkormányzati rendelete Szentendre város közigazgatási határán belüli helyi autóbusz közlekedés legmagasabb díjtételeinek megállapításáról",
+    "datum": "2013-05-14",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2013-2/",
+    "id": "rendelet-2013-15",
+    "mellekletek": [],
+    "szam": "15/2013",
+    "temak": [],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/15.-busz-rendelet-1.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 16/2013. (V.27.) önkormányzati rendelete a 2013. évi igazgatási szünet elrendeléséről",
+    "datum": "2013-05-27",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2013-2/",
+    "id": "rendelet-2013-16",
+    "mellekletek": [],
+    "szam": "16/2013",
+    "temak": [],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/16-igazgatási-szünet.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének a Szentendre Város Díszpolgára Cím, valamint a PRO URBE Emlékérem alapításáról, adományozásának rendjéről szóló 41/2003. (VI.18.) önkormányzati rendeletének módosításáról szóló 17/2013. (VI.18.) önkormányzati rendelet",
+    "datum": "2013-06-18",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2013-2/",
+    "id": "rendelet-2013-17",
+    "mellekletek": [],
+    "szam": "17/2013",
+    "temak": [],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/17-pro-urbe-módosító.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 18/2013. (VI.18.) önkormányzati rendelete a város forgalmi és parkolási rendjéről és a parkolási díjakról, a védett és korlátozott övezetekbe történő behajtás rendjéről, valamint a parkoló építés pénzbeli megváltásáról szóló 23/2007. (IV.13.) Önk. sz. rendeletének módosításáról",
+    "datum": "2013-06-18",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2013-2/",
+    "id": "rendelet-2013-18",
+    "mellekletek": [],
+    "szam": "18/2013",
+    "temak": [
+      "parkolás"
+    ],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/18-Parkolási-rendelet-módosító.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 19/2013. (VI.18.) önkormányzati rendelete az Önkormányzat 2013. évi költségvetéséről szóló 3/2013. (II.20.) önkormányzati rendelet módosításáról",
+    "datum": "2013-06-18",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2013-2/",
+    "id": "rendelet-2013-19",
+    "mellekletek": [],
+    "szam": "19/2013",
+    "temak": [
+      "költségvetés"
+    ],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/19-költségvetési-rendelet.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 20/2013. (VI.18.) önkormányzati rendelete az önkormányzat tulajdonában álló lakások és nem lakás céljára szolgáló helyiségek bérletéről, valamint elidegenítésükről szóló 2/2011. (I. 20.) önkormányzati rendelet módosításáról",
+    "datum": "2013-06-18",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2013-2/",
+    "id": "rendelet-2013-20",
+    "mellekletek": [],
+    "szam": "20/2013",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/20-lakásrendelet-mód.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 21/2013. (VI.14.) önkormányzati rendelete a helyi vízgazdálkodási hatósági, illetve vízjogi engedélyezés hatálya alá tartozó szennyvízelhelyezéshez kapcsolódó talajterhelési díjról",
+    "datum": "2013-06-14",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2013-2/",
+    "id": "rendelet-2013-21",
+    "mellekletek": [],
+    "szam": "21/2013",
+    "temak": [
+      "környezet",
+      "közszolgáltatás"
+    ],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/21-talajterhelési-díj.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 22/2013. (VI.27.) önkormányzati rendelete a települési szilárd hulladékkal kapcsolatos hulladékkezelési helyi közszolgáltatásról szóló 8/2004. (III.1.) önkormányzati rendelet módosításáról",
+    "datum": "2013-06-27",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2013-2/",
+    "id": "rendelet-2013-22",
+    "mellekletek": [],
+    "szam": "22/2013",
+    "temak": [
+      "közszolgáltatás"
+    ],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/22-hulladékdíj-rendelet-mód..doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő- testületének 23/2013. (VII.2.) önkormányzati rendelete Szentendre Város Helyi Építési Szabályzatáról, valamint Szabályozási Tervének jóváhagyásáról szóló többször módosított 21/2002. (VIII. 15.) Önk. sz. rendeletének módosításáról",
+    "datum": "2013-07-02",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2013-2/",
+    "id": "rendelet-2013-23",
+    "mellekletek": [
+      "https://archiv.szentendre.hu/wp-content/uploads/2017/08/23-melléklet_2.pdf"
+    ],
+    "szam": "23/2013",
+    "temak": [
+      "építés"
+    ],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/23-HÉSZ-módosítás.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 24/2013. (VII.15.) önkormányzati rendelete Szentendre Város területén az üzletek éjszakai nyitvatartási rendjéről szóló 24/2007. (V. 30.) Önk. sz. rendelet módosításáról",
+    "datum": "2013-07-15",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2013-2/",
+    "id": "rendelet-2013-24",
+    "mellekletek": [],
+    "szam": "24/2013",
+    "temak": [],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/24-üzletek-éjszakai-nyitvatartása.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 25/2013. (VIII.29.) önkormányzati rendelete az építészeti és természeti értékek helyi védelméről szóló, többször módosított 47/2000. (IX.15.) Önk. sz. rendelet módosításáról",
+    "datum": "2013-08-29",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2013-2/",
+    "id": "rendelet-2013-25",
+    "mellekletek": [],
+    "szam": "25/2013",
+    "temak": [
+      "környezet"
+    ],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/25-építészeti-értékek-védelme.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 26/2013. (VIII.29.) önkormányzati rendelete a város forgalmi és parkolási rendjéről és a parkolási díjakról, a védett és korlátozott övezetekbe történő behajtás rendjéről szóló 23/2007. (IV.13.) Önk. sz. rendelet módosításáról",
+    "datum": "2013-08-29",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2013-2/",
+    "id": "rendelet-2013-26",
+    "mellekletek": [],
+    "szam": "26/2013",
+    "temak": [
+      "parkolás"
+    ],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/26-parkolási-rendelet.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő- testületének 27/2013. (VIII.29.) önkormányzati rendelete Szentendre Város Helyi Építési Szabályzatáról, valamint Szabályozási Tervének jóváhagyásáról szóló többször módosított 21/2002. (VIII. 15.) Önk. sz. rendeletének módosításáról",
+    "datum": "2013-08-29",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2013-2/",
+    "id": "rendelet-2013-27",
+    "mellekletek": [
+      "https://archiv.szentendre.hu/wp-content/uploads/2017/08/27-Boldogtanya-HÉSZ-mód.-melléklet.pdf"
+    ],
+    "szam": "27/2013",
+    "temak": [
+      "építés"
+    ],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/27-Boldogtanya-HÉSZ-módosítás.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 28/2013. (IX.13.) önkormányzati rendelete az Önkormányzat 2013. évi költségvetéséről szóló 3/2013. (II.20.) önkormányzati rendelet módosításáról",
+    "datum": "2013-09-13",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2013-2/",
+    "id": "rendelet-2013-28",
+    "mellekletek": [
+      "https://archiv.szentendre.hu/wp-content/uploads/2017/08/28-Költségvetés-rendelet-módosítás.7z"
+    ],
+    "szam": "28/2013",
+    "temak": [
+      "költségvetés"
+    ],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/28-költségvetési-rend.-mód..doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 29/2013. (IX.17.) önkormányzati rendelete az Önkormányzat 2013. évi költségvetéséről szóló 3/2013. (II.20.) önkormányzati rendelet módosításáról",
+    "datum": "2013-09-17",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2013-2/",
+    "id": "rendelet-2013-29",
+    "mellekletek": [
+      "https://archiv.szentendre.hu/wp-content/uploads/2017/08/29-2013.-rend-mell.pdf"
+    ],
+    "szam": "29/2013",
+    "temak": [
+      "költségvetés"
+    ],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/29.-Eimód.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 30/2013. (IX.13.) önkormányzati rendelete Szentendre Város területén az üzletek éjszakai nyitvatartási rendjéről szóló 24/2007. (V. 30.) Önk. sz. rendelet módosításáról",
+    "datum": "2013-09-13",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2013-2/",
+    "id": "rendelet-2013-30",
+    "mellekletek": [],
+    "szam": "30/2013",
+    "temak": [],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/30.-üzletek-éjszakai-nyitvatartása.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 31/2013. (IX.17.) önkormányzati rendelete a közterület-használat rendjének szabályozásáról szóló 13/2005. (IV.15.) Önk. sz. rendelet módosításáról",
+    "datum": "2013-09-17",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2013-2/",
+    "id": "rendelet-2013-31",
+    "mellekletek": [],
+    "szam": "31/2013",
+    "temak": [],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/31.-közterület-használat-rendje.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 32/2013. (IX.17.) önkormányzati rendelete Szentendre Város zöldfelületeinek használatáról és védelméről szóló 34/2005. (X.18.) Önk. sz. rendelet módosításáról",
+    "datum": "2013-09-17",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2013-2/",
+    "id": "rendelet-2013-32",
+    "mellekletek": [],
+    "szam": "32/2013",
+    "temak": [
+      "környezet"
+    ],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/32.-zöldfelület-használatáról.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 33/2013. (IX.17.) önkormányzati rendelete Szentendre Város területén az üzletek éjszakai nyitvatartási rendjéről szóló 24/2007. (V.30.) Önk. sz. rendelet módosításáról",
+    "datum": "2013-09-17",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2013-2/",
+    "id": "rendelet-2013-33",
+    "mellekletek": [],
+    "szam": "33/2013",
+    "temak": [],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/33.-üzletek-éjszakai-nyitvatartása.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 34/2013. (IX.17.) önkormányzati rendelete a város köztisztaságáról szóló 44/2008. (XII.17.) Önk. sz. rendelet módosításáról",
+    "datum": "2013-09-17",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2013-2/",
+    "id": "rendelet-2013-34",
+    "mellekletek": [],
+    "szam": "34/2013",
+    "temak": [],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/34.-városi-köztisztaságról.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 35/2013. (IX.17.) önkormányzati rendelete a zaj elleni védelem helyi szabályozásáról szóló 17/2009. (V.20.) Önk. sz. rendelet módosításáról",
+    "datum": "2013-09-17",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2013-2/",
+    "id": "rendelet-2013-35",
+    "mellekletek": [],
+    "szam": "35/2013",
+    "temak": [],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/35.-zaj-elleni-védelem.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 36/2013. (IX.17.) önkormányzati rendelete az állattartásról szóló 12/2010. (IV.15.) Önk. sz. rendelet módosításáról",
+    "datum": "2013-09-17",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2013-2/",
+    "id": "rendelet-2013-36",
+    "mellekletek": [],
+    "szam": "36/2013",
+    "temak": [],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/36.-állattartás.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 37/2013. (IX.13.) önkormányzati rendelete Szentendre Város Önkormányzatának Szervezeti és Működési Szabályzatáról szóló, többször módosított 27/2008. (IX.10.) Önk sz. rendeletének módosításáról",
+    "datum": "2013-09-13",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2013-2/",
+    "id": "rendelet-2013-37",
+    "mellekletek": [
+      "https://archiv.szentendre.hu/wp-content/uploads/2017/08/37-szmsz-2.-sz.-melléklet.pdf"
+    ],
+    "szam": "37/2013",
+    "temak": [
+      "képviselő-testület"
+    ],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/37-Szmsz-módosítás.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 38/2013. (IX.13.) önkormányzati rendelete Szentendre Város Díszpolgára Cím, valamint a PRO URBE Emlékérem alapításáról, adományozásának rendjéről szóló 41/2003. (VI.18.) önkormányzati rendeletének módosításáról",
+    "datum": "2013-09-13",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2013-2/",
+    "id": "rendelet-2013-38",
+    "mellekletek": [],
+    "szam": "38/2013",
+    "temak": [],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/38-ProUrbe-rendelet-módosítás.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 39/2013. (IX.23.) önkormányzati rendelet a parkoló-építés pénzbeli megváltásáról szóló 50/2011. (XII.15.) önkormányzati rendelet módosításáról",
+    "datum": "2013-09-23",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2013-2/",
+    "id": "rendelet-2013-39",
+    "mellekletek": [],
+    "szam": "39/2013",
+    "temak": [
+      "parkolás"
+    ],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/39-parkolómegváltás.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 40/2013. (X.11.) önkormányzati rendelete a város forgalmi és parkolási rendjéről és a parkolási díjakról, a védett és korlátozott övezetekbe történő behajtás rendjéről szóló 23/2007. (IV.13.) Önk. sz. rendelet módosításáról",
+    "datum": "2013-10-11",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2013-2/",
+    "id": "rendelet-2013-40",
+    "mellekletek": [],
+    "szam": "40/2013",
+    "temak": [
+      "parkolás"
+    ],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/40-parkolási-rendelet-módosító.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 41/2013. (X.11.) önkormányzati rendelete Szentendre Város területén az üzletek éjszakai nyitvatartási rendjéről szóló 24/2007. (V. 30.) Önk. sz. rendelet módosításáról",
+    "datum": "2013-10-11",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2013-2/",
+    "id": "rendelet-2013-41",
+    "mellekletek": [],
+    "szam": "41/2013",
+    "temak": [],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/41-üzletek-éjszakai-nyitvatartása.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 42/2013. (X.11.) önkormányzati rendelete a házasságkötések, a bejegyzett élettársi kapcsolatok és a családi események szolgáltatási díjairól szóló 16/2011. (III.16.) Önk. sz. rendelet módosításáról",
+    "datum": "2013-10-11",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2013-2/",
+    "id": "rendelet-2013-42",
+    "mellekletek": [],
+    "szam": "42/2013",
+    "temak": [],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/42-esküvő-rendelet-módosító.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 43/2013. (X.11.) önkormányzati rendelet „Talentum” Szentendre Jövőjéért Ösztöndíj alapításáról és adományozásának rendjéről szóló 50/2007. (X.12.) Önk. sz. rendelet módosításáról",
+    "datum": "2013-10-11",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2013-2/",
+    "id": "rendelet-2013-43",
+    "mellekletek": [],
+    "szam": "43/2013",
+    "temak": [],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/43-Talentum.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 44/2013. (XI.20.) önkormányzati rendelete az építészeti és természeti értékek helyi védelméről szóló többször módosított 47/2000. (IX.15.) Önk. sz. rendelet módosításáról",
+    "datum": "2013-11-20",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2013-2/",
+    "id": "rendelet-2013-44",
+    "mellekletek": [],
+    "szam": "44/2013",
+    "temak": [
+      "környezet"
+    ],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/44-helyi-védelem-törlés-Gazdabolt.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 45/2013. (XI.20.) önkormányzati rendelete Szentendre Város Önkormányzatának Szervezeti és Működési Szabályzatáról szóló, többször módosított 27/2008. (IX.10.) Önk sz. rendeletének módosításáról",
+    "datum": "2013-11-20",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2013-2/",
+    "id": "rendelet-2013-45",
+    "mellekletek": [],
+    "szam": "45/2013",
+    "temak": [
+      "képviselő-testület"
+    ],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/45-szmsz-módosítás.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 46/2013. (XII.16.) önkormányzati rendelete az Önkormányzat 2013. évi költségvetéséről szóló 3/2013. (II.20.) önkormányzati rendelet módosításáról",
+    "datum": "2013-12-16",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2013-2/",
+    "id": "rendelet-2013-46",
+    "mellekletek": [
+      "https://archiv.szentendre.hu/wp-content/uploads/2017/08/46-mellékletek-ei-mód-táblázatok.pdf"
+    ],
+    "szam": "46/2013",
+    "temak": [
+      "költségvetés"
+    ],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/46-költségvetési-rendelet-mód..doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének az Önkormányzat 2014. évi átmeneti finanszírozásról és költségvetési gazdálkodásáról szóló 47/2013. (XII.16.) önkormányzati rendelete",
+    "datum": "2013-12-16",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2013-2/",
+    "id": "rendelet-2013-47",
+    "mellekletek": [],
+    "szam": "47/2013",
+    "temak": [
+      "költségvetés"
+    ],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/47-átmeneti-gazdálkodás.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 48/2013. (XII.16.) önkormányzati rendelete a temetőkről és a temetkezésről",
+    "datum": "2013-12-16",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2013-2/",
+    "id": "rendelet-2013-48",
+    "mellekletek": [],
+    "szam": "48/2013",
+    "temak": [],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/48-Temető-rendelet.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 49/2013. (XII.16.) önkormányzati rendelete a közterület-használat rendjének szabályozásáról szóló 13/2005. (IV.15.) Önk. sz. rendeletének módosításáról",
+    "datum": "2013-12-16",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2013-2/",
+    "id": "rendelet-2013-49",
+    "mellekletek": [],
+    "szam": "49/2013",
+    "temak": [],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/49-közter.-használat-rend.mód.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 50/2013. (XII.16.) önkormányzati rendelete a településképi bejelentési eljárásról és településképi kötelezésről szóló 11/2013. (V.14.) önkormányzati rendelet módosításáról",
+    "datum": "2013-12-16",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2013-2/",
+    "id": "rendelet-2013-50",
+    "mellekletek": [],
+    "szam": "50/2013",
+    "temak": [],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/50-településképi-bejelentési-rend.-mód..doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 51/2013. (XII.16.) önkormányzati rendelete Szentendre Város Önkormányzatának Szervezeti és Működési Szabályzatáról szóló, többször módosított 27/2008. (IX.10.) Önk sz. rendeletének módosításáról",
+    "datum": "2013-12-16",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2013-2/",
+    "id": "rendelet-2013-51",
+    "mellekletek": [],
+    "szam": "51/2013",
+    "temak": [
+      "képviselő-testület"
+    ],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/51-SZMSZ-módosítás.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 52/2013. (XII.16.) önkormányzati rendelete a képviselők, a tanácsnok, a bizottsági elnökök és tagok tiszteletdíjáról valamint a munkacsoport elnökök és tagok megbízási díjáról szóló 29/2010. (X. 22.) Önk. sz. rendelet módosításáról",
+    "datum": "2013-12-16",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2013-2/",
+    "id": "rendelet-2013-52",
+    "mellekletek": [],
+    "szam": "52/2013",
+    "temak": [
+      "képviselő-testület",
+      "tiszteletdíj"
+    ],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/52-képviselők-tiszteletdíja.doc"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének a pénzbeli és természetbeni szociális és gyermekvédelmi ellátásokról szóló 51/2006. (XII.15.) önkormányzati rendelet módosításáról szóló 53/2013. (XII.16.) önkormányzati rendelete",
+    "datum": "2013-12-16",
+    "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2013-2/",
+    "id": "rendelet-2013-53",
+    "mellekletek": [],
+    "szam": "53/2013",
+    "temak": [
+      "szociális"
+    ],
+    "tipus": "rendelet",
+    "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/53-szoc.rendelet-módosítás.doc"
+  }
+]

@@ -1,0 +1,3391 @@
+[
+  {
+    "cim": "1/2018. Kt. határozat – Jelentés a lejárt határidejű önkormányzati határozatok végrehajtásáról",
+    "datum": "2018-01-18",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-001",
+    "mellekletek": [],
+    "szam": "1/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/001-2018-Hatarozat-Lejart-hat-onkorm-hatarozatok-vegrehajt-2018-01-18.pdf"
+  },
+  {
+    "cim": "2/2018. Kt. határozat – Előterjesztés Településképi arculati kézikönyv és településképi önkormányzati rendelet elfogadásáról",
+    "datum": "2018-01-18",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-002",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/002-2018-Melleklet-01-Arculati-kezikonyv.pdf"
+    ],
+    "szam": "2/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/002-2018-Hatarozat-Telepuleskepi-arculati-kezikonyv-elfogadasa-2018-01-18.pdf"
+  },
+  {
+    "cim": "3/2018. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. folyószámlahitel szerződésének meghosszabbításáról",
+    "datum": "2018-01-18",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-003",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/003-2018-Melleklet-01-Szentendre-kezesseg.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/003-2018-Melleklet-02-FolyoszamlahitelszerzdesBUBORhavihetfnkentikamatperiodus20161025.pdf"
+    ],
+    "szam": "3/2018",
+    "temak": [
+      "cégek"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/003-2018-Hatarozat-VSz-NZrt-folyoszla-hitel-szerz-meghosszabbitas-2018-01-18.pdf"
+  },
+  {
+    "cim": "4/2018. Kt. határozat – Előterjesztés Szentendre Város Egészségügyi Intézményei és a Ferenczy Múzeum Centrum gazdasági szervezeti feladatok ellátásával kapcsolatos munkamegosztás és felelősségvállalás rendjét tartalmazó megállapodásról",
+    "datum": "2018-01-18",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-004",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/004-2018-Melleklet-01-FMC-SZEI-Munkamegosztasi-megallapodas2.pdf"
+    ],
+    "szam": "4/2018",
+    "temak": [
+      "egészségügy",
+      "kultúra"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/004-2018-Hatarozat-F-M-C-SZEI-gazd-munkamegosztas-megallapodas-2018-01-18.pdf"
+  },
+  {
+    "cim": "5/2018. Kt. határozat – Előterjesztés Szentendre Város Egészségügyi Intézményeinek az Egészséges Budapest Program (továbbiakban EBP) keretében benyújtott pályázata tárgyában",
+    "datum": "2018-01-18",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-005",
+    "mellekletek": [],
+    "szam": "5/2018",
+    "temak": [
+      "egészségügy",
+      "pályázat"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/005-2018-Hatarozat-SZEI-EBP-palyazata-2018-01-18.pdf"
+  },
+  {
+    "cim": "6/2018. Kt. határozat – Előterjesztés Bravos Aréna fejlesztéssel kapcsolatos Telepítési Tanulmánytervről, a településrendezési szerződésről, valamint a kiemelt fejlesztési területté nyilvánításról",
+    "datum": "2018-01-18",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-006",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/006-2018-Melleklet-01-1-sz-mell-Telepitesi-Tanulmanyterv-Bravos-Arena.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/006-2018-Melleklet-02-2-sz-mell-Bravos-Telepulesrendezesi-szerzodes.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/006-2018-Melleklet-03-3-sz-mell-Bravos-Arena-Kiemelt-fejlesztesi-terulet.pdf"
+    ],
+    "szam": "6/2018",
+    "temak": [
+      "építés"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/006-2018-Hatarozat-Bravos-Arena-telepitesi-t-tervtel-rend-szerz-kiemelt-fejl-terulette-nyilv-2018-01-18.pdf"
+  },
+  {
+    "cim": "7/2018. Kt. határozat – Előterjesztés az Eurovelo6 kerékpáros útvonal és a VOLÁNBUSZ pályaudvar ideiglenes fejlesztésével kapcsolatos TSZT és SZÉSZ módosítási eljárás partnerségi egyeztetés lezárásának döntés átruházásáról",
+    "datum": "2018-01-18",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-007",
+    "mellekletek": [],
+    "szam": "7/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/007-2018-Hatarozat-Eurovelo6-utvonal-es-a-Volanbusz-pu-partners-egyezt-lez-dontes-atruh-2018-01-18.pdf"
+  },
+  {
+    "cim": "8/2018. Kt. határozat – Előterjesztés Vízisport célú fejlesztés megvalósításáról a Pap-szigeten",
+    "datum": "2018-01-18",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-008",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/008-2018-Melleklet-01-Pap-sziget-palyazati-kiiras.pdf"
+    ],
+    "szam": "8/2018",
+    "temak": [
+      "sport"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/008-2018-Hatarozat-Vizisport-celu-fejlesztes-a-Pap-szigeten-2018-01-18.pdf"
+  },
+  {
+    "cim": "9/2018. Kt. határozat – Előterjesztés az Önkormányzatot megillető elővásárlási joggal történő rendelkezésről a Szentendre 3427/2/A hrsz.-ú ingatlan (természetben a Sztaravodai út elején lévő buszmegállónál található üzlet) vonatkozásában",
+    "datum": "2018-01-18",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-009",
+    "mellekletek": [],
+    "szam": "9/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/009-2018-Hatarozat-Elovas-joggal-torteno-rendelk-3427-2-hrsz-ing-2018-01-18.pdf"
+  },
+  {
+    "cim": "10/2018. Kt. határozat – Előterjesztés a DMRV ZRT-vel kötendő, a Szentendre Kölcsey Ferenc utcát (hrsz.: 2918) és Rákóczi Ferenc utcát (hrsz. 2734/3) érintő közüzemi ivóvízvezeték vonatkozásában, vízvezetési szolgalmi jog létesítése céljából, vezetékjog alapítására vonatkozó megállapodásról",
+    "datum": "2018-01-18",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-010",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/010-2018-Melleklet-01-vizv-szolg-szerz-2734-3-es-2918.pdf"
+    ],
+    "szam": "10/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/010-2018-Hatarozat-DMRV-Zrt-vel-ivovizvezetek-megallapodas-2018-01-18.pdf"
+  },
+  {
+    "cim": "11/2018. Kt. határozat – Előterjesztés a Pest Megyei Kormányhivatallal kötött Megállapodás módosításáról a Szentendrei Járási Hivatalnak biztosított helyiségekkel kapcsolatban",
+    "datum": "2018-01-18",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-011",
+    "mellekletek": [],
+    "szam": "11/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/011-2018-Hatarozat-Pest-M-Korm-hivatallal-kotott-megallap-mod-helyisegekkel-kapcs-I-2018-01-18.pdf"
+  },
+  {
+    "cim": "12/2018. Kt. határozat – Előterjesztés a Pest Megyei Kormányhivatallal kötött Megállapodás módosításáról a Szentendrei Járási Hivatalnak biztosított helyiségekkel kapcsolatban",
+    "datum": "2018-01-18",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-012",
+    "mellekletek": [],
+    "szam": "12/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/012-2018-Hatarozat-Pest-M-Korm-hivatallal-kotott-megallap-mod-helyisegekkel-kapcs-II-2018-01-18.pdf"
+  },
+  {
+    "cim": "13/2018. Kt. határozat – Előterjesztés a Kisforrás utca tulajdonviszonyának rendezéséről",
+    "datum": "2018-01-18",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-013",
+    "mellekletek": [],
+    "szam": "13/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/013-2018-Hatarozat-Kisforras-u-tul-viszonyanak-rendezese-2018-01-18.pdf"
+  },
+  {
+    "cim": "14/2018. Kt. határozat – Előterjesztés Pozsonyi Zsuzsanna részletfizetési kérelméről",
+    "datum": "2018-01-18",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-014",
+    "mellekletek": [],
+    "szam": "14/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/014-2018-Hatarozat-Pozsonyi-Zs-reszletfizetesi-kerelem-2018-01-18.pdf"
+  },
+  {
+    "cim": "15/2018. Kt. határozat – Előterjesztés a Bercsényi u. 2-4. sz. alatti ingatlanokra kötött építési koncessziós szerződésről",
+    "datum": "2018-01-18",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-015",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/015-2018-Melleklet-01-B2A4-Projekt-Kft-felmondas-Bercsenyi-u.pdf"
+    ],
+    "szam": "15/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/015-2018-Hatarozat-Bercsenyi-u-2-4-ing-epitesi-koncesszos-szerz-2018-01-18.pdf"
+  },
+  {
+    "cim": "16/2018. Kt. határozat – Előterjesztés a Dunakanyar-Pilis Helyi Termék Szociális Szövetkezetbe történő belépésről",
+    "datum": "2018-01-18",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-016",
+    "mellekletek": [],
+    "szam": "16/2018",
+    "temak": [
+      "szociális"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/016-2018-Hatarozat-Dunakanyar-Pilis-Helyi-Termek-Szoc-Szov-belepes-2018-01-18.pdf"
+  },
+  {
+    "cim": "17/2018. Kt. határozat – Előterjesztés a Nemzetiségi Önkormányzatokkal kötött együttműködési megállapodások felülvizsgálatáról",
+    "datum": "2018-01-18",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-017",
+    "mellekletek": [],
+    "szam": "17/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/017-2018-Hatarozat-Nemzetisegi-onkorm-egyuttmuk-megall-felulvizsg-2018-01-18.pdf"
+  },
+  {
+    "cim": "18/2018. Kt. határozat – Előterjesztés az általános iskolák felvételi körzethatárai kijelölésének véleményezéséről",
+    "datum": "2018-01-18",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-018",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/018-2018-Melleklet-01-Szentendre-alt-iskolai-korzetek-2018.pdf"
+    ],
+    "szam": "18/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/018-2018-Hatarozat-Alt-isk-felv-korzethatarai-kijelolese-2018-01-18.pdf"
+  },
+  {
+    "cim": "19/2018. Kt. határozat – Előterjesztés az önkormányzati adóhatóság 2018. évi ellenőrzési tervéről",
+    "datum": "2018-01-18",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-019",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/019-2018-Melleklet-01-Onkorm-adohat-ellenorzesi-terv-2018.pdf"
+    ],
+    "szam": "19/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/019-2018-Hatarozat-Onkorm-adohatosagi-ellenorzesi-terve-2018-01-18.pdf"
+  },
+  {
+    "cim": "20/2018. Kt. határozat – Előterjesztés a szentendrei 11-es úton lévő gyalogátkelőhelyek megfelelő megvilágításáról",
+    "datum": "2018-01-18",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-020",
+    "mellekletek": [],
+    "szam": "20/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/020-2018-Hatarozat-Gyalogatkelok-megvilagitasa-11-es-fout-2018-01-18.pdf"
+  },
+  {
+    "cim": "21/2018. Kt. határozat – Előterjesztés a közfinanszírozott formában működő iskola-fogorvosi ellátás egészségügyi szolgáltatójának személyében történt változás miatt módosított és egységes szerkezetbe foglalt feladat-ellátási szerződés tervezetéről",
+    "datum": "2018-01-18",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-021",
+    "mellekletek": [],
+    "szam": "21/2018",
+    "temak": [
+      "egészségügy",
+      "oktatás"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/021-2018-Hatarozat-Iskola-fogorvosi-szerz-mod-Ildenti-Kft-2018-01-18.pdf"
+  },
+  {
+    "cim": "22/2018. Kt. határozat – Előterjesztés Országgyűlési Egyéni Választókerületi Választási Bizottság tagjainak és póttagjainak megválasztásáról",
+    "datum": "2018-01-18",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-022",
+    "mellekletek": [],
+    "szam": "22/2018",
+    "temak": [
+      "képviselő-testület"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/022-2018-Hatarozat-Orszaggy-Egyeni-Vker-Valasztasi-Biz-megvalasztasa-2018-01-18.pdf"
+  },
+  {
+    "cim": "23/2018. Kt. határozat – Előterjesztés fakár okozta személyi sérülés károsultjával kötendő peren kívüli egyezségről",
+    "datum": "2018-01-18",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-023",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/023-2018-Melleklet-01-Egyezsegi-megallapodas-tervezet-szemelyes-adatok-nelkul.pdf"
+    ],
+    "szam": "23/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/023-2018-Hatarozat-Fakar-okozta-szem-ser-karosultjaval-kotendo-peren-kivuli-egyezseg-2018-01-18.pdf"
+  },
+  {
+    "cim": "24/2018. Kt. határozat – Jelentés a lejárt határidejű önkormányzati határozatok végrehajtásáról",
+    "datum": "2018-02-22",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-024",
+    "mellekletek": [],
+    "szam": "24/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/024-2018-Hatarozat-Lejart-hat-onk-hatarozatok-vegrehajt-2018-02-22.pdf"
+  },
+  {
+    "cim": "25/2018. Kt. határozat – Beszámoló a Képviselő-testület mellett működő bizottságok, munkacsoportok 2017. évben végzett munkájáról",
+    "datum": "2018-02-22",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-025",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/025-2018-Melleklet-01-Beszamolo-a-JB-2017-evi-munkajarol.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/025-2018-Melleklet-02-Beszamolo-a-Joleti-Munkacsoport-2017-evi-munkajarol.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/025-2018-Melleklet-03-Beszamolo-a-KTB-2017-evi-munkajarol.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/025-2018-Melleklet-04-Beszamolo-a-VJPB-2017-evi-munkajarol.pdf"
+    ],
+    "szam": "25/2018",
+    "temak": [
+      "képviselő-testület"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/025-2018-Hatarozat-Bizottsagok-munkacsoportok-2017-evi-munkajarol-2018-02-22.pdf"
+  },
+  {
+    "cim": "26/2018. Kt. határozat – Beszámoló az adóbevételek és adóhátralékok 2017. évi alakulásáról",
+    "datum": "2018-02-22",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-026",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/026-2018-Melleklet-01-1-mellleklet-2017-II-felev-zaras.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/026-2018-Melleklet-02-2017-II-felev-bevetelek-bontasa.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/026-2018-Melleklet-03-bevetelek-alakulasa-2016-2017-II-felev.pdf"
+    ],
+    "szam": "26/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/026-2018-Hatarozat-Adobevet-adohatr-2017-evi-alakulasa-2018-02-22.pdf"
+  },
+  {
+    "cim": "27/2018. Kt. határozat – Sürgősségi indítvány vízisport célú fejlesztés megvalósításáról a Pap-szigeten",
+    "datum": "2018-02-22",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-027",
+    "mellekletek": [],
+    "szam": "27/2018",
+    "temak": [
+      "sport"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/027-2018-Hatarozat-Vizisport-fejl-Pap-sziget-2018-02-22.pdf"
+  },
+  {
+    "cim": "28/2018. Kt. határozat – Sürgősségi indítvány a választások során működő szavazatszámláló bizottságok tagjainak megválasztásáról",
+    "datum": "2018-02-22",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-028",
+    "mellekletek": [],
+    "szam": "28/2018",
+    "temak": [
+      "képviselő-testület"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/028-2018-Hatarozat-Szavazatszamlalo-Bizottsag-tagjai-2018-02-22.pdf"
+  },
+  {
+    "cim": "29/2018. Kt. határozat – Előterjesztés a gazdasági társaságok 2018. évi üzleti tervének elfogadásáról",
+    "datum": "2018-02-22",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-029",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/029-2018-Melleklet-01-KULT-Kft-uzleti-terv-2018-vegleges.pdf"
+    ],
+    "szam": "29/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/029-2018-Hatarozat-Kult-NKft-uzleti-terve-I-2018-02-22.pdf"
+  },
+  {
+    "cim": "30/2018. Kt. határozat – Előterjesztés a gazdasági társaságok 2018. évi üzleti tervének elfogadásáról",
+    "datum": "2018-02-22",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-030",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/030-2018-Melleklet-01-TDM-uzleti-terv-2018-veg.pdf"
+    ],
+    "szam": "30/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/030-2018-Hatarozat-TDM-NKft-uzleti-terve-II-2018-02-22.pdf"
+  },
+  {
+    "cim": "31/2018. Kt. határozat – Előterjesztés a gazdasági társaságok 2018. évi üzleti tervének elfogadásáról",
+    "datum": "2018-02-22",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-031",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/031-2018-Melleklet-01-AQUAPALACE-Kft-uzleti-terv.pdf"
+    ],
+    "szam": "31/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/031-2018-Hatarozat-Aquapalace-Kft-uzleti-terve-III-2018-02-22.pdf"
+  },
+  {
+    "cim": "32/2018. Kt. határozat – Előterjesztés a gazdasági társaságok 2018. évi üzleti tervének elfogadásáról",
+    "datum": "2018-02-22",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-032",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/032-2018-Melleklet-01-VSZ-NZrt-Uzleti-Terv-2018-V2.pdf"
+    ],
+    "szam": "32/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/032-2018-Hatarozat-VSZ-NZrt-uzleti-terve-IV-2018-02-22.pdf"
+  },
+  {
+    "cim": "33/2018. Kt. határozat – Előterjesztés Szentendre Város Önkormányzat és a Városi Szolgáltató Nonprofit Zrt. között létrejött vagyonkezelési szerződés elszámolásáról",
+    "datum": "2018-02-22",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-033",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/033-2018-Melleklet-01-1-mell-VSZ-NZrt-vagyonkez-b-netto-ertek.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/033-2018-Melleklet-02-2-sz-mell-VSZ-NZrt-vagyonkez-b-ertekcsokkenes.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/033-2018-Melleklet-03-3-sz-mell-VSZ-NZrt-vagyonkez-b-vagyonleltar.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/033-2018-Melleklet-04-VSZ-NZrt-vagyonkezelesi-beszamolo-2018.pdf"
+    ],
+    "szam": "33/2018",
+    "temak": [
+      "cégek",
+      "vagyon"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/033-2018-Hatarozat-VSZ-NZrt-vagyonkez-szerz-elszamolasa-2018-02-22.pdf"
+  },
+  {
+    "cim": "34/2018. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. közszolgáltatási tevékenységének 2017. év II. félévi beszámolójáról",
+    "datum": "2018-02-22",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-034",
+    "mellekletek": [],
+    "szam": "34/2018",
+    "temak": [
+      "cégek",
+      "közszolgáltatás"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/034-2018-Hatarozat-VSZ-NZrt-Kozszolg-tev-2017-II-felevi-beszamolo-2018-02-22.pdf"
+  },
+  {
+    "cim": "35/2018. Kt. határozat – Előterjesztés a Fővárosi Közterület-fenntartó Zártkörűen Működő Nonprofit Részvénytársaság és a Városi Szolgáltató Nonprofit Zrt. között Pomáz Város hulladékgazdálkodási közszolgáltatásának ellátására kötendő alvállalkozói szerződés jóváhagyásáról",
+    "datum": "2018-02-22",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-035",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/035-2018-Melleklet-01-a-feladatellatas-modja-Pomaz.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/035-2018-Melleklet-02-Pomaz-Adatfeldolgozasi-megbizasi-szerzodes-v.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/035-2018-Melleklet-03-NHKV-adatszolgaltatas-alvallalk.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/035-2018-Melleklet-04-Beszallitoi-adatlap-HUHA-szamlazashoz-idegenkent.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/035-2018-Melleklet-05-Nyil-artalmatlanitoba-beszall-hull-eredetrol-HUHA.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/035-2018-Melleklet-06-Hulladek-alapjell-nyil-minta-Pusztazamor.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/035-2018-Melleklet-07-kornyved-kot-oktatasi-anyag.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/035-2018-Melleklet-08-Munkabizt-tuzved-kornyezetved.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/035-2018-Melleklet-09-adatszolgaltatas-alvallalk.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/035-2018-Melleklet-10-7a-melleklet.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/035-2018-Melleklet-11-Ugyfelszolgalat-mukodes-alvallalk.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/035-2018-Melleklet-12-hulladekatvetel-rendje-PRHK.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/035-2018-Melleklet-13-Hulladekudvarmukodesi-szabalyzat-1130-ha.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/035-2018-Melleklet-14-alvallalk-szerz-Pomaz-20180215-v.pdf"
+    ],
+    "szam": "35/2018",
+    "temak": [
+      "cégek",
+      "közszolgáltatás"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/035-2018-Hatarozat-FKF-Zrt-VSZ-NZrt-Pomaz-hulladek-alvallalk-szerzodes-2018-02-22.pdf"
+  },
+  {
+    "cim": "36/2018. Kt. határozat – Előterjesztés az Önkormányzatot megillető elővásárlási joggal történő rendelkezésről a szentendrei 11173 hrsz.-ú ingatlan (Szentlászlói út 166.) vonatkozásában",
+    "datum": "2018-02-22",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-036",
+    "mellekletek": [],
+    "szam": "36/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/036-2018-Hatarozat-Elov-jog-11173-hrsz-ing-2018-02-22.pdf"
+  },
+  {
+    "cim": "37/2018. Kt. határozat – Előterjesztés a kőhegyi 0184/34 hrsz-ú ingatlan útként használt területének megvásárlásáról",
+    "datum": "2018-02-22",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-037",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/037-2018-Melleklet-01-Kohegy-0184-34-hrsz-felmeresi-vazlat.pdf"
+    ],
+    "szam": "37/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/037-2018-Hatarozat-Kohegyi-0184-34-hrsz-ing-utkent-h-ter-megvasarlasa-2018-02-22.pdf"
+  },
+  {
+    "cim": "38/2018. Kt. határozat – Előterjesztés kivett közút besorolású ingatlan telek-kiegészítésként történő értékesítéséről (11221/1 hrsz. – Kisforrás utca környéke)",
+    "datum": "2018-02-22",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-038",
+    "mellekletek": [],
+    "szam": "38/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/038-2018-Hatarozat-Kivett-kozut-besor-ing-telekkieg-ert-11221-1-hrsz-2018-02-22.pdf"
+  },
+  {
+    "cim": "39/2018. Kt. határozat – Előterjesztés az Alkony utca (7483 hrsz.) SZÉSZ szerinti közterületének rendezéséről",
+    "datum": "2018-02-22",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-039",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/039-2018-Melleklet-01-Alkony-u-vazrajz.pdf"
+    ],
+    "szam": "39/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/039-2018-Hatarozat-Alkony-u-SZESZ-kozter-rendezes-7483-hrsz-2018-02-22.pdf"
+  },
+  {
+    "cim": "40/2018. Kt. határozat – Előterjesztés önkormányzati ingatlanok értékesítésre történő kijelöléséről 1. Szentendre 1832 hrsz-ú Péter Pál u. 5/b. sz. alatti ingatlan 2. Szentendre 1866 hrsz-ú és 1867 hrsz-ú Bercsényi u. 2/a. és 4. sz. alatti ingatlanok",
+    "datum": "2018-02-22",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-040",
+    "mellekletek": [],
+    "szam": "40/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/040-2018-Hatarozat-Ing-ert-I-Peter-Pal-u-5-b-1832-hrsz-2018-02-22.pdf"
+  },
+  {
+    "cim": "41/2018. Kt. határozat – Előterjesztés önkormányzati ingatlanok értékesítésre történő kijelöléséről 1. Szentendre 1832 hrsz-ú Péter Pál u. 5/b. sz. alatti ingatlan 2. Szentendre 1866 hrsz-ú és 1867 hrsz-ú Bercsényi u. 2/a. és 4. sz. alatti ingatlanok",
+    "datum": "2018-02-22",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-041",
+    "mellekletek": [],
+    "szam": "41/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/041-2018-Hatarozat-Ing-ert-II-Bercsenyi-u-2-a-es-4-1866-1867-hrsz-2018-02-22.pdf"
+  },
+  {
+    "cim": "42/2018. Kt. határozat – Előterjesztés Szentendre Város Polgármestere szabadságának jóváhagyásáról",
+    "datum": "2018-02-22",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-042",
+    "mellekletek": [],
+    "szam": "42/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/042-2018-Hatarozat-Polgarmester-szabadsaga-2018-02-22.pdf"
+  },
+  {
+    "cim": "43/2018. Kt. határozat – Előterjesztés a Jóléti Munkacsoport tagjainak megbízási díjáról",
+    "datum": "2018-02-22",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-043",
+    "mellekletek": [],
+    "szam": "43/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/043-2018-Hatarozat-Joleti-Munkacsoport-tagjainak-megbizasi-dija-2018-02-22.pdf"
+  },
+  {
+    "cim": "44/2018. Kt. határozat – Előterjesztés a Szentendrei Keresztelő Szent János Plébániával kötendő közfeladat-ellátási megállapodásról",
+    "datum": "2018-02-22",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-044",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/044-2018-Melleklet-01-K-Szt-Janos-Plebania-megallapodas-tervezete.pdf"
+    ],
+    "szam": "44/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/044-2018-Hatarozat-K-Szt-Janos-Plebania-kozfeladat-ellatasi-megallapodas-2018-02-22.pdf"
+  },
+  {
+    "cim": "45/2018. Kt. határozat – Előterjesztés Szentendre Város Önkormányzata és a Szentendrei Közös Önkormányzati Hivatal közbeszerzési és beszerzési szabályzatáról",
+    "datum": "2018-02-22",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-045",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/045-2018-Melleklet-01-Kozbesz-szabalyz.pdf"
+    ],
+    "szam": "45/2018",
+    "temak": [
+      "közbeszerzés"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/045-2018-Hatarozat-Kozbesz-es-beszerzesi-szabalyzat-2018-02-22.pdf"
+  },
+  {
+    "cim": "46/2018. Kt. határozat – Előterjesztés vízisport célú fejlesztés megvalósításáról a Pap-szigeten",
+    "datum": "2018-03-08",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-046",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/046-2018-Melleklet-01-Haszonberleti-szerzodes.pdf"
+    ],
+    "szam": "46/2018",
+    "temak": [
+      "sport"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/046-2018-Hatarozat-Vizisport-fejl-Pap-szigeten-2018-03-08.pdf"
+  },
+  {
+    "cim": "47/2018. Kt. határozat – Jelentés a lejárt határidejű önkormányzati határozatok végrehajtásáról",
+    "datum": "2018-03-22",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-047",
+    "mellekletek": [],
+    "szam": "47/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/047-2018-Hatarozat-Lejart-hat-hatarozatok-vegrehajtasa-2018-03-22.pdf"
+  },
+  {
+    "cim": "48/2018. Kt. határozat – Beszámoló a képviselők vagyonnyilatkozat-tételi kötelezettségének ellenőrzéséről",
+    "datum": "2018-03-22",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-048",
+    "mellekletek": [],
+    "szam": "48/2018",
+    "temak": [
+      "vagyon"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/048-2018-Hatarozat-Kepv-vagyonny-teteli-kot-teljesitese-2018-03-22.pdf"
+  },
+  {
+    "cim": "49/2018. Kt. határozat – Sürgősségi indítvány a Gondozási Központ Szentendre alapító okiratának módosításáról",
+    "datum": "2018-03-22",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-049",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/049-2018-Melleklet-01-Gondozasi-Kozpont-Alapito-okirat-2018-marcius-22.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/049-2018-Melleklet-02-Gondozasi-Kozpont-Modosito-Okirat-03-22.pdf"
+    ],
+    "szam": "49/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/049-2018-Hatarozat-Gondozasi-Kp-alap-okirat-mod-2018-03-22.pdf"
+  },
+  {
+    "cim": "50/2018. Kt. határozat – Előterjesztés hulladékgyűjtő jármű beszerzésével kapcsolatos közbeszerzési eljárás indításának engedélyezéséről",
+    "datum": "2018-03-22",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-050",
+    "mellekletek": [],
+    "szam": "50/2018",
+    "temak": [
+      "közbeszerzés"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/050-2018-Hatarozat-Hull-gyujto-jarmu-kozbesz-inditas-eng-2018-03-22.pdf"
+  },
+  {
+    "cim": "51/2018. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. és a Magyar Távhőszolgáltatók Szakmai Szövetségének közös földgáz beszerzéséről",
+    "datum": "2018-03-22",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-051",
+    "mellekletek": [],
+    "szam": "51/2018",
+    "temak": [
+      "cégek",
+      "közbeszerzés",
+      "közszolgáltatás"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/051-2018-Hatarozat-VSZ-NZrt-kozos-foldgaz-beszerz-2018-03-22.pdf"
+  },
+  {
+    "cim": "52/2018. Kt. határozat – Előterjesztés a Fővárosi Közterület-fenntartó Zártkörűen Működő Nonprofit Részvénytársaság és a Városi Szolgáltató Nonprofit Zrt. között létrejött alvállalkozói szerződések módosításáról",
+    "datum": "2017-03-22",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-052",
+    "mellekletek": [],
+    "szam": "52/2018",
+    "temak": [
+      "cégek"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/052-2018-Hatarozat-FKF-Zrt-es-VSz-NZrt-alvall-szerz-modositas-2017-03-22.pdf"
+  },
+  {
+    "cim": "53/2018. Kt. határozat – Előterjesztés a Szentendre És Térsége TDM Nonprofit Kft. közszolgáltatási tevékenységének 2017. év IV. negyedévi elszámolásáról",
+    "datum": "2018-03-22",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-053",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/053-2018-Melleklet-01-TDM-II-feleves-kompenzacios-elszamolas.pdf"
+    ],
+    "szam": "53/2018",
+    "temak": [
+      "cégek",
+      "közszolgáltatás"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/053-2018-Hatarozat-TDM-NKft-kozszolg-tev-2017-IV-n-evi-elszam-2018-03-22.pdf"
+  },
+  {
+    "cim": "54/2018. Kt. határozat – Előterjesztés a TSZT és SZÉSZ módosítás elfogadása az EuroVelo 6 kerékpáros útvonal déli szakasza és az intermodális csomópont területén a VOLÁNBUSZ pályaudvar ideiglenes fejlesztése kapcsán",
+    "datum": "2018-03-22",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-054",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/054-2018-Melleklet-01-1-6-mell-Telepulesszerkezeti-Terv-modositasa.pdf"
+    ],
+    "szam": "54/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/054-2018-Hatarozat-TSZT-SZESZ-mod-EV6-kerekpar-ut-es-a-buszpu-ideigl-fejl-2018-03-22.pdf"
+  },
+  {
+    "cim": "55/2018. Kt. határozat – Előterjesztés a Nemzeti Kulturális Alap Örökségvédelem Kollégiuma 207135/82 altéma alatt kiírt „Műemlék és Régészet” című pályázati felhíváson történő indulásról",
+    "datum": "2018-03-22",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-055",
+    "mellekletek": [],
+    "szam": "55/2018",
+    "temak": [
+      "kultúra",
+      "pályázat"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/055-2018-Hatarozat-NKA-palyazat-Bogdanyi-u-41-2018-03-22.pdf"
+  },
+  {
+    "cim": "56/2018. Kt. határozat – Előterjesztés az 1+1 programról",
+    "datum": "2018-03-22",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-056",
+    "mellekletek": [],
+    "szam": "56/2018",
+    "temak": [
+      "pályázat"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/056-2018-Hatarozat-11program-paly-felhivas-2018-03-22.pdf"
+  },
+  {
+    "cim": "57/2018. Kt. határozat – Előterjesztés Szentendre, 386/2 hrsz-ú (volt Pirk Park) ingatlan hasznosításának felhagyásáról",
+    "datum": "2018-03-22",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-057",
+    "mellekletek": [],
+    "szam": "57/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/057-2018-Hatarozat-Pirk-Park-ing-haszn-felhagyasa-2018-03-22.pdf"
+  },
+  {
+    "cim": "58/2018. Kt. határozat – Előterjesztés a Szentendre 7280 hrsz-ú (Barackos út) magántulajdonban lévő és a 7100/7 hrsz-ú (Őzláb utca) önkormányzati tulajdonú ingatlanok cseréjéről",
+    "datum": "2018-03-22",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-058",
+    "mellekletek": [],
+    "szam": "58/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/058-2018-Hatarozat-Barackos-ut-Ozlab-u-ing-csereje-2018-03-22.pdf"
+  },
+  {
+    "cim": "59/2018. Kt. határozat – Előterjesztés kivett árok besorolású ingatlan egy részének értékesítéséről (0142 hrsz. – Kőhegy)",
+    "datum": "2018-03-22",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-059",
+    "mellekletek": [],
+    "szam": "59/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/059-2018-Hatarozat-Ing-resz-ertekesites-Kohegy-2018-03-22.pdf"
+  },
+  {
+    "cim": "60/2018. Kt. határozat – Előterjesztés szabályozással terhelt ingatlanrészek térítésmentes önkormányzati tulajdonba vételéről",
+    "datum": "2018-03-22",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-060",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/060-2018-Melleklet-01-Teritesmentes-ingatlan-atadas.pdf"
+    ],
+    "szam": "60/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/060-2018-Hatarozat-Szab-t-ing-reszek-onk-t-vetele-I-2018-03-22.pdf"
+  },
+  {
+    "cim": "61/2018. Kt. határozat – Előterjesztés szabályozással terhelt ingatlanrészek térítésmentes önkormányzati tulajdonba vételéről",
+    "datum": "2018-03-22",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-061",
+    "mellekletek": [],
+    "szam": "61/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/061-2018-Hatarozat-Szab-t-ing-reszek-onk-t-vetele-II-2018-03-22.pdf"
+  },
+  {
+    "cim": "62/2018. Kt. határozat – Előterjesztés szabályozással terhelt ingatlanrészek térítésmentes önkormányzati tulajdonba vételéről",
+    "datum": "2018-03-22",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-062",
+    "mellekletek": [],
+    "szam": "62/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/062-2018-Hatarozat-Szab-t-ing-reszek-onk-t-vetele-III-2018-03-22.pdf"
+  },
+  {
+    "cim": "63/2018. Kt. határozat – Előterjesztés szabályozással terhelt ingatlanrészek térítésmentes önkormányzati tulajdonba vételéről",
+    "datum": "2018-03-22",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-063",
+    "mellekletek": [],
+    "szam": "63/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/063-2018-Hatarozat-Szab-t-ing-reszek-onk-t-vetele-IV-2018-03-22.pdf"
+  },
+  {
+    "cim": "64/2018. Kt. határozat – Előterjesztés a Dömörkapui ingatlanok földhaszonbérletbe adásáról",
+    "datum": "2018-03-22",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-064",
+    "mellekletek": [],
+    "szam": "64/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/064-2018-Hatarozat-Domorkapui-ing-foldhaszonberlet-2018-03-22.pdf"
+  },
+  {
+    "cim": "65/2018. Kt. határozat – Előterjesztés a Péter Pál utca 6/a sz. alatti 44 m2 alapterületű lakás lakásállományból való törléséről, és a Dunaparti Művelődési Házhoz történő csatolásáról",
+    "datum": "2018-03-22",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-065",
+    "mellekletek": [],
+    "szam": "65/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/065-2018-Hatarozat-Peter-P-u-lakas-DMH-hoz-csatolasa-2018-03-22.pdf"
+  },
+  {
+    "cim": "66/2018. Kt. határozat – Előterjesztés az osztatlan közös tulajdonban álló szentendrei 11173 hrsz.-ú ingatlan (Szentlászlói út 166.) használatának megosztásáról szóló szerződés jóváhagyásáról",
+    "datum": "2018-03-22",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-066",
+    "mellekletek": [],
+    "szam": "66/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/066-2018-Hatarozat-Szentlaszloi-ut-166-ing-haszn-megoszt-szerzodes-2018-03-22.pdf"
+  },
+  {
+    "cim": "67/2018. Kt. határozat – Előterjesztés a 402/23 hrsz-ú közforgalom elől el nem zárt magánút elnevezéséről",
+    "datum": "2018-03-22",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-067",
+    "mellekletek": [],
+    "szam": "67/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/067-2018-Hatarozat-Villasor-koz-elnevezes-402-23-hrsz-2018-03-22.pdf"
+  },
+  {
+    "cim": "68/2018. Kt. határozat – Előterjesztés Budapest Főváros III. Kerület, Óbuda-Békásmegyer Önkormányzata és Szentendre Város Önkormányzat között Gyermekek Átmeneti Otthonában nyújtott ellátás biztosítására 2009. április 30. napján kötött megállapodás módosításáról",
+    "datum": "",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-068",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/068-2018-Melleklet-01-Gyermekek-Atmeneti-Otthona-szerzodes-tervezet.pdf"
+    ],
+    "szam": "68/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/068-2018-Hatarozat-Gyermekek-Atmeneti-Otthona-megallap-mod-2018-03-22-1.pdf"
+  },
+  {
+    "cim": "69/2018. Kt. határozat – Előterjesztés a Vujicsics Tihamér Alapfokú Művészeti Iskola intézményi átszervezésének véleményezéséről",
+    "datum": "2018-03-22",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-069",
+    "mellekletek": [],
+    "szam": "69/2018",
+    "temak": [
+      "kultúra",
+      "oktatás"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/069-2018-Hatarozat-Vujicsics-T-A-Muv-Iskola-uj-tanszak-bevezetese-2018-03-22.pdf"
+  },
+  {
+    "cim": "70/2018. Kt. határozat – Előterjesztés a 2018. éves összesített Közbeszerzési Terv elfogadásáról",
+    "datum": "2018-03-22",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-070",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/070-2018-Melleklet-01-Kozbesz-terv-onkormanyzat-2018.pdf"
+    ],
+    "szam": "70/2018",
+    "temak": [
+      "közbeszerzés"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/070-2018-Hatarozat-Kozbeszerzesi-Terv-elfogadasa-I-2018-03-22.pdf"
+  },
+  {
+    "cim": "71/2018. Kt. határozat – Előterjesztés a 2018. éves összesített Közbeszerzési Terv elfogadásáról",
+    "datum": "2018-03-22",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-071",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/071-2018-Melleklet-01-Kozbeszterv-VSZ-2018.pdf"
+    ],
+    "szam": "71/2018",
+    "temak": [
+      "közbeszerzés"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/071-2018-Hatarozat-Kozbeszerzesi-Terv-elfogadasa-II-VSz-NZrt-2018-03-22.pdf"
+  },
+  {
+    "cim": "72/2018. Kt. határozat – Jelentés a lejárt határidejű önkormányzati határozatok végrehajtásáról",
+    "datum": "2018-04-19",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-072",
+    "mellekletek": [],
+    "szam": "72/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/072-2018-Hatarozat-Lejart-hat-ideju-hatarozatok-vegrehajt-2018-04-19.pdf"
+  },
+  {
+    "cim": "73/2018. Kt. határozat – Előterjesztés Szentendre Város Önkormányzat és a Szentendre és Térsége TDM Nonprofit Kft. között létrejött közszolgáltatási szerződés módosításáról",
+    "datum": "2018-04-19",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-073",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/073-2018-Melleklet-01-Alapito-okirat-Hivatal.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/073-2018-Melleklet-02-Modosito-Okirat.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/073-2018-Melleklet-03-TDM-Kozszolgaltatasi-szerzodes-modositott-3.pdf"
+    ],
+    "szam": "73/2018",
+    "temak": [
+      "cégek",
+      "közszolgáltatás"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/073-2018-Hatarozat-TDM-NKft-kozszolg-szerz-mod-2018-04-19.pdf"
+  },
+  {
+    "cim": "74/2018. Kt. határozat – Előterjesztés a szentendrei iparművészeti vásárokról",
+    "datum": "2018-04-19",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-074",
+    "mellekletek": [],
+    "szam": "74/2018",
+    "temak": [
+      "kultúra"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/074-2018-Hatarozat-Szentendrei-iparmuveszeti-vasarok-2018-04-19.pdf"
+  },
+  {
+    "cim": "75/2018. Kt. határozat – Előterjesztés a Szentendre Város Önkormányzat kizárólagos vagy többségi tulajdonában lévő gazdasági társaságok javadalmazási szabályzatának módosításáról",
+    "datum": "2018-04-19",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-075",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/075-2018-Melleklet-01-Modositott-javadalmi-szabalyzat-2018-aprilis.pdf"
+    ],
+    "szam": "75/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/075-2018-Hatarozat-Gazd-tarsasagok-javadalm-szabalyz-mod-2018-04-19.pdf"
+  },
+  {
+    "cim": "76/2018. Kt. határozat – Előterjesztés Szentendre Város vállalkozásfejlesztési programjáról",
+    "datum": "2018-04-19",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-076",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/076-2018-Melleklet-01-Szentendre-vallalkozasfejlesztesi-program-2018-Bov.pdf"
+    ],
+    "szam": "76/2018",
+    "temak": [
+      "pályázat"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/076-2018-Hatarozat-Szentendre-vallalkozasfejl-Program-2018-04-19.pdf"
+  },
+  {
+    "cim": "77/2018. Kt. határozat – Előterjesztés a Járható Szentendréért Program módosított tartalmáról",
+    "datum": "2018-04-19",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-077",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/077-2018-Melleklet-01-Jarhato-Szentendreert-Programrol-2018.pdf"
+    ],
+    "szam": "77/2018",
+    "temak": [
+      "pályázat"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/077-2018-Hatarozat-Jarhato-Szentendreert-Program-mod-2018-04-19.pdf"
+  },
+  {
+    "cim": "78/2018. Kt. határozat – Előterjesztés a „Szentendre város közvilágítás korszerűsítése, bővítése” tárgyában",
+    "datum": "2018-04-19",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-078",
+    "mellekletek": [],
+    "szam": "78/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/078-2018-Hatarozat-Kozvilagitas-korszerusites-bovites-2018-04-19.pdf"
+  },
+  {
+    "cim": "79/2018. Kt. határozat – Előterjesztés a MÁV-HÉV Helyiérdekű Vasút Zrt. támogatói határozatáról",
+    "datum": "2018-04-19",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-079",
+    "mellekletek": [],
+    "szam": "79/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/079-2018-Hatarozat-MAV-HEV-tamogatoi-hatarozat-2018-04-19.pdf"
+  },
+  {
+    "cim": "80/2018. Kt. határozat – Előterjesztés az „Önkormányzati tulajdonú belterületi utak szilárd burkolattal történő kiépítésének, felújításának és korszerűsítésének támogatása gazdaságfejlesztési céllal Pest Megye területén 2018” című pályázat tárgyában",
+    "datum": "2018-04-19",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-080",
+    "mellekletek": [],
+    "szam": "80/2018",
+    "temak": [
+      "pályázat"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/080-2018-Hatarozat-Belt-utak-szilard-burk-Pest-megyei-palyazat-2018-04-19.pdf"
+  },
+  {
+    "cim": "81/2018. Kt. határozat – Előterjesztés az „Önkormányzati feladatellátást szolgáló fejlesztések támogatása” című pályázat tárgyában",
+    "datum": "2018-04-19",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-081",
+    "mellekletek": [],
+    "szam": "81/2018",
+    "temak": [
+      "pályázat"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/081-2018-Hatarozat-Onkorm-f-ellatast-szolg-fejl-palyazat-2018-04-19.pdf"
+  },
+  {
+    "cim": "82/2018. Kt. határozat – Előterjesztés Szentendre 4829 hrsz.-ú ingatlan (Ady E. út 88.) értékesítésére vonatkozó adásvételi szerződés II. sz. módosításáról",
+    "datum": "2018-04-19",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-082",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/082-2018-Melleklet-01-Ady-E-ut-88-IP-ing-szerz-mod.pdf"
+    ],
+    "szam": "82/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/082-2018-Hatarozat-Ady-E-ut-88-ert-adasv-szerz-mod-2018-04-19.pdf"
+  },
+  {
+    "cim": "83/2018. Kt. határozat – Előterjesztés gondnoki lakás hasznosításáról – Kálvária u. 5. (Művésztelep)",
+    "datum": "2018-04-19",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-083",
+    "mellekletek": [],
+    "szam": "83/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/083-2018-Hatarozat-Gondnoki-lakas-hasznositasa-Kalvaria-u-5-2018-04-19.pdf"
+  },
+  {
+    "cim": "84/2018. Kt. határozat – Előterjesztés a Szentendre 023/68 hrsz.-ú (Kalászi út), valamint a 1885 és 1886 hrsz.-ú (Dunakorzó 3., Bogdányi u. 17.) ingatlanok értékesítésére kiírt pályázatok eredményének kihirdetéséről",
+    "datum": "2018-04-19",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-084",
+    "mellekletek": [],
+    "szam": "84/2018",
+    "temak": [
+      "ingatlan",
+      "pályázat"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/084-2018-Hatarozat-Kalaszi-uti-ing-ert-palyazat-kihirdetese-I-2018-04-19.pdf"
+  },
+  {
+    "cim": "85/2018. Kt. határozat – Előterjesztés a Szentendre 023/68 hrsz.-ú (Kalászi út), valamint a 1885 és 1886 hrsz.-ú (Dunakorzó 3., Bogdányi u. 17.) ingatlanok értékesítésére kiírt pályázatok eredményének kihirdetéséről",
+    "datum": "2018-04-19",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-085",
+    "mellekletek": [],
+    "szam": "85/2018",
+    "temak": [
+      "ingatlan",
+      "pályázat"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/085-2018-Hatarozat-Dunakorzo-3-Bogdanyi17-ing-ert-palyazat-kihirdetese-II-2018-04-19.pdf"
+  },
+  {
+    "cim": "86/2018. Kt. határozat – Előterjesztés Mendzsák László és ifj. Kálmán Zoltán egyezségi ajánlata elmaradt bérleti díj megfizetése tárgyában",
+    "datum": "2018-04-19",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-086",
+    "mellekletek": [],
+    "szam": "86/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/086-2018-Hatarozat-Egyezsegi-ajanlat-elmaradt-berleti-dij-miatt-Karoly-u-2018-04-19.pdf"
+  },
+  {
+    "cim": "87/2018. Kt. határozat – Előterjesztés közterületi ingatlan telek-kiegészítésként történő értékesítéséről 7541 hrsz. (Kada utca vége)",
+    "datum": "2018-04-19",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-087",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/087-2018-Melleklet-01-Valtozasi-vazrajz-Kada-u-vege.pdf"
+    ],
+    "szam": "87/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/087-2018-Hatarozat-Kozt-ing-telek-kieg-ert-Kada-utca-vege-2018-04-19.pdf"
+  },
+  {
+    "cim": "88/2018. Kt. határozat – Előterjesztés a Szentendrei Keresztelő Szent János Plébániával kötendő közfeladat-ellátási megállapodásról",
+    "datum": "2018-04-19",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-088",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/088-2018-Melleklet-01-kozf-ellatasi-megall-Plebania-Szent-Erzsebet-ter-0405.pdf"
+    ],
+    "szam": "88/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/088-2018-Hatarozat-Ker-Szt-J-Plebania-kozf-ellatasi-megall-melleklet-2018-04-19.pdf"
+  },
+  {
+    "cim": "89/2018. Kt. határozat – Előterjesztés a Magyarországi Evangélikus Egyházzal kötött közoktatási megállapodás módosításáról",
+    "datum": "2018-04-19",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-089",
+    "mellekletek": [],
+    "szam": "89/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/089-2018-Hatarozat-M-Evang-Egyhazzal-k-kozokt-megall-mod-2018-04-19.pdf"
+  },
+  {
+    "cim": "90/2018. Kt. határozat – Előterjesztés a Szentendrei Közös Önkormányzati Hivatalról szóló megállapodás módosításáról",
+    "datum": "2018-04-19",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-090",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/090-2018-Melleklet-01-Pilisszentlaszlo-megallapodas-harmadik-modositas-tervezet.pdf"
+    ],
+    "szam": "90/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/090-2018-Hatarozat-Szentendrei-Kozos-Onkorm-Hiv-szolo-megall-mod-2018-04-19.pdf"
+  },
+  {
+    "cim": "91/2018. Kt. határozat – Előterjesztés az Izbégi Általános Iskola intézményvezetői pályázatának véleményezéséről",
+    "datum": "2018-04-19",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-091",
+    "mellekletek": [],
+    "szam": "91/2018",
+    "temak": [
+      "oktatás",
+      "pályázat"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/091-2018-Hatarozat-Izbegi-Alt-Isk-int-vezetoi-palyazat-vel-2018-04-19.pdf"
+  },
+  {
+    "cim": "92/2018. Kt. határozat – Előterjesztés Szentendre Város Pedagógiai díj adományozásáról",
+    "datum": "2018-04-19",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-092",
+    "mellekletek": [],
+    "szam": "92/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/092-2018-Hatarozat-Szentendre-Varos-Pedagogiai-Dij-2018-04-19.pdf"
+  },
+  {
+    "cim": "93/2018. Kt. határozat – Jelentés a lejárt határidejű önkormányzati határozatok végrehajtásáról",
+    "datum": "2018-05-10",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-093",
+    "mellekletek": [],
+    "szam": "93/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/093-2018-Hatarozat-Lejart-hat-ideju-hat-vegrehajt-2018-05-10.pdf"
+  },
+  {
+    "cim": "94/2018. Kt. határozat – Előterjesztés az AQUAPALACE Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság ügyvezetőjéről",
+    "datum": "",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-094",
+    "mellekletek": [],
+    "szam": "94/2018",
+    "temak": [
+      "cégek",
+      "sport"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/094-2018-Hatarozat-Aquapalace-Kft-uj-Ugyvezeto-2018-05-10-2.pdf"
+  },
+  {
+    "cim": "95/2018. Kt. határozat – Beszámoló a belső ellenőrzés 2017. évi tapasztalatairól",
+    "datum": "2018-05-10",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-095",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/095-2018-Melleklet-01-Belso-ell-beszamolo-1-sz-melleklet.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/095-2018-Melleklet-02-Belso-ell-beszamolo-2-sz-melleklet.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/095-2018-Melleklet-03-Belso-ell-beszamolo-3-sz-melleklet.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/095-2018-Melleklet-04-Belso-ell-beszamolo-4-sz-melleklet.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/095-2018-Melleklet-05-Ell-jelentes-2017-intezmenyek.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/095-2018-Melleklet-06-Eves-osszefoglalo-jelentes-2017-HMv.pdf"
+    ],
+    "szam": "95/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/095-2018-Hatarozat-Belso-ellenorzes-beszamolo-2018-05-10.pdf"
+  },
+  {
+    "cim": "96/2018. Kt. határozat – Előterjesztés a Szentendrei Kulturális Központ Nonprofit Kft. 2017. évre szóló számviteli törvény szerinti egyszerűsített mérleg- és eredménybeszámolójáról",
+    "datum": "2018-05-10",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-096",
+    "mellekletek": [],
+    "szam": "96/2018",
+    "temak": [
+      "cégek",
+      "kultúra"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/096-2018-Hatarozat-Kult-NKft-merleg-es-eredmenybeszamolo-2018-05-10.pdf"
+  },
+  {
+    "cim": "97/2018. Kt. határozat – Előterjesztés a Szentendre és Térsége TDM Nonprofit Kft. 2017. évre szóló számviteli törvény szerinti egyszerűsített mérleg- és eredménybeszámolójáról",
+    "datum": "2018-05-10",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-097",
+    "mellekletek": [],
+    "szam": "97/2018",
+    "temak": [
+      "cégek"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/097-2018-Hatarozat-TDM-NKft-merleg-es-eredmenybeszamoloja-2018-05-10.pdf"
+  },
+  {
+    "cim": "98/2018. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. 2017. évre szóló számviteli törvény szerinti mérleg- és eredménybeszámolójáról",
+    "datum": "2018-05-10",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-098",
+    "mellekletek": [],
+    "szam": "98/2018",
+    "temak": [
+      "cégek"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/098-2018-Hatarozat-VSz-NZrt-merleg-es-eredmenybeszamolo-2018-05-10.pdf"
+  },
+  {
+    "cim": "99/2018. Kt. határozat – Sürgősségi indítvány a Pirk János Múzeum Kulturális Szolgáltató Nonprofit Kft. 2017. évi közhasznúsági jelentéséről",
+    "datum": "2018-05-10",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-099",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/099-2018-Melleklet-01-Pirk-Kft-Beszamolo.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/099-2018-Melleklet-02-Pirk-Kft-Kozhasznusagi-jelentes.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/099-2018-Melleklet-03-Pirk-Kft-Merleg.pdf"
+    ],
+    "szam": "99/2018",
+    "temak": [
+      "cégek",
+      "kultúra"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/099-2018-Hatarozat-Surg-ind-Pirk-Kft-2017-evi-kozhaszn-jelentes-2018-05-10.pdf"
+  },
+  {
+    "cim": "100/2018. Kt. határozat – Sürgősségi indítvány az Aquapalace Kft. 2017. évre szóló számviteli törvény szerinti egyszerűsített mérleg- és eredménybeszámolójáról",
+    "datum": "2018-05-10",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-100",
+    "mellekletek": [],
+    "szam": "100/2018",
+    "temak": [
+      "cégek",
+      "sport"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/100-2018-Hatarozat-Aquapalace-Kft-merleg-es-eredmenybeszamolo-2018-05-10.pdf"
+  },
+  {
+    "cim": "101/2018. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. közbeszerzési eljárásairól",
+    "datum": "2018-05-10",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-101",
+    "mellekletek": [],
+    "szam": "101/2018",
+    "temak": [
+      "cégek",
+      "közbeszerzés"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/101-2018-Hatarozat-VSz-NZrt-kozbesz-eljarasai-2018-05-10.pdf"
+  },
+  {
+    "cim": "102/2018. Kt. határozat – Előterjesztés a Szentendre, Kőzúzó utcai – és Izbégi Sporttelep fejlesztései tárgyában",
+    "datum": "2018-05-10",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-102",
+    "mellekletek": [],
+    "szam": "102/2018",
+    "temak": [
+      "sport"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/102-2018-Hatarozat-Kozuzo-u-Sporttelep-fejlesztes-I-2018-05-10.pdf"
+  },
+  {
+    "cim": "103/2018. Kt. határozat – Előterjesztés a Szentendre, Kőzúzó utcai – és Izbégi Sporttelep fejlesztései tárgyában",
+    "datum": "2018-05-10",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-103",
+    "mellekletek": [],
+    "szam": "103/2018",
+    "temak": [
+      "sport"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/103-2018-Hatarozat-Izbegi-Sporttelep-fejlesztes-II-2018-05-10.pdf"
+  },
+  {
+    "cim": "104/2018. Kt. határozat – Előterjesztés ingatlan értékesítésre történő kijelöléséről",
+    "datum": "2018-05-10",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-104",
+    "mellekletek": [],
+    "szam": "104/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/104-2018-Hatarozat-Gyorgy-u-ing-ert-2018-05-10.pdf"
+  },
+  {
+    "cim": "105/2018. Kt. határozat – Előterjesztés az Önkormányzat tulajdonában álló Szentendre, külterületi 0293/2 hrsz-ú ingatlanra érkezett, Magyar Állam javára szóló (Néprajzi Múzeum által tett) vételi ajánlatról",
+    "datum": "2018-05-10",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-105",
+    "mellekletek": [],
+    "szam": "105/2018",
+    "temak": [
+      "ingatlan",
+      "kultúra"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/105-2018-Hatarozat-Skanzen-altal-tett-ing-veteli-ajanlat-2018-05-10.pdf"
+  },
+  {
+    "cim": "106/2018. Kt. határozat – Előterjesztés a Szentendre, Szűcs József utcai telekhatár rendezésekről a magántulajdonosokkal",
+    "datum": "2018-05-10",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-106",
+    "mellekletek": [],
+    "szam": "106/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/106-2018-Hatarozat-Szucs-J-u-telekhatar-rendezes-2018-05-10.pdf"
+  },
+  {
+    "cim": "107/2018. Kt. határozat – Előterjesztés az „Önkormányzati tulajdonú belterületi utak szilárd burkolattal történő kiépítésének, felújításának és korszerűsítésének támogatása gazdaságfejlesztési céllal Pest Megye területén 2018” című pályázat tárgyában",
+    "datum": "2018-05-10",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-107",
+    "mellekletek": [],
+    "szam": "107/2018",
+    "temak": [
+      "pályázat"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/107-2018-Hatarozat-Belt-utak-szilard-burk-Pest-m-palyazat-2018-05-10.pdf"
+  },
+  {
+    "cim": "108/2018. Kt. határozat – Előterjesztés az első világháború történelmi emlékeit őrző emlékművek rendbetételére, renoválására, helyreállítására, új emlékművek felállítása tárgyban (KKETTKK-CP-02) kiírt pályázati felhívásról",
+    "datum": "2018-05-10",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-108",
+    "mellekletek": [],
+    "szam": "108/2018",
+    "temak": [
+      "pályázat"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/108-2018-Hatarozat-Palyazat-elso-vilaghaborus-emlekmu-allitasara-2018-05-10.pdf"
+  },
+  {
+    "cim": "109/2018. Kt. határozat – Előterjesztés Budapest Főváros III. Kerület, Óbuda-Békásmegyer Önkormányzata és Szentendre Város Önkormányzat között Gyermekek Átmeneti Otthonában nyújtott ellátás biztosítása érdekében új ellátási szerződés elfogadásáról",
+    "datum": "2018-05-10",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-109",
+    "mellekletek": [],
+    "szam": "109/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/109-2018-Hatarozat-Gyermekek-Atmeneti-Otthona-uj-ellatasi-szerzodes-2018-05-10.pdf"
+  },
+  {
+    "cim": "110/2018. Kt. határozat – Jelentés a lejárt határidejű önkormányzati határozatok végrehajtásáról",
+    "datum": "2018-06-14",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-110",
+    "mellekletek": [],
+    "szam": "110/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/110-2018-Hatarozat-Lejart-hatarideju-onkorm-hat-vegrehajtasa-2018-06-14.pdf"
+  },
+  {
+    "cim": "111/2018. Kt. határozat – Előterjesztés Szentendre Város Önkormányzat Szervezeti és Működési Szabályzatáról szóló 22/2016. (IX.13.) önkormányzati rendelet függelékének módosításáról",
+    "datum": "2018-06-14",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-111",
+    "mellekletek": [],
+    "szam": "111/2018",
+    "temak": [
+      "képviselő-testület"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/111-2018-Hatarozat-SZMSZ-fuggelek-modositasa-2018-06-14.pdf"
+  },
+  {
+    "cim": "112/2018. Kt. határozat – Előterjesztés az egészségfejlesztés iránti elkötelezettség megerősítéséről az Egészséges Városok program 30. évfordulója alkalmából",
+    "datum": "2018-06-14",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-112",
+    "mellekletek": [],
+    "szam": "112/2018",
+    "temak": [
+      "egészségügy",
+      "pályázat"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/112-2018-Hatarozat-Egeszsegfejlesztes-az-EVP-30-evfordulojara-2018-06-14.pdf"
+  },
+  {
+    "cim": "113/2018. Kt. határozat – Előterjesztés a Ferenczy Múzeumi Centrum több évet érintő, régészeti bontómunkára vonatkozó közbeszerzési eljárásának engedélyezéséről",
+    "datum": "2018-06-14",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-113",
+    "mellekletek": [],
+    "szam": "113/2018",
+    "temak": [
+      "kultúra",
+      "közbeszerzés"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/113-2018-Hatarozat-FMC-regeszeti-bontomunka-kozbesz-elj-eng-2018-06-14.pdf"
+  },
+  {
+    "cim": "114/2018. Kt. határozat – Előterjesztés az Aquapalace Kft. saját tőke helyzetének rendezéséről",
+    "datum": "2018-06-14",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-114",
+    "mellekletek": [],
+    "szam": "114/2018",
+    "temak": [
+      "cégek",
+      "sport"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/114-2018-Hatarozat-Aquapalace-Kft-sajat-toke-rendezese-2018-06-14.pdf"
+  },
+  {
+    "cim": "115/2018. Kt. határozat – Előterjesztés épületek felújítási tervezések, homlokzatfelújítási tervezések felvételéről az éves közbeszerzési tervbe",
+    "datum": "2018-06-14",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-115",
+    "mellekletek": [],
+    "szam": "115/2018",
+    "temak": [
+      "közbeszerzés"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/115-2018-Hatarozat-Epuletek-felujitasi-tervezesek-felvetele-a-kozbesz-tervbe-2018-06-14.pdf"
+  },
+  {
+    "cim": "116/2018. Kt. határozat – Előterjesztés együttműködés Vízitúra Vándortábor Központ létesítésére",
+    "datum": "2018-06-14",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-116",
+    "mellekletek": [],
+    "szam": "116/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/116-2018-Hatarozat-Vizitura-Vandortabor-Kozpont-letesitese-I-2018-06-14.pdf"
+  },
+  {
+    "cim": "117/2018. Kt. határozat – Előterjesztés együttműködés Vízitúra Vándortábor Központ létesítésére",
+    "datum": "2018-06-14",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-117",
+    "mellekletek": [],
+    "szam": "117/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/117-2018-Hatarozat-Vizitura-Vandortabor-Kozpont-letesitese-II-2018-06-14.pdf"
+  },
+  {
+    "cim": "118/2018. Kt. határozat – Előterjesztés a Pap-szigeten lévő 4487 hrsz-ú ingatlan törzsvagyonból történő kivonásáról a Vízisport célú fejlesztés megvalósítása érdekében",
+    "datum": "2018-06-14",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-118",
+    "mellekletek": [],
+    "szam": "118/2018",
+    "temak": [
+      "ingatlan",
+      "sport",
+      "vagyon"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/118-2018-Hatarozat-Pap-sziget-4487-hrsz-ing-vizisport-fejlesztes-2018-06-14.pdf"
+  },
+  {
+    "cim": "119/2018. Kt. határozat – Előterjesztés a 3734/1 hrsz-ú ingatlanra (Ábrányi villához vezető út) vonatkozó együttműködési megállapodás megkötéséről",
+    "datum": "2018-06-14",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-119",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/119-2018-Melleklet-01-U5-Reszletes-hossz-szelveny.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/119-2018-Melleklet-02-U3-Reszletes-helyszinrajz.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/119-2018-Melleklet-03-U6-Mintakeresztszelvenyek-reszletrajzok.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/119-2018-Melleklet-04-mellleklet-U1-Muszaki-leiras.pdf"
+    ],
+    "szam": "119/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/119-2018-Hatarozat-3734-1-hrsz-ing-egyuttmuk-megallapodas-2018-06-14.pdf"
+  },
+  {
+    "cim": "120/2018. Kt. határozat – Előterjesztés a Szentendre 919/1 hrsz.-ú (Bolgár-Kertész utcai parkoló) ingatlanra kötött adásvételi szerződésről",
+    "datum": "2018-06-14",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-120",
+    "mellekletek": [],
+    "szam": "120/2018",
+    "temak": [
+      "ingatlan",
+      "parkolás"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/120-2018-Hatarozat-919-1-hrsz-ing-adasveteli-szerz-Bolgar-Kertesz-u-parkolo-2018-06-14.pdf"
+  },
+  {
+    "cim": "121/2018. Kt. határozat – Előterjesztés az Önkormányzatot megillető elővásárlási joggal történő rendelkezésről a Szentendre 1888/1/F hrsz.-ú ingatlan, természetben a Bogdányi utca 21. sz. alatti ingatlan vonatkozásában",
+    "datum": "2018-06-14",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-121",
+    "mellekletek": [],
+    "szam": "121/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/121-2018-Hatarozat-1888-1-F-hrsz-ing-elovas-joggal-rendelkezes-2018-06-14.pdf"
+  },
+  {
+    "cim": "122/2018. Kt. határozat – Előterjesztés Közterületi ingatlan egy részének telek-kiegészítésként történő értékesítéséről 3559/2 hrsz (Egres köz)",
+    "datum": "2018-06-14",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-122",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/122-2018-Melleklet-01-Valtozasi-vazrajz-3559-2-hrsz.pdf"
+    ],
+    "szam": "122/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/122-2018-Hatarozat-3559-2-hrsz-ing-egy-reszenek-telekkieg-ertekesitese-2018-06-14.pdf"
+  },
+  {
+    "cim": "123/2018. Kt. határozat – Előterjesztés Magyar Vöröskereszt Pest Megyei Szervezet Utcai Gondozó Szolgálatának ingyenes helyiség biztosítása átmeneti időszakra",
+    "datum": "2018-06-14",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-123",
+    "mellekletek": [],
+    "szam": "123/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/123-2018-Hatarozat-Voroskereszt-reszere-ingyenes-helyiseg-biztositasa-atmeneti-idoszakra-2018-06-14.pdf"
+  },
+  {
+    "cim": "124/2018. Kt. határozat – Előterjesztés a földgáz közbeszerzésről",
+    "datum": "2018-06-14",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-124",
+    "mellekletek": [],
+    "szam": "124/2018",
+    "temak": [
+      "közbeszerzés"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/124-2018-Hatarozat-Foldgaz-kozbeszerzes-2018-06-14.pdf"
+  },
+  {
+    "cim": "125/2018. Kt. határozat – Előterjesztés a Szentendrei Közös Önkormányzati Hivatal alapító okiratának módosításáról",
+    "datum": "2018-06-14",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-125",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/125-2018-Melleklet-01-Alapito-okirat-Hivatal.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/125-2018-Melleklet-02-Modosito-Okirat.pdf"
+    ],
+    "szam": "125/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/125-2018-Hatarozat-Sz-Kozos-Onkorm-Hivatal-alapito-okirat-mod-2018-06-14.pdf"
+  },
+  {
+    "cim": "126/2018. Kt. határozat – Előterjesztés az 1484 és az 5583 hrsz-ú névtelen közterületek elnevezéséről",
+    "datum": "2018-06-14",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-126",
+    "mellekletek": [],
+    "szam": "126/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/126-2018-Hatarozat-Kozter-elnev-Huba-u-I-2018-06-14.pdf"
+  },
+  {
+    "cim": "127/2018. Kt. határozat – Előterjesztés az 1484 és az 5583 hrsz-ú névtelen közterületek elnevezéséről",
+    "datum": "2018-06-14",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-127",
+    "mellekletek": [],
+    "szam": "127/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/127-2018-Hatarozat-Kozter-elnev-Csoka-u-II-2018-06-14.pdf"
+  },
+  {
+    "cim": "128/2018. Kt. határozat – Előterjesztés az AQUAPALACE Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság felügyelőbizottsági tagváltozásáról",
+    "datum": "2018-06-14",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-128",
+    "mellekletek": [],
+    "szam": "128/2018",
+    "temak": [
+      "cégek",
+      "képviselő-testület",
+      "sport"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/128-2018-Hatarozat-Aquapalace-Kft-felugyelobiz-tagvaltozas-2018-06-14.pdf"
+  },
+  {
+    "cim": "129/2018. Kt. határozat – Előterjesztés Szentendre Város Semmelweis díj adományozásáról",
+    "datum": "2018-06-14",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-129",
+    "mellekletek": [],
+    "szam": "129/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/129-2018-Hatarozat-Semmelweis-dij-adomanyozasa-2018-06-14.pdf"
+  },
+  {
+    "cim": "130/2018. Kt. határozat – Előterjesztés Szentendre Város Díszpolgára Cím és PRO URBE Emlékérem adományozásáról",
+    "datum": "2018-06-14",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-130",
+    "mellekletek": [],
+    "szam": "130/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/130-2018-Hatarozat-Diszpolgari-cim-Pro-Urbe-Emlekerem-adomanyozasa-2018-06-14.pdf"
+  },
+  {
+    "cim": "131/2018. Kt. határozat – Előterjesztés a Waterfront Hotel fejlesztéssel kapcsolatos Telepítési Tanulmányterv elfogadásáról és Szentendre Építési Szabályzat módosításának megindításáról, összefüggésben a Duna mentén lévő, hullámtéri érintettségű Vt-H övezetű területek szabályozás módosításával",
+    "datum": "2018-07-19",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-131",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/131-2018-Melleklet-01-Waterfront-H-Kiemelt-fejlesztesi-terulet.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/131-2018-Melleklet-02-Waterfront-H-TELEPITESI-TANULMANYTERV.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/131-2018-Melleklet-03-Waterfront-H-Telepulesrendezesi-szerzodes-1.pdf"
+    ],
+    "szam": "131/2018",
+    "temak": [
+      "építés"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/131-2018-Hatarozat-Waterfront-Hotel-Telepitesi-T-terv-SZESZ-mod-inditasa-2018-07-19.pdf"
+  },
+  {
+    "cim": "132/2018. Kt. határozat – Előterjesztés Szentendre, Dunakorzó 25/2 hrsz. alatti ingatlan és környezete, mint fejlesztési terület Telepítési Tanulmánytervéről és Szentendre Építési Szabályzat módosításának megindításáról",
+    "datum": "2018-07-19",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-132",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/132-2018-Melleklet-01-25-2-hrsz-Kiemelt-fejlesztesi-terulet-Casino.pdf"
+    ],
+    "szam": "132/2018",
+    "temak": [
+      "ingatlan",
+      "építés"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/132-2018-Hatarozat-Dunakorzo-25-2-hrsz-ing-Telepitesi-T-terv-SZESZ-mod-ind-2018-07-19.pdf"
+  },
+  {
+    "cim": "133/2018. Kt. határozat – Előterjesztés Szentendre Város Önkormányzat és a Városi Szolgáltató Nonprofit Zrt. között fennálló, Szentendre Város Önkormányzatának tulajdonában, fenntartásában álló közutak, közterületek, hidak illetőleg műtárgyaik, valamint a pincék fenntartása, üzemeltetése, ellenőrzése és vizsgálata, igazgatási jellegű feladatainak ellátása tárgyában kötött közszolgáltatási szerződés módosításáról",
+    "datum": "2018-07-19",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-133",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/133-2018-Melleklet-01-VSz-NZrt-kozszolg-szerz-kozut-2018.pdf"
+    ],
+    "szam": "133/2018",
+    "temak": [
+      "cégek",
+      "közszolgáltatás"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/133-2018-Hatarozat-VSZ-NZrt-kozszolg-szerz-mod-2018-07-19.pdf"
+  },
+  {
+    "cim": "134/2018. Kt. határozat – Előterjesztés a Ferenczy Múzeumi Centrumban per miatt keletkezett fizetési kötelezettség fedezete biztosításaként a központi, irányító szervi támogatás növeléséről",
+    "datum": "2018-07-19",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-134",
+    "mellekletek": [],
+    "szam": "134/2018",
+    "temak": [
+      "kultúra",
+      "pályázat"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/134-2018-Hatarozat-Ferenczy-M-C-per-miatti-kotelezettseg-fedezete-2018-07-19.pdf"
+  },
+  {
+    "cim": "135/2018. Kt. határozat – Előterjesztés Szentendrei Kulturális Központ Nonprofit Kft. alapító okiratának és közművelődési megállapodásának módosításáról",
+    "datum": "",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-135",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/135-2018-Melleklet-01-Kult-NKft-Alapito-okirat-2018-07-19.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/135-2018-Melleklet-02-Kult-NKft-Kozmuvelodesi-megallapodas.pdf"
+    ],
+    "szam": "135/2018",
+    "temak": [
+      "cégek",
+      "kultúra"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/135-2018-Hatarozat-Kult-NKft-alapito-okirat-kozmuv-megall-mod-2018-07-19-1.pdf"
+  },
+  {
+    "cim": "136/2018. Kt. határozat – Előterjesztés a Budai Befektetők Csoportja Kft.-vel 2016-ban kötött településrendezési szerződés módosításáról",
+    "datum": "2018-07-19",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-136",
+    "mellekletek": [],
+    "szam": "136/2018",
+    "temak": [
+      "cégek",
+      "építés"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/136-2018-Hatarozat-Budai-Befektetok-Cs-Kft-Tel-rend-szerz-mod-2018-07-19.pdf"
+  },
+  {
+    "cim": "137/2018. Kt. határozat – Előterjesztés a Szentendre 919/1 hrsz.-ú (Bolgár-Kertész utcai parkoló) ingatlanra kötött adásvételi szerződés közös megegyezéssel történő megszüntetéséről",
+    "datum": "2018-07-19",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-137",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/137-2018-Melleklet-01-CYEB-919-1-hrsz-ing-Adasvetel-kozos-megegyezessel-megszuntetese.pdf"
+    ],
+    "szam": "137/2018",
+    "temak": [
+      "ingatlan",
+      "parkolás"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/137-2018-Hatarozat-Bolgar-Kertesz-u-parkolo-919-1-hrsz-ing-adasveteli-szerz-megszunt-2018-07-19.pdf"
+  },
+  {
+    "cim": "138/2018. Kt. határozat – Előterjesztés a Szentendre 6200/1 hrsz-ú magántulajdonban lévő és a 6141 hrsz.-ú (Meggyfa utca) és 6201 hrsz.-ú (Lejtő utca) önkormányzati tulajdonú ingatlanok telek-határrendezéséről",
+    "datum": "2018-07-19",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-138",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/138-2018-Melleklet-01-Valtozasi-vazrajz-2008.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/138-2018-Melleklet-02-Valtozasi-Vazrajz-2018.pdf"
+    ],
+    "szam": "138/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/138-2018-Hatarozat-Meggyfa-u-es-Lejto-u-ing-telek-hatarrendezes-2018-07-19.pdf"
+  },
+  {
+    "cim": "139/2018. Kt. határozat – Előterjesztés szabályozással terhelt ingatlanrészek térítésmentes önkormányzati tulajdonba vételéről",
+    "datum": "2018-07-19",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-139",
+    "mellekletek": [],
+    "szam": "139/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/139-2018-Hatarozat-Szab-t-ing-resz-t-ment-onk-t-vetele-I-2018-07-19.pdf"
+  },
+  {
+    "cim": "140/2018. Kt. határozat – Előterjesztés szabályozással terhelt ingatlanrészek térítésmentes önkormányzati tulajdonba vételéről",
+    "datum": "2018-07-19",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-140",
+    "mellekletek": [],
+    "szam": "140/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/140-2018-Hatarozat-Szab-t-ing-reszt-ment-onk-t-vetele-II-2018-07-19.pdf"
+  },
+  {
+    "cim": "141/2018. Kt. határozat – Előterjesztés szabályozással terhelt ingatlanrészek térítésmentes önkormányzati tulajdonba vételéről",
+    "datum": "2018-07-19",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-141",
+    "mellekletek": [],
+    "szam": "141/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/141-2018-Hatarozat-Szab-t-ing-reszt-ment-onk-t-vetele-III-2018-07-19.pdf"
+  },
+  {
+    "cim": "142/2018. Kt. határozat – Előterjesztés szabályozással terhelt ingatlanrészek térítésmentes önkormányzati tulajdonba vételéről",
+    "datum": "2018-07-19",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-142",
+    "mellekletek": [],
+    "szam": "142/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/142-2018-Hatarozat-Szab-t-ing-reszt-ment-onk-t-vetele-IV-2018-07-19.pdf"
+  },
+  {
+    "cim": "143/2018. Kt. határozat – Előterjesztés szabályozással terhelt ingatlanrészek térítésmentes önkormányzati tulajdonba vételéről",
+    "datum": "2018-07-19",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-143",
+    "mellekletek": [],
+    "szam": "143/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/143-2018-Hatarozat-Szab-t-ing-reszt-ment-onk-t-vetele-V-2018-07-19.pdf"
+  },
+  {
+    "cim": "144/2018. Kt. határozat – Előterjesztés a 83/2018. (IV.19.) Kt. sz. határozat módosításáról",
+    "datum": "2018-07-19",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-144",
+    "mellekletek": [],
+    "szam": "144/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/144-2018-Hatarozat-A-83-2018-IV-19-Kt-sz-hat-modositasa-2018-07-19.pdf"
+  },
+  {
+    "cim": "145/2018. Kt. határozat – Előterjesztés a Vujicsics Tihamér Alapfokú Művészeti Iskola Zsámbéki Tagintézményének tagintézmény-vezetői pályázatának véleményezéséről",
+    "datum": "2018-07-19",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-145",
+    "mellekletek": [],
+    "szam": "145/2018",
+    "temak": [
+      "kultúra",
+      "oktatás",
+      "pályázat"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/145-2018-Hatarozat-Vujicsics-T-tagintezm-vezetoi-palyazat-velem-2018-07-19.pdf"
+  },
+  {
+    "cim": "146/2018. Kt. határozat – Előterjesztés Szentendrei Közös Önkormányzati Hivatal alapító okiratának módosításáról",
+    "datum": "2018-07-19",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-146",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/146-2018-Melleklet-01-Alapito-okirat-Sz-Kozos-Onk-Hiv.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/146-2018-Melleklet-02-Modosito-okirat-Sz-Kozos-Onk-Hivatal.pdf"
+    ],
+    "szam": "146/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/146-2018-Hatarozat-Sz-Kozos-Onkorm-Hiv-alapito-okirat-mod-2018-07-19.pdf"
+  },
+  {
+    "cim": "147/2018. Kt. határozat – Jelentés a lejárt határidejű önkormányzati határozatok végrehajtásáról",
+    "datum": "2018-09-13",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-147",
+    "mellekletek": [],
+    "szam": "147/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/147-2018-Hatarozat-Lejart-hat-hatarozatok-2018-09-13.pdf"
+  },
+  {
+    "cim": "148/2018. Kt. határozat – Sürgősségi indítvány a „Turisztikai fejlesztési térségek pozícionálása” című pályázat tárgyában",
+    "datum": "2018-09-13",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-148",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/148-2018-Melleklet-01-TDM-palyazat-szerzodes-tervezet.pdf"
+    ],
+    "szam": "148/2018",
+    "temak": [
+      "pályázat",
+      "turizmus"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/148-2018-Hatarozat-TDM-palyazat-2018-09-13.pdf"
+  },
+  {
+    "cim": "149/2018. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. közszolgáltatási tevékenységének 2018. év I. félévi beszámolójáról",
+    "datum": "2018-09-13",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-149",
+    "mellekletek": [],
+    "szam": "149/2018",
+    "temak": [
+      "cégek",
+      "közszolgáltatás"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/149-2018-Hatarozat-VSz-NZrt-I-felevi-beszamolo-2018-09-13.pdf"
+  },
+  {
+    "cim": "150/2018. Kt. határozat – Előterjesztés a nappali melegedő és az éjjeli menedékhely kapacitásának bővítéséről, valamint a Gondozási Központ Szentendre alapító okiratának módosításáról",
+    "datum": "2018-09-13",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-150",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/150-2018-Melleklet-01-Gond-kp-alapito-okirat.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/150-2018-Melleklet-02-Gond-kp-modosito-okirat.pdf"
+    ],
+    "szam": "150/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/150-2018-Hatarozat-Gondozasi-kp-alapito-okirat-mod-2018-09-13.pdf"
+  },
+  {
+    "cim": "151/2018. Kt. határozat – Előterjesztés a Ferenczy Múzeumi Centrum több évet érintő, régészeti feladatellátást érintő gépi földmunkára vonatkozó közbeszerzési eljárásának engedélyezéséről",
+    "datum": "2018-09-13",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-151",
+    "mellekletek": [],
+    "szam": "151/2018",
+    "temak": [
+      "kultúra",
+      "közbeszerzés"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/151-2018-Hatarozat-Ferenczy-MC-kozbesz-engedely-2018-09-13.pdf"
+  },
+  {
+    "cim": "152/2018. Kt. határozat – Előterjesztés a nem közművel összegyűjtött háztartási szennyvízzel kapcsolatos közszolgáltatásról, valamint az azt szabályozó rendelet tervezetéről",
+    "datum": "2018-09-13",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-152",
+    "mellekletek": [],
+    "szam": "152/2018",
+    "temak": [
+      "környezet",
+      "közszolgáltatás"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/152-2018-Hatarozat-Nem-kozmu-haztart-szennyviz-kozszolg-rendelet-2018-09-13.pdf"
+  },
+  {
+    "cim": "153/2018. Kt. határozat – Előterjesztés Szentendre felszíni vízrendezési és csapadékvíz elvezetési tanulmányterv Tervjavaslatának elfogadásáról",
+    "datum": "2018-09-13",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-153",
+    "mellekletek": [],
+    "szam": "153/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/153-2018-Hatarozat-Vizrend-es-csapadekviz-tanulmany-tervjavaslat-2018-09-13.pdf"
+  },
+  {
+    "cim": "154/2018. Kt. határozat – Előterjesztés Népművészetek Háza állagmegóvási-felújítási munkák tárgyú közbeszerzési eljárás eredményéről és a pályázattól való elállásról",
+    "datum": "2018-09-13",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-154",
+    "mellekletek": [],
+    "szam": "154/2018",
+    "temak": [
+      "kultúra",
+      "közbeszerzés",
+      "pályázat"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/154-2018-Hatarozat-Nepmuveszetek-Haza-palyazattol-valo-elallas-2018-09-13.pdf"
+  },
+  {
+    "cim": "155/2018. Kt. határozat – Előterjesztés a „Helyi piacok fejlesztése Pest megye területén” című pályázat tárgyában",
+    "datum": "2018-09-13",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-155",
+    "mellekletek": [],
+    "szam": "155/2018",
+    "temak": [
+      "pályázat"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/155-2018-Hatarozat-Helyi-piacok-fejlesztese-palyazat-2018-09-13.pdf"
+  },
+  {
+    "cim": "156/2018. Kt. határozat – Előterjesztés a Kerékpárutak létesítésének, felújításának, korszerűsítésének támogatása Pest megye területén PM_KEREKPARUT_2018 kódú pályázati felhívásról",
+    "datum": "2018-09-13",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-156",
+    "mellekletek": [],
+    "szam": "156/2018",
+    "temak": [
+      "pályázat"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/156-2018-Hatarozat-Kerekparutak-palyazat-2018-09-13.pdf"
+  },
+  {
+    "cim": "157/2018. Kt. határozat – Előterjesztés a Földút Program 2018. építés-kivitelezése tárgyú közbeszerzési eljárást lezáró döntés átruházásáról",
+    "datum": "2018-09-13",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-157",
+    "mellekletek": [],
+    "szam": "157/2018",
+    "temak": [
+      "közbeszerzés",
+      "pályázat"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/157-2018-Hatarozat-Foldut-program-kozbesz-atruh-dontes-2018-09-13.pdf"
+  },
+  {
+    "cim": "158/2018. Kt. határozat – Előterjesztés a Budai Befektetők Csoportja Kft.-vel 2016-ban kötött településrendezési szerződés módosításáról és többletforrás biztosításáról",
+    "datum": "2018-09-13",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-158",
+    "mellekletek": [],
+    "szam": "158/2018",
+    "temak": [
+      "cégek",
+      "építés"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/158-2018-Hatarozat-Budai-Befekt-Csop-szerz-2-mod-2018-09-13.pdf"
+  },
+  {
+    "cim": "159/2018. Kt. határozat – Előterjesztés a „Vasúti villasor felújítás, P+R parkoló építés I.” tárgyú közbeszerzési eljárás tárgyában",
+    "datum": "2018-09-13",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-159",
+    "mellekletek": [],
+    "szam": "159/2018",
+    "temak": [
+      "közbeszerzés",
+      "parkolás"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/159-2018-Hatarozat-Vasuti-villasor-PR-parkolo-kozbesz-2018-09-13.pdf"
+  },
+  {
+    "cim": "160/2018. Kt. határozat – Előterjesztés szabályozással terhelt ingatlanrészek térítésmentes önkormányzati tulajdonba vételéről",
+    "datum": "2018-09-13",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-160",
+    "mellekletek": [],
+    "szam": "160/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/160-2018-Hatarozat-Szab-terhelt-ing-reszek-onkorm-tul-vetele-2018-09-13.pdf"
+  },
+  {
+    "cim": "161/2018. Kt. határozat – Előterjesztés az Önkormányzatot megillető elővásárlási joggal történő rendelkezésről a Szentendre 1888/1/H hrsz.-ú ingatlan, természetben a Bogdányi utca 21. sz. alatti ingatlan vonatkozásában",
+    "datum": "2018-09-13",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-161",
+    "mellekletek": [],
+    "szam": "161/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/161-2018-Hatarozat-Bogdanyi-21-elovasarlasi-jog-I-2018-09-13.pdf"
+  },
+  {
+    "cim": "162/2018. Kt. határozat – Előterjesztés az Önkormányzatot megillető elővásárlási joggal történő rendelkezésről a Szentendre, Duna korzó 9. sz. alatti ingatlanok vonatkozásában",
+    "datum": "2018-09-13",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-162",
+    "mellekletek": [],
+    "szam": "162/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/162-2018-Hatarozat-Dunakorzo-9-II-elovasarlasi-jog-2018-09-13.pdf"
+  },
+  {
+    "cim": "163/2018. Kt. határozat – Előterjesztés a Péter Pál u.- 5/b. sz. alatti (1832, 1832/A, 1832/A/1 és 1832/A/2 hrsz-okon nyilvántartott) ingatlan értékesítésére kiírt pályázat eredményének kihirdetéséről",
+    "datum": "2018-09-13",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-163",
+    "mellekletek": [],
+    "szam": "163/2018",
+    "temak": [
+      "ingatlan",
+      "pályázat"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/163-2018-Hatarozat-Peter-Pal-5-b-ing-ert-kiirt-palyazat-2018-09-13.pdf"
+  },
+  {
+    "cim": "164/2018. Kt. határozat – Előterjesztés egyes önkormányzati tulajdonú ingatlanok telek-kiegészítésként történő értékesítéséről",
+    "datum": "",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-164",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/164-2018-Melleklet-01-I-Valtozasi-vazrajz-7066.pdf"
+    ],
+    "szam": "164/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/164-2018-Hatarozat-Telek-kieg-ert-7066-hrsz-2019-09-13-I.pdf"
+  },
+  {
+    "cim": "165/2018. Kt. határozat – Előterjesztés egyes önkormányzati tulajdonú ingatlanok telek-kiegészítésként történő értékesítéséről",
+    "datum": "",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-165",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/165-2018-Melleklet-01-II-Valtozasi-vazrajz-6664.pdf"
+    ],
+    "szam": "165/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/165-2018-Hatarozat-Telek-kieg-ert-6664-hrsz-2019-09-13-II.pdf"
+  },
+  {
+    "cim": "166/2018. Kt. határozat – Előterjesztés ingatlan (Bogdányi u. 15. 1881/A/5 hrsz.) értékesítésre történő kijelöléséről",
+    "datum": "2018-09-13",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-166",
+    "mellekletek": [],
+    "szam": "166/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/166-2018-Hatarozat-Bogdanyi-15-ertekesites-2018-09-13.pdf"
+  },
+  {
+    "cim": "167/2018. Kt. határozat – Előterjesztés a Fő tér 11. szám alatt lévő üzlethelyiség hasznosítási módjának változásáról",
+    "datum": "2018-09-13",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-167",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/167-2018-Melleklet-01-Fo-ter-11-Palyazati-kiiras.pdf"
+    ],
+    "szam": "167/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/167-2018-Hatarozat-Fo-ter-11-haszn-mod-valtozas-2018-09-13.pdf"
+  },
+  {
+    "cim": "168/2018. Kt. határozat – Előterjesztés az EuroVelo 6 Budapest-Szentendre közötti kerékpárút megvalósításához szükséges önkormányzati utak térítésmentes átadásáról",
+    "datum": "",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-168",
+    "mellekletek": [],
+    "szam": "168/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/168-2018-Hatarozat-EuroVelo6-kerekparuthoz-onkorm-utak-atadasa-2018-09-13-1.pdf"
+  },
+  {
+    "cim": "169/2018. Kt. határozat – Előterjesztés a házi gyermekorvosi feladatellátási szerződések módosításáról",
+    "datum": "2018-09-13",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-169",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/169-2018-Melleklet-01-modosito-szerzodes-dr-Palffy.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/169-2018-Melleklet-02-modosito-szerzodes-dr-Kunsagi.pdf"
+    ],
+    "szam": "169/2018",
+    "temak": [
+      "egészségügy"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/169-2018-Hatarozat-Hazi-gyermekorvosi-szerzodesek-modositasa-2018-09-13.pdf"
+  },
+  {
+    "cim": "170/2018. Kt. határozat – Előterjesztés a 7791 hrsz-ú közterület elnevezéséről",
+    "datum": "2018-09-13",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-170",
+    "mellekletek": [],
+    "szam": "170/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/170-2018-Hatarozat-Kozterulet-elnev-7791-hrsz-2018-09-13.pdf"
+  },
+  {
+    "cim": "171/2018. Kt. határozat – Előterjesztés a Kováts Lajos hagyaték felhasználásával kapcsolatos döntések meghozataláról",
+    "datum": "2018-09-13",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-171",
+    "mellekletek": [],
+    "szam": "171/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/171-2018-Hatarozat-Kovats-Lajos-hagyatek-2018-09-13.pdf"
+  },
+  {
+    "cim": "172/2018. Kt. határozat – Előterjesztés a BURSA HUNGARICA Ösztöndíjpályázat 2019. évi fordulójáról",
+    "datum": "2018-09-13",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-172",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/172-2018-Melleklet-01-palyazati-kiiras-A-bursa-2019.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/172-2018-Melleklet-02-palyazati-kiiras-B-bursa-2019.pdf"
+    ],
+    "szam": "172/2018",
+    "temak": [
+      "pályázat"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/172-2018-Hatarozat-Bursa-Hungarica-2018-09-13.pdf"
+  },
+  {
+    "cim": "173/2018. Kt. határozat – Előterjesztés a Városi Kitüntető díjak adományozásáról",
+    "datum": "2018-09-13",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-173",
+    "mellekletek": [],
+    "szam": "173/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/173-2018-Hatarozat-Varosi-Kitunteto-dijak-2018-09-13.pdf"
+  },
+  {
+    "cim": "174/2018. Kt. határozat – Előterjesztés a Pest Megyei Kitüntető díjak adományozásának javaslattételéről",
+    "datum": "2018-09-13",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-174",
+    "mellekletek": [],
+    "szam": "174/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/174-2018-Hatarozat-Pest-Megyei-Kitunteto-dijak-2018-09-13.pdf"
+  },
+  {
+    "cim": "175/2018. Kt. határozat – Előterjesztés a NAK állásfoglalása elleni kifogás tárgyában",
+    "datum": "",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-175",
+    "mellekletek": [],
+    "szam": "175/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/175-2018-Hatarozat-NAK-allasfoglalas-elleni-kifogas-2018-09-13-honlapra.pdf"
+  },
+  {
+    "cim": "176/2018. Kt. határozat – Jelentés a lejárt határidejű önkormányzati határozatok végrehajtásáról",
+    "datum": "2018-10-11",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-176",
+    "mellekletek": [],
+    "szam": "176/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/176-2018-Hatarozat-Lejart-hat-hatarozatok-2018-10-11.pdf"
+  },
+  {
+    "cim": "177/2018. Kt. határozat – Sürgősségi indítvány az Erdélyi, Avar, Kun, Botond, Előd utcák burkolatfelújítása, szegélyezése vállalkozási szerződés keretében tárgyú közbeszerzési eljárást lezáró döntés átruházásáról",
+    "datum": "2018-10-11",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-177",
+    "mellekletek": [],
+    "szam": "177/2018",
+    "temak": [
+      "közbeszerzés"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/177-2018-Hatarozat-Erdelyi-Avar-Kun-Botond-Elod-utcak-kozbesz-lezaro-dontes-atruh-2018-10-11.pdf"
+  },
+  {
+    "cim": "178/2018. Kt. határozat – Előterjesztés az Aquapalace Kft. 2018. évi üzleti tervének módosításáról és a 2017. évi üzleti jelentéséről",
+    "datum": "2018-10-11",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-178",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/178-2018-Melleklet-01-Aquapalace-forecast-mod-uzleti-terv.pdf"
+    ],
+    "szam": "178/2018",
+    "temak": [
+      "cégek",
+      "sport"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/178-2018-Hatarozat-Aquapalace-Kft-uzleti-terv-mod-2018-10-11.pdf"
+  },
+  {
+    "cim": "179/2018. Kt. határozat – Előterjesztés Szentendre Város Önkormányzatának Szervezeti és Működési Szabályzatáról szóló 22/2016. (IX.13.) önkormányzati rendeletének módosításáról, valamint a Szentendrei Rendészeti Igazgatóság létrehozásáról",
+    "datum": "2018-10-11",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-179",
+    "mellekletek": [],
+    "szam": "179/2018",
+    "temak": [
+      "képviselő-testület"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/179-2018-Hatarozat-Rendeszeti-Igazg-letrehozasa-2018-10-11.pdf"
+  },
+  {
+    "cim": "180/2018. Kt. határozat – Előterjesztés CYEB Energiakereskedő Kft-vel kötendő településrendezési szerződésről és az ehhez kapcsolódó ingatlanok cseréjéről",
+    "datum": "2018-10-11",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-180",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/180-2018-Melleklet-01-CYEB-Ing-csereszerz-vegyes-telekalakitasi-eloszerzodes.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/180-2018-Melleklet-02-1-a-valtozasi-vazrajz.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/180-2018-Melleklet-03-1-b-TERV2.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/180-2018-Melleklet-04-CYEB-Telepulesrendezesi-szerzodes.pdf"
+    ],
+    "szam": "180/2018",
+    "temak": [
+      "ingatlan",
+      "építés"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/180-2018-Hatarozat-CYEB-Kft-telepulesrend-szerz-2018-10-11.pdf"
+  },
+  {
+    "cim": "181/2018. Kt. határozat – Előterjesztés Szentendre 1866 hrsz-ú és 1867 hrsz-ú Bercsényi u. 2/a. és 4. sz. alatti ingatlanok értékesítéséről",
+    "datum": "2018-10-11",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-181",
+    "mellekletek": [],
+    "szam": "181/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/181-2018-Hatarozat-Bercsenyi-2-a-es-4-ing-ertekesites-1866-1867-hrsz-2018-10-11.pdf"
+  },
+  {
+    "cim": "182/2018. Kt. határozat – Előterjesztés a Szentendre 6968/3 hrsz-ú, magántulajdonban lévő ingatlan út céljára történő igénybe vételéről",
+    "datum": "2018-10-11",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-182",
+    "mellekletek": [],
+    "szam": "182/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/182-2018-Hatarozat-6968-3-hrsz-magantul-ing-ut-celjara-igenybevetel-2018-10-11.pdf"
+  },
+  {
+    "cim": "183/2018. Kt. határozat – Előterjesztés a Fő tér 11. szám alatti 47 m2-es, valamint a 31 m2-es lakások hasznosítási módjának változásáról",
+    "datum": "2018-10-11",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-183",
+    "mellekletek": [],
+    "szam": "183/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/183-2018-Hatarozat-Fo-ter-11-I-haszn-mod-valt-2018-10-11.pdf"
+  },
+  {
+    "cim": "184/2018. Kt. határozat – Előterjesztés a Fő tér 11. szám alatti 47 m2-es, valamint a 31 m2-es lakások hasznosítási módjának változásáról",
+    "datum": "2018-10-11",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-184",
+    "mellekletek": [],
+    "szam": "184/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/184-2018-Hatarozat-Fo-ter-11-II-haszn-mod-valt-2018-10-11.pdf"
+  },
+  {
+    "cim": "185/2018. Kt. határozat – Előterjesztés Szentendre 4829 hrsz.-ú ingatlan (Ady E. út 88.) értékesítésére vonatkozó adásvételi szerződés III. sz. módosításáról",
+    "datum": "2018-10-11",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-185",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/185-2018-Melleklet-01-4829-hrsz-IP-Ingatlan-szerz-modositas.pdf"
+    ],
+    "szam": "185/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/185-2018-Hatarozat-Ady-88-4829-hrsz-adasveteli-szerz-III-modositas-2018-10-11.pdf"
+  },
+  {
+    "cim": "186/2018. Kt. határozat – Előterjesztés a Szabadtéri Múzeummal kötendő, a Szentendre 6893/1 és a 6893/2 hrsz-ú ingatlanokat érintő nem közüzemi szennyvízvezeték vonatkozásában telki szolgalom létesítéséről",
+    "datum": "2018-10-11",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-186",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/186-2018-Melleklet-01-Skanzen-vazrajz-bt.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/186-2018-Melleklet-02-Skanzen-vazrajz-kt.pdf"
+    ],
+    "szam": "186/2018",
+    "temak": [
+      "ingatlan",
+      "kultúra",
+      "környezet",
+      "közszolgáltatás"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/186-2018-Hatarozat-Skanzen-szennyvizvez-telki-szolgalmi-jog-2018-10-11.pdf"
+  },
+  {
+    "cim": "187/2018. Kt. határozat – Előterjesztés a Szentendre, Izbég-Csicserkó városrészben lévő 0305/7 hrsz-ú ingatlan besorolásának Szentendre Építési Szabályzatának megfelelő rendezéséről",
+    "datum": "2018-10-11",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-187",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/187-2018-Melleklet-01-Nyilatkozat-0305-7-hrsz.pdf"
+    ],
+    "szam": "187/2018",
+    "temak": [
+      "ingatlan",
+      "építés"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/187-2018-Hatarozat-Ing-SZESZ-rendezese-0305-7-hrsz-2018-10-11.pdf"
+  },
+  {
+    "cim": "188/2018. Kt. határozat – Előterjesztés a 11-es számú főúton a Római sánc utca és az Attila utca kereszteződésénél átvezető kijelölt gyalogos-átkelőhely átépítéséről",
+    "datum": "2018-10-11",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-188",
+    "mellekletek": [],
+    "szam": "188/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/188-2018-Hatarozat-Romai-sanc-Attila-u-gyalogatkeloh-2018-10-11.pdf"
+  },
+  {
+    "cim": "189/2018. Kt. határozat – Előterjesztés Ferenczy Múzeumi Centrumban igazgató-helyettesek vezetői megbízásához történő fenntartói egyetértés megadásáról",
+    "datum": "2018-10-11",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-189",
+    "mellekletek": [],
+    "szam": "189/2018",
+    "temak": [
+      "kultúra"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/189-2018-Hatarozat-Ferenczy-M-C-igazgatohelyettesek-megbizasa-2018-10-11.pdf"
+  },
+  {
+    "cim": "190/2018. Kt. határozat – Előterjesztés az általános iskolák felvételi körzethatárai kijelölésének véleményezéséről",
+    "datum": "2018-10-11",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-190",
+    "mellekletek": [],
+    "szam": "190/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/190-2018-Hatarozat-Alt-iskolak-felveteli-korzethatarai-2018-10-11.pdf"
+  },
+  {
+    "cim": "191/2018. Kt. határozat – Előterjesztés Balogh Rudolf-díj adományozásának javaslattételéről",
+    "datum": "2018-10-11",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-191",
+    "mellekletek": [],
+    "szam": "191/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/191-2018-Hatarozat-Balogh-Rudolf-dij-2018-10-11.pdf"
+  },
+  {
+    "cim": "192/2018. Kt. határozat – Előterjesztés a Pest Megyei Kitüntető díjak adományozásának javaslattételéről",
+    "datum": "2018-10-11",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-192",
+    "mellekletek": [],
+    "szam": "192/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/192-2018-Hatarozat-Pest-Megyi-Kitunteto-Dijak-2018-10-11.pdf"
+  },
+  {
+    "cim": "193/2018. Kt. határozat – Előterjesztés az Izbégi Általános Iskola tornatermének felújításáról",
+    "datum": "2018-10-25",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-193",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/193-2018-Melleklet-01-Palyazat-Megallapodas-1-sz-melleklete.xlsx",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/193-2018-Melleklet-02-Alaprajzok-Megallapodas-1-a-sz-melleklete.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/193-2018-Melleklet-03-Koltsegterv-Megallapodas-1-c-sz-melleklete.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/193-2018-Melleklet-04-tulajdoni-lap-Megallapodas-2-sz-melleklete.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/193-2018-Melleklet-05-Felujitasi-koltsegek-Megallapodas-3-sz-melleklete.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/193-2018-Melleklet-06-Megallapodas.pdf"
+    ],
+    "szam": "193/2018",
+    "temak": [
+      "oktatás"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/193-2018-Hatarozat-Izbegi-tornaterem-felujitasa-2018-10-25.pdf"
+  },
+  {
+    "cim": "194/2018. Kt. határozat – Jelentés a lejárt határidejű önkormányzati határozatok végrehajtásáról",
+    "datum": "2018-11-15",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-194",
+    "mellekletek": [],
+    "szam": "194/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/194-2018-Hatarozat-Lejart-onk-hatarozatok-vegrehajt-2018-11-15.pdf"
+  },
+  {
+    "cim": "195/2018. Kt. határozat – Előterjesztés Szentendre Város Önkormányzatának téli útüzemeltetési szabályzata és a Városi Szolgáltató Nonprofit Zrt. téli útüzemeltetésről szóló közszolgáltatási szerződésének módosításáról",
+    "datum": "2018-11-15",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-195",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/195-2018-Melleklet-01-Teli-utuzemeltetesi-szabalyzat.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/195-2018-Melleklet-02-utak-osztalyba-sorolasa-2018.pdf"
+    ],
+    "szam": "195/2018",
+    "temak": [
+      "cégek",
+      "közszolgáltatás"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/195-2018-Hatarozat-Teli-utuzemelt-szab-szerz-mod-2018-11-15.pdf"
+  },
+  {
+    "cim": "196/2018. Kt. határozat – Előterjesztés Szentendre Város Önkormányzat és a Városi Szolgáltató Nonprofit Zrt. között fennálló, Szentendre Város épületeinek karbantartása, üzemeltetése tárgyában, valamint a gondnoksági tevékenység ellátására kötött közszolgáltatási szerződés módosításáról",
+    "datum": "2018-11-15",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-196",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/196-2018-Melleklet-01-Kozszolg-szerz-gondnoki-2018.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/196-2018-Melleklet-02-Kozszolg-szerz-karbantartas-2018.pdf"
+    ],
+    "szam": "196/2018",
+    "temak": [
+      "cégek",
+      "közszolgáltatás"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/196-2018-Hatarozat-Epuletkarbantart-gondnoksagi-szerzodesek-mod-2018-11-15.pdf"
+  },
+  {
+    "cim": "197/2018. Kt. határozat – Előterjesztés a Szentendrei Kulturális Központ Nonprofit Kft. új felügyelőbizottsági tagjának megválasztásáról és alapító okiratának módosításáról",
+    "datum": "2018-11-15",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-197",
+    "mellekletek": [],
+    "szam": "197/2018",
+    "temak": [
+      "cégek",
+      "kultúra",
+      "képviselő-testület"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/197-2018-Hatarozat-Kult-NKft-uj-FB-tag-alap-okirat-2018-11-15.pdf"
+  },
+  {
+    "cim": "198/2018. Kt. határozat – Előterjesztés a Péter Pál utca 6/a sz. alatti 50 m2 alapterületű lakás lakásállományból való törléséről, és a Dunaparti Művelődési Házhoz történő csatolásáról",
+    "datum": "2018-11-15",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-198",
+    "mellekletek": [],
+    "szam": "198/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/198-2018-Hatarozat-Peter-Pal-u-6-a-DMH-hoz-csatolas-2018-11-15.pdf"
+  },
+  {
+    "cim": "199/2018. Kt. határozat – Előterjesztés a Gesztenye utcában lévő, önkormányzati tulajdonú ingatlanrész telek-kiegészítésként történő értékesítéséről",
+    "datum": "2018-11-15",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-199",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/199-2018-Melleklet-01-Valtozasi-Vazrajz-4367-3.pdf"
+    ],
+    "szam": "199/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/199-2018-Hatarozat-Gesztenye-utca-telekkieg-ert-2018-11-15.pdf"
+  },
+  {
+    "cim": "200/2018. Kt. határozat – Előterjesztés a VSZ Nzrt. tulajdonában álló, Szabadkai u. 9. sz. alatti telephely egy részének út céljára történő, Önkormányzat általi megvásárlásához forrás biztosításáról",
+    "datum": "2018-11-15",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-200",
+    "mellekletek": [],
+    "szam": "200/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/200-2018-Hatarozat-Szabadkai-u-9-egy-resz-megvasarlasa-2018-11-15.pdf"
+  },
+  {
+    "cim": "201/2018. Kt. határozat – Előterjesztés a Szentendre, 2453/A/10 hrsz-ú ingatlan (Céh u. 12. fszt. 5. sz. alatti raktárhelyiség) és a Szentendre, 7298 és 7299 hrsz-ú üdülőövezeti telkek értékesítésre jelöléséről",
+    "datum": "2018-11-15",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-201",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/201-2018-Melleklet-01-Ceh-u-2453A10-hrsz-ertekbecsles.pdf"
+    ],
+    "szam": "201/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/201-2018-Hatarozat-Ceh-u-12-raktar-I-ertekesitesre-kijelol-2018-11-15.pdf"
+  },
+  {
+    "cim": "202/2018. Kt. határozat – Előterjesztés a Szentendre, 2453/A/10 hrsz-ú ingatlan (Céh u. 12. fszt. 5. sz. alatti raktárhelyiség) és a Szentendre, 7298 és 7299 hrsz-ú üdülőövezeti telkek értékesítésre jelöléséről",
+    "datum": "2018-11-15",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-202",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/202-2018-Melleklet-01-7298-7299-hrsz-ertekbecsles.pdf"
+    ],
+    "szam": "202/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/202-2018-Hatarozat-7298-7299-hrsz-ertekesites-kijeloles-II-2018-11-15.pdf"
+  },
+  {
+    "cim": "203/2018. Kt. határozat – Előterjesztés az Egres útból nyíló 0363/133 hrsz-ú közút elnevezéséről",
+    "datum": "2018-11-15",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-203",
+    "mellekletek": [],
+    "szam": "203/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/203-2018-Hatarozat-Kozut-elnev-0363-133-hrsz-2018-11-15.pdf"
+  },
+  {
+    "cim": "204/2018. Kt. határozat – Előterjesztés Szentendre IV. Környezetvédelmi Programjának jóváhagyásáról",
+    "datum": "2018-11-15",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-204",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/204-2018-Melleklet-01-VB-utan-javitott-0-Szentendre-IV-Kornyezetvedelmi-Programja-2018-2020-vegleges-mod-1.pdf"
+    ],
+    "szam": "204/2018",
+    "temak": [
+      "pályázat"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/204-2018-Hatarozat-Kornyezetvedelmi-program-2018-11-15.pdf"
+  },
+  {
+    "cim": "205/2018. Kt. határozat – Előterjesztés a villamos energia közbeszerzési eljárást lezáró döntés átruházásáról",
+    "datum": "2018-11-15",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-205",
+    "mellekletek": [],
+    "szam": "205/2018",
+    "temak": [
+      "közbeszerzés"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/205-2018-Hatarozat-Vill-energia-kozbesz-atruhazas-2018-11-15.pdf"
+  },
+  {
+    "cim": "206/2018. Kt. határozat – Előterjesztés a szakorvosi ellátás szervezése „akadálymentesítése” idősek számára Klára pont elnevezésű segítségnyújtó hely kialakítása tárgyában",
+    "datum": "2018-11-15",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-206",
+    "mellekletek": [],
+    "szam": "206/2018",
+    "temak": [
+      "egészségügy"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/206-2018-Hatarozat-Klara-pont-2018-11-15.pdf"
+  },
+  {
+    "cim": "207/2018. Kt. határozat – Előterjesztés a városfejlesztési alpolgármesterről",
+    "datum": "2018-11-15",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-207",
+    "mellekletek": [],
+    "szam": "207/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/207-2018-Hatarozat-Varosfejlesztesi-alpolgarmester-2018-11-15.pdf"
+  },
+  {
+    "cim": "208/2018. Kt. határozat – Jelentés a lejárt határidejű önkormányzati határozatok végrehajtásáról",
+    "datum": "2018-12-13",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-208",
+    "mellekletek": [],
+    "szam": "208/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/208-2018-Hatarozat-Lejart-onk-hat-vegrehajtasa-2018-12-13.pdf"
+  },
+  {
+    "cim": "209/2018. Kt. határozat – Sürgősségi indítvány Szentendre Város Önkormányzatának téli útüzemeltetési szabályzata és a Városi Szolgáltató Nonprofit Zrt. téli útüzemeltetésről szóló közszolgáltatási szerződésének módosításáról",
+    "datum": "2018-12-13",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-209",
+    "mellekletek": [],
+    "szam": "209/2018",
+    "temak": [
+      "cégek",
+      "közszolgáltatás"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/209-2018-Hatarozat-Teli-utuzem-szab-szerz-mod-2018-12-13.pdf"
+  },
+  {
+    "cim": "210/2018. Kt. határozat – Előterjesztés a Szentendrei Rendészeti Igazgatóság alapításáról, valamint a Szentendrei Közös Önkormányzati Hivatalról szóló megállapodás módosításáról",
+    "datum": "2018-12-13",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-210",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/210-2018-Melleklet-01-SZERI-feladatellatas-megallapodas-tervezet.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/210-2018-Melleklet-02-Pilisszentlaszlo-megallapodas-negyedik-modositas-tervezet.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/210-2018-Melleklet-03-alapito-okirat-SZERI-tervezet.pdf"
+    ],
+    "szam": "210/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/210-2018-Hatarozat-Rendeszeti-Ig-alapitas-Kozos-Onk-Hiv-megall-mod-2018-12-13.pdf"
+  },
+  {
+    "cim": "211/2018. Kt. határozat – Előterjesztés a Szentendre És Térsége TDM Nonprofit Kft. tagi kölcsön szerződésének módosításáról",
+    "datum": "2018-12-13",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-211",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/211-2018-Melleklet-01-TDM-tagi-kolcsonszerzodes-modositas-2018.pdf"
+    ],
+    "szam": "211/2018",
+    "temak": [
+      "cégek"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/211-2018-Hatarozat-TDM-NKft-tagi-kolcson-szerz-mod-2018-12-13.pdf"
+  },
+  {
+    "cim": "212/2018. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. részére nyújtandó tagi kölcsönről",
+    "datum": "2018-12-13",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-212",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/212-2018-Melleklet-01-VSz-tagi-kolcson-szerzodes.pdf"
+    ],
+    "szam": "212/2018",
+    "temak": [
+      "cégek"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/212-2018-Hatarozat-VSZ-NZrt-tagi-kolcson-2018-12-13.pdf"
+  },
+  {
+    "cim": "213/2018. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. kölcsönszerződéséről",
+    "datum": "2018-12-13",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-213",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/213-2018-Melleklet-01-folyoszamlahitel-VSZ.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/213-2018-Melleklet-02-kezessegvallalas-VSZ.pdf"
+    ],
+    "szam": "213/2018",
+    "temak": [
+      "cégek"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/213-2018-Hatarozat-VSz-NZrt-kolcsonszerzodes-2018-12-13.pdf"
+  },
+  {
+    "cim": "214/2018. Kt. határozat – Előterjesztés a gazdasági társaságok vezetőinek jutalmazásáról",
+    "datum": "2018-12-13",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-214",
+    "mellekletek": [],
+    "szam": "214/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/214-2018-Hatarozat-Gazd-tars-vezetoinek-jutalmazasa-2018-12-13.pdf"
+  },
+  {
+    "cim": "215/2018. Kt. határozat – Előterjesztés bankszámla szerződés és bankszámla hitel szerződés kötéséről",
+    "datum": "2018-12-13",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-215",
+    "mellekletek": [],
+    "szam": "215/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/215-2018-Hatarozat-Bankszla-szerz-es-bankszla-hitel-szerz-I-2018-12-13.pdf"
+  },
+  {
+    "cim": "216/2018. Kt. határozat – Előterjesztés bankszámla szerződés és bankszámla hitel szerződés kötéséről",
+    "datum": "2018-12-13",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-216",
+    "mellekletek": [],
+    "szam": "216/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/216-2018-Hatarozat-Bankszla-szerz-es-bankszla-hitel-szerz-II-2018-12-13.pdf"
+  },
+  {
+    "cim": "217/2018. Kt. határozat – Előterjesztés a 2019. év Kucsera Emlékévvé történő nyilvánításáról",
+    "datum": "2018-12-13",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-217",
+    "mellekletek": [],
+    "szam": "217/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/217-2018-Hatarozat-Kucsera-Emlekev-2018-12-13.pdf"
+  },
+  {
+    "cim": "218/2018. Kt. határozat – Előterjesztés Szentendre kardiológiai ellátásáról",
+    "datum": "2018-12-13",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-218",
+    "mellekletek": [],
+    "szam": "218/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/218-2018-Hatarozat-Szentendre-kardiologiai-ellatasa-2018-12-13.pdf"
+  },
+  {
+    "cim": "219/2018. Kt. határozat – Előterjesztés a térítésmentesen tulajdonba kapott ingatlanokkal kapcsolatos, az MNV Zrt-hez benyújtandó nyilatkozatról",
+    "datum": "2018-12-13",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-219",
+    "mellekletek": [],
+    "szam": "219/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/219-2018-Hatarozat-Teritesm-tul-ing-MNV-Zrt-hez-nyilatk-2018-12-13.pdf"
+  },
+  {
+    "cim": "220/2018. Kt. határozat – Előterjesztés az EuroVelo 6 Budapest-Szentendre közötti kerékpárút megvalósításához szükséges rálépési engedély megadásáról, továbbá a 10/6 hrsz-ú ingatlan egy részének térítésmentes átadásáról a Magyar Állam részére",
+    "datum": "2018-12-13",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-220",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/220-2018-Melleklet-01-EuroVelo6-ralepesi-engedelyek.pdf"
+    ],
+    "szam": "220/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/220-2018-Hatarozat-EuroVelo6-ralepesi-engedely-I-2018-12-13.pdf"
+  },
+  {
+    "cim": "221/2018. Kt. határozat – Előterjesztés az EuroVelo 6 Budapest-Szentendre közötti kerékpárút megvalósításához szükséges rálépési engedély megadásáról, továbbá a 10/6 hrsz-ú ingatlan egy részének térítésmentes átadásáról a Magyar Állam részére",
+    "datum": "2018-12-13",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-221",
+    "mellekletek": [],
+    "szam": "221/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/221-2018-Hatarozat-EuroVelo6-10-6-hrsz-atadasa-Magyar-Allamnak-II-2018-12-13.pdf"
+  },
+  {
+    "cim": "222/2018. Kt. határozat – Előterjesztés az Izbégi Általános Iskolában megvalósítandó tanteremfejlesztésről",
+    "datum": "2018-12-13",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-222",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/222-2018-Melleklet-01-egyuttmukodesi-megall-Izbeg-tanterem-S-181127.pdf"
+    ],
+    "szam": "222/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/222-2018-Hatarozat-Izbegi-Alt-Isk-tanteremfejl-2018-12-13.pdf"
+  },
+  {
+    "cim": "223/2018. Kt. határozat – Előterjesztés a KÓPÉ-SZIGET Vízilabda Akadémiával kötött Haszonbérleti szerződés módosításáról",
+    "datum": "2018-12-13",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-223",
+    "mellekletek": [],
+    "szam": "223/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/223-2018-Hatarozat-Kope-Sziget-V-A-haszonberl-szerz-mod-2018-12-13.pdf"
+  },
+  {
+    "cim": "224/2018. Kt. határozat – Előterjesztés önkormányzati tulajdonú ingatlanok telek-kiegészítésként történő értékesítéséről",
+    "datum": "2018-12-13",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-224",
+    "mellekletek": [],
+    "szam": "224/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/224-2018-Hatarozat-Telekkieg-ert-6763-2-hrsz-I-2018-12-13.pdf"
+  },
+  {
+    "cim": "225/2018. Kt. határozat – Előterjesztés önkormányzati tulajdonú ingatlanok telek-kiegészítésként történő értékesítésérő",
+    "datum": "2018-12-13",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-225",
+    "mellekletek": [],
+    "szam": "225/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/225-2018-Hatarozat-Telekkieg-ert-6540-hrsz-II-2018-12-13.pdf"
+  },
+  {
+    "cim": "226/2018. Kt. határozat – Előterjesztés a Szentendre, Kőzúzó utcai Sporttelep fejlesztése tárgyában",
+    "datum": "2018-12-13",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-226",
+    "mellekletek": [],
+    "szam": "226/2018",
+    "temak": [
+      "sport"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/226-2018-Hatarozat-Kozuzo-Sporttelep-fejlesztes-2018-12-13.pdf"
+  },
+  {
+    "cim": "227/2018. Kt. határozat – Előterjesztés a belső ellenőrzési feladatok ellátásáról szóló megbízási szerződésről",
+    "datum": "2018-12-13",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-227",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/227-2018-Melleklet-01-belso-ell-megbizasi-szerzodes-tervezet.pdf"
+    ],
+    "szam": "227/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/227-2018-Hatarozat-Belso-ellenorzes-megbizasi-szerzodes-2018-12-13.pdf"
+  },
+  {
+    "cim": "228/2018. Kt. határozat – Előterjesztés Szentendre Város Önkormányzat és költségvetési szervei, valamint gazdasági társaságai 2019. évi belső ellenőrzési tervéről",
+    "datum": "2018-12-13",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-228",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/228-2018-Melleklet-01-Belso-ell-intezmenyek.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/228-2018-Melleklet-02-Belso-ell-gazd-tarsasagok.pdf"
+    ],
+    "szam": "228/2018",
+    "temak": [
+      "költségvetés"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/228-2018-Hatarozat-2019-evi-belso-ellenorzesi-terv-2018-12-13.pdf"
+  },
+  {
+    "cim": "229/2018. Kt. határozat – Előterjesztés a kőhegyi 9658 hrsz-ú, valamint a Radnóti Miklós utcáról nyíló 0170/1 hrsz-ú, 0172 hrsz-ú valamint 0171/18 hrsz-ú utak elnevezéséről",
+    "datum": "2018-12-13",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-229",
+    "mellekletek": [],
+    "szam": "229/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/229-2018-Hatarozat-Kozutak-elnevezese-I-2018-12-13.pdf"
+  },
+  {
+    "cim": "230/2018. Kt. határozat – Előterjesztés a kőhegyi 9658 hrsz-ú, valamint a Radnóti Miklós utcáról nyíló 0170/1 hrsz-ú, 0172 hrsz-ú valamint 0171/18 hrsz-ú utak elnevezéséről",
+    "datum": "2018-12-13",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-230",
+    "mellekletek": [],
+    "szam": "230/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/230-2018-Hatarozat-Kozutak-elnevezese-II-2018-12-13.pdf"
+  },
+  {
+    "cim": "231/2018. Kt. határozat – Előterjesztés a Képviselő-testület 2019. évi munkatervének elfogadásáról",
+    "datum": "2018-12-13",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-231",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/231-2018-Melleklet-01-2019-evi-munkaterv.pdf"
+    ],
+    "szam": "231/2018",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/231-2018-Hatarozat-Kepv-test-2019-evi-munkaterv-2018-12-13.pdf"
+  },
+  {
+    "cim": "232/2018. Kt. határozat – Előterjesztés közérdekű célból történő lakásbérleti pályázatok eredményéről",
+    "datum": "2018-12-13",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-232",
+    "mellekletek": [],
+    "szam": "232/2018",
+    "temak": [
+      "ingatlan",
+      "pályázat"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/232-2018-Hatarozat-Kozerdeku-lakasberl-I-Kalvaria-u-2018-12-13.pdf"
+  },
+  {
+    "cim": "233/2018. Kt. határozat – Előterjesztés közérdekű célból történő lakásbérleti pályázatok eredményéről",
+    "datum": "2018-12-13",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
+    "id": "hatarozat-2018-233",
+    "mellekletek": [],
+    "szam": "233/2018",
+    "temak": [
+      "ingatlan",
+      "pályázat"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/233-2018-Hatarozat-Kozerdeku-lakasberl-II-Karoly-u-2018-12-13.pdf"
+  }
+]

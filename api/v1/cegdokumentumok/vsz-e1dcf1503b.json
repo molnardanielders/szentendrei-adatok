@@ -1,0 +1,23 @@
+{
+  "ceg": "vsz",
+  "ceg_nev": "Városi Szolgáltató Nonprofit Zrt.",
+  "cim": "VSZ: Hőfogyasztás 2019. január (Hőfogyasztás 2018-2019)",
+  "datum": "",
+  "ev": "2019",
+  "forras": "vszzrt.hu",
+  "id": "vsz-e1dcf1503b",
+  "kategoria": "Távhő-közzététel",
+  "mellekletek": [],
+  "oldal": "https://www.vszzrt.hu/kozerdeku-adatok/gazdalkodasi-adatok/tavho-kozzetetel/hofogyasztas-2018-2019/",
+  "oldal_modositva": "2020-07-30",
+  "pont": "távhő",
+  "szam": "2019",
+  "szoveg": "",
+  "temak": [
+    "VSZ",
+    "távhő"
+  ],
+  "tipus": "cegdok",
+  "url": "https://www.vszzrt.hu/wp-content/uploads/2020/07/Hőfogyasztás-2019.-január.xls",
+  "van_szoveg": false
+}

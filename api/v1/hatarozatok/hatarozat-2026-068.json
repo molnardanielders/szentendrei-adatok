@@ -1,15 +1,19 @@
 {
   "cim": "68/2026. Kt. határozat – Előterjesztés a MűvészetMalom beruházásról",
-  "datum": "",
+  "datum": "2026-04-30",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
   "id": "hatarozat-2026-068",
-  "mellekletek": [],
+  "mellekletek": [
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/068-2026-Melleklet-01-felhivas-MuveszetMalom.pdf",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/068-2026-Melleklet-02-kozbeszerzesi-dokumentacio-MuveszetMalom.pdf",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/068-2026-Melleklet-03-utmutato-MuveszetMalom.pdf"
+  ],
   "szam": "68/2026",
   "szoveg": "",
   "temak": [
     "kultúra"
   ],
   "tipus": "hatarozat",
-  "ures_link": true,
-  "url": ""
+  "ures_link": false,
+  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/068-2026-Hatarozat-MuveszetMalom-beruhazas-2026-04-30.pdf"
 }

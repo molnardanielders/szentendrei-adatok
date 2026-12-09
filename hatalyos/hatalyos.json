@@ -1,0 +1,882 @@
+[
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 20/2001. (V.18.) Önk. sz. rendelete Szentendre Város Önkormányzat Környezetvédelmi Alapjáról",
+    "datum": "2001-05-18",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
+    "id": "hatalyos-2001-20",
+    "idoallapot": "",
+    "mellekletek": [],
+    "njt_url": "",
+    "szam": "20/2001",
+    "temak": [],
+    "tipus": "hatalyos",
+    "url": "https://ph.szentendre.hu/nextcloud/index.php/s/NommrYwFpxdR5Ya"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 18/2002. (VI.30.) Önk. sz. rendelete a háziorvosi körzetek meghatározásáról",
+    "datum": "2002-06-30",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
+    "id": "hatalyos-2002-18",
+    "idoallapot": "2012-06-01",
+    "mellekletek": [
+      "https://njt.jog.gov.hu/document/e9/e9eeLL_EJR_55430312-H_ziorvosi_k_rzetek.pdf",
+      "https://njt.jog.gov.hu/document/82/8248LL_EJR_55430315-2._sz._mell_klet_rendelet.pdf"
+    ],
+    "njt_url": "https://njt.jog.gov.hu/jogszabaly/2002-18-SP-5Y420",
+    "szam": "18/2002",
+    "temak": [
+      "egészségügy"
+    ],
+    "tipus": "hatalyos",
+    "url": "https://njt.jog.gov.hu/jogszabaly/2002-18-SP-5Y420"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 22/2003.(V.19.) rendelete a víz- és csatornadíjnak a lakások és a nem lakások céljára szolgáló helyiségek bérlőire való áthárításáról",
+    "datum": "2003-05-19",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
+    "id": "hatalyos-2003-22",
+    "idoallapot": "",
+    "mellekletek": [],
+    "njt_url": "",
+    "szam": "22/2003",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatalyos",
+    "url": "https://ph.szentendre.hu/nextcloud/index.php/s/p5witHACYyWTBQK"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 27/2003. ( V.19.) Önk. sz. rendelete Szentendre Város Alkotóművészeti Ösztöndíjának alapításáról és adományozásának rendjéről",
+    "datum": "2003-05-19",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
+    "id": "hatalyos-2003-27",
+    "idoallapot": "",
+    "mellekletek": [],
+    "njt_url": "",
+    "szam": "27/2003",
+    "temak": [
+      "kultúra"
+    ],
+    "tipus": "hatalyos",
+    "url": "https://ph.szentendre.hu/nextcloud/index.php/s/PgfgHP9mGitSnCy"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 37/2003. (VI.18.) Önk sz. rendelete az egyes vállalkozási formák gyakorlásának területi korlátozásáról",
+    "datum": "2003-06-18",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
+    "id": "hatalyos-2003-37",
+    "idoallapot": "",
+    "mellekletek": [],
+    "njt_url": "",
+    "szam": "37/2003",
+    "temak": [],
+    "tipus": "hatalyos",
+    "url": "https://ph.szentendre.hu/nextcloud/index.php/s/RbtDeHneWofEpnr"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 38/2003. (VI.18.) Önk. sz. rendelete az önkormányzat és a lakosság együttműködésében megvalósuló ivóvíz, szennyvíz és csapadékvíz elvezetését szolgáló közműépítésekről és a kapcsolódó hozzájárulásokról",
+    "datum": "2003-06-18",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
+    "id": "hatalyos-2003-38",
+    "idoallapot": "2021-04-20",
+    "mellekletek": [],
+    "njt_url": "https://njt.jog.gov.hu/jogszabaly/2003-38-SP-5Y420",
+    "szam": "38/2003",
+    "temak": [
+      "környezet",
+      "közszolgáltatás"
+    ],
+    "tipus": "hatalyos",
+    "url": "https://njt.jog.gov.hu/jogszabaly/2003-38-SP-5Y420"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 21/2004. (VI.08.) Önk. sz. rendelete szeszesital-fogyasztásának közterületen való korlátozásáról",
+    "datum": "2004-06-08",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
+    "id": "hatalyos-2004-21",
+    "idoallapot": "",
+    "mellekletek": [],
+    "njt_url": "",
+    "szam": "21/2004",
+    "temak": [],
+    "tipus": "hatalyos",
+    "url": "https://ph.szentendre.hu/nextcloud/index.php/s/H58SC84iMSNnWKf"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 3/2007. (I.17.) Önk. sz. rendelete az iparosított technológiával épült lakóépületek energiatakarékos korszerűsítésének, felújításának támogatási rendszeréről",
+    "datum": "2007-01-17",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
+    "id": "hatalyos-2007-03",
+    "idoallapot": "",
+    "mellekletek": [],
+    "njt_url": "",
+    "szam": "3/2007",
+    "temak": [
+      "pályázat"
+    ],
+    "tipus": "hatalyos",
+    "url": "https://ph.szentendre.hu/nextcloud/index.php/s/axsXLs67ePNgXpT"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 24/2007. (V.30.) Önk. sz. rendelete az üzletek éjszakai nyitvatartási rendjéről",
+    "datum": "2007-05-30",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
+    "id": "hatalyos-2007-24",
+    "idoallapot": "2017-06-01",
+    "mellekletek": [],
+    "njt_url": "https://njt.jog.gov.hu/jogszabaly/2007-24-SP-5Y420",
+    "szam": "24/2007",
+    "temak": [],
+    "tipus": "hatalyos",
+    "url": "https://njt.jog.gov.hu/jogszabaly/2007-24-SP-5Y420"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 32/2007. (VI.15.) Önk. sz. rendelete az Önkormányzat testnevelési és sport feladatairól",
+    "datum": "2007-06-15",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
+    "id": "hatalyos-2007-32",
+    "idoallapot": "",
+    "mellekletek": [],
+    "njt_url": "",
+    "szam": "32/2007",
+    "temak": [
+      "sport"
+    ],
+    "tipus": "hatalyos",
+    "url": "https://ph.szentendre.hu/nextcloud/index.php/s/7CYmFReMXKACibT"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 33/2007. (VI.15.) Önk. sz. rendelete a rövidített ügyintézési határidejű ügyekről",
+    "datum": "2007-06-15",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
+    "id": "hatalyos-2007-33",
+    "idoallapot": "",
+    "mellekletek": [],
+    "njt_url": "",
+    "szam": "33/2007",
+    "temak": [],
+    "tipus": "hatalyos",
+    "url": "https://ph.szentendre.hu/nextcloud/index.php/s/ytsNAjoZZZmmF3Y"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 41/2007. (IX.20.) Önk. sz. rendelete a város címerének és zászlójának alapításáról és használatának rendjéről",
+    "datum": "2007-09-20",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
+    "id": "hatalyos-2007-41",
+    "idoallapot": "",
+    "mellekletek": [],
+    "njt_url": "",
+    "szam": "41/2007",
+    "temak": [],
+    "tipus": "hatalyos",
+    "url": "https://ph.szentendre.hu/nextcloud/index.php/s/7WXjAi3rkC5zJPb"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 50/2007. (X.12.) Önk. sz. rendelete a „Talentum” Szentendre Jövőjéért Ösztöndíj alapításáról és adományozásának rendjéről",
+    "datum": "2007-10-12",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
+    "id": "hatalyos-2007-50",
+    "idoallapot": "2015-01-18",
+    "mellekletek": [],
+    "njt_url": "https://njt.jog.gov.hu/jogszabaly/2007-50-SP-5Y420",
+    "szam": "50/2007",
+    "temak": [],
+    "tipus": "hatalyos",
+    "url": "https://njt.jog.gov.hu/jogszabaly/2007-50-SP-5Y420"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 17/2009. (V.20.) Önk sz. rendelete a zaj elleni védelem helyi szabályozásáról",
+    "datum": "2009-05-20",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
+    "id": "hatalyos-2009-17",
+    "idoallapot": "2018-01-23",
+    "mellekletek": [],
+    "njt_url": "https://njt.jog.gov.hu/jogszabaly/2009-17-SP-5Y420",
+    "szam": "17/2009",
+    "temak": [],
+    "tipus": "hatalyos",
+    "url": "https://njt.jog.gov.hu/jogszabaly/2009-17-SP-5Y420"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 34/2009. (X.26.) Önk. sz. rendelete az Önkormányzat az egyházak, a helyi társadalmi és civil szervezetek, valamint alapítványok kapcsolatrendszerének egyes kérdéseiről, és az egységes pályázati-támogatási rendszerről",
+    "datum": "2009-10-26",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
+    "id": "hatalyos-2009-34",
+    "idoallapot": "2015-04-01",
+    "mellekletek": [],
+    "njt_url": "https://njt.jog.gov.hu/jogszabaly/2009-34-SP-5Y420",
+    "szam": "34/2009",
+    "temak": [
+      "pályázat"
+    ],
+    "tipus": "hatalyos",
+    "url": "https://njt.jog.gov.hu/jogszabaly/2009-34-SP-5Y420"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 36/2009. (IX.21.) Önk. sz. rendelete a gyermekek HPV elleni védőoltás költségeinek átvállalásáról",
+    "datum": "2009-09-21",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
+    "id": "hatalyos-2009-36",
+    "idoallapot": "",
+    "mellekletek": [],
+    "njt_url": "",
+    "szam": "36/2009",
+    "temak": [],
+    "tipus": "hatalyos",
+    "url": "https://ph.szentendre.hu/nextcloud/index.php/s/yzbdNLqirRXpD5t"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 12/2010. (IV.15.) Önk. sz. rendelete az állattartásról",
+    "datum": "2010-04-15",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
+    "id": "hatalyos-2010-12",
+    "idoallapot": "2024-10-01",
+    "mellekletek": [],
+    "njt_url": "https://njt.jog.gov.hu/jogszabaly/2010-12-SP-5Y420",
+    "szam": "12/2010",
+    "temak": [],
+    "tipus": "hatalyos",
+    "url": "https://or.njt.hu/eli/731290/r/2010/12"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 11/2011. (III.16.) Önk. sz. rendelete a távhőszolgáltatás legmagasabb hatósági díjairól",
+    "datum": "2011-03-16",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
+    "id": "hatalyos-2011-11",
+    "idoallapot": "",
+    "mellekletek": [],
+    "njt_url": "",
+    "szam": "11/2011",
+    "temak": [
+      "közszolgáltatás"
+    ],
+    "tipus": "hatalyos",
+    "url": "https://ph.szentendre.hu/nextcloud/index.php/s/PRtAMQxmPTp9bDX"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 39/2011. (X.15.) Önk. sz. rendelete az Önkormányzat és a helyi ifjúság kapcsolatrendszerének egyes kérdéseiről, valamint az ifjúság városi közéletben való részvételéről",
+    "datum": "2011-10-15",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
+    "id": "hatalyos-2011-39",
+    "idoallapot": "",
+    "mellekletek": [],
+    "njt_url": "",
+    "szam": "39/2011",
+    "temak": [],
+    "tipus": "hatalyos",
+    "url": "https://ph.szentendre.hu/nextcloud/index.php/s/3RTcS4oq5tjwWbR"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 12/2013. (V.14.) önkormányzati rendelete a helyi építészeti-műszaki tervtanács létrehozásáról és működési rendjéről",
+    "datum": "2013-05-14",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
+    "id": "hatalyos-2013-12",
+    "idoallapot": "2022-07-01",
+    "mellekletek": [],
+    "njt_url": "https://njt.jog.gov.hu/jogszabaly/2013-12-SP-5Y420",
+    "szam": "12/2013",
+    "temak": [],
+    "tipus": "hatalyos",
+    "url": "https://njt.jog.gov.hu/jogszabaly/2013-12-SP-5Y420"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 15/2013. (V.14.) önkormányzati rendelete Szentendre város közigazgatási határán belüli helyi autóbusz-közlekedés legmagasabb díjtételeinek megállapításáról",
+    "datum": "2013-05-14",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
+    "id": "hatalyos-2013-15",
+    "idoallapot": "",
+    "mellekletek": [],
+    "njt_url": "",
+    "szam": "15/2013",
+    "temak": [],
+    "tipus": "hatalyos",
+    "url": "https://ph.szentendre.hu/nextcloud/index.php/s/ZiLFa3ERH58zKBH"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 21/2013. (VI.14.) önkormányzati rendelete a helyi vízgazdálkodási hatósági, illetve vízjogi engedélyezés hatálya alá tartozó szennyvízelhelyezéshez kapcsolódó talajterhelési díjról",
+    "datum": "2013-06-14",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
+    "id": "hatalyos-2013-21",
+    "idoallapot": "2015-01-28",
+    "mellekletek": [],
+    "njt_url": "https://njt.jog.gov.hu/jogszabaly/2013-21-SP-5Y420",
+    "szam": "21/2013",
+    "temak": [
+      "környezet",
+      "közszolgáltatás"
+    ],
+    "tipus": "hatalyos",
+    "url": "https://njt.jog.gov.hu/jogszabaly/2013-21-SP-5Y420"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzati Képviselő-testületének 2/2016. (I.26.) önkormányzati rendelete a közösségi együttélés alapvető szabályairól és elmulasztásának jogkövetkezményeiről",
+    "datum": "2016-01-26",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
+    "id": "hatalyos-2016-02",
+    "idoallapot": "2026-06-26",
+    "mellekletek": [],
+    "njt_url": "https://njt.jog.gov.hu/jogszabaly/2016-2-SP-5Y420",
+    "szam": "2/2016",
+    "temak": [
+      "közrend"
+    ],
+    "tipus": "hatalyos",
+    "url": "https://njt.jog.gov.hu/jogszabaly/2016-2-SP-5Y420"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 20/2016. (VI.20.) önkormányzat rendelete a közterület-, és településrész-nevek megállapításáról, valamint a házszámozás rendjéről",
+    "datum": "2016-06-20",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
+    "id": "hatalyos-2016-20",
+    "idoallapot": "2021-01-13",
+    "mellekletek": [],
+    "njt_url": "https://njt.jog.gov.hu/jogszabaly/2016-20-SP-5Y420",
+    "szam": "20/2016",
+    "temak": [],
+    "tipus": "hatalyos",
+    "url": "https://njt.jog.gov.hu/jogszabaly/2016-20-SP-5Y420"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 26/2016. (X.17.) önkormányzati rendelete a közterületek, közutak és azok tartozékai bontásáról, valamint az érvényes hatósági engedéllyel nem rendelkező gépkocsik elszállításáról",
+    "datum": "2016-10-17",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
+    "id": "hatalyos-2016-26",
+    "idoallapot": "2026-01-01",
+    "mellekletek": [],
+    "njt_url": "https://njt.jog.gov.hu/jogszabaly/2016-26-SP-5Y420",
+    "szam": "26/2016",
+    "temak": [],
+    "tipus": "hatalyos",
+    "url": "https://or.njt.hu/eli/731290/r/2016/26"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 2/2017. (I.25.) önkormányzati rendelete a közterület-felügyelet szervezetéről és feladatairól valamint a Közterületi Térfigyelő Rendszer létrehozásáról",
+    "datum": "2017-01-25",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
+    "id": "hatalyos-2017-02",
+    "idoallapot": "2019-03-01",
+    "mellekletek": [],
+    "njt_url": "https://njt.jog.gov.hu/jogszabaly/2017-2-SP-5Y420",
+    "szam": "2/2017",
+    "temak": [],
+    "tipus": "hatalyos",
+    "url": "https://njt.jog.gov.hu/jogszabaly/2017-2-SP-5Y420"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 19/2017. (V.15.) önkormányzati rendelete a szentendrei lokálpatriotizmus erősítéséről",
+    "datum": "2017-05-15",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
+    "id": "hatalyos-2017-19",
+    "idoallapot": "2025-03-05",
+    "mellekletek": [],
+    "njt_url": "https://njt.jog.gov.hu/jogszabaly/2017-19-SP-5Y420",
+    "szam": "19/2017",
+    "temak": [],
+    "tipus": "hatalyos",
+    "url": "https://njt.jog.gov.hu/jogszabaly/2017-19-SP-5Y420"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 21/2017. (VI.20.) önkormányzati rendelete Szentendre Skanzen-bővítési területtel összefüggő építési szabályzatról",
+    "datum": "2017-06-20",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
+    "id": "hatalyos-2017-21",
+    "idoallapot": "2017-06-21",
+    "mellekletek": [
+      "https://njt.jog.gov.hu/document/a4/a4aeLL_21-341823.pdf",
+      "https://njt.jog.gov.hu/document/fd/fd1eLL_21-341824.docx"
+    ],
+    "njt_url": "https://njt.jog.gov.hu/jogszabaly/2017-21-SP-5Y420",
+    "szam": "21/2017",
+    "temak": [
+      "építés"
+    ],
+    "tipus": "hatalyos",
+    "url": "https://njt.jog.gov.hu/jogszabaly/2017-21-SP-5Y420"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 26/2017. (VII.31.) önkormányzati rendelete Szentendre Építési Szabályzatáról",
+    "datum": "2017-07-31",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
+    "id": "hatalyos-2017-26",
+    "idoallapot": "2026-06-26",
+    "mellekletek": [
+      "https://njt.jog.gov.hu/document/e1/e1deLL_EJR_124346097-1.mell_klet.pdf",
+      "https://njt.jog.gov.hu/document/96/96d2LL_EJR_14047409-SZESZ_7_melleklet.pdf",
+      "https://njt.jog.gov.hu/document/3f/3f52LL_EJR_14047410-1_fuggelek.pdf",
+      "https://njt.jog.gov.hu/document/c2/c257LL_EJR_14047411-2_fuggelek.pdf",
+      "https://njt.jog.gov.hu/document/a8/a8b3LL_EJR_14047412-3_f_ggel_k.pdf",
+      "https://njt.jog.gov.hu/document/f2/f265LL_EJR_14047413-4_f_ggel_k.pdf",
+      "https://njt.jog.gov.hu/document/31/3117LL_EJR_14047414-5_fuggelek.pdf",
+      "https://njt.jog.gov.hu/document/b3/b371LL_EJR_14047415-6_fuggelek.pdf",
+      "https://njt.jog.gov.hu/document/c7/c71dLL_EJR_14047416-7_fuggelek.pdf",
+      "https://njt.jog.gov.hu/document/2d/2d41LL_EJR_14047417-8_fuggelek.pdf",
+      "https://njt.jog.gov.hu/document/97/973aLL_EJR_14047418-9_fuggelek.pdf",
+      "https://njt.jog.gov.hu/document/61/6145LL_EJR_14047420-11_f_ggelek.pdf"
+    ],
+    "njt_url": "https://njt.jog.gov.hu/jogszabaly/2017-26-SP-5Y420",
+    "szam": "26/2017",
+    "temak": [
+      "építés"
+    ],
+    "tipus": "hatalyos",
+    "url": "https://njt.jog.gov.hu/jogszabaly/2017-26-SP-5Y420"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 31/2017. (IX.15.) önkormányzati rendelete egyes anyakönyvi eseményekről",
+    "datum": "2017-09-15",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
+    "id": "hatalyos-2017-31",
+    "idoallapot": "2026-11-01",
+    "mellekletek": [],
+    "njt_url": "https://njt.jog.gov.hu/jogszabaly/2017-31-SP-5Y420",
+    "szam": "31/2017",
+    "temak": [
+      "anyakönyv"
+    ],
+    "tipus": "hatalyos",
+    "url": "https://njt.jog.gov.hu/jogszabaly/2017-31-SP-5Y420"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 46/2017. (XII.11.) önkormányzati rendelete a temetőkről és a temetkezésről",
+    "datum": "2017-12-11",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
+    "id": "hatalyos-2017-46",
+    "idoallapot": "2025-05-01",
+    "mellekletek": [],
+    "njt_url": "https://njt.jog.gov.hu/jogszabaly/2017-46-SP-5Y420",
+    "szam": "46/2017",
+    "temak": [],
+    "tipus": "hatalyos",
+    "url": "https://njt.jog.gov.hu/jogszabaly/2017-46-SP-5Y420"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 1/2018. (I.22.) önkormányzati rendelete a településkép védelméről",
+    "datum": "2018-01-22",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
+    "id": "hatalyos-2018-01",
+    "idoallapot": "2025-03-05",
+    "mellekletek": [
+      "https://njt.jog.gov.hu/document/80/8056LL_EJR_57719680-2.mell_klet_helyi_v_dett.pdf",
+      "https://njt.jog.gov.hu/document/99/99c1LL_EJR_57719681-3_.mell_klet_meghat_roz_.pdf",
+      "https://njt.jog.gov.hu/document/f4/f49cLL_EJR_57719682-4.mell_klet_vizsg_land_.pdf"
+    ],
+    "njt_url": "https://njt.jog.gov.hu/jogszabaly/2018-1-SP-5Y420",
+    "szam": "1/2018",
+    "temak": [],
+    "tipus": "hatalyos",
+    "url": "https://njt.jog.gov.hu/jogszabaly/2018-1-SP-5Y420"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 6/2018. (II.27.) önkormányzati rendelete a közművelődésről",
+    "datum": "2018-02-27",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
+    "id": "hatalyos-2018-06",
+    "idoallapot": "2018-03-01",
+    "mellekletek": [],
+    "njt_url": "https://njt.jog.gov.hu/jogszabaly/2018-6-SP-5Y420",
+    "szam": "6/2018",
+    "temak": [],
+    "tipus": "hatalyos",
+    "url": "https://njt.jog.gov.hu/jogszabaly/2018-6-SP-5Y420"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 9/2018. (III.26.) önkormányzati rendelete az önkormányzat vagyonáról és az önkormányzati vagyon feletti tulajdonosi jogok gyakorlásáról",
+    "datum": "2018-03-26",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
+    "id": "hatalyos-2018-09",
+    "idoallapot": "2026-07-31",
+    "mellekletek": [],
+    "njt_url": "https://njt.jog.gov.hu/jogszabaly/2018-9-SP-5Y420",
+    "szam": "9/2018",
+    "temak": [
+      "vagyon"
+    ],
+    "tipus": "hatalyos",
+    "url": "https://njt.jog.gov.hu/jogszabaly/2018-9-SP-5Y420"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 10/2018. (IV.23.) önkormányzati rendelete a személyes gondoskodás körébe tartozó szociális és gyermekjóléti ellátásokról, valamint a fizetendő térítési díjakról",
+    "datum": "2018-04-23",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
+    "id": "hatalyos-2018-10",
+    "idoallapot": "2026-11-01",
+    "mellekletek": [],
+    "njt_url": "https://njt.jog.gov.hu/jogszabaly/2018-10-SP-5Y420",
+    "szam": "10/2018",
+    "temak": [
+      "szociális"
+    ],
+    "tipus": "hatalyos",
+    "url": "https://or.njt.hu/eli/731290/r/2018/10"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 24/2018. (X.16.) önkormányzati rendelete az önkormányzat tulajdonában álló lakások és nem lakás céljára szolgáló helyiségek bérletéről, valamint elidegenítésükről",
+    "datum": "2018-10-16",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
+    "id": "hatalyos-2018-24",
+    "idoallapot": "2025-03-05",
+    "mellekletek": [
+      "https://njt.jog.gov.hu/document/3f/3f35LL_EJR_69447872-2.melleklet_201902.pdf",
+      "https://njt.jog.gov.hu/document/52/52fcLL_EJR_69447874-4_melleklet_201902.pdf",
+      "https://njt.jog.gov.hu/document/26/2662LL_EJR_69447876-5._melleklet_201902.pdf",
+      "https://njt.jog.gov.hu/document/12/1277LL_EJR_69447878-6._melleklet_24-2008_onkormanyzati_rendelethez.pdf",
+      "https://njt.jog.gov.hu/document/8c/8c67LL_EJR_69447880-8._melleklet_24-2008_onkormanyzati_rendelethez.pdf",
+      "https://njt.jog.gov.hu/document/95/95d5LL_EJR_69447882-9_melleklet_24-2018_onkormanyzati_rendelet.pdf"
+    ],
+    "njt_url": "https://njt.jog.gov.hu/jogszabaly/2018-24-SP-5Y420",
+    "szam": "24/2018",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatalyos",
+    "url": "https://or.njt.hu/eli/731290/r/2018/24"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 25/2018. (XI.19.) önkormányzati rendelete Szentendre Város zöldfelületeinek használatáról és a természeti értékek helyi védelméről",
+    "datum": "2018-11-19",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
+    "id": "hatalyos-2018-25",
+    "idoallapot": "2026-05-06",
+    "mellekletek": [
+      "https://njt.jog.gov.hu/document/8a/8a71LL_EJR_84015743-4._melleklet.pdf"
+    ],
+    "njt_url": "https://njt.jog.gov.hu/jogszabaly/2018-25-SP-5Y420",
+    "szam": "25/2018",
+    "temak": [
+      "környezet"
+    ],
+    "tipus": "hatalyos",
+    "url": "https://or.njt.hu/eli/731290/r/2018/25"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 29/2018. (XII.17.) önkormányzati rendelete a járművel történő várakozás rendjéről és a várakozási díjakról",
+    "datum": "2018-12-17",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
+    "id": "hatalyos-2018-29",
+    "idoallapot": "2026-10-25",
+    "mellekletek": [],
+    "njt_url": "https://njt.jog.gov.hu/jogszabaly/2018-29-SP-5Y420",
+    "szam": "29/2018",
+    "temak": [
+      "parkolás"
+    ],
+    "tipus": "hatalyos",
+    "url": "https://njt.jog.gov.hu/jogszabaly/2018-29-SP-5Y420"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 2/2019. (I.22.) önkormányzati rendelete Szentendre védett és korlátozott forgalmú övezeteibe történő behajtás rendjéről",
+    "datum": "2019-01-22",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
+    "id": "hatalyos-2019-02",
+    "idoallapot": "2023-12-19",
+    "mellekletek": [],
+    "njt_url": "https://njt.jog.gov.hu/jogszabaly/2019-2-SP-5Y420",
+    "szam": "2/2019",
+    "temak": [],
+    "tipus": "hatalyos",
+    "url": "https://njt.jog.gov.hu/jogszabaly/2019-2-SP-5Y420"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 9/2019. (II.22.) önkormányzati rendelete a város köztisztaságáról",
+    "datum": "2019-02-22",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
+    "id": "hatalyos-2019-09",
+    "idoallapot": "2019-03-01",
+    "mellekletek": [],
+    "njt_url": "https://njt.jog.gov.hu/jogszabaly/2019-9-SP-5Y420",
+    "szam": "9/2019",
+    "temak": [],
+    "tipus": "hatalyos",
+    "url": "https://njt.jog.gov.hu/jogszabaly/2019-9-SP-5Y420"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 40/2020. (X.20.) önkormányzati rendelete az önkormányzati adóhatósági feladatokat ellátó köztisztviselők anyagi érdekeltségi rendszeréről",
+    "datum": "2020-10-20",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
+    "id": "hatalyos-2020-40",
+    "idoallapot": "2021-01-01",
+    "mellekletek": [],
+    "njt_url": "https://njt.jog.gov.hu/jogszabaly/2020-40-SP-5Y420",
+    "szam": "40/2020",
+    "temak": [
+      "illetmény"
+    ],
+    "tipus": "hatalyos",
+    "url": "https://njt.jog.gov.hu/jogszabaly/2020-40-SP-5Y420"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 48/2020. (XII.14.) önkormányzati rendelete az egyedi közzétételi listáról",
+    "datum": "2020-12-14",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
+    "id": "hatalyos-2020-48",
+    "idoallapot": "2022-03-01",
+    "mellekletek": [],
+    "njt_url": "https://njt.jog.gov.hu/jogszabaly/2020-48-SP-5Y420",
+    "szam": "48/2020",
+    "temak": [],
+    "tipus": "hatalyos",
+    "url": "https://njt.jog.gov.hu/jogszabaly/2020-48-SP-5Y420"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 4/2021. (II.15.) önkormányzati rendelete a nem közművel összegyűjtött háztartási szennyvízzel kapcsolatos közszolgáltatásról",
+    "datum": "2021-02-15",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
+    "id": "hatalyos-2021-04",
+    "idoallapot": "2026-03-06",
+    "mellekletek": [
+      "https://njt.jog.gov.hu/document/b0/b09bLL_EJR_110477649-2_melleklet.pdf"
+    ],
+    "njt_url": "https://njt.jog.gov.hu/jogszabaly/2021-4-SP-5Y420",
+    "szam": "4/2021",
+    "temak": [
+      "környezet",
+      "közszolgáltatás"
+    ],
+    "tipus": "hatalyos",
+    "url": "https://njt.jog.gov.hu/jogszabaly/2021-4-SP-5Y420"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzata Képviselő-testületének 1/2022. (I.31.) önkormányzati rendelete az államháztartáson kívüli forrás átvételéről és az önkormányzat által államháztartáson kívülre nyújtott támogatásokról",
+    "datum": "2022-01-31",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
+    "id": "hatalyos-2022-01",
+    "idoallapot": "2025-11-01",
+    "mellekletek": [
+      "https://njt.jog.gov.hu/document/ed/ed0eLL_EJR_16229649-1_melleklet_osszeferhetetlensegi_nyilatkozat.pdf",
+      "https://njt.jog.gov.hu/document/7e/7e9eLL_EJR_16232372-2_melleklet_atlathatosagi_nyilatkozat.pdf"
+    ],
+    "njt_url": "https://njt.jog.gov.hu/jogszabaly/2022-1-SP-5Y420",
+    "szam": "1/2022",
+    "temak": [
+      "pályázat"
+    ],
+    "tipus": "hatalyos",
+    "url": "https://or.njt.hu/eli/731290/r/2022/1"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 17/2023. (V.3.) önkormányzati rendelete a pénzbeli és természetbeni szociális és gyermekvédelmi ellátásokról",
+    "datum": "2023-05-03",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
+    "id": "hatalyos-2023-17",
+    "idoallapot": "2025-03-01",
+    "mellekletek": [],
+    "njt_url": "https://njt.jog.gov.hu/jogszabaly/2023-17-SP-5Y420",
+    "szam": "17/2023",
+    "temak": [
+      "szociális"
+    ],
+    "tipus": "hatalyos",
+    "url": "https://njt.jog.gov.hu/jogszabaly/2023-17-SP-5Y420"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzata Képviselő-testületének 3/2024. (II.27.) önkormányzati rendelete Szentendre Város Önkormányzat 2024. évi költségvetéséről",
+    "datum": "2024-02-27",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
+    "id": "hatalyos-2024-03",
+    "idoallapot": "2025-03-05",
+    "mellekletek": [
+      "https://njt.jog.gov.hu/document/12/1285LL_EJR_67786928-1_Cimrend_2024.pdf",
+      "https://njt.jog.gov.hu/document/67/676eLL_EJR_90245294-2_2024_osszesitett_merleg_4_mod.pdf",
+      "https://njt.jog.gov.hu/document/62/62ebLL_EJR_90245295-3_Felhalmozas_2024_4_mod.pdf",
+      "https://njt.jog.gov.hu/document/a3/a3a6LL_EJR_90245296-4_Tartalek_2024_4_mod.pdf",
+      "https://njt.jog.gov.hu/document/d2/d2beLL_EJR_67786949-5_Kozponti_koltsegvetesbol_szarmazo_forrasok_2024.pdf",
+      "https://njt.jog.gov.hu/document/ed/ed00LL_EJR_90245297-6_Ellatottak_penzbeli_juttatasa_2024_4_mod.pdf",
+      "https://njt.jog.gov.hu/document/6a/6a5fLL_EJR_67787356-7_kozvetett__tamogatas_2024.pdf",
+      "https://njt.jog.gov.hu/document/8e/8e1bLL_EJR_90245298-8_Penzeszkoz_atadas_tamogatasok_2024_4_mod.pdf",
+      "https://njt.jog.gov.hu/document/c2/c24aLL_EJR_67787374-9_Eloiranyzat_felhasznalas_2024.pdf",
+      "https://njt.jog.gov.hu/document/eb/ebdcLL_EJR_67787376-10_Letszamkeret_2024.pdf"
+    ],
+    "njt_url": "https://njt.jog.gov.hu/jogszabaly/2024-3-SP-5Y420",
+    "szam": "3/2024",
+    "temak": [
+      "költségvetés"
+    ],
+    "tipus": "hatalyos",
+    "url": "https://or.njt.hu/eli/731290/r/2024/3"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzata Képviselő-testületének 22/2024. (XI. 26.) önkormányzati rendelete a helyi adókról",
+    "datum": "2024-11-26",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
+    "id": "hatalyos-2024-22",
+    "idoallapot": "2026-01-01",
+    "mellekletek": [],
+    "njt_url": "https://njt.jog.gov.hu/jogszabaly/2024-22-SP-5Y420",
+    "szam": "22/2024",
+    "temak": [],
+    "tipus": "hatalyos",
+    "url": "https://or.njt.hu/eli/731290/r/2024/22"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzata Képviselő-testületének 5/2025. (III. 4.) önkormányzati rendelete Szentendre Város Önkormányzat 2025. évi költségvetéséről",
+    "datum": "2025-03-04",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
+    "id": "hatalyos-2025-05",
+    "idoallapot": "2026-03-04",
+    "mellekletek": [
+      "https://njt.jog.gov.hu/document/b5/b5bfLL_EJR_90477696-1_Cimrend_2025.pdf",
+      "https://njt.jog.gov.hu/document/60/6034LL_EJR_113317677-2_2025__sszes_tett_m_rleg_4mod.pdf",
+      "https://njt.jog.gov.hu/document/47/47adLL_EJR_113317678-3_Felhalmoz_s_2025_4mod.pdf",
+      "https://njt.jog.gov.hu/document/52/52deLL_EJR_113317679-4_Tartal_k_2025_4mod.pdf",
+      "https://njt.jog.gov.hu/document/37/378fLL_EJR_90479280-5_Kozponti_koltsegvetesbol_szarmazo_forrasok_2025.pdf",
+      "https://njt.jog.gov.hu/document/c8/c897LL_EJR_103166472-6_Ell_tottak_p_nzbeli_juttat_sa_2025_2mod.pdf",
+      "https://njt.jog.gov.hu/document/8e/8e8cLL_EJR_90479410-7_kozvetett_tamogatas_2025.pdf",
+      "https://njt.jog.gov.hu/document/68/680dLL_EJR_113317680-8_P_nzeszk_z__tad_s_t_mogat_sok_2025_4mod.pdf",
+      "https://njt.jog.gov.hu/document/51/51a4LL_EJR_90479427-9_Eloiranyzat_felhasznalas_2025.pdf",
+      "https://njt.jog.gov.hu/document/90/909dLL_EJR_90479434-10_Letszamkeret_2025.pdf"
+    ],
+    "njt_url": "https://njt.jog.gov.hu/jogszabaly/2025-5-SP-5Y420",
+    "szam": "5/2025",
+    "temak": [
+      "költségvetés"
+    ],
+    "tipus": "hatalyos",
+    "url": "https://or.njt.hu/eli/731290/r/2025/5"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzata Képviselő-testületének 14/2025. (V. 30.) önkormányzati rendelete Szentendre Város Önkormányzat 2024. évi gazdálkodásának zárszámadásáról",
+    "datum": "2025-05-30",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
+    "id": "hatalyos-2025-14",
+    "idoallapot": "2025-05-31",
+    "mellekletek": [
+      "https://njt.jog.gov.hu/document/10/108bLL_EJR_94123718-1_2024_konszolidalt_Eves_koltsegvetesi_beszamolo.pdf",
+      "https://njt.jog.gov.hu/document/ec/eca5LL_EJR_94124647-2_2024_ONK_Eves_koltsegvetesi_beszamolo.pdf",
+      "https://njt.jog.gov.hu/document/8c/8c78LL_EJR_94124951-3_2024_HIV_Eves_koltsegvetesi_beszamolo.pdf",
+      "https://njt.jog.gov.hu/document/e0/e081LL_EJR_94124963-4_2024_SZEI_Eves_koltsegvetesi_beszamolo.pdf",
+      "https://njt.jog.gov.hu/document/57/57b3LL_EJR_94124972-5_2024_HBPMK_Eves_koltsegvetesi_beszamolo.pdf",
+      "https://njt.jog.gov.hu/document/b4/b414LL_EJR_94124985-6_2024_FMC_Eves_koltsegvetesi_beszamolo.pdf",
+      "https://njt.jog.gov.hu/document/1c/1c36LL_EJR_94130008-7_2024_OVI_Eves_koltsegvetesi_beszamolo.pdf",
+      "https://njt.jog.gov.hu/document/11/1124LL_EJR_94130020-8_2024_BOLCSI_Eves_koltsegvetesi_beszamolo.pdf",
+      "https://njt.jog.gov.hu/document/4f/4ff6LL_EJR_94130028-9_2024_GONDKP_Eves_koltsegvetesi_beszamolo.pdf",
+      "https://njt.jog.gov.hu/document/49/4990LL_EJR_94130042-10_2024_SZERI_Eves_koltsegvetesi_beszamolo.pdf",
+      "https://njt.jog.gov.hu/document/47/471fLL_EJR_94130046-11_2024_osszevont_Eves_koltsegvetesi_beszamolo.pdf",
+      "https://njt.jog.gov.hu/document/8d/8dcaLL_EJR_94130174-12_Kozvetett_tamogatasok_2024.pdf",
+      "https://njt.jog.gov.hu/document/96/9645LL_EJR_94130581-13_Vagyonkimutatas_2024.pdf",
+      "https://njt.jog.gov.hu/document/02/020bLL_EJR_94130583-14_Reszesedesek_2024.pdf",
+      "https://njt.jog.gov.hu/document/b4/b4f6LL_EJR_94130589-15_Maradvany_kimutatas_2024.pdf",
+      "https://njt.jog.gov.hu/document/86/86c9LL_EJR_94130859-16_Penzforgalom_2024.pdf"
+    ],
+    "njt_url": "https://njt.jog.gov.hu/jogszabaly/2025-14-SP-5Y420",
+    "szam": "14/2025",
+    "temak": [
+      "költségvetés"
+    ],
+    "tipus": "hatalyos",
+    "url": "https://or.njt.hu/eli/731290/r/2025/14"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzata Képviselő-testületének 15/2025. (VI. 3.) önkormányzati rendelete Szentendre Város Önkormányzat Szervezeti és Működési Szabályzatáról",
+    "datum": "2025-06-03",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
+    "id": "hatalyos-2025-15",
+    "idoallapot": "2026-11-04",
+    "mellekletek": [],
+    "njt_url": "https://njt.jog.gov.hu/jogszabaly/2025-15-SP-5Y420",
+    "szam": "15/2025",
+    "temak": [
+      "képviselő-testület"
+    ],
+    "tipus": "hatalyos",
+    "url": "https://njt.jog.gov.hu/jogszabaly/2025-15-SP-5Y420"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzata Képviselő-testületének 18/2025. (VII. 2.) önkormányzati rendelete a helyi népszavazás kezdeményezéséhez szükséges választópolgárok számáról",
+    "datum": "2025-07-02",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
+    "id": "hatalyos-2025-18",
+    "idoallapot": "2025-07-03",
+    "mellekletek": [],
+    "njt_url": "https://njt.jog.gov.hu/jogszabaly/2025-18-SP-5Y420",
+    "szam": "18/2025",
+    "temak": [],
+    "tipus": "hatalyos",
+    "url": "https://or.njt.hu/eli/731290/r/2025/18/2025-07-03"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzat Képviselő-testületének 25/2025. (XI.25.) önkormányzati rendelete a közterületek használatáról",
+    "datum": "2025-11-25",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
+    "id": "hatalyos-2025-25",
+    "idoallapot": "2026-11-04",
+    "mellekletek": [],
+    "njt_url": "https://njt.jog.gov.hu/jogszabaly/2025-25-SP-5Y420",
+    "szam": "25/2025",
+    "temak": [],
+    "tipus": "hatalyos",
+    "url": "https://or.njt.hu/eli/731290/r/2025/25"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzata Képviselő-testületének 2/2026. (II. 3.) önkormányzati rendelete Szentendre Város Önkormányzat elismeréseinek alapításáról és adományozásuk szabályairól",
+    "datum": "2026-02-03",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
+    "id": "hatalyos-2026-02",
+    "idoallapot": "2026-05-28",
+    "mellekletek": [],
+    "njt_url": "https://njt.jog.gov.hu/jogszabaly/2026-2-SP-5Y420",
+    "szam": "2/2026",
+    "temak": [
+      "elismerés"
+    ],
+    "tipus": "hatalyos",
+    "url": "https://or.njt.hu/eli/731290/r/2026/2"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzata Képviselő-testületének 4/2026. (II. 17.) önkormányzati rendelete Szentendre Város Önkormányzat 2026. évi költségvetéséről",
+    "datum": "2026-02-17",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
+    "id": "hatalyos-2026-04",
+    "idoallapot": "2026-11-04",
+    "mellekletek": [
+      "https://njt.jog.gov.hu/document/e3/e3eeLL_EJR_110465051-1_Cimrend_2026.pdf",
+      "https://njt.jog.gov.hu/document/a7/a7f1LL_EJR_142256188-2_2026_osszes_tett_merleg_3mod.pdf",
+      "https://njt.jog.gov.hu/document/ae/aec1LL_EJR_142256189-3_Felhalmozas_2026_3mod.pdf",
+      "https://njt.jog.gov.hu/document/46/465dLL_EJR_142256190-4_Tartalek_2026_3m_d.pdf",
+      "https://njt.jog.gov.hu/document/4b/4bd7LL_EJR_110465080-5_Kozponti_koltsegvetesbol_szarmazo_forrasok_2026.pdf",
+      "https://njt.jog.gov.hu/document/cd/cda5LL_EJR_110465084-6_Ellatottak_penzbeli_juttatasa_2026.pdf",
+      "https://njt.jog.gov.hu/document/59/593aLL_EJR_110465088-7_kozvetett_tamogatas_2026.pdf",
+      "https://njt.jog.gov.hu/document/bb/bb46LL_EJR_142256191-8_P_nzeszk_z__tad_s_t_mogat_sok_2026_3m_d.pdf",
+      "https://njt.jog.gov.hu/document/c5/c55dLL_EJR_110465094-9_Eloiranyzat_felhasznalas_2026.pdf",
+      "https://njt.jog.gov.hu/document/7d/7d94LL_EJR_110466518-10__Letszamkeret_2026.pdf"
+    ],
+    "njt_url": "https://njt.jog.gov.hu/jogszabaly/2026-4-SP-5Y420",
+    "szam": "4/2026",
+    "temak": [
+      "költségvetés"
+    ],
+    "tipus": "hatalyos",
+    "url": "https://or.njt.hu/eli/731290/r/2026/4"
+  },
+  {
+    "cim": "Szentendre Város Önkormányzata Képviselő-testületének 6/2026. (III. 3.) önkormányzati rendelete a távhőszolgáltatásról és a szolgáltatási díjak alkalmazásáról",
+    "datum": "2026-03-03",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
+    "id": "hatalyos-2026-06",
+    "idoallapot": "2026-03-05",
+    "mellekletek": [
+      "https://njt.jog.gov.hu/document/e1/e123LL_EJR_112330238-2_melleklet_.._2026.pdf",
+      "https://njt.jog.gov.hu/document/d0/d009LL_EJR_112330240-3_melleklet_.._2026.pdf",
+      "https://njt.jog.gov.hu/document/18/188dLL_EJR_112330244-4_melleklet_.._2026.pdf"
+    ],
+    "njt_url": "https://njt.jog.gov.hu/jogszabaly/2026-6-SP-5Y420",
+    "szam": "6/2026",
+    "temak": [
+      "közszolgáltatás"
+    ],
+    "tipus": "hatalyos",
+    "url": "https://or.njt.hu/eli/731290/r/2026/6"
+  },
+  {
+    "cim": "Dunakanyarii Pilisi Önkormányzatok Területfejlesztési Társulásának Együttes Hulladékgazdálkodási Terve",
+    "datum": "",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
+    "id": "hatalyos-egyeb-eN4BpRqGEPZMFp6",
+    "idoallapot": "",
+    "mellekletek": [],
+    "njt_url": "",
+    "szam": "",
+    "temak": [],
+    "tipus": "hatalyos",
+    "url": "https://ph.szentendre.hu/nextcloud/index.php/s/eN4BpRqGEPZMFp6"
+  }
+]

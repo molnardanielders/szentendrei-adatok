@@ -1,0 +1,23 @@
+{
+  "ceg": "vsz",
+  "ceg_nev": "Városi Szolgáltató Nonprofit Zrt.",
+  "cim": "VSZ: Élelmezési nyersanyag tőkehús összegezés (Közbeszerzés)",
+  "datum": "",
+  "ev": "",
+  "forras": "vszzrt.hu",
+  "id": "vsz-48e01cf10d",
+  "kategoria": "Közbeszerzés",
+  "mellekletek": [],
+  "oldal": "https://www.vszzrt.hu/kozbeszerzes/",
+  "oldal_modositva": "2023-05-12",
+  "pont": "III.8",
+  "szam": "",
+  "szoveg": "",
+  "temak": [
+    "VSZ",
+    "közbeszerzés"
+  ],
+  "tipus": "cegdok",
+  "url": "https://www.vszzrt.hu/wp-content/uploads/2020/01/%C3%A9lelmez%C3%A9si-nyersanyag-t%C3%AFkeh%C3%BAs_osszegez%C3%A9s.pdf",
+  "van_szoveg": false
+}

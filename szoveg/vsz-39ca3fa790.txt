@@ -1,0 +1,33 @@
+2000 Szentendre, Szabadkai u. 9. 
+Telefon: 26/816-631     E-mail: vszzrt@szentendre.hu 
+Fax: 26/501-022     www.vszzrt.hu 
+ 
+A Városi Szolgáltató Nonprofit Zrt. 9/2023 (V.25.) ÉKM rendelet 8. § szerinti, 2024. évi 
+adatszolgáltatását, ami a 2023. évi termelési adatok alapján készült. 
+ 
+A távhőszolgáltató adatai: 
+Rövid név VSZN Zrt. 
+Teljes név Városi Szolgáltató Nonprofit Zrt. 
+Székhely címe 
+ 
+2000 Szentendre, Szabadkai utca 9. 
+Honlap címe https://www.vszzrt.hu/ 
+ 
+A távhőszolgáltatás egyes energetikai adatai településeként, hidraulikailag egységes 
+távhőrendszerre vonatkozóan, a 2023. évi termelési adatok alapján: 
+ 
+Településnév A távhőrendszer megnevezése 
+ ftávhő nren ftávhő ren ftávhő tot ftávhő CO2 
+Szentendre Püspökmajori lakótelep 1,43 0,01 1,44 380 
+ 
+ 
+9/2023 (V.24.) ÉKM rendelet 7. melléklet, kiemelés:  
+1. A súlyozott energetikai teljesítményt négyféle súlyozó tényezővel lehet megadni: 
+• 1.1. nem megújuló primerenergia átalakítási tényező: fnren 
+• 1.2. megújuló primerenergia átalakítási tényező: fren 
+• 1.3. teljes primerenergia átalakítási tényező: ftot 
+• 1.4. szén-dioxid-kibocsátás átalakítási tényező: fCO2 
+ 
+ 
+ 
+Szentendre, 2024.01.31.

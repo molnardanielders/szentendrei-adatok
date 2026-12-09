@@ -1,15 +1,17 @@
 {
   "cim": "120/2026. Kt. határozat – Előterjesztés a településrendezési eszközök 119/2025. (VI.26.) Kt. határozattal elindított több részterületre vonatkozó módosításáról",
-  "datum": "",
+  "datum": "2026-06-24",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
   "id": "hatarozat-2026-120",
-  "mellekletek": [],
+  "mellekletek": [
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/120-2026-Melleklet-01-2-mell-TRE-mod.pdf"
+  ],
   "szam": "120/2026",
   "szoveg": "",
   "temak": [
     "építés"
   ],
   "tipus": "hatarozat",
-  "ures_link": true,
-  "url": ""
+  "ures_link": false,
+  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/120-2026-Hatarozat-Tel-rend-eszk-reszterulet-mod-2026-06-24.pdf"
 }

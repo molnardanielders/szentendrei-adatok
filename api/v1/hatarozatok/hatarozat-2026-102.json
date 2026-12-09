@@ -1,15 +1,20 @@
 {
   "cim": "102/2026. Kt. határozat – Előterjesztés a Közmosdók kialakítása tárgyú közbeszerzésről",
-  "datum": "",
+  "datum": "2026-05-20",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
   "id": "hatarozat-2026-102",
-  "mellekletek": [],
+  "mellekletek": [
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/102-2026-Melleklet-01-1-m-felhivas-kozmosdok.pdf",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/102-2026-Melleklet-02-2-m-szerzodes-tervezet-kozmosdok.pdf",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/102-2026-Melleklet-03-3-m-kozbeszerzesi-dokumentacio-kozmosdok.pdf",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/102-2026-Melleklet-04-4-m-utmutato-kozmosdok.pdf"
+  ],
   "szam": "102/2026",
   "szoveg": "",
   "temak": [
     "közbeszerzés"
   ],
   "tipus": "hatarozat",
-  "ures_link": true,
-  "url": ""
+  "ures_link": false,
+  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/102-2026-Hatarozat-Kozmosdok-kialakitasa-kozbesz-2026-05-20.pdf"
 }

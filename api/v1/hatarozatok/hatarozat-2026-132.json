@@ -3,7 +3,9 @@
   "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
   "id": "hatarozat-2026-132",
-  "mellekletek": [],
+  "mellekletek": [
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/132-2026-Melleklet-01-osszegezes-pekaru-1.pdf"
+  ],
   "szam": "132/2026",
   "szoveg": "",
   "temak": [
@@ -11,6 +13,6 @@
     "közbeszerzés"
   ],
   "tipus": "hatarozat",
-  "ures_link": true,
-  "url": ""
+  "ures_link": false,
+  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/132-2026-Hatarozat-Pekaru-kozbesz-lezarasa-II-2026-07-29-1.pdf"
 }

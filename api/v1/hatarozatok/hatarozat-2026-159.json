@@ -1,9 +1,14 @@
 {
   "cim": "159/2026. Kt. határozat – Előterjesztés az „Orvostechnikai eszközfejlesztés II. tárgyú Uniós nyílt közbeszerzési eljárás megindításáról",
-  "datum": "",
+  "datum": "2026-09-24",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
   "id": "hatarozat-2026-159",
-  "mellekletek": [],
+  "mellekletek": [
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/159-2026-Melleklet-01-Ajanlati-felhivas-VJP-II.pdf",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/159-2026-Melleklet-02-Kozbeszerzesi-dokumentacio-2026-VJP-II.pdf",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/159-2026-Melleklet-03-muszaki-specifikacio-VJP-II-EPK.pdf",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/159-2026-Melleklet-04-VJP-II-Szerzodestervezet.pdf"
+  ],
   "szam": "159/2026",
   "szoveg": "",
   "temak": [
@@ -11,6 +16,6 @@
     "közbeszerzés"
   ],
   "tipus": "hatarozat",
-  "ures_link": true,
-  "url": ""
+  "ures_link": false,
+  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/159-2026-Hatarozat-VJP-II-orvostechn-eszkozfejl-unios-kozbesz-megind-2026-09-24.pdf"
 }

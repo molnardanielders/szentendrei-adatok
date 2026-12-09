@@ -1,0 +1,23 @@
+{
+  "ceg": "vsz",
+  "ceg_nev": "Városi Szolgáltató Nonprofit Zrt.",
+  "cim": "VSZ: távhő üzletszabályzat",
+  "datum": "",
+  "ev": "",
+  "forras": "vszzrt.hu",
+  "id": "vsz-4795627df8",
+  "kategoria": "Távhő-üzletszabályzat",
+  "mellekletek": [],
+  "oldal": "https://www.vszzrt.hu/tavho-uzletszabalyzat/",
+  "oldal_modositva": "2024-04-23",
+  "pont": "távhő",
+  "szam": "",
+  "szoveg": "",
+  "temak": [
+    "VSZ",
+    "távhő"
+  ],
+  "tipus": "cegdok",
+  "url": "https://www.vszzrt.hu/wp-content/uploads/2024/04/tavho_uzletszabalyzat.pdf",
+  "van_szoveg": false
+}

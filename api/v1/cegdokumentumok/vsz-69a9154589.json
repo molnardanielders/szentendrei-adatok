@@ -1,0 +1,23 @@
+{
+  "ceg": "vsz",
+  "ceg_nev": "Városi Szolgáltató Nonprofit Zrt.",
+  "cim": "VSZ: II. Az előző két üzleti évben biztosított távhő szolgáltatás költségeire vonatkozó információk 2021, 2022 (2021-2022)",
+  "datum": "",
+  "ev": "2022",
+  "forras": "vszzrt.hu",
+  "id": "vsz-69a9154589",
+  "kategoria": "Adatszolgáltatás a 157/2005. Korm. rendelet szerint",
+  "mellekletek": [],
+  "oldal": "https://www.vszzrt.hu/adatszolgaltatas-157-2005-korm-rendelet/adatszolgaltatas-157-2005-korm-rendelet/",
+  "oldal_modositva": "2024-04-16",
+  "pont": "távhő",
+  "szam": "2022",
+  "szoveg": "Sorszám Megnevezés Mértékegys\nég 2021. évi 2022. évi\n1. Felhasznált energia \nmennyisége összesen: GJ 71 515 66 855\n2.\nSaját tulajdonú \nberendezésekkel \nkapcsoltan termelt hő\nGJ 0 0\n3. Saját kazánokból \nszármazó hő GJ 65 794 61 507\n4.\nEgyéb forrásból \nszármazó saját termelésű \nhő (pl. geotermikus \nalapú)\nGJ 0 0\n5.\nTávhőszolgáltató által \nelőállított hő mennyisége \nösszesen\nGJ 65 794 61 507\n6.\nTávhőszolgáltató által \nvásárolt hő mennyisége \nösszesen\nGJ 0 0\n7.\nTávhőszolgáltató által \nhőtermelésre felhasznált \nösszes energiahordozó \nmennyisége\nGJ 71 515 66 855\n8. Felhasznált földgáz \nmennyisége GJ 71 515 66 855\n9. Felhasznált szénhidrogén \nmennyisége GJ 0 0\n10.\nFelhasznált megújuló \nenergiaforrások \nmennyisége\nGJ 0 0\n11. Felhasznált egyéb \nenergia mennyisége GJ 0 0\n12.\nSaját termelésű hő \nelőállításának \nhőtermelésre eső \nköltsége összesen:\nezer Ft Nem \nszámítható\nNem \nszámítható\n13. Felhasznált gáz \nteljesítmény díja ezer Ft 21 630 27 163\n14. Felhasznált gáz gázdíja \n(molekula díj) ezer Ft 146 951 1 090 406\n15.\nNem földgáztüzelés \nesetén a felhasznált \nenergiahordozó összes \nköltsége\nezer Ft\n0 0\n16.\nSaját termelésű hő \nelőállításának egyéb \nelszámolt költsége\nezer Ft Nem \nszámítható\nNem \nszámítható\nII. táblázat\nAz előző két üzleti évben biztosított távhőszolgáltatás költségeire vonatkozó \ninformációk:\f17.\nSaját termelésű hő \nelőállításának költsége \nösszesen\nezer Ft Nem \nszámítható\nNem \nszámítható\n18. Vásárolt hő költsége \nösszesen: ezer Ft 0 0\n19. Vásárolt hő \nteljesítménydíja ezer Ft 0 0\n20. Vásárolt hő energiadíja ezer Ft 0 0\n21.\nHálózat üzemeltetés \nenergia költsége \nösszesen:\nezer Ft 32 631 43 214\n22.\nHálózat üzemeltetéshez \nfelhasznált villamos \nenergia költsége\nezer Ft 16 359 34 049\n23.\nA távhőszolgáltatás \nenergián kívüli költségei \nösszesen:\nezer Ft 184 102 238 531\n24. Értékcsökkenés ezer Ft 7 997 7 915\n25. Bérek és járulékai ezer Ft 84 246 92 340\n26.\nTávhőszolgáltatást \nterhelő nem felosztott \nköltségek\nezer Ft 43 238 55 490\n27.\nTávhőszolgáltatást \nterhelő pénzügyi \nköltségek\nezer Ft 0 0\n28. Egyéb költségek ezer Ft 48 621 82 786\n",
+  "temak": [
+    "VSZ",
+    "távhő"
+  ],
+  "tipus": "cegdok",
+  "url": "https://www.vszzrt.hu/wp-content/uploads/2023/07/II.-Az-elozo-ket-uzleti-evben-biztositott-tavhoszolgaltatas-koltsegeire-vonatkozo-informaciok-2021-2022.pdf",
+  "van_szoveg": true
+}

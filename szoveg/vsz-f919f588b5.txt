@@ -1,0 +1,1344 @@
+A Városi Szolgáltató Nonprofit Zrt. 
+2015. évi kiegészítő melléklete2 
+ 
+I. Alapadatok, számviteli politika és gazdálkodás 
+ 
+A Városi Szolgáltató Nonprofit Zrt. zártkörű részvénytársasági formában működik. A jogelőd 
+Szentendrei Városgazdálkodási Vállalat átalakításával jött létre 1993. január l-jével. Tulajdonosa 
+100 %-ban Szentendre Város Önkormányzata. A Részvénytársaság jegyzett tőkéje 257 000 ezer Ft, 
+mely 2 570 darab egyenként 100 000 Ft névértékű részvényből áll. A részvények kinyomtatás után 
+a tulajdonosnak átadásra kerültek. 
+Főbb tevékenységi körök 2015. évben a hulladékszállítás, köztisztasági tevékenység, gyepmesteri 
+szolgáltatás, távfűtés és használati melegvíz ellátás, hidegenergia szolgáltatás, parkoló üzemeltetés, 
+közterületfenntartás, ingatlanfenntartás, közétkeztetési szolgáltatásnyújtás, gondnoksági feladatok 
+ellátása, informatikai szolgáltatás, ingatlan bérbeadás voltak. 
+ 
+A Szervezet alapadatainak bemutatása 
+ 
+Szervezeti forma: zártkörűen működő részvénytársaság 
+A Szervezet adószáma: 10822612-2-13 
+A Szervezet KSH száma: 10822612-3811-114-13 
+Cégjegyzékszám: 13-10-040159  
+Alapítás ideje: 1993.01.01  
+Jogelőd: Szentendrei Városgazdálkodási Vállalat  
+Főtevékenysége: nem veszélyes hulladék gyűjtése  
+Kiegészítő tevékenysége: távfűtés, gyepmesteri telep üzemeltetés, parkolás 
+üzemeltetés 
+  
+Székhelye: 2000 Szentendre Szabadkai út.9  
+Telephelyei: 2000 Szentendre, Kálvária út 26.sz.  
+ 2000 Szentendre, külterület 0272/3  
+ 2000 Szentendre Bajcsy-Zsilinszky utca 4/A.  
+ 2000 Szentendre Hamvas Béla utca 1.  
+ 2000 Szentendre Hold utca 10.  
+A vállalkozás honlapja: www.vszzrt.hu 
+A vállalkozás könyvviteli 
+szoftvere: Apolló 
+  
+Számlavezető bankok: Budapest Bank, K&H Bank3 
+ 
+  
+Kapcsolt vállalkozás: A VSZ Zrt-ben 100%-ban tulajdonos Szentendre Város 
+Önkormányzata (HU-2000 Szentendre, Városház tér 3.) 
+  
+A beszámolót összeállította: Novákné Poór Gabriella (1044 Budapest, Kálvin J. u. 45.), 
+mérlegképes könyvelő, a Pénzügyminisztérium 
+93/2002.(V.5.) Korm. rendelet alapján könyvviteli 
+szolgáltatás végzése céljából PM 166479 számon 
+nyilvántartásba vett, könyvviteli szolgáltatási tevékenység 
+folytatására jogosult.4 
+ 
+Cégjellemzők 
+ 
+A társaság képviseletére jogosult és az éves beszámolót aláíró személy adatai 
+Mandula Gergely vezérigazgató (született: Budapest, 1984.03.28. anyja neve: Dr. Gombás 
+Katalin Erzsébet, lakcím: 1146 Budapest, Ajtósi Dürer sor 13.) 
+ 
+Felügyelő Bizottság 
+Dr. Fellegi Tamás, Dr. Vass Péter, Szabó Zsolt, Sólyom András 
+ 
+A Felügyelő Bizottság tagjai havi 90.000Ft/fő/hó megbízási díjban részesültek a 143/2013 (V.09.) 
+számú KT határozat alapján. 
+ 
+Vezető Tisztségviselő 
+ 
+A vezető tisztségviselő juttatása a 344/2015 (XII.10.) számú KT határozat alapján bruttó 740.000.-
+Ft/hó.  
+ 
+A vállalkozásnál a könyvvizsgálat jogszabályi előírások alapján kötelező 
+Könyvvizsgáló társaság: East-Audit Zrt. MKVK száma: 001216 
+Képviselője: Balogh Istvánné  
+Könyvvizsgáló: Tóth Kálmán, MKVK száma: 002742 
+Beszámoló könyvvizsgálatáért a könyvvizsgáló által felszámított díj 2015. évre (csak 
+könyvvizsgálati tevékenység): 2 400ezer Ft (200 ezer Ft/hó). 
+ 
+Számviteli politika 
+ 
+A Társaságunknál mérlegkészítés időpontját 2016. március 31. napjára állapítottuk meg és írtuk elő 
+a Társaság számviteli politikájában. 
+ 
+Könyvvezetés pénzneme: forint (HUF)   
+Könyvvezetési kötelezettség: kettős könyvvitel, HAS (Hungarian Accounting Standards) 
+Üzleti év fordulónapja: 2015. 12. 31.   
+Eredménykimutatás típusa: "A"   
+Eredménykimutatás változata: "A"   
+Mérlegkészítés időpontja: március 31.5 
+ 
+A hitelesítés tartalmi alapja: éves beszámoló  
+Mérleg formája, tagolása: a Számviteli Törvény 1. sz. melléklet ’A’ változata szerint 
+ 
+ 
+Eredménykimutatás 
+Az üzemi (üzleti) tevékenység eredményét az üzleti évben elszámolt értékesítés nettó 
+árbevételének, az eszközök között állományba vett saját teljesítmények értékének, az egyéb 
+bevételeknek, valamint az üzleti évben elszámolt anyagjellegű ráfordítások, személyi jellegű 
+ráfordítások, értékcsökkenési leírás és egyéb ráfordítások együttes összegének különbözeteként 
+(összköltség eljárással) kerül megállapításra. Az eredménykimutatás a Számviteli Törvény 2. sz. 
+melléklet „A" változata szerint készül el. 
+ 
+Eredménykimutatás tagolása 
+Az eredmény-kimutatás, a Számviteli Törvény szerinti tagolásban készült. A költségeket elsődleges 
+költségnemenként könyveljük. 
+ 
+Alapítás, átszervezési költségek 
+Egy összegben kerül elszámolásra, az eredmény terhére a felmerülés évében. 
+ 
+Kutatás és kísérleti fejlesztés 
+Egy összegben kerül elszámolásra, az eredmény terhére a felmerülés évében.  
+ 
+Jelentős összegű hiba 
+A Társaság az előző év(ek) beszámolójára vonatkozóan az ellenőrzés, az önellenőrzés során feltárt 
+hibát akkor tekinti jelentősnek, ha a hiba feltárásának évében az ellenőrzések során - ugyanazon 
+évet érintően - megállapított hibák, hibahatások eredményt, saját tőkét növelő-csökkentő értékének 
+együttes (előjeltől független) összege meghaladja az ellenőrzött üzleti év mérleg főösszegének 2 %-
+át, illetve ha a mérlegfőösszeg 2 %-a nem haladja meg az 1 millió Ft-ot, akkor az 1 millió Ft-ot 
+meghaladó összegű hiba. 
+ 
+Fajlagosan kis értékű készletek 
+Az értékvesztés elszámolása szempontjából a fajlagosan kis értékű készletek egyedileg kerülnek 
+megállapításra.6 
+ 
+A vevőnként, adósonként kisösszegű követelések értéke 
+2011-ben változott a számviteli politika ebben a tekintetben. A vevőnként, az adósonként 
+kisösszegű követelések 100 ezer Ft alatti összegűek. 
+ 
+ 
+Behajthatatlan követelések esetében aránytalan költség 
+Behajthatatlan követelések esetében maximum a végrehajtás költségeinek és fizetési meghagyás 
+háromszorosában határozzuk meg azt az értéket, amikor a végrehajtással, fizetési meghagyással 
+kapcsolatos költségek már nincsenek arányban a követelésből várhatóan megszerezhető összeggel, 
+de a hulladékszállítási díj kivételével minden adóst jogi úton felszólítunk. A hulladékszállítási 
+díjhátralék esetében a behajtás a hulladékról szóló 2012. évi CLXXXV. törvény 52. § (1) bekezdés 
+szerint történik. A hulladékgazdálkodási közszolgáltatás igénybevételéért az ingatlanhasználót 
+terhelő díjhátralék és az azzal összefüggésben megállapított késedelmi kamat, valamint a behajtás 
+egyéb költségei adók módjára behajtandó köztartozásnak minősülnek. A Társaság a 
+hulladékszállítási díjhátralékot egy követeléskezelő céggel kezelteti, mely cég továbbítja a 
+határidőn túli követeléseket a NAV felé  
+ 
+ 
+Amortizációs politika 
+Értékcsökkenési leírás az immateriális jószág, a tárgyi eszköz üzembe helyezése napjától az 
+állományból való kivezetése napjáig kerül elszámolásra. Ha az üzembe helyezés, illetve az 
+állományból való kivezetés év közben valósul meg, az értékcsökkenési leírást azon napokra 
+arányosan kell meghatározni, amely napokon az eszköz állományban volt. 
+Maradványérték a számviteli politika szerint kerül meghatározásra. 
+ 
+Értékcsökkenés elszámolása 
+Számviteli politika szerint kerül meghatározásra. 
+ 
+Terven felüli értékcsökkenések és értékvesztések, illetve visszaírások elszámolásának esetei 
+ 
+Terven felüli értékcsökkenést akkor számolunk el, ha a piaci érték tartósan alacsonyabb a könyv 
+szerinti értéknél.7 
+ 
+1.1.1. Tárgyi eszközök vonatkozásában 
+ 
+Jelentős és tartós eltérésnek minősül, ha az adott eszköz könyv szerinti értékének 20%-ánál 
+nagyobb, és a mérlegkészítés napját megelőzően több mint egy évet meghaladó időszakon keresztül 
+érvényesülő eltérés, ha az így meghatározott eltérés összege meghaladja: 
+- Ingatlanoknál a 2.000 ezer Ft-ot, 
+- Műszaki berendezések és gépek esetén az 500 ezer Ft-ot.  
+ 
+1.1.2. A gazdasági társaságban való tulajdoni részesedések (befektetések) 
+vonatkozásában 
+ 
+A befektetett pénzügyi eszközök értékelésekor az alábbiakat szükséges figyelembe venni: 
+- a gazdasági társaság tartós piaci megítélését, a piaci megítélés tendenciáját, a befektetés 
+(felhalmozott) osztalékkal csökkentett tőzsdei, tőzsdén kívüli árfolyamát, annak tartós 
+tendenciáját; 
+- a megszűnő gazdasági társaságnál a várhatóan megtérülő összeget; 
+- gazdasági társaság saját tőkéjéből a befektetésre jutó részt; 
+- minden olyan mérlegkészítésig rendelkezésre álló objektív ( számszerűsíthető ) és szubjektív 
+információt, amely alapján a befektetés vagyoni, pénzügyi, jövedelmi helyzete megítélhető. 
+ 
+Tartós eltérésnek az egy üzleti évet meghaladóan mutatkozó (a múlt és a jövő tendenciáit 
+együttesen vizsgálva) folyamatot tekinti. 
+ 
+Jelentős eltérésnek tekinti, ha a könyv szerinti érték és a befektetésre jutó saját tőke különbözete 
+meghaladja a nulla értéket. 
+ 
+1.1.3. A hitelviszonyt megtestesítő, egy évnél hosszabb lejáratú értékpapírok 
+vonatkozásában 
+ 
+Tartós és jelentős eltérésnek minősül eszközönként a könyv szerinti értékhez viszonyított, a 
+mérlegkészítés napjától számítva legalább egy évet meghaladó időszakon keresztül érvényesülő 
+eltérés, ha az eltérés meghaladja a nulla értéket.8 
+ 
+1.1.4. A követelések (vevő, kölcsön, előleg, egyéb követelés) vonatkozásában 
+ 
+Jelentős összegűnek tekinti a Társaság a követelések értékvesztésének elszámolása, illetve annak 
+visszaírása szempontjából - konkrét adós tartozására vonatkoztatva - a követelés könyv szerinti 
+értéke és a követelés várhatóan megtérülő összege közötti különbözetet (a követelésből várhatóan 
+meg nem térülő összeget) - ha az összes elszámolandó értékvesztés meghaladja a nulla értéket. 
+ 
+Tartósnak tekinti a mérleg fordulónapján az eredeti esedékességhez (lejárathoz) viszonyítva 90 
+napon túli lejárt vagy a mérlegkészítés napján ismert információk alapján előre láthatóan 90 napon 
+belül meg nem térülő követelést. 
+Terven felüli értékcsökkenést akkor számolunk el, ha az eszköz könyv szerinti értéke nem éri el a 
+piaci értéket. 
+Jelentős és tartós eltérésnek minősül, ha az adott eszköz könyv szerinti értékének 20%-ánál 
+nagyobb, és a mérlegkészítés napját megelőzően több mint egy évet meghaladó időszakon keresztül 
+érvényesülő eltérés, ha az így meghatározott eltérés összege meghaladja: 
+- Ingatlanoknál a 2.000 ezer Ft-ot, 
+- Műszaki berendezések és gépek esetén az 500 ezer Ft-ot.  
+ 
+1.1.5. Fajlagosan kis értékű készlet 
+ 
+Az egy évnél régebben beszerzett anyag- és árukészletek vonatkozásában aránytalan kis 
+értékűnek minősül az a készlet, ahol a nyilvántartáson történő keresztülvezetés költsége 
+meghaladja az értékvesztés összegét. 
+ 
+ 
+1.1.6. A vásárolt készletek értékvesztése 
+ 
+A vásárolt készletek bekerülési (beszerzési), illetve könyv szerinti értéke és a mérlegkészítéskor 
+ismert piaci értéke különbözeteként elszámolandó értékvesztés összege szempontjából jelentős a 
+különbözet, ha meghaladja a nulla értéket. Tartós, ha az értékkülönbözet a mérlegkészítést 
+megelőző egy évet meghaladóan fennáll.9 
+ 
+II. Mérlegtételek értékelése 
+ 
+ESZKÖZ oldal 
+ 
+Befektetett eszközök  
+Immateriális javak 
+Megnevezés Alapítá –
+átszerv. 
+Kísérleti 
+fejlesztés 
+Vagyoni 
+értékű 
+jogok 
+Szellemi 
+term. 
+Üzleti 
+vagy 
+cégérték 
+Immat. 
+javakra 
+adott 
+előlegek 
+Érték-
+helyesb. 
+Immateriális 
+javak összesen 
+NYITÓ BRUTTÓ ÉRTÉK 0 0 19.788 982 0 0 0 20.770 
+Növekedés összesen 0  0 2.074 59 0 0 0 2.133 
+Selejtezés,  
+egyéb csökk. 0 0 6.739 
+ 0 0 0 0 6.739 
+Csökkenés összesen 0  0 6.739 0 0 0 0 6.739 
+ZÁRÓ BRUTTÓ ÉRTÉK 0 0 15.123 1.041 0 0 0 16.164 
+Nyitó értékcsökkenés 0 0 15.027 503 0 0 0 15.530 
+   Terv szerinti écs. 0  0 1.782 250 0 0 0 2.032 
+   Terven felüli écs. 0  0 0 0 0 0 0 0 
+ÉCS növekedés 0  0 1.782 250 0 0 0 2.032 
+Selejtezés 
+egyéb csökk. 0 0 4.599 
+0 0 0 0 0 4.599 
+0 
+ÉCS csökkenés 0  0 4.599 0 0 0 0 4.599 
+Záró értékcsökkenés 0 0 12.210 753 0 0 0 12.963 
+NYITÓ NETTÓ ÉRTÉK 0 0 4.761 479 0 0 0 5.240 
+ZÁRÓ NETTÓ ÉRTÉK 0 0 2.913 288 0 0 0 3.201 
+*Adatok ezer Ft-ban 
+ 
+Tárgyi eszközök 
+Megnevezés 
+Ingatlan 
+és 
+vagyoni 
+ért 
+jogok 
+Műszaki berendezés Egyéb berendezés 
+Beruházások 
+felújítások 
+Érték-
+helyesbítés 
+Tárgyi 
+eszközök 
+összesen 100 eFt 
+felett Összesen 100 eFt 
+felett Összesen 
+NYITÓ BRUTTÓ ÉRTÉK 522.479 953.719 960.678 22.504 32.855 21.816 442.052 1.979.880 
+   Vásárlás  110.344 110.879 49 9.751 136.463  257.093 
+   Értékhelyesbítés       1.455 1.455 
+   Egyéb növekedés 6.157        6.157 
+Növekedés 6.157  110.344 110.879 49 9.751 136.463 443.507 264.705 
+   Selejtezés  4.228 4.312 1.215 1.524   5.836 
+   Egyéb csökkenés  2.297 2.297   145.531  147.828 
+Csökkenés 0  6.525 6.609 1.215 1.524 145.531  153.664 
+ZÁRÓ BRUTTÓ ÉRTÉK 528.636 1.057.538 1.064.948 21.338 41.082 12.748 443.507 2.090.921 
+Nyitó értékcsökkenés 118.383 813.441 820.399 18.206 27.463   966.245 
+   Terv szerinti écs.+terven 
+felüli écs 7.154 83.694 82.953 1.742 4.056   94.163 
+   Átvett eszközök elsz. écs. 1.333  1.280  160   2.773 
+előző évi kül        0 
+ÉCS növekedés 8.487  83.694 84.233 1.742 4.216   96.936 
+   Selejtezés  4.228 4.312 1.215 1.524   5.836 
+   Egyéb csökkenés  1.620 1.620     1.620 
+ÉCS csökkenés 0  5.848 5.932 1.215 1.524   7.456 
+Záró értékcsökkenés 126.870 891.287 898.700 18.733 30.155   1.055.725 
+NYITÓ NETTÓ ÉRTÉK 404.096 140.279 140.279 4.297 5.392 21.816 442.052 1.013.635 
+ZÁRÓ NETTÓ ÉRTÉK 401.766 166.251 166.248 2.605 10.927 12.748 443.507 1.035.19610 
+ 
+*Adatok ezer Ft-ban 
+ 
+ 
+A befejezetlen beruházások változásának alakulása 
+  
+2015. évi nyitó 21.816 
+2015. évi növekedés 136.463 
+2015. évi csökkenés (aktiválás) 145.531 
+Befejezetlen beruházások 2015. évi záró állománya 12.748 
+ 
+ 
+*Adatok eFt-ban 
+ 
+ 
+A befejezetlen beruházások 2015. záró állományának részletezése  
+  
+Beruházás megnevezése Összege  
+Gépjármű mosó tervezése 
+Szennyvíztisztító tervezése 
+Gáztalanító tervezése 
+Tanulmány/füstgáz 
+Építészeti terv Hamvas B. 12-18. 
+Építészeti terv Kálvária 57-61. 
+NLL-553 MAN teherautó 
+Kálvária 57-61 energetikai korszerűsítés dok.  
+Nokia 108 Mobiltelefon (2db) 
+Infrás automata kézszárító 
+Összesen 
+226 
+500 
+900 
+1600 
+500 
+450 
+7.999 
+450 
+15 
+108 
+12.748 
+ 
+  *Adatok eFt-ban 
+ 
+2015. évben aktivált beruházások 
+  
+Ebben az évben aktiválásra került a CONCERTO program finanszírozásával megvalósult 
+napkollektor rendszer és társasház felújítása és energetikai korszerűsítése (Hamvas B. 2-10.) 89.639 
+ezer Ft értékben. 
+Beszerzésre került 2 db személygépkocsi 7 db haszongépjármű, a működéshez szükséges gépek és 
+szerszámok, számítástechnikai eszközök, irodabútorok összesen 37.148 ezer Ft értékben. 
+ 
+Tárgyi eszközök értékhelyesbítése 
+ 
+A 2000 Szentendre Szabadkai u. 9. szám alatti ingatlan felértékelésre került a GEOKORR Mérnöki 
+IRODA Kft. értékbecslői szakvéleménye alapján.11 
+ 
+Az értékbecslői szakvéleménnyel érintett ingatlanok piaci értéke 2015.12.31-én 631.100 ezer Ft. Az 
+értékbecslői szakvélemény alapján 2015. évre értékhelyesbítést számoltunk el 1.455 ezer Ft értében 
+az értékelési tartalék javára. 
+ 
+Az értékbecslés a 25/1997. (VIII.1.) PM rendelet alapján készült, a valós piaci értéket a piaci 
+összehasonlító megközelítés módszer segítségével határozta meg. 
+ 
+ 
+Terven felüli értékcsökkenés alakulásának bemutatása a tárgyi eszközöknél 
+ 
+A 100  ezer Ft feletti Műszaki berendezéseknél 2015 évben elszámolásra került 47.984 ezer Ft 
+terven felüli értékcsökkenés az ADCM-18 típusú léghűtőre és kiegészítő berendezéseire ( 
+hidegenergia) vonatkozásában a Rétköz Vagyonértékelő Kft.. értékbecslői szakvéleménye alapján. 
+ 
+A 100 ezer Ft feletti Műszaki berendezéseknél terven felüli értékcsökkenés visszaírása történt 1.100 
+ezer Ft értékben a gázmotorra és tartozékaira vonatkozó, Rétköz Vagyonértékelő Kft. által 
+elkészített értékbecslői szakvélemény alapján. 
+ 
+Az értékelés a Műszaki berendezések vonatkozásában a TEGoVA (Értékelők Európai Csoportja) 
+által készített EVS 2012 (európai értékelési szabvány) ajánlásai szerint készült. 
+ 
+Készletek  
+ 
+A készletek értéke 2015. december 31-én 8.981 ezer Ft. Ebből a munkagépekhez használt gázolaj 
+értéke 1.102 ezer Ft, központi raktár 520 ezer Ft, közétkeztetés alapanyaga 2.104 ezer Ft, 
+hulladékudvar raktárkészlete 610 ezer Ft, parkoló kártya 2 471 ezer Ft, 2015-ben még nem 
+továbbszámlázott munkák anyagköltsége 2.174 ezer Ft. 
+ 
+Követelések 
+ 
+A likviditásunkat nagymértékben rontják pénzügyi kintlévőségeink (vevő állomány). A vevők 
+fizetési hajlandósága meglehetősen rossznak mondható, a kintlévőségek behajtására komoly 
+erőfeszítéseket teszünk. A 2015. évben e kintlévőség állományt – a hatékonyabb behajtás érdekében 
+– követeléskezelő cégnek adtuk át, emellett jelenleg is folyik a kintlévőség tételes felülvizsgálata.12 
+ 
+A követelések áruszállításból és szolgáltatásból (vevők) mérlegsoron 336.600 ezer Ft összegű 
+vevőkövetelést mutattunk ki, amely vevőállomány értékvesztése -79.282 ezer Ft, így a vevők 
+állománya 257.318 ezer Ft.  
+ 
+Vevőkorosítás (értékvesztés nélkül) a következő: 
+Vevőállomány korosítva  összeg ezer Ft  
+ 2014. év 2015. év 
+Határidőn belüli 
+vevőállomány 
+ 
+97.340 102.182 
+1-30 106.447 48.587 
+31-60 23.478 9.209 
+61-90 1.929 11.377 
+91-180 12.086 15.366 
+181-360 32.969 17.747 
+361- 127.517 132.132 
+Vevők összesen: 401.766  336.600 
+ 
+ 
+Értékvesztés  
+ 
+A követelések esetében az értékvesztés meghatározása törvényi előírásoknak megfelelően az adós, a 
+vevő minősítése történik. Ennek alapján a december 31-én fennálló és a beszámoló készítés 
+időpontjáig pénzügyileg nem rendezett követeléseknél a beszámoló készítéskor rendelkezésre álló 
+információk alapján számoljuk el az értékvesztést, ha vélelmezhető a meg nem térülés. 
+ 
+A vevőköveteléseket a december 31-én fennálló és a beszámoló készítés időpontjáig pénzügyileg 
+nem rendezett követeléseket megvizsgálva a következők szerint jártunk el: 
+ 
+Vevőnként, adósonként vizsgálva a követeléseket, ebben az évben is 100 ezer Ft alatti ill. 100 ezer 
+Ft feletti követelésekre különítettük. 
+ 
+A 100 ezer Ft alatti követelésekre (kisösszegű követelések) az értékelési szabályzatunknak 
+megfelelően 10%-os értékvesztést számoltunk el. 
+A 100 ezer Ft-ot meghaladó követeléseinket követeléskezelő partnerünkkel további vizsgálat alá 
+vontuk, és a következők alapján számoltuk el az értékvesztést:13 
+ 
+ 
+ÉRTÉKVESZTÉS 
+Vevőkövetelésekre 2015.     
+* 
+Összes 
+követelés 
+Értékvesztés 
+% 
+Értékvesztés 
+Ft  
+Partnerenként 100e Ft alatti követelés 28.458  10% 2.846    
+Partnerenként 100e Ft feletti követelés 6.535  30% 1.960  Részletfizetési megállapodás van 
+  124.127  40% 49.651  Fizetési hajlandóság mutatkozik 
+  31.032  80% 24.825  
+Nem mutatkozik fizetési 
+hajlandóság 
+   79.282  Összes értékvesztés 
+   75.956  
+2014. évben elszámolt 
+értékvesztés 
+   3.326  2015-ben elszámolandó 
+ 
+*Adatok ezer Ft-ban 
+ 
+Értékvesztés elszámolása 2015 évben a vevőkövetelések esetében történt. 
+ 
+ 
+Egyéb követelések 
+ 
+ 
+ 
+ 
+2014 év 
+Előző 
+éveket 
+érintő 
+tételek 2015 év 
+ 
+Szállítóknak adott előleg 152   27  
+Parkoló iroda bérlet kaució 375  375  
+Kilépett munkavállalók 
+tartozása 
+ 
+653 
+ 
+653 
+Egyéb elszámolás 
+munkavállalókkal 
+ 
+441 
+ 
+427 
+Munkavállalónak adott előleg, 
+OMB előleg 
+ 
+166 
+ 
+132 
+Parkoló váltópénz 70   70  
+Étkezési utalvány 73   171  
+Egyéb követelések 
+munkavállalókkal szemben 
+Támogatás Önkormányzattól 
+ 
+320 
+66.663 
+ 
+320 
+- 
+ÁFA   11.433  
+Úthasználati díj letéti számla 100  100  
+Visszaigényelhető energiaadó 1.914  2.202  
+2014. évi  távhőtámogatás 22.709 -22.709 - 
+Adott kaució 234   234 
+Ügyvédi letét 265   265 
+Innovációs járulék 1.352   226 
+Társasági adó (előző éveket 
+érintő tételek miatt 2011 évre) 
+Társasági adó (előző éveket 
+érintő tételek miatt 2013 évre) 
+Társasági adó (előző éveket 
+érintő tételek miatt 2014 évre) 
+Társasági adó 
+ 
+ 
+ 
+ 
+ 
+ 
+3.563 
+436 
+ 
+18 
+ 
+2.795 
+3.10114 
+ 
+Pótlék helyi adóra 61  
+NAV inkasszó   5  
+TB ellátás 967   1.110  
+NÉBIH egyéb követelés 18   17  
+Összesen: 100.096  -19.460 20.868 
+*Adatok ezer Ft-ban 
+ 
+ 
+Az egyéb követelések között előző évet érintő tételként szerepel a 
+MAVIR 2014 évi 11. és 12. havi távhő támogatásának összege -
+22.709 ezer Ft értékben. Ez az összeg elhatárolásként és egyéb 
+követelésként is szerepelt a 2014 évi egyéb bevételekkel szemben.   
+                                                                                                                          
+Pénzeszközök 
+ 
+Megnevezés 2014.12.31 2015.12.31 
+Pénztárak 2.425  2.805 
+Csekkek -  - 
+Bankbetétek 6.771  12.025 
+Összesen 9.196  14.830 
+*Adatok ezer Ft-ban 
+ 
+ 
+Aktív időbeli elhatárolások 
+ 
+Megnevezés 2014.12.31 2015.12.31  
+Bevételek aktív időbeli elhatárolása 41.975 40.271 
+Költségek, ráfordítások aktív időbeli 
+elhatárolása 1.750  722 
+Halasztott ráfordítások -  - 
+Összesen 43.725  40.993 
+*Adatok ezer Ft-ban 
+ 
+Bevételek és költségek aktív időbeli elhatárolása 2015. évben 40.993 ezer Ft, ebből következő 
+évben kiszámlázott, tárgyévet érintő bevétel 18.368 ezer Ft, tárgyévre igényelt 11-12. havi távhő 
+támogatás 21.774 ezer Ft, következő évi biztosítási díj 129 ezer Ft, előre fizetett bérleti díj 722 ezer 
+Ft.15 
+ 
+FORRÁS oldal 
+ 
+Saját tőke 
+ 
+Megnevezés 2014. év 
+Előző 
+éveket 
+érintő 
+tételek 
+ 2015. év Eltérés 
+Jegyzett tőke 257.000   257.000 0 
+Tőketartalék 34.928   34.928 0 
+Eredménytartalék -201.559  -42.523 -242.677 -41.118 
+Lekötött tartalék 5.000   15.000 10.000 
+Értékelési tartalék 442.052   443.507 1.455 
+Mérleg szerinti eredmény/ 
+Adózott eredmény 1.405  
+ 
+-175.365 -176.770 
+Összesen: 538.826 -42.523 332.393 -206.433 
+*Adatok ezer Ft-ban 
+ 
+ 
+A 2015 évi mérleg szerinti eredmény összetevői: 
+ 
+A 2015. évi beszámoló alapján a 2015. évi teljes eredmény, -217 888 ezer Ft veszteség, két részből 
+tevődik össze, tárgyévei eredmény, illetve előző éveket érintő eredmény. Az előző éveket érintő 
+tételek közül a számviteli szabály alapján előző éveket érintő tételként kerül kimutatásra, a 
+beszámoló külön oszlopában -42 523 ezer Ft értékű veszteség. Ezen túlmenően is 
+számszerűsíthetőek olyan tételek, amelyek szintén korábbi éveket érintenek, azonban 
+elszámolhatóságuk a számvitel előírásai alapján csupán 2015-ben megengedettek.  Ezek összértéke 
+-27 191 ezer Ft veszteség. 
+2015. évi egyszeri eredményrontó tételként került elszámolásra a hidegenergia berendezés 
+értékeléséből adódó veszteség, - 47 984 ezer Ft értékben. 
+ 
+Az eredménytartalék -42.523 ezer Ft összegű változásának okait az egyes eredménykimutatás sorok 
+bemutatásánál részletezzük, mint előző éveket érintő tételek.  
+ 
+2015. év során a Társaság 2000 Szentendre Szabadkai u. 9. szám alatti telephelyét ingatlanbecslő 
+értékelése alapján a 2013. év értékhelyesbítés összegét növeltük 1.455 ezer Ft összeggel (módszere: 
+piaci összehasonlító megközelítés), így az értékhelyesbítés összege 443.507 ezer Ft, mely összeg 
+képezi az értékelési tartalék mérlegsoron szereplő összeget.16 
+ 
+2011. évben fejlesztési tartalékként különítettünk el 5 000 ezer Ft összeget a lekötött tartalékba, 
+melynek összege 2015. évben változatlan. 2015 évben 10.000.-Ft tulajdonosi pótbefizetésre került 
+sor a lekötött tartalék javára, így a lekötött tartalék összege 2015.12.31-én 15.000 ezer Ft. 
+ 
+ 
+ 
+Céltartalékok 
+ 
+2014. évben a jövőben várható kötelezettségre (peresített ügyek) képeztünk céltartalékot összesen 
+3 227 ezer Ft összegben. A Társaság volt munkavállalója által indított munkaügyi per 2015. évben 
+lezárult, a részére megítélt összeg kifizetésre került, a céltartalékot feloldottuk. 2015 évben 
+hulladékkezelő létesítmény rekultivációjával és utógondozásával, illetve hulladék kezelésével 
+kapcsolatos jövőbeni költségekre képeztünk céltartalékot 5.000 ezer Ft összegben. 
+ 
+Kötelezettségek 
+ 
+Hosszú lejáratú kötelezettség 
+ 
+A hosszú lejáratú kötelezettségek között szerepel az Önkormányzattól vagyonkezelésre átvett 
+eszközök értéke 44 712 ezer Ft-tal. 
+ 
+Vagyonkezelésre átvett eszközök összetétele mérlegsoronként: 
+ 
+Megnevezés 2014.12.31 2015.12.31  
+Ingatlan 34.781  34.781 
+Műszaki berendezés 8.830  8.830 
+Egyéb berendezés, felszerelés, gép 1.101 1.101 
+Összesen 44.712  44.712 
+*Adatok ezer Ft-ban 
+ 
+Rövid lejáratú kötelezettségek 
+ 
+Rövid lejáratú kölcsönök 
+ 
+A rövid lejáratú kölcsönök értéke 797 ezer Ft, ez az Önkormányzattal szemben fennálló tagi 
+kölcsön összege.17 
+ 
+ 
+Rövid lejáratú hitelek  
+ 
+Ezen a soron a Budapest Bank által nyújtott folyószámlahitel összege szerepel 142.408 ezer Ft 
+értékben. 
+ 
+Vevőktől kapott előlegek 
+ 
+Ezen a soron az Önkormányzat által 2015 évben fizetett előleg fennmaradó összege szerepel 15.119 
+ezer Ft értékben, amely megrendeléshez kapcsolódó munkák 2016-ban teljesülnek.  
+ 
+Szállítók 
+ 
+A kötelezettségek áruszállításból, szolgáltatásból (szállítók) mérlegsoron 2015. december 31-én 
+426.188 ezer Ft tartozás mutatkozik, mely összeg tartalmazza a szállítók 2015 évi behajtási 
+költségátalány igényét is 1.761 ezer Ft értékben. A szállítókhoz kapcsolódó előző éveket érintő 
+tételek között eljárási díjak, hatósági díjak, oktatási költségek szerepelnek 483 ezer Ft értékben. A 
+szállítói tartozásokból a Renesco tartozás önmagában 151 104 ezer Ft. 
+ 
+Szállítók korosítása a következő: 
+ 
+Késedelmes napok száma  összeg  
+ 2014. év  2015. év 
+Fizetési határidőn belül 102.384 162.529 
+1-30 93.472  62.355 
+31-60 72.671  46.272 
+61-90 23.129  40.103 
+91-180 57.491  27.755 
+181-360 2.328  24.127 
+361- 7.188  61.286 
+Szállítók összesen: 358.663  424.427 
+*Adatok ezer Ft-ban18 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Egyéb rövid lejáratú kötelezettség 
+ 
+ 
+ 
+ 
+ 
+2014. év 
+Előző 
+éveket 
+érintő 
+tételek 2015. év 
+SZJA 5.299   9.603 
+Szoc.hj. adó 11.450   34.110 
+Rehabilitációs hozzájárulás 3.214  5.942 
+Szakképzési hozzájárulás 1.343   2.343 
+ÁFA 44.802   - 
+Helyi iparűzési, gépjármű adó 4.509  15.763  
+Kifizetendő bérek 20.535   23.324 
+EB kötelezettség 3.905   4.662 
+NYB kötelezettség 4.990   5.791 
+EHO kötelezettség 688   2.046 
+Egyszerűsített fogl. közterhe 147   250 
+Letiltások 815   1.024 
+Tulajdonos felé fennálló köt. 5.000  5.000 
+Kauciók 1.699   1.699 
+Helyi gépjárműadó   2.284 
+Pótlék helyi adóra (előző évi 
+tétel 2014 évet érint) 
+  
+363 759 
+Telekadó, építményadó (előző 
+évi tétel 2014 évet érint) 
+  
+898 2.816 
+Jogerős ítélet szerinti 
+kötelezettség 
+  
+5.640 
+NAV pótlék, illeték, bírság, díj 
+(előző évi tétel 2014 évet érint) 
+ 
+599 
+ 
+-202 1.282 
+Függő beérkezett jóváírás 512   96 
+CMR következő időszaki áfa 4.115  - 
+Munkavállalóval sz. egyéb köt.    563 
+EU pályázati támogatás előlege 
+(előző évi tétel 2014 évet érint) 
+  
+2.482 124.669 
+Környezetterhelési díj   6 
+Innovációs járulék (előző évi 
+tétel 2014 évet érint) 
+  
+3.022 - 
+Összesen: 113.622  6.563 249.672 
+*Adatok ezer Ft-ban19 
+ 
+Passzív időbeli elhatárolások 
+ 
+Költségek passzív időbeli elhatárolásának 2015. évet záró értéke 128.176 ezer Ft. Ebből 2015 évet 
+érintő áthúzódó költség számlák értéke 127.905 ezer Ft. A halasztott bevételek között szerepel 
+21.176 ezer Ft értékben az Önkormányzat 2015 évben kifizetett fejlesztési támogatása 
+eszközbeszerzésekre a Város 2015. évi költségvetéséről szóló 9/2015. (III.03) önkormányzati 
+rendelete 3/A melléklete alapján.  
+ 
+Előző éveket érintő passzív időbeli elhatárolások 
+A költségek passzív időbeli elhatárolásának előző éveket érintő tétele 271 ezer Ft értékben 2014 évi 
+behajtási költségátalány.  
+A halasztott bevételek előző éveket érintő tételei között szerepel az EU-s pályázati támogatás 
+kötelező éves elszámolásai alapján az EU által kifizetett támogatási összegek 15.746 ezer Ft 
+értékben, amely tételek 2011, 2013 és 2014 éveket érintik. 
+ 
+ 
+III. Eredménykimutatáshoz kapcsolódó információk 
+ 
+Az értékesítés nettó árbevétele 1.271.028 ezer Ft, az előző évinél (1.673.014 ezer Ft) 401.986 ezer 
+Ft-tal alacsonyabb összeg, ez 24%-os csökkenést jelent.  
+ 
+Értékesítés nettó árbevétele ágazatonként 
+ 
+ 2014. év  2015. év 
+Közterület fenntartás 229.241  30.351 
+Gondnokság és épület fenntartás 137.772 103.026 
+Központi irányítás 11.471  942 
+Parkolás 150.700  95.833 
+Köztisztaság és hulladékgazdálk. 468.720 413.556 
+Távfűtés és energetika 330.915  317.742 
+Informatika 39.364  7.938 
+Közétkeztetés 304.885  301.640 
+ Összesen: 1.673.014  1.271.028 
+*Adatok ezer Ft-ban 
+ 
+A fenti táblázatban szereplő adatok a munkaszámos nyilvántartásból kerültek kigyűjtésre. 
+ 
+A Társaság elkészítette a távfűtés és energetikai ágazat, illetve a hulladékgazdálkodás önálló 
+beszámolóját. A számviteli törvény szerinti összköltség-eljárással készítendő „A” változatú20 
+ 
+eredménykimutatás került szétbontásra. A bevételekre és ráfordításokra alkalmazott felosztási 
+technikát (vetítési alap) a mellékletben csatolt táblázat mutatja be  
+ 
+Egyéb bevételek 
+ 
+Az egyéb bevételek összege 742.138 ezer Ft, az előző évinél (291.709 ezer Ft) 450.435 ezer Ft-tal 
+több, ez 254%-os növekedés.  
+ 
+ 
+ 
+ 
+ 
+2014. év 
+Előző 
+éveket 
+érintő 
+tételek 2015. év 
+Eszköz értékesítés bevétele 5.700   215 
+Készletek leltárkülönbözete 
+Káreseményekkel kapcs. bevétel 
+ 
+512 
+ 
+476 
+Kapott bírság, kötbér, kártérítés 372   91 
+Kapott késedelmi kamat 1.498   1.060 
+Kerekítési különbözet 39   9 
+Leírt követelések 3.219   - 
+Behajtással kapcs. egyéb bevételek 3.412  7.625 
+Lízing szerződés támogatás Önk. 66.663  - 
+Működési támogatás Önkorm. 119.200  645.606 
+Távhő támogatás 86.213  -22.709 79.238 
+Concerto pályázati támogatás egyéb 
+bevételként könyvelt előző évi tételei 
+2011,2013,2014 éveket érintően 
+ -14.810 
+ 
+Energiaadó visszaigénylés 1.511   1.620 
+Költségtérítés Concerto program 1.224  - 
+Szúnyoggyérítési támogatás   996 
+OEP jutalék 229   368 
+Céltartalék feloldás 1.723   3.227 
+Terven felüli értékcs. visszaírása   1.100 
+Beruházási, fejl. támogatás feloldása   365 
+ Egyéb bevétel 142  6 142 
+Összesen: 291.703 -37.513 742.138 
+*Adatok ezer Ft-ban 
+ 
+2015-ben a tulajdonostól kapott kompenzáció értéke 645.606 ezer Ft. A két év viszonylatában 
+átrendeződés figyelhető meg a belföldi értékesítés árbevétele és az egyéb bevételek között. Míg 
+2014-ben a működési költségeket kiszámláztuk a tulajdonos Önkormányzat felé, addig 2015-ben 
+már közszolgáltatási kompenzációval biztosította az Önkormányzat ugyanezen feladatok ellátását. 
+ 
+Az előző éveket érintő tételek között szerepel a 2014 évi 11-12. havi távhő támogatás duplán 
+elszámolt összege – 22.709 ezer Ft értékben, a szállítói oldalon az analitika és a főkönyv21 
+ 
+eltérésének rendezése 6 ezer Ft értékben és EU-s pályázati támogatásként kapott egyéb bevételként 
+elszámolt összegek 14.810 ezer Ft értékben. 
+ 
+ 
+Anyagjellegű ráfordítások 
+ 
+ 
+ 
+ 
+ 
+2014. év 
+Előző 
+éveket 
+érintő 
+tételek 2015. év 
+Anyagköltség 524.760   604.127 
+Igénybevett szolgáltatások értéke  
+(előző éveket érintő tétel 71 ezer Ft 
+2013 évet érintő tétel, 27 ezer Ft 2014 
+évet érintő tétel) 
+423.340 
+ 
+ 
+ 
+98 
+438.333 
+Egyéb szolgáltatások értéke (előző 
+éveket érintő tétel 2014 évi) 
+32.943 188 
+32.326 
+Eladott áruk beszerzési értéke 61.779  42.965 
+Eladott (közvetített) szolgáltatások ért 95.885  78.093 
+Összesen: 1.138.707 286 1.195.844 
+*Adatok ezer Ft-ban 
+ 
+ 
+Az előző éveket érintő tételek között oktatási költség (2013 évet érintő), UPC számla (2014 évet 
+érintő tétel) és hatósági, igazgatási eljárási díjak (2014 évet érintő tétel) költsége szerepel. 
+ 
+ 
+Egyéb ráfordítás 
+ 
+ 
+ 
+ 
+ 
+2014. év 
+Előző 
+éveket 
+érintő 
+tételek 2015. év 
+Értékesített eszközök kivezetése 5.700  1.777 
+Készletek leltárkülönbözete 435   453 
+Selejtezett készletek, eszközök 76   2.141 
+Káreseménnyel kapcsolatos kifizetés 138   
+Bírság, kötbér, késedelmi kamat (előző 
+évi tétel 2014 évet érint) 
+ 
+5.631 
+ 
+364 21.009  
+Árfolyamveszteség 6.328   - 
+Behajtási költségátalány (előző évi tétel 
+2014 évet érint) 
+  
+271 1.698 
+Kerekítés 45   15 
+Behajthatatlan követelés 5   6.080 
+Elévült, elengedett követelés 102   - 
+Követelések értékvesztése 3.343   3.326 
+Környezet terhelési díj (előző évi tétel 
+2014 évet érint) 
+ 
+15 
+ 
+5 24 
+Céltartalék képzése   5.000 
+Terven felüli értékcsökkenés   47.98422 
+ 
+Gépjármű súlyadó 2.276   2 275 
+Ingatlan adó (előző évi tétel 2013,2014 
+évet érint) 
+ 
+1.421 
+ 
+892 1.924 
+Ingatlan adó Mezőkövesd 43   43 
+Pótlék helyi adóra 153   - 
+Helyi iparűzési adó 20.143   11.263 
+Innovációs járulék (előző évi tétel 2014 
+évi) 
+  
+3.022 1.689 
+Folyószámla rendezés különbözete 2.944  527 
+Egyéb ráfordítás   18 
+Összesen 48.798  4.554 107.246 
+    
+    
+*Adatok ezer Ft-ban 
+ 
+Az egyéb ráfordítások között előző éveket érintő tételek között szerepel: 
+ 
+- 2014 évi innovációs járulék 3.022 ezer Ft értékben  
+- 2013 és 2014 évi telekadó 503 ezer Ft értékben 
+- 2015-ös üzleti évet megelőző időszakot/ időszakokat érintő építményadó 389 ezer Ft értékben 
+- 2014 évi behajtási költségátalány igény 271 ezer Ft értékben 
+- 2015-ös üzleti évet megelőző időszakot/ időszakokat érintő késedelmi pótlék helyi adókra 364 
+ezer Ft értékben 
+- 2014 évi levegőterhelési díj 5 ezer Ft értékben 
+ 
+ 
+Pénzügyi műveletek bevételei 
+ 
+  
+ 
+2014. év 
+Előző 
+éveket 
+érintő 
+tételek 
+ 
+ 
+2015. év 
+Egyéb kapott kamat, kamatjellegű 
+bevétele: 
+2 398  1.979 
+Pénzügyi műveletek egyéb bevételei: 141 295 406 
+Összesen: 2 539  295 2.385 
+*Adatok ezer Ft-ban 
+ 
+ 
+Az előző éveket érintő tételek között az EU-s pályázati támogatás 2012. évi el nem számolt 
+átértékelésének árfolyamnyeresége szerepel 295 ezer Ft értékben.23 
+ 
+Pénzügyi műveletek ráfordításai 
+ 
+ 2014. év  Előző éveket 
+érintő tételek 
+2015. év 
+Kölcsönök, hitelek, egyéb fiz. 
+kamatok 
+4.168   
+Pénzügyi lízing kamata  17.341    
+Fizetendő kamatok, kamatjellegű ráf.   14.283 
+Pénzügyi műveletek egyéb 
+ráfordításai 
+ 1.232 153 
+Összesen: 21.509  1.232 14.436 
+*Adatok ezer Ft-ban 
+ 
+Az előző éveket érintő tételek között szerepel az EU-s pályázati támogatás 2011, 2013 és 2014 évi 
+átértékeléséből származó el nem számolt árfolyam különbözetek (árfolyamveszteségek) 1.232 ezer 
+Ft értékben. 
+ 
+Rendkívüli bevétel  
+ 
+  
+ 
+2014. év 
+Előző 
+éveket 
+érintő 
+tételek 
+ 
+ 
+2015. év 
+Rendkívüli bevétel 7.304  -2.482 1.823 
+Összesen: 7.304  -2.482 1.823 
+ 
+ 
+Előző éveket érintő tételként a 2014-es üzleti évben rendkívüli bevétel soron a CONCERTO 
+program támogatásából 3 024 ezer Ft jogcímen elszámolt összegből 2.482 ezer Ft nem EU-s 
+pályázati pénzből megvalósuló eszközbeszerzéshez kapcsolódott. Így az ezzel kapcsolatosan 
+elszámolt értékcsökkenés arányos bevétel feloldása helytelen volt.  
+ 
+2015-ös üzleti évben a rendkívüli bevételek között az EU-s pályázati támogatásból megvalósult 
+eszközök 2015. évi értékcsökkenésének arányában feloldott bevételek, illetve fejlesztési 
+támogatásból beszerzett eszközök 2015. évben elszámolt értékcsökkenés arányos bevételének 
+feloldása található 1.823 ezer Ft értékben.24 
+ 
+ 
+Társasági adó elszámolása 
+ 
+TÁRSASÁGI ADÓ 2014. év  
+Előző 
+éveket 
+érintő 
+tételek 
+2015. év 
+1.    Adózás előtti eredmény 1.405 
+70870 
+-45.772 -171.331 
+2.    Adóalap növelő tételek 71.359   124.317 
+Számviteli Törvény által megengedett elszámolt amortizáció 60.156  53.801 
+Jövőbeni kötelezettségekre képzett céltartalék 3.227   5.000 
+Elszámolt értékvesztés 3.343   3.326 
+Terven felüli értékcsökkenés 1.564   47.984 
+Elévült követelés 102    
+Behajthatatlan követelés  5   6.080 
+Bírság, pótlék 18   7.599 
+Egyéb növelő jogcímek 2.944   527 
+3.    Adóalapot csökkentő tételek 70.342   53.128 
+Társasági Adótörvény által megengedett elszámolt amortizáció 62.347  49.901 
+Képzett céltartalék felhasználása 4.951   3.227 
+Céltartalék feloldás    
+Egyéb csökkentő jogcímek  (előző évi veszteség) 3.044    
+4. Adóalap 2.422   -100.142 
+Jövedelemminimum megállapítása 
+ 
+   
+Összes bevétel   2.017.374 
+Adóalap jövedelemminimum alapján (2%)   40.347 
+5. Adófizetési kötelezettség 242  -3.249 4.034 
+*Adatok ezer Ft-ban 
+ 
+A Társaság 2015. évi eredménye után fizetendő társasági adó 4.034 ezer Ft.  
+Az előző éveket érintő eredményhatások következtében a társasági adókötelezettség -3.249 ezer Ft. 
+ 
+IV. Tájékoztató adatok 
+ 
+A tárgyévi munkavállalói létszám, bér, személyi jellegű egyéb kifizetésének bemutatása 
+ 
+Az statisztikai állományi létszám: 270 fő  
+ebből:                                    fizikai 208 fő 
+            szellemi 62 fő 
+ 
+  2014. 2015. 
+Megnevezés eFt  eFt 
+Bérköltség 492.565  572.129 
+Személyi jellegű egyéb kifizetés 76.196  90.193 
+Bérjárulékok 133.660  157.874 
+Összesen: 702.421  820.19625 
+ 
+A bérköltség változása a 2014. évhez képest 16%-os növekedést mutat. Ez egyrészt a 
+munkavállalók létszámának emelkedéséből (12%), másrészt a minimálbér növekedéséből adódik. 
+ 
+Zálogjoggal vagy hasonló jogokkal biztosított kötelezettségek 
+ 
+A Budapest Bank Zrt-vel kötött kölcsönszerződés kötelezettsége miatt a 2000 Szentendre, 
+Szabadkai u. 9. szám alatti ingatlan jelzálogjoggal terhelt. 
+ 
+ 
+Környezetvédelmet szolgáló tevékenység bemutatása 
+ 
+ 
+A hulladéktömörítő berendezéssel - a hulladék térfogatának csökkentésével- a hulladékszállítási 
+(ártalmatlanítóba) gyakoriságot is csökkenti a társaság, így ennek során a károsanyag-kibocsátás is 
+csökken.  
+ 
+A csomagolási hulladékok előkezelő válogatása, illetve bálázása szintén szolgálja a környezet 
+védelmét. 
+ 
+ A Hulladékudvar veszélyes hulladék nyitókészlete 2015.01.01-én 3061 kg volt, 2015 évi záró 
+mennyisége 2855 kg.26 
+ 
+ 
+V. Cash Flow kimutatás 
+ 
+Tényező 
+Bázis év Tárgy év 
+2014.12.31 2015.12.31 
+I.   Szokásos tevékenységből származó pénzeszköz-változás  
+     (Működési cash flow)   -10 084    204.172    
+1.      Adózás előtti eredmény ±  1 405 -207.103 
+2.      Elszámolt amortizáció +  61 720 50.983 
+3.      Elszámolt értékvesztés és visszaírás +  -3 342 49.024 
+4.      Céltartalékképzés és -felhasználás különbözete ±  -1 724 1 773 
+5.      Befektetett eszközök értékesítésének eredménye ± 0 1.562 
+6.      Szállítói kötelezettség változása ±  35 360 67.526 
+7.      Egyéb rövid lejáratú kötelezettségek változása ±  96 773 151.169 
+8.      Passzív időbeli elhatárolások változása ±  -219 024 -58.206 
+9.      Vevőkövetelés változása ±  78 062 65.164 
+10.     Forgóeszközök (vevőkövetelés és pénzeszköz nélkül) változása ± -30 249 80.333 
+11.     Aktív időbeli elhatárolások változása ±  -29 065 2.732 
+12.     Fizetett, fizetendő adó (nyereség után) -  0 -785 
+13.     Fizetett, fizetendő osztalék, részesedés -  0 0 
+II.  Befektetési tevékenységből származó pénzeszközváltozás 
+     (Befektetési cash flow)   --45 164 -119.637  
+14.     Befektetett eszközök beszerzése -  -45 164 -119.852 
+15.     Befektetett eszközök eladása +    215 
+16.     Kapott osztalék, részesedés +              -       
+III. Pénzügyi műv. szárm. Pénzeszközváltozás 
+     (Finanszírozási cash flow)   11 450 
+ 
+-78.901 
+ 
+17.     Értékelési tartalék változása +  0 0 
+18.     Kötvény, hitelviszonyt megtestesítő értékpapír kibocsátásának 
+          bevétele 
++  0 
+19.     Hitel és kölcsön felvétele +  
+ 
+ 
+ 
+ 
+20.     Hosszú lejáratra nyújtott kölcsönök és elhelyezett bankbetétek  
+          törlesztése, megszüntetése, beváltása 
++   
+21.     Véglegesen kapott pénzeszköz +  182 307  
+22.     Részvénybevonás, tőkekivonás (tőkeleszállítás) -   
+23.     Kötvény és hitelviszonyt megtestesítő értékpapír visszafizetése -   
+24.     Hitel és kölcsön törlesztése, visszafizetése  -  -124 883 -78.901 
+25.     Hosszú lejáratra nyújtott kölcsönök és elhelyezett bankbetétek -   
+26.     Véglegesen átadott pénzeszköz -    
+27.     Alapítókkal szembeni, illetve egyéb hosszú lejáratú   
+kötelezettségek változása 
++ -45 974 0 
+IV.  Pénzeszközök változása (± I ± II ± III )   ± -43 798 5.634 
+Pénzeszközök változása a mérlegben       -43 798 5.634 
+*Adatok ezer Ft-ban27 
+ 
+ 
+VI. Pénzügyi, vagyoni és jövedelmezőségi helyzet értékelése 
+ 
+Eredmény és jövedelmezőség 
+ 
+ 
+AZ EREDMÉNY FŐBB ÖSSZETEVŐI   2014. 
+Előző 
+éveket 
+érintő 
+tételek 2015.  
+ 
+ 
+        
+Üzemi tevékenység eredménye    13.071 -42.353 -161.103 
+Pénzügyi műveletek eredménye    -18.970 -937 -12.051 
+Rendkívüli eredmény    7.304 -2.482 1.823 
+      
+Adózás előtti eredmény összesen       1.405 -45.772 -171.331 
+      
+Adózott eredmény    1.405 -42.523 -175.365 
+      
+Mérleg szerinti eredmény       1.405 -42.523 -175.365 
+ *Adatok ezer Ft-ban 
+         
+  
+  
+ 
+         
+MUTATÓ 
+  
+MUTATÓ 
+  
+ 
+2014. 
+Előző 
+éveket 
+érintő 
+tételek 2015.  MEGNEVEZÉS SZÁMÍTÁSA 
+ 
+      Üzemi 
+tevékenység. 
+eredménye 
+        
+Árbevétel arányos üzemi eredmény      0,78% - -12,7% 
+  
+Értékesítés nettó 
+árbevétele 
+ 
+ 
+ 
+ 
+           
+Tőkearányos adózott eredmény   
+Adózott 
+eredmény   
+ 
+0,26% 
+ 
+1 -52,8%  
+    Saját tőke       
+           
+Eszközhatékonyság   
+Adózott 
+eredmény   
+ 
+ 
+ 
+ 
+    
+Teljes 
+eszközállomány   
+ 
+0,09% 
+ 
+218,5% -12,7%28 
+ 
+Pénzügyi helyzet rövidtávú mutatói 
+ 
+ 
+MUTATÓ 
+  
+MUTATÓ 
+  2014. 2015.  MEGNEVEZÉS SZÁMÍTÁSA 
+           
+Likviditási mutató   Forgóeszközök       
+    Rövid lejáratú köt.   0,57% 0,36  
+          
+Likviditási gyorsráta   
+Pénzeszközök + 
+ért.pap.+követelések   0,56% 0,35  
+    Rövid lejáratú köt.      
+          
+Készpénzlikviditás   
+Pénzeszközök + 
+ért.pap.   0,01% 0,02  
+    Rövid lejáratú köt.      
+          
+Nettó működő tőke   Forgóeszk. –   -327.465eFt -532.187eFt  
+    Rövid lejáratú köt.      
+          
+Vevő kintlévőség napokban   Záró vevőállomány      
+  Átlagos napi árbevétel 87,65% 96,7nap  
+          
+Tőkeszerkezeti mutató    Saját tőke      
+    Kötelezettségek   63,78% 0,38  
+          
+Saját tőke - jegyzett tőke aránya   Saját tőke   209,66% 1,29 
+    Jegyzett tőke      
+          
+Befektetett eszközök 
+fedezettsége   Saját tőke   52,88% 0,32  
+    Befektetett eszközök       
+          
+Vagyonszerkezet   Befektetett eszközök    230,58% 343,84%  
+    Forgóeszközök      
+          
+Befektetett eszközök aránya   Befektetett eszköz   67,72% 75,17%  
+  Teljes eszközállomány29 
+ 
+Pénzügyi helyzet 
+ 
+A likviditási mutató arra a kérdésre keresi a választ, hogy egy társaság mennyiben képes eleget 
+tenni rövidlejáratú kötelezettségeinek a rendelkezésre álló forgóeszközei felhasználásával. A 
+társaság rövidlejáratú eszközei a normális üzletmenet során rövid időn belül várhatóan 
+pénzeszközzé fognak válni, amelyek lehetővé teszik a forgóeszközökkel szemben 
+álló kötelezettségek teljesítését. A hazai viszonylatokban elfogadott arányszám 1,3, vagyis a 
+Társaság likviditási mutatója egyértelmű jelzője annak, hogy likvid gondokkal küzd a Társaság. 
+ 
+2015. évben romlott a likviditási mutatónk.  
+ 
+A likviditási gyorsráta a vállalkozás rövid távú fizetőképességét méri. Az arányszám megmutatja 
+azt, hogy a társaság hamarosan lejáró kötelezettségeire milyen arányban nyújtanak fedezetet a 
+gyorsan készpénzzé tehető eszközök. Ennek hazai mércéje 0,7, vagyis ezen mutatószám alapján is 
+kitűnik a Társaság rossz likviditási helyzete. 
+ 
+A Társaság kritikus likviditási helyzetéhez nagyban hozzájárul a vevők rendkívül rossz fizetési 
+hajlandósága, amely a vevőkintlévőség napokban meghatározott mutatójában is megnyilvánul. 
+ 
+A tőkeszerkezet egyik mutatója a saját tőke/jegyzett tőke arány. E tekintetben nincs szó 
+tőkevesztésről a Társaságnál, lévén a mutató értéke 1 feletti. 
+ 
+A befektetett eszközök fedezettségét mérő mutatószám azt mutatja, hogy az összes befektetett 
+eszközt milyen arányban finanszírozza a saját tőke. Kedvező, ha a mutató minél nagyobb, mert ez 
+azt jelenti, hogy a saját források egyre nagyobb hányadát finanszírozzák a befektetett eszközöknek, 
+ami azonban a Társaság esetében nem mondható el.  
+ 
+A készpénzlikviditás, nettó működő tőke, vevőkintlévőség napokban és a tőkeszerkezeti mutatók a 
+2014. évet érintően feltételezhetően tévesen kerültek rögzítésre, ezért a 2015. év adataival 
+sajnálatos módon nem összehasonlíthatók.30 
+ 
+ 
+MUTATÓ 
+MEGNEVEZÉSE MUTATÓ SZÁMÍTÁSA 2014. 2015. 
+    
+Saját tőke 
+      
+Tárgyi eszközök 
+fedezettsége     53,15% 0,32 
+ Tárgyi eszközök     
+            
+      
+ 
+ 
+Vagyoni helyzet 
+ 
+A tárgyi eszközök fedezettségét vizsgálva megállapítható, hogy a tárgyi eszközök könyv szerinti 
+értékének 32%-át fedezi a saját tőke. Azt jelzi, hogy a befektetett eszközökön belül a tárgyi 
+eszközök finanszírozására - közvetlenül a termelésben résztvevő tartósan befektetett eszközökre - a 
+saját tőke 32%-os mértékben nyújt fedezetet.  
+ 
+ 
+ 
+Szentendre, 2016. április 26. 
+ 
+        Mandula Gergely  
+  vezérigazgató31 
+ 
+EREDMÉNYKIMUTATÁS 2015. évHulladékgazdálkodás DivízióVárosi Szolgáltató Nonprofit Zrt. 2000 Szentendre, Szabadkai u. 9.Adószám: 10822612-2-13*Adatok eFt-banHulladékgazdálkodás 2014.Cégszintű 2014Hulladékgazdálkodás 2015.Előző éveket érintő tételekCégszintű 2015.1.1 Belföldi értékesítés nettó árbevétele 413 656 1 673 014 419 173 1 271 0282.1 Export értékesítés nettó árbevétele1. Értékesítés nettó árbevétele 413 656 1 673 014419 1731 271 0283. Saját termelésű készletek állományváltozása4. Saját előállítású eszközök aktivált értéke 1 919 1 876II. Aktivált saját teljesítmények értékeIII. Egyéb bevételek 28 867 291 703 51 944 -37 513 742 1385. Anyagköltség 35 511 524 760 36 885 604 1276. Igénybe vett anyagjellegű szolgáltatások értéke 249 442 423 340 258 984 98 438 3337. Egyéb szolgáltatások értéke 12 697 32 943 12 984 188 32 3268. Eladott áruk beszerzési értéke 1 455 61 779 514 42 9659. Eladott (közvetített) szolgáltatások 1 668 95 885 575 78 093IV. Anyagjellegű ráfordítások 300 774 1 138 707 309 942 286 1 195 84410. Bérköltség 112 978 492 565 127 902 572 12911. Személyi jellegű egyéb ráfordítás 17 015 76 196 16 905 90 19312. Bérjárulékok 30 817 133 660 35 014 157 874V. Személyi jellegű ráfordítások 160 809 702 421 179 821 820 196VI. Értékcsökkenési leírások 10 924 61 720 6 538 50 983VII. Egyéb ráfordítások 8 758 48 798 17 463 4 554 107 246ebből értékvesztés9 406A. Üzemi tevékenység eredménye -36 823 13 071 -40 772 -42 353 -161 10313. Kapott osztalék, részesedésebből kapcsolt vállalkozástól kapott14. Részesedés ért. árfolyamveszteségeebből kapcsolt vállalkozástól kapott15. Kapott kamat, kamatjellegű bevételebből kapcsolt vállalkozástól kapott16. Egyéb kapott kamat, kamatjellegű bevétel 2 398 609 1 979ebből kapcsolt vállalkozástól kapott17. Pénzügyi műveletek egyéb bevételei 5 141 295 406ebből értékelési különbözetVIII. Pénzügyi műveletek bevételei 5 2 539 609 295 2 38518. Befektetett pü-i eszközök árfolyamveszteségeebből kapcsolt vállalkozásnak adott19. Fizetett kamat, kamatjellegű kifizetés 21 509 1 078 14 283ebből kapcsolt vállalkozásnak adott20. Pénzügyi befektetések értékvesztése21. Pénzügyi műveletek egyéb ráfordításai 885 1 232 153ebből értékelési különbözetIX. Pénzügyi műveletek ráfordításai 885 21 509 1 078 1 232 14 436B. Pénzügyi műveletek eredménye -880 -18 970 -469 -937 -12 051C. Szokásos vállalkozási eredmény -37 704 -5 899 -41 241 -43 290 -173 154X. Rendkívüli bevételek7 304 -152 -2 482 1 823XI. Rendkívüli ráfordítások27 0D. Rendkívüli eredmény -27 7 304 -152 -2 482 1 823E. Adózás előtti eredmény -37 730 1 405 -41 394 -45 772 -171 331XII. Adófizetési kötelezettség0 840 -3 249 4 034F. Adózott eredmény -37 730 1 405 -42 234 -42 523 -175 36522. Eredménytart. Igénybevét. osztalék 0 023. Fizetett (jóváhagyott) osztalék 0 0G. Mérleg szerinti eredmény -37 730 1 405 -42 234 -42 523 -175 365Szentendre, 2016.04.26.32 
+ 
+Városi Szolgáltató Nonprofit Zrt. 2015. MÉRLEG - ESZKÖZÖKHulladékgazdálkodás Divízió2000 Szentendre, Szabadkai u. 9.Adószám: 10822612-2-13* Adatok e Ft-banTétel megnevezéseHulladék gazdálkodás 2014.Cég összesen 2014.Hulladék gazdálkodás 2015.Előző éveket érintő tételekCég összesen 2015.A. Befektetett eszközök 137 358 1 018 875 119 401 1 038 397I. lmmateriális javak 15 5 240 90 0 3 2011. Alapítás-átszervezés aktivált értéke002. Kísérleti fejlesztés aktivált értéke003. Vagyoni értékű jogok 154 761902 9134. Szellemi termékek4792885. Üzleti vagy cégérték006. Immateriális javakra adott007. Immateriális javak értékhelyesbítése00II. Tárgyi eszközök 137 343 1 013 635 119 311 0 1 035 1961. Ingatlanok 34 193404 09618 981401 7662. Műszaki berendezések, felszerelések, 7 981 140 278 5 521 166 2483. Egyéb berendezések, felszerelések, 1 298 5 393 938 10 9274. Tenyészállatok005. Beruházások21 81612 7486. Beruházásra adott előleg 07. Tárgyi eszközök értékhelyesbítése93 870442 05293 870443 507III. Befektetett pénzügyi eszközök0 0 0 01. Tartós részesedés kapcsolt 0 02. Tartósan adott kölcsön kapcsolt 0 03. Egyéb tartós részesedés004. Tartósan adott kölcsön egyéb 0 05. Egyéb tartósan adott kölcsön006. Tartós hitelviszonyt m. értékpapír007. Befektetett pénzügyi eszközök 0 08. Befektetett pénzügyi eszközök 0 0B. Forgóeszközök 93 065 441 860 114 021 -19 460 301 997I. Készletek671 6 760 610 0 8 9811. Anyagok6713 6183 7262. Befejezetlen termelés, félkész 0 03. Állatok004. Késztermékek005. Áruk3 1426105 2556. Készletre adott előlegek00II. Követelések 90 442 425 904 109 904 -19 460 278 1861. Követelések áruszállításból és 85 316 325 808 104 969 257 3182. Követelés kapcsolt vállalkozással 0 03. Követelés egyéb részesedésű 0 04. Váltókövetelések005. Egyéb követelések5 126100 0964 935-19 46020 8686. Követelések értékelési különbözete007. Származékos ügyletek pozitív 0 0III. Értékpapírok0 0 0 01. Részesedés kapcsolt vállalkozásban002. Egyéb részesedés 003. Saját részvények, üzletrészek004. Forgatási célú hitelv. M. értékp.005. Értékpapírok értékelési különbözete00IV. Pénzeszközök 1 953 9 196 3 507 0 14 8301. Pénztár, csekkek5152 4256632 805 2. Bankbetétek1 4386 7712 84412 025C. Aktív időbeli elhatárolások 9 285 43 725 15 860 0 40 9931. Bevételek aktív időbeli elhatárolása8 91341 97515 13840 2712. Költségek, ráfordítások Időbeli 372 1 750 722 7223. Halasztott ráfordítás000ESZKÖZÖK ÖSSZESEN: 239 708 1 504 460 249 283 -19 460 1 381 387Szentendre, 2016.04.26.33 
+ 
+Városi Szolgáltató Nonprofit Zrt. 2015. MÉRLEG - FORRÁSOKHulladékgazdálkodás Divízió2000 Szentendre, Szabadkai u. 9.Adószám: 10822612-2-13* Adatok e Ft-banTétel megnevezéseHulladék gazdálkodás 2014.Cég összesen 2014.Hulladék gazdálkodás 2015.Előző éveket érintő tételCég összesen 2015.D. Saját tőke48 111 538 826 9 159 -42 523 332 393I. Jegyzett tőke13 621257 00013 621257 000ebből visszavásárolt tul. Részesedés000II. Jegyzett, de be nem fizetett tőke000III. Tőketartalék1 85134 9281 85134 928IV. Eredménytartalék-23 766-201 559-61 496-42 523-242 677V. Lekötött tartalék2655 0003 54715 000VI. Értékelési tartalék93 870442 05293 870443 507VII. Mérleg szerinti eredmény-37 7301 405-42 234-175 365E. Céltartalékok685 3 227 5 000 0 5 0001. Céltartalék várható kötelezettségre6853 2275 0000 2. Céltartalék jövőbeni kötelezettségre005 000 3. Egyéb céltartalék000F. Kötelezettségek143 494 739 103 199 408 7 046 878 896I. Hátrasorolt kötelezettségek0 0 0 01. Hátrasorolt köt. Egyéb gazdálkodóval 00 02. Hátrasorolt köt. egyéb rész. vagy váll. 00 03. Hátrasorolt köt. Kapcsolt váll. szemben  000II. Hosszú lejáratú kötelezettségek9 495 75 466 0 0 44 7121. Hosszú lejáratra kapott kölcsönök0002. Átváltható kötvények 0003. Tartozások kötvénykibocsájtásból 0004. Beruházási és fejlesztési hitel 0005. Egyéb hosszúlejáratú hitelek0006. Tartós kötelezettség kacsolt váll. 00 07. Tartós kötelezettség egyéb r. váll. 00 0 8. Egyéb hosszúlejáratú kötelezettség9 49575 46644 712III. Rövid lejáratú kötelezettségek133 999 663 637 199 408 7 046 834 1841. Rövid lejáratú kölcsönök 1697971887972. Rövid lejáratú hitelek13 946190 55571 249142 4083. Vevőktől kapott előlegek0015 1194. Kötelezettségek áruszállításból, 95 756358 663 85 527 483 426 1885. Váltótartozások0006. Rövid lejáratú kötelezettségek kapcsolt 00 07. Rövid lejáratú köt. egyéb rész. v. váll. 0008. Egyéb rövid lejáratú kötelezettség 24 128113 62242 4436 563249 6729. Kötelezettségek értékelési különbözete0010. Származékos üzlet negatív ért. kül.00G. Passzív időbeli elhatárolások47 419 223 304 35 716 16 017 165 0981. Bevételek passzív időbeli elhatárolása 002. Költségek, ráfordítások p. időbeli 47 419223 30435 716271 128 1763. Halasztott bevételek15 74636 922FORRÁSOK ÖSSZESEN:239 709 1 504 460 249 283 -19 460 1 381 387Szentendre, 2016.04.26.34 
+ 
+EREDMÉNYKIMUTATÁS 2015. évFűtőmű DivízióVárosi Szolgáltató Nonprofit Zrt. 2000 Szentendre, Szabadkai u. 9.Adószám: 10822612-2-13*Adatok eFt-banFűtőmű 2014. Cégszintű 2014Fűtőmű Előző éveket érintő tételFűtőmű 2015Cégszintű Előző éveket érintő tételekCégszintű 2015.1.1 Belföldi értékesítés nettó árbevétele 330 915 1 673 014 324 305 1 271 0282.1 Export értékesítés nettó árbevétele 01. Értékesítés nettó árbevétele 330 915 1 673 014 0 324 305 0 1 271 0283. Saját termelésű készletek állományváltozása 0 04. Saját előállítású eszközök aktivált értéke -360 0 0II. Aktivált saját teljesítmények értéke0 0III. Egyéb bevételek 111 521 291 703 -22 709 81 269 -37 513 742 1385. Anyagköltség 250 535 524 760 281 732 604 1276. Igénybe vett anyagjellegű szolgáltatások értéke 73 622 423 340 48 446 98 438 3337. Egyéb szolgáltatások értéke 6 468 32 943 7 091 188 32 3268. Eladott áruk beszerzési értéke 0 61 779 315 42 9659. Eladott (közvetített) szolgáltatások 486 95 885 415 78 093IV. Anyagjellegű ráfordítások 331 111 1 138 707 0 337 998 286 1 195 84410. Bérköltség 56 591 492 565 55 891 572 12911. Személyi jellegű egyéb ráfordítás 8 096 76 196 6 768 90 19312. Bérjárulékok 17 063 133 660 17 389 157 874V. Személyi jellegű ráfordítások 81 751 702 421 0 80 049 820 196VI. Értékcsökkenési leírások 23 941 61 720 0 23 628 50 983VII. Egyéb ráfordítások 9 896 48 798 5 62 178 4 554 107 246ebből értékvesztés0 9 406A. Üzemi tevékenység eredménye -4 624 13 071 -22 714 -98 279 -42 353 -161 10313. Kapott osztalék, részesedés 0 0ebből kapcsolt vállalkozástól kapott 0 014. Részesedés ért. árfolyamvesztesége 0 0ebből kapcsolt vállalkozástól kapott 0 015. Kapott kamat, kamatjellegű bevétel 0 0ebből kapcsolt vállalkozástól kapott 0 016. Egyéb kapott kamat, kamatjellegű bevétel 10 2 398 537 1 979ebből kapcsolt vállalkozástól kapott 017. Pénzügyi műveletek egyéb bevételei 141 295 406ebből értékelési különbözet 0 0VIII. Pénzügyi műveletek bevételei 10 2 539 0 537 295 2 38518. Befektetett pü-i eszközök árfolyamvesztesége 0 0ebből kapcsolt vállalkozásnak adott 0 019. Fizetett kamat, kamatjellegű kifizetés 18 226 21 509 14 279 14 283ebből kapcsolt vállalkozásnak adott 0 020. Pénzügyi befektetések értékvesztése 0 021. Pénzügyi műveletek egyéb ráfordításai 0 1 232 153ebből értékelési különbözet 0 0IX. Pénzügyi műveletek ráfordításai 18 226 21 509 0 14 279 1 232 14 436B. Pénzügyi műveletek eredménye -18 215 -18 970 0 -13 742 -937 -12 051C. Szokásos vállalkozási eredmény -22 839 -5 899 -22 714 -112 021 -43 290 -173 154X. Rendkívüli bevételek7 304 -2 482 1 823XI. Rendkívüli ráfordítások26 0 0D. Rendkívüli eredmény -26 7 304 0 0 -2 482 1 823E. Adózás előtti eredmény -22 866 1 405 -22 714 -112 021 -45 772 -171 331XII. Adófizetési kötelezettség0 824 -3 249 4 034F. Adózott eredmény -22 866 1 405 -22 714 -112 845 -42 523 -175 36522. Eredménytart. Igénybevét. osztalék 0 023. Fizetett (jóváhagyott) osztalék 0 0G. Mérleg szerinti eredmény -22 866 1 405 -22 714 -112 845 -42 523 -175 365Szentendre, 2016.04.26.35 
+ 
+Városi Szolgáltató Nonprofit Zrt. 2015. MÉRLEG - ESZKÖZÖKFűtőmű Divízió2000 Szentendre, Szabadkai u. 9.Adószám: 10822612-2-13* Adatok e Ft-banTétel megnevezéseFűtőmű 2014. Cég összesen 2014.Előző éveket érintő tételekFűtőmű 2015. Előző éveket érintő tételekCég összesen 2015.A. Befektetett eszközök 298 346 1 018 875 0 230 960 0 1 038 397I. lmmateriális javak 1 021 5 240 0 863 0 3 2011. Alapítás-átszervezés aktivált értéke2. Kísérleti fejlesztés aktivált értéke3. Vagyoni értékű jogok 1 0214 7616272 9134. Szellemi termékek4792362885. Üzleti vagy cégérték6. Immateriális javakra adott7. Immateriális javak értékhelyesbítéseII. Tárgyi eszközök 297 325 1 013 635 0 230 098 0 1 035 1961. Ingatlanok 119 445404 096117 062401 7662. Műszaki berendezések, felszerelések, 83 909 140 278 18 251 166 2483. Egyéb berendezések, felszerelések, 119 5 393 933 10 9274. Tenyészállatok0 05. Beruházások21 81612 7486. Beruházásra adott előleg 0 07. Tárgyi eszközök értékhelyesbítése93 852442 05293 852443 507III. Befektetett pénzügyi eszközök1. Tartós részesedés kapcsolt 2. Tartósan adott kölcsön kapcsolt 3. Egyéb tartós részesedés4. Tartósan adott kölcsön egyéb 5. Egyéb tartósan adott kölcsön6. Tartós hitelviszonyt m. értékpapír7. Befektetett pénzügyi eszközök 8. Befektetett pénzügyi eszközök B. Forgóeszközök 92 454 441 860 -22 709 114 188 -19 460 301 997I. Készletek 78 6 760 0 0 8 9811. Anyagok3 6183 7262. Befejezetlen termelés, félkész termékek0 03. Állatok0 04. Késztermékek0 05. Áruk783 1425 2556. Készletre adott előlegekII. Követelések 90 423 425 904 -22 709 111 374 -19 460 278 1861. Követelések áruszállításból és 85 299 401 766 107 414 257 3182. Követelés kapcsolt vállalkozással 0 03. Követelés egyéb részesedésű 0 04. Váltókövetelések0 05. Egyéb követelések5 12524 138-22 7093 960-19 46020 8686. Követelések értékelési különbözete7. Származékos ügyletek pozitív értékelési III. Értékpapírok1. Részesedés kapcsolt vállalkozásban2. Egyéb részesedés 3. Saját részvények, üzletrészek4. Forgatási célú hitelv. M. értékp.5. Értékpapírok értékelési különbözeteIV. Pénzeszközök 1 952 9 196 0 2 814 0 14 8301. Pénztár, csekkek5152 4255322 805 2. Bankbetétek1 4386 7712 28212 025C. Aktív időbeli elhatárolások 23 434 43 725 0 21 774 0 40 9931. Bevételek aktív időbeli elhatárolása23 06241 97521 77440 2712. Költségek, ráfordítások Időbeli 372 1 750 7223. Halasztott ráfordítás0ESZKÖZÖK ÖSSZESEN: 414 234 1 504 460 -22 709 366 923 -19 460 1 381 387Szentendre, 2016.04.26.36 
+ 
+Városi SzolgáltatóNonprofit Zrt.  2015. MÉRLEG - FORRÁSOKFűtőmű Divízió2000 Szentendre, Szabadkai u. 9.Adószám: 10822612-2-13* Adatok eFt-banTétel megnevezéseFűtőmű 2014. Cég összesen 2014.Előző éveket érintő tételekFűtőmű 2015. Előző éveket érintő tételekCég összesen 2015.D. Saját tőke 86 627 538 826 -22 714 -24 192 -42 523 332 393I. Jegyzett tőke42 148257 00042 148257 000ebből visszavásárolt tul. Részesedés0II. Jegyzett, de be nem fizetett tőke0III. Tőketartalék5 72834 9285 72834 928IV. Eredménytartalék-33 056-201 559-55 922 -42 523-242 677V. Lekötött tartalék8205 0002 84615 000VI. Értékelési tartalék93 852442 05293 852443 507VII. Mérleg szerinti eredmény-22 8661 405-22 714-112 845-175 365E. Céltartalékok 685 3 227 0 0 0 5 0001. Céltartalék várható kötelezettségre6853 2270 2. Céltartalék jövőbeni kötelezettségre5 000 3. Egyéb céltartalék0F. Kötelezettségek 279 512 739 103 5 316 203 7 046 878 896I. Hátrasorolt kötelezettségek01. Hátrasorolt köt. Egyéb gazdálkodóval 02. Hátrasorolt köt. egyéb rész. vagy váll. 03. Hátrasorolt köt. Kapcsolt váll. szemben  0II. Hosszú lejáratú kötelezettségek 40 247 75 466 0 0 0 44 7121. Hosszú lejáratra kapott kölcsönök02. Átváltható kötvények 03. Tartozások kötvénykibocsájtásból 04. Beruházási és fejlesztési hitel 05. Egyéb hosszúlejáratú hitelek06. Tartós kötelezettség kacsolt váll. szemben07. Tartós kötelezettség egyéb r. váll. 0 8. Egyéb hosszúlejáratú kötelezettség40 24775 46644 712III. Rövid lejáratú kötelezettségek 239 265 663 637 5 316 203 7 046 834 1841. Rövid lejáratú kölcsönök 1697971517972. Rövid lejáratú hitelek138 825190 55562 478142 4083. Vevőktől kapott előlegek0015 1194. Kötelezettségek áruszállításból, 76 148358 663144 313 483426 1885. Váltótartozások0 06. Rövid lejáratú kötelezettségek kapcsolt 0 07. Rövid lejáratú köt. egyéb rész. v. váll. sz.0 08. Egyéb rövid lejáratú kötelezettség 24 123113 6225109 2616 563249 6729. Kötelezettségek értékelési különbözete0 010. Származékos üzlet negatív ért. kül.0 0G. Passzív időbeli elhatárolások 47 410 223 304 0 74 911 16 017 165 0981. Bevételek passzív időbeli elhatárolása 0 02. Költségek, ráfordítások p. időbeli 47 410223 30474 911 271128 1763. Halasztott bevételek15 74636 922FORRÁSOK ÖSSZESEN: 414 234 1 504 460 -22 709 366 922 -19 460 1 381 387Szentendre, 2016.04.26.

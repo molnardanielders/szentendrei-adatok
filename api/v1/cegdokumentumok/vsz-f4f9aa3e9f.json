@@ -1,0 +1,23 @@
+{
+  "ceg": "vsz",
+  "ceg_nev": "Városi Szolgáltató Nonprofit Zrt.",
+  "cim": "VSZ: Számlázási információk_VSZ NZrt._új (Számlázási információk – rendeletben előírt 2024)",
+  "datum": "",
+  "ev": "",
+  "forras": "vszzrt.hu",
+  "id": "vsz-f4f9aa3e9f",
+  "kategoria": "Távhő-közzététel",
+  "mellekletek": [],
+  "oldal": "https://www.vszzrt.hu/kozerdeku-adatok/gazdalkodasi-adatok/tavho-kozzetetel/szamlazasi-informaciok-rendeletben-eloirt-2024/",
+  "oldal_modositva": "2024-10-02",
+  "pont": "távhő",
+  "szam": "",
+  "szoveg": "",
+  "temak": [
+    "VSZ",
+    "távhő"
+  ],
+  "tipus": "cegdok",
+  "url": "https://www.vszzrt.hu/wp-content/uploads/2024/10/Szamlazasi-informaciok_VSZ-NZrt._uj.pdf",
+  "van_szoveg": false
+}

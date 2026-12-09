@@ -1,0 +1,79 @@
+Hőközpont egyéni 
+azonosító jele Hőközpontok címe
+Fűtési napok 
+száma 
+(db) 
+Felhasználó által 
+igényelt épület 
+hőmérséklet
+Díjfizetők fogyasztás 
+mértéke alapján fizetett 
+teljes 
+költsége (ezer Ft)
+Egy díjfizető 
+átlagos, fogyasztás 
+mértékétől függő 
+költsége (ezer Ft)
+Egy díjfizető 
+átlagos 
+állandó költsége 
+(ezer Ft)
+db °C ezer Ft ezer Ft ezer Ft
+A Széchenyi tér 29-30-31 226 22 4 045,58 98,67 41,645
+B Széchenyi tér 32-33 226 22 3 956,14 141,29 41,631
+C Széchenyi tér 19-20-21 226 22 3 059,38 72,84 41,631
+D I Széchenyi tér 16-17-18 226 22 3 323,03 79,12 41,631
+D II Széchenyi tér 13-14-15 226 22 3 264,90 77,74 40,723
+E Széchenyi tér 11-12 226 22 1 673,55 59,77 1,362
+F Széchenyi tér 8-9-10 226 22 4 368,22 104,01 27,754
+G Széchenyi tér 2-7 226 22 8 705,50 111,61 22,416
+H Hamvas Béla u. 11-15 226 22 3 255,94 98,66 87,226
+I Hamvas Béla u.  3-9 226 22 5 398,00 96,39 21,693
+J Hamvas Béla u. 20-30 226 22 6 075,98 101,27 34,455
+K Hamvas Béla u. 42-48 226 22 3 092,02 96,63 69,008
+L Hamvas Béla u. 32-40 226 22 3 597,95 65,42 21,336
+M Hamvas Béla u. 12-18 226 22 3 436,03 61,36 36,179
+N Hamvas Béla u.  2-10 226 22 4 235,14 52,94 25,842
+Óvoda (almérő) 226 22 1 296,24 1 296,24 2 337,946
+Óvoda (konténer almérő) 226 22 281,09 281,09 584,169
+Bölcsöde (főmérő) 226 22 2 027,55 2 027,55 78,368
+A32 Kondor Béla u. 26 226 22 2 934,60 127,59 64,641
+Kondor Béla u. 3. 226 22 795,25 99,41 135,500
+Kondor Béla u. 5. 226 22 675,68 84,46 5,891
+Kondor Béla u. 7. 226 22 885,49 110,69 46,310
+Kondor Béla u. 9. 226 22 707,45 88,43 46,310
+Kondor Béla u. 11. 226 22 870,11 108,76 46,310
+Kondor Béla u. 13. 226 22 766,73 95,84 46,310
+Kálvária u. 57. 226 22 969,75 121,22 46,310
+Kálvária u. 59 226 22 1 059,22 132,40 46,310
+Kálvária u. 61. 226 22 966,93 120,87 46,310
+Kálvária u. 65. 226 22 982,68 122,84 46,310
+Kálvária u. 67. 226 22 671,56 83,94 46,310
+A2 Károly u. 24-34. 226 22 8 719,68 102,58 4,359
+B2 Károly u. 16-22. 226 22 3 802,52 63,38 6,175
+C2 Károly u. 2-14. 226 22 11 092,92 112,05 35,473
+Radnóti u. 1. 226 22 687,55 98,22 345,586
+Radnóti u. 2. 226 22 1 141,66 163,09 610,104
+Radnóti u. 3. 226 22 720,79 80,09 4,394
+Radnóti u. 4. 226 22 674,07 74,90 35,096
+Radnóti u. 5. 226 22 1 063,51 118,17 17,770
+Radnóti u. 6. 226 22 900,10 100,01 40,842
+Radnóti u. 7. 226 22 709,01 78,78 44,014
+Radnóti u. 8. 226 22 720,99 80,11 46,623
+Radnóti u. 9. 226 22 1 262,00 140,22 38,424
+Radnóti u. 10. 226 22 1 154,13 115,41 5,249
+Radnóti u. 11. 226 22 677,32 75,26 44,933
+Radnóti u. 12. 226 22 874,46 97,16 40,057
+Radnóti u. 13 226 22 706,07 78,45 9,861
+Radnóti u. 14. 226 22 707,11 78,57 44,673
+Radnóti u. 15. 226 22 804,44 89,38 50,878
+E2 Fehérviz 2-8 226 22 3 799,47 63,32 7,229
+F2 Fehérvíz utca 20-30 226 22 6 814,66 81,13 4,781
+D3 Fehérvíz utca 10-18 226 22 8 258,80 117,98 5,764
+Barcsay Általános Iskola 226 22 9 299,61 9 299,61 410,083
+Lászlótelepi Óvoda (Forfa) 226 22 2 062,24 2 062,24 426,211
+V8 uszoda 226 22 21 638,08 39 051,31 2 417,245
+XI. Elszámolási mérések helyét jelentő hőközpontokban elszámolt költség 2022
+Bölcsőde, 
+Óvoda
+R   (M,N,O)
