@@ -1,6 +1,6 @@
 {
   "cim": "170/2026. Kt. határozat – Beszámoló a Fenntartható Energia- és Klíma Akciótervben megfogalmazott javaslatok és feladatok végrehajtásának megvalósulásáról",
-  "datum": "2026-09-24",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
   "id": "hatarozat-2026-170",
   "mellekletek": [],
@@ -8,6 +8,6 @@
   "szoveg": "",
   "temak": [],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/170-2026-Hatarozat-SECAP-vegrehajt-2026-09-24.pdf"
+  "ures_link": true,
+  "url": ""
 }

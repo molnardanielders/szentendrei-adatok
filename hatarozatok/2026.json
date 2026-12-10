@@ -1,7 +1,7 @@
 [
   {
     "cim": "1/2026. Kt. határozat – Előterjesztés a távhőszolgáltatáshoz szükséges gáz beszerzéséről",
-    "datum": "2026-01-22",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-001",
     "mellekletek": [],
@@ -11,12 +11,12 @@
       "közszolgáltatás"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/001-2026-Hatarozat-Tavhoszolg-gaz-beszerzes-ZART-2026-01-22.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "2/2026. Kt. határozat – Előterjesztés az AQUAPALACE Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság új ügyvezetőjének megválasztásáról",
-    "datum": "2026-01-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-002",
     "mellekletek": [],
@@ -26,52 +26,42 @@
       "sport"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/002-2026-Hatarozat-Aquapalace-Kft-uj-ugyvezeto-valasztasa-2026-01-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "3/2026. Kt. határozat – Előterjesztés a Mezőőri és természetvédelmi őrszolgálat megalakításáról",
-    "datum": "2026-01-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-003",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/003-2026-Melleklet-01-SzERI-alapito-okirat.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/003-2026-Melleklet-02-SzERI-modosito-okirat.pdf"
-    ],
+    "mellekletek": [],
     "szam": "3/2026",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/003-2026-Hatarozat-Mezei-es-termeszetvedelmi-orszolgalat-alakitasa-2026-01-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "4/2026. Kt. határozat – Előterjesztés a nem közművel összegyűjtött háztartási szennyvízzel kapcsolatos közszolgáltatásról szóló 4/2021. (II. 15.) önkormányzati rendelet módosításáról és a közszolgáltatási szerződésről",
-    "datum": "2026-01-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-004",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/004-2026-Melleklet-01-kozszolg-szerzodes-Palterra.pdf"
-    ],
+    "mellekletek": [],
     "szam": "4/2026",
     "temak": [
       "környezet",
       "közszolgáltatás"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/004-2026-Hatarozat-Szennyviz-kozszolg-szerz-Palterra-Hungaria-Kft-2026-01-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "5/2026. Kt. határozat – Előterjesztés a „Versenyképes Járások Program” megvalósításához szükséges orvostechnikai és egyéb eszközök beszerzése Szentendre Város Egészségügyi Intézményei részére” tárgyú Uniós nyílt közbeszerzési eljárás megindításáról",
-    "datum": "2026-01-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-005",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/005-2026-Melleklet-01-adasveteli-szerz-I.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/005-2026-Melleklet-02-adasveteli-szerz-II-IV.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/005-2026-Melleklet-03-kozbesz-dokumentacio.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/005-2026-Melleklet-04-EEL-2601161430-felhivas.pdf"
-    ],
+    "mellekletek": [],
     "szam": "5/2026",
     "temak": [
       "egészségügy",
@@ -79,45 +69,41 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/005-2026-Hatarozat-SZEI-unios-nyilt-kozbesz-meginditasa-2026-01-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "6/2026. Kt. határozat – Előterjesztés a 2026. évi Versenyképes Járások Programban való részvételhez szükséges konzorciumi megállapodás megkötéséről",
-    "datum": "2026-01-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-006",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/006-2026-Melleklet-01-konzorciumi-egyuttmukodesi-megall.pdf"
-    ],
+    "mellekletek": [],
     "szam": "6/2026",
     "temak": [
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/006-2026-Hatarozat-VJP-konzorciumi-megallapodas-2026-01-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "7/2026. Kt. határozat – Előterjesztés az Izbégi Tagóvoda energetikai korszerűsítése tárgyú közbeszerzési eljárás lezárásáról",
-    "datum": "2026-01-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-007",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/007-2026-Melleklet-01-osszegezes-Izbegi-Tagovoda.pdf"
-    ],
+    "mellekletek": [],
     "szam": "7/2026",
     "temak": [
       "közbeszerzés",
       "oktatás"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/007-2026-Hatarozat-Izbegi-Tagovoda-energ-kozbesz-lezaras-2026-01-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "8/2026. Kt. határozat – Előterjesztés a Szentendre, 4472 hrsz-ú, természetben a 2000 Szentendre, Pap-sziget, Hullám utca 17. szám alatti – ingatlanra vonatkozó elővásárlási joggal való rendelkezéséről",
-    "datum": "2026-01-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-008",
     "mellekletek": [],
@@ -126,28 +112,26 @@
       "ingatlan"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/008-2026-Hatarozat-Elovas-jog-rend-Hullam-u-17-4472-hrsz-2026-01-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "9/2026. Kt. határozat – Előterjesztés fogorvosi körzet praxisjog átadásának jóváhagyásáról",
-    "datum": "2026-01-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-009",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/009-2026-Melleklet-01-eloszerzodes-kivonva.pdf"
-    ],
+    "mellekletek": [],
     "szam": "9/2026",
     "temak": [
       "egészségügy"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/009-2026-Hatarozat-Fogorvosi-praxisjog-atadasa-2026-01-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "10/2026. Kt. határozat – Előterjesztés a 2026/2027. tanévre vonatkozó általános iskolai felvételi körzethatár kijelölésének véleményezéséről",
-    "datum": "2026-01-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-010",
     "mellekletek": [],
@@ -156,48 +140,48 @@
       "oktatás"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/010-2026-Hatarozat-Alt-isk-felv-korzethatar-kijeloles-2026-01-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "11/2026. Kt. határozat – Előterjesztés az önkormányzati adóhatóság 2026. évi ellenőrzési tervéről",
-    "datum": "2026-01-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-011",
     "mellekletek": [],
     "szam": "11/2026",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/011-2026-Hatarozat-Onkorm-adohatosag-2026-evi-ellenorzesi-terve-2026-01-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "12/2026. Kt. határozat – Előterjesztés a Szentendre Város Önkormányzat Fenntartható Energia- és Klíma Akciótervének (SECAP) felülvizsgálatának jóváhagyásáról",
-    "datum": "2026-01-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-012",
     "mellekletek": [],
     "szam": "12/2026",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/012-2026-Hatarozat-SECAP-felulvizsg-jovahagyas-2026-01-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "13/2026. Kt. határozat – Jelentés a lejárt határidejű önkormányzati határozatok végrehajtásáról",
-    "datum": "2026-01-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-013",
     "mellekletek": [],
     "szam": "13/2026",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/013-2026-Hatarozat-Lejart-h-onk-hat-vegrehajt-2026-01-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "14/2026. Kt. határozat – Előterjesztés az Országgyűlési Egyéni Választókerületi Választási Bizottság tagjainak és póttagjainak megválasztásáról",
-    "datum": "2026-01-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-014",
     "mellekletek": [],
@@ -206,18 +190,15 @@
       "képviselő-testület"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/014-2026-Hatarozat-OEVVB-tagok-pottagok-valasztasa-ZART-2026-01-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "15/2026. Kt. határozat – Interpelláció elfogadása",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-015",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/015-2026-Melleklet-02-Interpellacio.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/015-2026-Melleklet-03-valasz-interpellaciora.pdf"
-    ],
+    "mellekletek": [],
     "szam": "15/2026",
     "temak": [
       "képviselő-testület"
@@ -228,7 +209,7 @@
   },
   {
     "cim": "16/2026. Kt. határozat – Előterjesztés Szentendre Város Önkormányzat Képviselő-testületének az Önkormányzat 2026. évi költségvetéséről szóló …/2026. (…) önkormányzati rendelete megalkotásáról",
-    "datum": "2026-02-12",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-016",
     "mellekletek": [],
@@ -237,12 +218,12 @@
       "költségvetés"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/016-2026-Hatarozat-Kozetk-div-fejl-171-2025-hat-hatalyon-kivul-h-2026-02-12.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "17/2026. Kt. határozat – Előterjesztés intézményvezetői és ügyvezetői munkabérekről",
-    "datum": "2026-02-12",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-017",
     "mellekletek": [],
@@ -251,29 +232,27 @@
       "cégek"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/017-2026-Hatarozat-Int-vez-es-ugyvez-munkaberek-2026-02-12.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "18/2026. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. „Közutak és földutak helyreállítási munkálatai” tárgyú közbeszerzéséről",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-018",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/018-2026-Melleklet-01-osszegezes.pdf"
-    ],
+    "mellekletek": [],
     "szam": "18/2026",
     "temak": [
       "cégek",
       "közbeszerzés"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/018-2026-Hatarozat-VSz-NZrt-kozutak-fodutak-helyreall-kozbesz-2026-02-12-ZART.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "19/2026. Kt. határozat – Sürgősségi indítvány a Kőzúzó utcai Sporttelep – Dunakanyar SE általi 2026. évi TAO fejlesztését célzó tulajdonosi hozzájárulás megadásáról",
-    "datum": "2026-02-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-019",
     "mellekletek": [],
@@ -282,12 +261,12 @@
       "sport"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/019-2026-Hatarozat-Kozuzo-u-Sporttelep-DunakanyarSE-TAO-tam-tulajd-hozzajar-2026-02-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "20/2026. Kt. határozat – Sürgősségi indítvány a Hamvas Béla Pest Megyei Könyvtár Kávézó kialakítására és üzemeltetésére kiírt pályázat eredményéről",
-    "datum": "2026-02-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-020",
     "mellekletek": [],
@@ -297,12 +276,12 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/020-2026-Hatarozat-HBPMK-Kavezo-palyazat-eredm-2026-02-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "21/2026. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. közszolgáltatási tevékenységének 2025. évi beszámolójáról és elszámolásáról",
-    "datum": "2026-02-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-021",
     "mellekletek": [],
@@ -312,62 +291,56 @@
       "közszolgáltatás"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/021-2026-Hatarozat-VSz-NZrt-kozszolg-tev-beszamolo-elszamolas-2026-02-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "22/2026. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. 2026. évi üzleti tervének elfogadásáról",
-    "datum": "2026-02-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-022",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/022-2026-Melleklet-01-VSz-NZrt-uzleti-terv-javitott-2-kivonva.pdf"
-    ],
+    "mellekletek": [],
     "szam": "22/2026",
     "temak": [
       "cégek"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/022-2026-Hatarozat-VSz-NZrt-uzleti-terv-2026-02-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "23/2026. Kt. határozat – Előterjesztés Szentendre Város Önkormányzat és a Városi Szolgáltató Nonprofit Zrt. között létrejött vagyonkezelési szerződések 2025. évi elszámolásáról",
-    "datum": "2026-02-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-023",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/023-2026-Melleklet-01-VSz-NZrt-vagyonkezelesi-beszamolo-2025.pdf"
-    ],
+    "mellekletek": [],
     "szam": "23/2026",
     "temak": [
       "cégek",
       "vagyon"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/023-2026-Hatarozat-VSz-NZrt-vagyonkezelesi-szerz-elszam-2026-02-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "24/2026. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. 2026. évi közbeszerzési tervéről",
-    "datum": "2026-02-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-024",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/024-2026-Melleklet-01-VSZ-NZrt-kozbesz-terv-2026.pdf"
-    ],
+    "mellekletek": [],
     "szam": "24/2026",
     "temak": [
       "cégek",
       "közbeszerzés"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/024-2026-Hatarozat-VSz-NZrt-kozbeszerzesi-terv-2026-02-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "25/2026. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. „Faápolási feladatok ellátása” tárgyú közbeszerzésében az eljárás lezáró döntés átruházásáról",
-    "datum": "2026-02-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-025",
     "mellekletek": [],
@@ -377,12 +350,12 @@
       "közbeszerzés"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/025-2026-Hatarozat-VSz-NZrt-faapolas-kozbesz-bizotts-atruhazas-2026-02-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "26/2026. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. távhőszolgáltatáshoz szükséges árambeszerzéséről",
-    "datum": "2026-02-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-026",
     "mellekletek": [],
@@ -393,12 +366,12 @@
       "közszolgáltatás"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/026-2026-Hatarozat-VSz-NZrt-tavhoszolg-arambeszerzes-2026-02-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "27/2026. Kt. határozat – Előterjesztés az Aquapalace Kft. távhő alapdíjának módosításáról",
-    "datum": "2026-02-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-027",
     "mellekletek": [],
@@ -409,80 +382,71 @@
       "sport"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/027-2026-Hatarozat-Aquapalace-Kft-tavho-alapdij-mod-2026-02-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "28/2026. Kt. határozat – Előterjesztés az Aquapalace Kft. 2026. évi üzleti tervének elfogadásáról",
-    "datum": "2026-02-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-028",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/028-2026-Melleklet-01-Aquapalace-Kft-2026-evi-uzleti-terv.pdf"
-    ],
+    "mellekletek": [],
     "szam": "28/2026",
     "temak": [
       "cégek",
       "sport"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/028-2026-Hatarozat-Aquapalace-Kft-uzleti-terv-2026-02-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "29/2026. Kt. határozat – Előterjesztés a Szentendre és Térsége TDM Nonprofit Kft. 2026. évi üzleti tervének elfogadásáról",
-    "datum": "2026-02-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-029",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/029-2026-Melleklet-01-TDM-uzleti-terv-2026-20260126-v2.pdf"
-    ],
+    "mellekletek": [],
     "szam": "29/2026",
     "temak": [
       "cégek"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/029-2026-Hatarozat-TDM-NKft-uzleti-terv-2026-02-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "30/2026. Kt. határozat – Előterjesztés a Szentendrei Kulturális Központ Nonprofit Kft. 2026. évi üzleti tervének elfogadásáról",
-    "datum": "2026-02-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-030",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/030-2026-Melleklet-01-KULT-NKft-uzleti-Terve-2026-vegleges.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/030-2026-Melleklet-02-interpellacio-valasz-kivonva.pdf"
-    ],
+    "mellekletek": [],
     "szam": "30/2026",
     "temak": [
       "cégek",
       "kultúra"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/030-2026-Hatarozat-Kult-Kft-uzleti-terv-2026-02-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "31/2026. Kt. határozat – Előterjesztés a Pirk János Múzeum Kulturális Szolgáltató Nonprofit Kft. 2026. évi üzleti tervének elfogadásáról",
-    "datum": "2026-02-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-031",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/031-2026-Melleklet-01-Pirk-NKft-Uzleti-terv-2026.pdf"
-    ],
+    "mellekletek": [],
     "szam": "31/2026",
     "temak": [
       "cégek",
       "kultúra"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/031-2026-Hatarozat-Pirk-Muzeum-Kult-Szolg-NKft-uzleti-terv-2026-02-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "32/2026. Kt. határozat – Előterjesztés Szentendre Város Önkormányzat tartozásai rendezésére rendkívüli önkormányzati támogatás igényléséről",
-    "datum": "2026-02-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-032",
     "mellekletek": [],
@@ -491,100 +455,92 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/032-2026-Hatarozat-Rendk-onkorm-tamogatas-igenyles-2026-02-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "33/2026. Kt. határozat – Előterjesztés a településrendezési eszközök Pannónia-tó és környékére vonatkozó módosításáról",
-    "datum": "2026-02-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-033",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/033-2026-Melleklet-01-melleket-Pannonia-IIa-resz-Jovaha-ra-TSZT-mod-kivonva.pdf"
-    ],
+    "mellekletek": [],
     "szam": "33/2026",
     "temak": [
       "építés"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/033-2026-Hatarozat-Tel-rend-eszk-Pannonia-to-es-kornyeke-modositas-2026-02-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "34/2026. Kt. határozat – Előterjesztés a településrendezési eszközök 119/2025 (VI.26.) Kt. sz. határozattal elindított módosítása során döntés a partnerségi egyeztetés lezárásáról és a záró szakasz kezdeményezéséről",
-    "datum": "2026-02-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-034",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/034-2026-Melleklet-01-partn-velemenyekre-tervezoi-valaszok-kivonva.pdf"
-    ],
+    "mellekletek": [],
     "szam": "34/2026",
     "temak": [
       "építés"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/034-2026-Hatarozat-Tel-rend-eszk-partn-egyeztetes-lezarasa-zaro-szakasz-2026-02-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "35/2026. Kt. határozat – Előterjesztés a Szentendrei Rendészeti Igazgatóság Közterületi feladatokat támogató ügyviteli rendszer és kapcsolódó szolgáltatások biztosítása tárgyú közbeszerzési eljárásának lezárásáról",
-    "datum": "2026-02-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-035",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/035-2026-Melleklet-01-osszegezes-SZERI.pdf"
-    ],
+    "mellekletek": [],
     "szam": "35/2026",
     "temak": [
       "közbeszerzés"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/035-2026-Hatarozat-SZERI-szoftver-kozbesz-lezarasa-2026-02-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "36/2026. Kt. határozat – Előterjesztés az 1+1 programról",
-    "datum": "2026-02-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-036",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/036-2026-Melleklet-01-felhivas-2026-tiszta.pdf"
-    ],
+    "mellekletek": [],
     "szam": "36/2026",
     "temak": [
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/036-2026-Hatarozat-11-program-2026-02-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "37/2026. Kt. határozat – Előterjesztés a Szentendrei Buddhista Közösség kezdeményezésében felépítésre kerülő sztúpa tárgyában",
-    "datum": "2026-02-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-037",
     "mellekletek": [],
     "szam": "37/2026",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/037-2026-Hatarozat-Buddhista-Kozosseg-Sztupa-2026-02-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "38/2026. Kt. határozat – Előterjesztés a Japánkert Magyarország Egyesülettel kötött együttműködésről",
-    "datum": "2026-02-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-038",
     "mellekletek": [],
     "szam": "38/2026",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/038-2026-Hatarozat-Japankert-Magyarorszag-Egyesulet-egyuttmuk-2026-02-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "39/2026. Kt. határozat – Sürgősségi indítvány a Környezeti és Energiahatékonysági Operatív Program Plusz keretében a „Zöld-kék infrastruktúra fejlesztések településeken” megnevezésű KEHOP Plusz-2.2.1.-25 felhívásban foglaltak szerint a „Bükkös-patak revitalizációja, Zöld-kék infrastruktúra fejlesztések Szentendrén” projektről",
-    "datum": "2026-02-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-039",
     "mellekletek": [],
@@ -593,55 +549,50 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/039-2026-Hatarozat-KEHOP-paly-Bukkos-patak-revitalizacio-2026-02-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "40/2026. Kt. határozat – Előterjesztés Szentendre Város Polgármestere szabadságának jóváhagyásáról",
-    "datum": "2026-02-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-040",
     "mellekletek": [],
     "szam": "40/2026",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/040-2026-Hatarozat-Polgarmester-szabadsaga-2026-02-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "41/2026. Kt. határozat – Jelentés a lejárt határidejű önkormányzati határozatok végrehajtásáról",
-    "datum": "2026-02-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-041",
     "mellekletek": [],
     "szam": "41/2026",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/041-2026-Hatarozat-Lejart-hatarideju-onk-hat-vegreh-2026-02-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "42/2026. Kt. határozat – Beszámoló a Képviselő-testület mellett működő bizottságok, valamint a Családvédelmi Munkacsoport 2025. évben végzett munkájáról",
-    "datum": "2026-02-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-042",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/042-2026-Melleklet-01-CSVMCS-beszamolo-2025.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/042-2026-Melleklet-02-KJKB-beszamolo-2025.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/042-2026-Melleklet-03-PEB-beszamolo-2025.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/042-2026-Melleklet-04-VVKB-beszamolo-2025.pdf"
-    ],
+    "mellekletek": [],
     "szam": "42/2026",
     "temak": [
       "képviselő-testület"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/042-2026-Hatarozat-Bizottsagi-beszamolok-2026-02-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "43/2026. Kt. határozat – Előterjesztés Szentendre Szabadtéri Néprajzi Múzeum Közalapítvány kuratóriumi tagjának megválasztásáról",
-    "datum": "2026-02-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-043",
     "mellekletek": [],
@@ -650,12 +601,12 @@
       "kultúra"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/043-2026-Hatarozat-Skanzen-Kozalap-kuratoriumi-tag-2026-02-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "44/2026. Kt. határozat – Előterjesztés a Szentendre, Málna utca 18/A. szám alatti, 3982/1/A hrsz-ú ingatlanra (felépítményre) vonatkozó hagyatékról",
-    "datum": "2026-02-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-044",
     "mellekletek": [],
@@ -664,44 +615,40 @@
       "ingatlan"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/044-2026-Hatarozat-Malna-u-18-a-ing-hagyatek-ZART-3982-1-A-hrsz-2026-02-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "45/2026. Kt. határozat – Előterjesztés a választások során működő szavazatszámláló bizottságok tagjainak megválasztásáról",
-    "datum": "2026-02-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-045",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/045-2026-Melleklet-01-SzSzB-jeloltek-ABC-sorrendben.pdf"
-    ],
+    "mellekletek": [],
     "szam": "45/2026",
     "temak": [
       "képviselő-testület"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/045-2026-Hatarozat-Szavazatszamlalo-bizottsagok-tagjai-ZART-2026-02-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "46/2026. Kt. határozat – Sürgősségi indítvány fogorvosi körzet praxisjog átadásának jóváhagyásáról",
-    "datum": "2026-03-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-046",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/046-2026-Melleklet-01-eloszerzodes-praxisjog.pdf"
-    ],
+    "mellekletek": [],
     "szam": "46/2026",
     "temak": [
       "egészségügy"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/046-2026-Hatarozat-Fogorvosi-praxisjog-atadasa-2026-03-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "47/2026. Kt. határozat – Beszámoló az Aquapalace Kft. tevékenységéről 2026. február hónapban",
-    "datum": "2026-03-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-047",
     "mellekletek": [],
@@ -711,52 +658,50 @@
       "sport"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/047-2026-Hatarozat-Aquapalace-Kft-beszamolo-2026-03-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "48/2026. Kt. határozat – Előterjesztés a Szentendrei Képtár, egykori Kereskedőház rekonstrukciójáról",
-    "datum": "2026-03-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-048",
     "mellekletek": [],
     "szam": "48/2026",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/048-2026-Hatarozat-Kereskedohaz-rekonstrukcioja-2026-03-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "49/2026. Kt. határozat – Előterjesztés a 2026. évi összesített közbeszerzési terv elfogadásáról",
-    "datum": "2026-03-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-049",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/049-2026-Melleklet-01-evi-kozbesz-terv-onk.pdf"
-    ],
+    "mellekletek": [],
     "szam": "49/2026",
     "temak": [
       "közbeszerzés"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/049-2026-Hatarozat-Kozbesz-terv-elfogadasa-2026-03-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "50/2026. Kt. határozat – Beszámoló a Magyar Kajak-Kenu Szövetséggel kötött együttműködési megállapodásról",
-    "datum": "2026-03-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-050",
     "mellekletek": [],
     "szam": "50/2026",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/050-2026-Hatarozat-Magyar-Kajak-Kenu-Szov-egyuttm-beszamolo-2026-03-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "51/2026. Kt. határozat – Beszámoló a képviselők vagyonnyilatkozat-tételi kötelezettségének ellenőrzéséről",
-    "datum": "2026-03-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-051",
     "mellekletek": [],
@@ -765,24 +710,24 @@
       "vagyon"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/051-2026-Hatarozat-Kepv-vagyonnyilatk-teteli-kot-ell-2026-03-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "52/2026. Kt. határozat – Jelentés a lejárt határidejű önkormányzati határozatok végrehajtásáról",
-    "datum": "2026-03-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-052",
     "mellekletek": [],
     "szam": "52/2026",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/052-2026-Hatarozat-Lejart-h-onkorm-hat-vegrehajt-2026-03-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "53/2026. Kt. határozat – Előterjesztés Szentendrei Kulturális Központ Nonprofit Kft. ügyvezető ideiglenes megbízásáról",
-    "datum": "2026-04-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-053",
     "mellekletek": [],
@@ -792,89 +737,87 @@
       "kultúra"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/053-2026-Hatarozat-Kult-NKft-ugyvezeto-ideigl-megbizasa-2026-04-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "54/2026. Kt. határozat – Előterjesztés Szentendre Város Önkormányzat tulajdonában lévő gazdasági társaságok vezetői 2026. évi prémiumfeltételeinek meghatározásáról",
-    "datum": "2026-04-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-054",
     "mellekletek": [],
     "szam": "54/2026",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/054-2026-Hatarozat-Gazd-tars-premiumfelt-I-Kult-NKft-2026-04-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "55/2026. Kt. határozat – Előterjesztés Szentendre Város Önkormányzat tulajdonában lévő gazdasági társaságok vezetői 2026. évi prémiumfeltételeinek meghatározásáról",
-    "datum": "2026-04-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-055",
     "mellekletek": [],
     "szam": "55/2026",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/055-2026-Hatarozat-Gazd-tars-premiumfelt-II-TDM-NKft-2026-04-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "56/2026. Kt. határozat – Előterjesztés Szentendre Város Önkormányzat tulajdonában lévő gazdasági társaságok vezetői 2026. évi prémiumfeltételeinek meghatározásáról",
-    "datum": "2026-04-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-056",
     "mellekletek": [],
     "szam": "56/2026",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/056-2026-Hatarozat-Gazd-tars-premiumfelt-III-Aquapalace-Kft-2026-04-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "57/2026. Kt. határozat – Előterjesztés Szentendre Város Önkormányzat tulajdonában lévő gazdasági társaságok vezetői 2026. évi prémiumfeltételeinek meghatározásáról",
-    "datum": "2026-04-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-057",
     "mellekletek": [],
     "szam": "57/2026",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/057-2026-Hatarozat-Gazd-tars-premiumfelt-IV-VSz-NKft-2026-04-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "58/2026. Kt. határozat – Előterjesztés a hulladékgyűjtő udvar további üzemeltetéséről",
-    "datum": "2026-04-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-058",
     "mellekletek": [],
     "szam": "58/2026",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/058-2026-Hatarozat-Hulladekgyujto-udvar-uzemeltetes-2026-04-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "59/2026. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. Faápolási feladatok ellátása tárgyú közbeszerzéséről",
-    "datum": "2026-04-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-059",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/059-2026-Melleklet-01-osszegezes-faapolas.pdf"
-    ],
+    "mellekletek": [],
     "szam": "59/2026",
     "temak": [
       "cégek",
       "közbeszerzés"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/059-2026-Hatarozat-VSz-NZrt-faapolasi-kozbesz-2026-04-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "60/2026. Kt. határozat – Beszámoló az Aquapalace Kft. tevékenységéről 2026. március hónapban",
-    "datum": "2026-04-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-060",
     "mellekletek": [],
@@ -884,12 +827,12 @@
       "sport"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/060-2026-Hatarozat-Aquapalace-Kft-beszamolo-2026-04-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "61/2026. Kt. határozat – Előterjesztés a Gondozási Központ Szentendre által ellátott iskola-egészségügyi feladatról",
-    "datum": "2026-04-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-061",
     "mellekletek": [],
@@ -899,29 +842,27 @@
       "oktatás"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/061-2026-Hatarozat-Gondozasi-Kozpont-iskola-eu-feladat-2026-04-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "62/2026. Kt. határozat – Előterjesztés a Szentendre Város Egészségterv 2026. évi Cselekvési Programjáról",
-    "datum": "2026-04-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-062",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/062-2026-Melleklet-01-EFI-PROGRAMTERV.pdf"
-    ],
+    "mellekletek": [],
     "szam": "62/2026",
     "temak": [
       "egészségügy",
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/062-2026-Hatarozat-Egeszsegterv-Cselekvesi-Program-2026-04-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "63/2026. Kt. határozat – Előterjesztés a Szentendre, Görög utca 6. (hrsz 1862) emeleti helyiségre vonatkozó helyiségbérleti pályázat kiírásáról",
-    "datum": "2026-04-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-063",
     "mellekletek": [],
@@ -931,12 +872,12 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/063-2026-Hatarozat-Gorog-u-helyisegberleti-palyazat-kiiras-2026-04-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "64/2026. Kt. határozat – Sürgősségi indítvány a Versenyképes Járások Program megvalósításához szükséges, Szentendre Város Önkormányzata fenntartásában lévő Szentendre Város Egészségügyi Intézményei részére ”Képalkotó diagnosztikai eszközök beszerzése” tárgyú közbeszerzési eljárás megindításáról",
-    "datum": "2026-04-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-064",
     "mellekletek": [],
@@ -947,20 +888,15 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/064-2026-Hatarozat-Surg-ind-I-SZEI-kozbesz-2026-04-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "65/2026. Kt. határozat – Sürgősségi indítvány a Versenyképes Járások Program megvalósításához szükséges, Szentendre Város Önkormányzata fenntartásában lévő Szentendre Város Egészségügyi Intézményei részére ”Képalkotó diagnosztikai eszközök beszerzése” tárgyú közbeszerzési eljárás megindításáról",
-    "datum": "2026-04-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-065",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/065-2026-Melleklet-01-Kepalkoto-Kozbeszerzesi-dokumentacio-II-RTG.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/065-2026-Melleklet-02-Kepalkoto-Adasveteli-szerzodes-RTG.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/065-2026-Melleklet-03-Kepalkoto-Muszaki-specifikacio-RTG.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/065-2026-Melleklet-04-Kepalkoto-810032026-EEL-2604201250-felhivas.pdf"
-    ],
+    "mellekletek": [],
     "szam": "65/2026",
     "temak": [
       "egészségügy",
@@ -968,21 +904,15 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/065-2026-Hatarozat-Surg-ind-II-SZEI-kozbesz-2026-04-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "66/2026. Kt. határozat – Sürgősségi indítvány a „Versenyképes Járások Program megvalósításához szükséges orvostechnikai és egyéb eszközök beszerzése a Szentendre Város Önkormányzat fenntartásában lévő Szentendre Város Egészségügyi Intézményei részére II. ütem” tárgyú közbeszerzési eljárás megindításáról",
-    "datum": "2026-04-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-066",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/066-2026-Melleklet-01-utem-KEF-ESZKOZOK-VJP-2-CikkszAm.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/066-2026-Melleklet-02-utem-KM01-ASZ04-DBR-EUMOB21-kivonva.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/066-2026-Melleklet-03-utem-KM05-ASZ07-DBR-RONTGEN21-1-kivonva.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/066-2026-Melleklet-04-utem-KM09-ASZ07-DBR-RONTGEN21-kivonva.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/066-2026-Melleklet-05-utem-KM12-ASZ07-DBR-RONTGEN21-kivonva.pdf"
-    ],
+    "mellekletek": [],
     "szam": "66/2026",
     "temak": [
       "egészségügy",
@@ -990,42 +920,38 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/066-2026-Hatarozat-Surg-ind-SZEI-kozbesz-KEF-2-utem-2026-04-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "67/2026. Kt. határozat – Előterjesztés Szentendre közvilágítás korszerűsítéséről szóló Tenderterv elfogadásáról",
-    "datum": "2026-04-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-067",
     "mellekletek": [],
     "szam": "67/2026",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/067-2026-Hatarozat-Kozvilagitas-tenderterv-elfogadas-2026-04-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "68/2026. Kt. határozat – Előterjesztés a MűvészetMalom beruházásról",
-    "datum": "2026-04-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-068",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/068-2026-Melleklet-01-felhivas-MuveszetMalom.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/068-2026-Melleklet-02-kozbeszerzesi-dokumentacio-MuveszetMalom.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/068-2026-Melleklet-03-utmutato-MuveszetMalom.pdf"
-    ],
+    "mellekletek": [],
     "szam": "68/2026",
     "temak": [
       "kultúra"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/068-2026-Hatarozat-MuveszetMalom-beruhazas-2026-04-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "69/2026. Kt. határozat – Előterjesztés a Szentendre várost 2025. július 7-én sújtó viharkárok miatti vis maior pályázat benyújtása tárgyában",
-    "datum": "2026-04-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-069",
     "mellekletek": [],
@@ -1034,29 +960,27 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/069-2026-Hatarozat-Viharkarok-vis-maior-palyazat-2026-04-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "70/2026. Kt. határozat – Előterjesztés a pályázatfigyelés, pályázatírás, projektmenedzsment tárgyú közbeszerzési eljárás lezárásáról",
-    "datum": "2026-04-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-070",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/070-2026-Melleklet-01-osszegezes-palyazatfigyeles.pdf"
-    ],
+    "mellekletek": [],
     "szam": "70/2026",
     "temak": [
       "közbeszerzés",
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/070-2026-Hatarozat-Palyazatfigyeles-iras-kozbesz-lezaras-2026-04-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "71/2026. Kt. határozat – Előterjesztés a Nemzeti Kulturális Alap Épített Örökség Kollégiuma pályázati felhívásáról",
-    "datum": "2026-04-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-071",
     "mellekletek": [],
@@ -1066,12 +990,12 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/071-2026-Hatarozat-NKA-palyazati-felhivas-2026-04-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "72/2026. Kt. határozat – Előterjesztés a Barcsay Jenő Általános Iskola Kézdivásárhelyi testvériskolai kapcsolatának erősítése céljából útiköltség támogatásról",
-    "datum": "2026-04-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-072",
     "mellekletek": [],
@@ -1081,12 +1005,12 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/072-2026-Hatarozat-Barcsay-kezdivasarhelyi-testveriskolai-utikoltseg-2026-04-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "73/2026. Kt. határozat – Előterjesztés a Barcsay Jenő Képzőművészeti Alapítvány működési költségeinek támogatásáról",
-    "datum": "2026-04-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-073",
     "mellekletek": [],
@@ -1096,68 +1020,63 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/073-2026-Hatarozat-Barcsay-Kepzomuveszeti-Alapitvany-tamogatas-2026-04-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "74/2026. Kt. határozat – Előterjesztés adásvételi szerződéstervezet jóváhagyásáról az eredményes ingatlan értékesítési pályázatot követően a Szentendre Duna korzó 4. (hrsz 1886), Bogdányi út 17. (hrsz 1885) alatti ingatlanegyüttesre vonatkozóan",
-    "datum": "2026-04-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-074",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/074-2026-Melleklet-01-adasveteli-szerzodes.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/074-2026-Melleklet-02-sz-haromoldalu-megallapodas-visszavasarlasrol.pdf"
-    ],
+    "mellekletek": [],
     "szam": "74/2026",
     "temak": [
       "ingatlan",
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/074-2026-Hatarozat-Adasveteli-szerzodestervezet-1885-1886-hrsz-2026-04-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "75/2026. Kt. határozat – Beszámoló a Közösségi Részvételért és Városfejlesztésért felelős tanácsnok 2025. december és 2026. március közötti időszakban végzett munkájáról",
-    "datum": "2026-04-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-075",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/075-2026-Melleklet-01-tanacsnoki-beszamolo.pdf"
-    ],
+    "mellekletek": [],
     "szam": "75/2026",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/075-2026-Hatarozat-Tanacsnoki-beszamolo-2026-04-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "76/2026. Kt. határozat – Jelentés a lejárt határidejű önkormányzati határozatok végrehajtásáról",
-    "datum": "2026-04-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-076",
     "mellekletek": [],
     "szam": "76/2026",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/076-2026-Hatarozat-Lejart-h-onkorm-hat-vegrehajt-2026-04-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "77/2026. Kt. határozat – Beszámoló a Szentendre Város Önkormányzat 2025. évi gazdaságfejlesztési tevékenységről",
-    "datum": "2026-04-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-077",
     "mellekletek": [],
     "szam": "77/2026",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/077-2026-Hatarozat-Beszamolo-gazdasagfejlesztesi-tev-2026-04-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "78/2026. Kt. határozat – Előterjesztés a Dömörkapu, 0583/7 hrsz-ú ingatlanra kiírandó földhaszonbérleti pályázatról",
-    "datum": "2026-04-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-078",
     "mellekletek": [],
@@ -1167,8 +1086,8 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/078-2026-Hatarozat-Domorkapu-foldhaszonberl-palyazat-058367-hrsz-2026-04-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "79/2026. Kt. határozat – Előterjesztés cserelakások felajánlásáról",
@@ -1181,8 +1100,8 @@
       "ingatlan"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/079-2026-Hatarozat-Cserelakas-I-2026-04-30-H.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "80/2026. Kt. határozat – Előterjesztés cserelakások felajánlásáról",
@@ -1195,29 +1114,27 @@
       "ingatlan"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/080-2026-Hatarozat-Cserelakas-II-H.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "81/2026. Kt. határozat – Előterjesztés Szentendre Város Pedagógiai díj adományozásáról",
-    "datum": "2026-04-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-081",
     "mellekletek": [],
     "szam": "81/2026",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/081-2026-Hatarozat-Pedagogiai-dij-ZART-2026-04-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "82/2026. Kt. határozat – Interpelláció elfogadása",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-082",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/082-2026-Melleklet-01-Interpellacio-2026-04-30.pdf"
-    ],
+    "mellekletek": [],
     "szam": "82/2026",
     "temak": [
       "képviselő-testület"
@@ -1228,25 +1145,19 @@
   },
   {
     "cim": "83/2026. Kt. határozat – Beszámoló a belső ellenőrzés 2025. évi tapasztalatairól",
-    "datum": "2026-05-20",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-083",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/083-2026-Melleklet-01-Dokumentum.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/083-2026-Melleklet-02-Dokumentum.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/083-2026-Melleklet-03-Dokumentum.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/083-2026-Melleklet-04-Dokumentum.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/083-2026-Melleklet-05-Ellenorz-jelentes-2025-evrol.pdf"
-    ],
+    "mellekletek": [],
     "szam": "83/2026",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/083-2026-Hatarozat-Belso-ellenorzes-tapasztalatai-2026-05-20.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "84/2026. Kt. határozat – Sürgősségi indítvány a Kőzúzó utcai sporttelep – Dunakanyar SE általi fejlesztését célzó tulajdonosi hozzájárulás kiegészítéséről, ingatlanhasználat térítésmentes biztosításáról",
-    "datum": "2026-05-20",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-084",
     "mellekletek": [],
@@ -1256,12 +1167,12 @@
       "sport"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/084-2026-Hatarozat-Surg-in-Kozuzo-u-Sporttelep-Dunakanyar-SE-altali-fejlesztes-2026-05-20.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "85/2026. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. 2025. évre szóló számviteli törvény szerinti mérleg- és eredménybeszámolójáról",
-    "datum": "2026-05-20",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-085",
     "mellekletek": [],
@@ -1270,12 +1181,12 @@
       "cégek"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/085-2026-Hatarozat-VSz-NZrt-merleg-es-eredmenybeszamolo-2026-05-20.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "86/2026. Kt. határozat – Előterjesztés a Szentendrei Kulturális Központ Nonprofit Kft. 2025. évre szóló – számviteli törvény szerinti – éves beszámolójának elfogadásáról",
-    "datum": "2026-05-20",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-086",
     "mellekletek": [],
@@ -1285,12 +1196,12 @@
       "kultúra"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/086-2026-Hatarozat-Kult-NKft-szamviteli-beszamolo-2026-05-20.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "87/2026. Kt. határozat – Előterjesztés az Aquapalace Kft. 2025. évre szóló számviteli törvény szerinti mérleg- és eredménybeszámolójáról",
-    "datum": "2026-05-20",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-087",
     "mellekletek": [],
@@ -1300,98 +1211,90 @@
       "sport"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/087-2026-Hatarozat-Aquapalace-Kft-merlegbeszamolo-2026-05-20.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "88/2026. Kt. határozat – Előterjesztés a Pirk János Múzeum Kulturális Szolgáltató Nonprofit Kft. 2025. évre szóló számviteli törvény szerinti mérleg- és eredménybeszámolójáról",
-    "datum": "2026-05-20",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-088",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/088-2026-Melleklet-01-Pirk-Janos-Muzeum-Kft-merleg-2025.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/088-2026-Melleklet-02-Pirk-Janos-Muzeum-Kft-merleg-2025-2.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/088-2026-Melleklet-03-Pirk-NKft-Beszamolo-2025-evrol-kivonva.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/088-2026-Melleklet-04-Pirk-NKft-Kiegeszito-melleklet-kozhasznu-2025-kivonva.pdf"
-    ],
+    "mellekletek": [],
     "szam": "88/2026",
     "temak": [
       "cégek",
       "kultúra"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/088-2026-Hatarozat-Pirk-J-Kult-Szolg-NKft-kozhaszn-jelentes-2026-05-20.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "89/2026. Kt. határozat – Előterjesztés a Szentendre és Térsége TDM NKft. közszolgáltatási tevékenységének 2025. évi beszámolójáról és 2025. évi egyszerűsített mérleg- és eredmény beszámolójáról",
-    "datum": "2026-05-20",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-089",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/089-2026-Melleklet-01-TDM-Kozszolgaltatasi-beszamolo-kivonva.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/089-2026-Melleklet-02-TDM-2-melleklet-2025-evi-Kieg-melleklet-kivonva.pdf"
-    ],
+    "mellekletek": [],
     "szam": "89/2026",
     "temak": [
       "cégek",
       "közszolgáltatás"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/089-2026-Hatarozat-TDM-NKft-merlegbeszamolo-2026-05-20.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "90/2026. Kt. határozat – Előterjesztés Szentendre Város Önkormányzat tulajdonában lévő gazdasági társaságok vezetőinek prémium megállapításáról",
-    "datum": "2026-05-20",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-090",
     "mellekletek": [],
     "szam": "90/2026",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/090-2026-Hatarozat-Kult-NKft-vez-premium-I-2026-05-20.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "91/2026. Kt. határozat – Előterjesztés Szentendre Város Önkormányzat tulajdonában lévő gazdasági társaságok vezetőinek prémium megállapításáról",
-    "datum": "2026-05-20",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-091",
     "mellekletek": [],
     "szam": "91/2026",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/091-2026-Hatarozat-TDM-NKft-vez-premium-II-2026-05-20.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "92/2026. Kt. határozat – Előterjesztés Szentendre Város Önkormányzat tulajdonában lévő gazdasági társaságok vezetőinek prémium megállapításáról",
-    "datum": "2026-05-20",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-092",
     "mellekletek": [],
     "szam": "92/2026",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/092-2026-Hatarozat-Aquapalace-Kft-vez-premium-III-2026-05-20.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "93/2026. Kt. határozat – Előterjesztés Szentendre Város Önkormányzat tulajdonában lévő gazdasági társaságok vezetőinek prémium megállapításáról",
-    "datum": "2026-05-20",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-093",
     "mellekletek": [],
     "szam": "93/2026",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/093-2026-Hatarozat-VSz-NKft-vez-premium-IV-2026-05-20.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "94/2026. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. élelmezési nyersanyag beszerzés tárgyú közbeszerzési eljárásában az eljárás lezáró döntés átruházásáról",
-    "datum": "2026-05-20",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-094",
     "mellekletek": [],
@@ -1401,12 +1304,12 @@
       "közbeszerzés"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/094-2026-Hatarozat-VSz-NZrt-elelm-kozbesz-dontes-atruh-2026-05-20.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "95/2026. Kt. határozat – Beszámoló az Aquapalace Kft. tevékenységéről 2026. április hónapban",
-    "datum": "2026-05-20",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-095",
     "mellekletek": [],
@@ -1416,26 +1319,24 @@
       "sport"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/095-2026-Hatarozat-Aquapalace-Kft-beszamolo-2026-05-20.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "96/2026. Kt. határozat – Előterjesztés Szentendre Város Településképi Arculati Kézikönyve felülvizsgálatának elindításáról",
-    "datum": "2026-05-20",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-096",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/096-2026-Melleklet-01-foep-szakmai-osszefoglalo-kivonva.pdf"
-    ],
+    "mellekletek": [],
     "szam": "96/2026",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/096-2026-Hatarozat-TAK-felulvizsg-inditasa-2026-05-20.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "97/2026. Kt. határozat – Előterjesztés a 79/2022. (IV.27.) sz. Kt. határozat módosításáról a Tegez utca 6797/2 hrsz-ú ingatlan értékesítésével kapcsolatban",
-    "datum": "2026-05-20",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-097",
     "mellekletek": [],
@@ -1444,12 +1345,12 @@
       "ingatlan"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/097-2026-Hatarozat-Tegez-u-6797-2-hrsz-ert-hat-mod-2026-05-20.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "98/2026. Kt. határozat – Előterjesztés ingatlanok értékesítésre való kijelöléséről György utca 14. földszint 3., hrsz 1748/A/3 Szentlászlói út 89. hrsz 3330, 3331",
-    "datum": "2026-05-20",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-098",
     "mellekletek": [],
@@ -1458,12 +1359,12 @@
       "ingatlan"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/098-2026-Hatarozat-Gyorgy-u-I-ing-ert-kijel-1748-A-3-hrsz-2026-05-20.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "99/2026. Kt. határozat – Előterjesztés ingatlanok értékesítésre való kijelöléséről György utca 14. földszint 3., hrsz 1748/A/3 Szentlászlói út 89. hrsz 3330, 3331",
-    "datum": "2026-05-20",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-099",
     "mellekletek": [],
@@ -1472,106 +1373,90 @@
       "ingatlan"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/099-2026-Hatarozat-Szentlaszloi-u-II-ing-ert-kijel-3330-3331-hrsz-2026-05-20.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "100/2026. Kt. határozat – Előterjesztés Szentendre közterületi játszótereinek középtávú fejlesztési koncepciójáról",
-    "datum": "2026-05-20",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-100",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/100-2026-Melleklet-01-kozteruleti-jatszoterek-fejlesztes-koncepcioja.pdf"
-    ],
+    "mellekletek": [],
     "szam": "100/2026",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/100-2026-Hatarozat-Jatszoterek-kozeptavu-fejl-koncepcio-2026-05-20.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "101/2026. Kt. határozat – Előterjesztés a közterületi játszótéri eszközök beszerzéséről",
-    "datum": "2026-05-20",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-101",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/101-2026-Melleklet-01-ajanlati-felhivas-jatszoter.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/101-2026-Melleklet-02-muleiras-jatszoter.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/101-2026-Melleklet-03-artabla-jatszoter.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/101-2026-Melleklet-04-szerzodes-tervezet-jatszoter.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/101-2026-Melleklet-05-utmutato-jatszoter.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/101-2026-Melleklet-06-urlapok-jatszoter.pdf"
-    ],
+    "mellekletek": [],
     "szam": "101/2026",
     "temak": [
       "közbeszerzés"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/101-2026-Hatarozat-Jatszoteri-eszkozok-beszerzese-2026-05-20.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "102/2026. Kt. határozat – Előterjesztés a Közmosdók kialakítása tárgyú közbeszerzésről",
-    "datum": "2026-05-20",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-102",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/102-2026-Melleklet-01-1-m-felhivas-kozmosdok.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/102-2026-Melleklet-02-2-m-szerzodes-tervezet-kozmosdok.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/102-2026-Melleklet-03-3-m-kozbeszerzesi-dokumentacio-kozmosdok.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/102-2026-Melleklet-04-4-m-utmutato-kozmosdok.pdf"
-    ],
+    "mellekletek": [],
     "szam": "102/2026",
     "temak": [
       "közbeszerzés"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/102-2026-Hatarozat-Kozmosdok-kialakitasa-kozbesz-2026-05-20.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "103/2026. Kt. határozat – Előterjesztés fogyatékos személyek nappali ellátásáról",
-    "datum": "2026-05-20",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-103",
     "mellekletek": [],
     "szam": "103/2026",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/103-2026-Hatarozat-Fogyatekos-szemelyek-nappali-ellatasa-2026-05-20.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "104/2026. Kt. határozat – Előterjesztés a Pilisszentlászló Község Önkormányzatával kötendő együttműködési megállapodásról az óvodai nevelés biztosításáról a Pilisszentlászlói Vadvirág Óvoda nyári zárása ideje alatt",
-    "datum": "2026-05-20",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-104",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/104-2026-Melleklet-01-egyuttmukodesi-megallapodas-Vadvirag-Ovoda.pdf"
-    ],
+    "mellekletek": [],
     "szam": "104/2026",
     "temak": [
       "oktatás"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/104-2026-Hatarozat-Pilisszentlaszlo-onk-ovodai-egyuttm-2026-05-20.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "105/2026. Kt. határozat – Jelentés a lejárt határidejű önkormányzati határozatok végrehajtásáról",
-    "datum": "2026-05-20",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-105",
     "mellekletek": [],
     "szam": "105/2026",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/105-2026-Hatarozat-Lejart-h-onkorm-hat-vegrehajt-2026-05-20.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "106/2026. Kt. határozat – Beszámoló a 2026. évi Városrészi Költségvetés programról",
-    "datum": "2026-05-20",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-106",
     "mellekletek": [],
@@ -1581,74 +1466,72 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/106-2026-Hatarozat-Varosreszi-Koltsegv-Program-beszamolo-2026-05-20.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "107/2026. Kt. határozat – Előterjesztés a Szentendréért Közalapítvány kuratóriumi tagjai megbízásáról",
-    "datum": "2026-05-20",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-107",
     "mellekletek": [],
     "szam": "107/2026",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/107-2026-Hatarozat-Szentendreert-Kozalapitvany-kuratoriumi-tag-ZART-2026-05-20.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "108/2026. Kt. határozat – Előterjesztés Szentendre Város Semmelweis Díj adományozásáról",
-    "datum": "2026-05-20",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-108",
     "mellekletek": [],
     "szam": "108/2026",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/108-2026-Hatarozat-Semmelweis-Dij-ZART-2026-05-20.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "109/2026. Kt. határozat – Előterjesztés Szentendre Város Díszpolgára Cím és PRO URBE Emlékérem adományozásáról",
-    "datum": "2026-05-20",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-109",
     "mellekletek": [],
     "szam": "109/2026",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/109-2026-Hatarozat-Diszpolgari-cim-es-PRO-URBE-ZART-2026-05-20.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "110/2026. Kt. határozat – Előterjesztés PRO URBE Emlékérem visszavonásáról",
-    "datum": "2026-05-20",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-110",
     "mellekletek": [],
     "szam": "110/2026",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/110-2026-Hatarozat-PRO-URBE-Emlekerem-visszavonasa-ZART-2026-05-20.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "111/2026. Kt. határozat – Beszámoló a Szentendrei Rendőrkapitányság 2025. évben végzett rendőri tevékenységéről",
-    "datum": "2026-06-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-111",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/111-2026-Melleklet-01-Rendorkapitanysag-kivonva-1.pdf"
-    ],
+    "mellekletek": [],
     "szam": "111/2026",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/111-2026-Hatarozat-Rendorkapitanysag-beszamoloja-2026-06-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "112/2026. Kt. határozat – Előterjesztés az URBACT Action Networks 2026. évi pályázati felhívásán való indulásról",
-    "datum": "2026-06-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-112",
     "mellekletek": [],
@@ -1657,24 +1540,24 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/112-2026-Hatarozat-URBACT-Action-Networks-palyazaton-valo-indulas-2026-06-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "113/2026. Kt. határozat – Előterjesztés a Városi Szolgáltató NZrt. átszervezésének előkészítéséről",
-    "datum": "2026-06-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-113",
     "mellekletek": [],
     "szam": "113/2026",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/113-2026-Hatarozat-Vsz-NZrt-atszerv-elokeszitese-2026-06-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "114/2026. Kt. határozat – Előterjesztés a nyári időszak közbeszerzési döntéseivel kapcsolatos hatáskörök átruházásról",
-    "datum": "2026-06-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-114",
     "mellekletek": [],
@@ -1683,24 +1566,22 @@
       "közbeszerzés"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/114-2026-Hatarozat-Kozbesz-kapcs-hataskorok-atruh-2026-06-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "115/2026. Kt. határozat – Előterjesztés a nyári időszak közbeszerzési döntéseivel kapcsolatos hatáskörök átruházásról",
-    "datum": "2026-06-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-115",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/115-2026-Melleklet-01-EOKR-2606141123-osszegezes-SZEI.pdf"
-    ],
+    "mellekletek": [],
     "szam": "115/2026",
     "temak": [
       "közbeszerzés"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/115-2026-Hatarozat-Surg-ind-SZEI-eszkozbeszerzes-2026-06-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "116/2026. Kt. határozat – Előterjesztés a MOL-ÚJ EURÓPA ALAPÍTVÁNYNAL kötendő támogatási szerződésről",
@@ -1713,48 +1594,41 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/116-2026-Hatarozat-a-Mol-Uj-Eu-Alapitvany-szerzodesrol.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "117/2026. Kt. határozat – Előterjesztés Szentendre Közvilágítási feladatátvállalás tárgyú közbeszerzési eljárás indító dokumentumainak Képviselő-testület általi elfogadásáról",
-    "datum": "2026-06-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-117",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/117-2026-Melleklet-01-Reszveteli-felhivas.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/117-2026-Melleklet-02-Szerzodes-tervezet.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/117-2026-Melleklet-03-Utmutato.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/117-2026-Melleklet-04-Kozbeszerzesi-dokumentumok.pdf"
-    ],
+    "mellekletek": [],
     "szam": "117/2026",
     "temak": [
       "közbeszerzés"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/117-2026-Hatarozat-Kozvilagitasi-kozbesz-indito-doku-elfogadasa-2026-06-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "118/2026. Kt. határozat – Előterjesztés Szentendre, Bogdányi út 1. szám alatti ingatlan bérbeadási pályázatáról és annak elbírálásáról",
-    "datum": "2026-06-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-118",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/118-2026-Melleklet-01-berbeadasi-palyazati-kiiras-Bogdanyi-1.pdf"
-    ],
+    "mellekletek": [],
     "szam": "118/2026",
     "temak": [
       "ingatlan",
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/118-2026-Hatarozat-Bogdanyi-ut-1-berbeadasi-palyazat-2026-06-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "119/2026. Kt. határozat – Előterjesztés a településrendezési eszközök 119/2025. (VI.26.) Kt. határozattal elindított módosítására vonatkozó környezeti vizsgálat és környezeti értékelés elkészítésének szükségességéről szóló döntés kiegészítéséről",
-    "datum": "2026-06-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-119",
     "mellekletek": [],
@@ -1763,28 +1637,26 @@
       "építés"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/119-2026-Hatarozat-Tel-rend-eszkozok-dontes-kieg-2026-06-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "120/2026. Kt. határozat – Előterjesztés a településrendezési eszközök 119/2025. (VI.26.) Kt. határozattal elindított több részterületre vonatkozó módosításáról",
-    "datum": "2026-06-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-120",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/120-2026-Melleklet-01-2-mell-TRE-mod.pdf"
-    ],
+    "mellekletek": [],
     "szam": "120/2026",
     "temak": [
       "építés"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/120-2026-Hatarozat-Tel-rend-eszk-reszterulet-mod-2026-06-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "121/2026. Kt. határozat – Előterjesztés a Szentendre, Tegez utca 6794/2 hrsz-ú ingatlanra bejegyzett, változtatási tilalommal kapcsolatos szerződésen alapuló rendelkezési jogot korlátozó tilalom ingatlan-nyilvántartásból történő törléséről",
-    "datum": "2026-06-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-121",
     "mellekletek": [],
@@ -1793,12 +1665,12 @@
       "ingatlan"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/121-2026-Hatarozat-Tegez-u-rendelkezesi-jogot-korl-tilalom-nyilv-torlese-2026-06-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "122/2026. Kt. határozat – Előterjesztés a Szentendre 4442, 4443 és 4444 hrsz-ú, Ady Endre út 9. szám alatti Magyar Állam tulajdonában lévő, korábban a Regionális Környezetvédelmi Központnak helyet adó ingatlanok hasznosításának elősegítéséről",
-    "datum": "2026-06-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-122",
     "mellekletek": [],
@@ -1807,12 +1679,12 @@
       "ingatlan"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/122-2026-Hatarozat-Ady-9-ingatlanok-haszn-elosegitese-I-2026-06-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "123/2026. Kt. határozat – Előterjesztés a Szentendre 4442, 4443 és 4444 hrsz-ú, Ady Endre út 9. szám alatti Magyar Állam tulajdonában lévő, korábban a Regionális Környezetvédelmi Központnak helyet adó ingatlanok hasznosításának elősegítéséről",
-    "datum": "2026-06-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-123",
     "mellekletek": [],
@@ -1821,12 +1693,12 @@
       "ingatlan"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/123-2026-Hatarozat-Ady-9-ingatlanok-haszn-elosegitese-II-2026-06-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "124/2026. Kt. határozat – Előterjesztés a Farkasles utcából nyíló 6753/5 hrsz-ú ingatlan törzsvagyonból történő kivonásáról",
-    "datum": "2026-06-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-124",
     "mellekletek": [],
@@ -1836,12 +1708,12 @@
       "vagyon"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/124-2026-Hatarozat-Farkasles-u-nyilo-6753-5-hrsz-ing-torzsv-kivonas-2026-06-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "125/2026. Kt. határozat – Sürgősségi indítvány a Városi Szolgáltató Nonprofit Zrt., az AQUAPALACE Kereskedelmi és Szolgáltató Kft., a Szentendrei Kulturális Központ Nonprofit Kft., valamint a Szentendre és Térsége TDM Nonprofit Kft. könyvvizsgálójának megválasztásáról",
-    "datum": "2026-06-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-125",
     "mellekletek": [],
@@ -1852,28 +1724,26 @@
       "sport"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/125-2026-Hatarozat-Surg-ind-cegek-konyvvizsgalo-megvalaszt-2026-06-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "126/2026. Kt. határozat – Sürgősségi indítvány a 0002. számú házi gyermekorvosi körzet betöltéséről",
-    "datum": "2026-06-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-126",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/126-2026-Melleklet-01-hazi-gy-orvosi-eloszerzodes-tervezet.pdf"
-    ],
+    "mellekletek": [],
     "szam": "126/2026",
     "temak": [
       "egészségügy"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/126-2026-Hatarozat-Surg-ind-0002-sz-hazi-gyermekorvosi-korzet-2026-06-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "127/2026. Kt. határozat – Előterjesztés a 2025/2026. tanév során megrendezett helytörténeti versenyen résztvevő iskolák díjazásáról",
-    "datum": "2026-06-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-127",
     "mellekletek": [],
@@ -1882,24 +1752,24 @@
       "oktatás"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/127-2026-Hatarozat-Helytorteneti-vers-resztvevo-iskolak-dijazasa-2026-06-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "128/2026. Kt. határozat – Jelentés a lejárt határidejű önkormányzati határozatok végrehajtásáról",
-    "datum": "2026-06-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-128",
     "mellekletek": [],
     "szam": "128/2026",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/128-2026-Hatarozat-Lejart-h-onk-hat-vegrehajtasa-2026-06-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "129/2026. Kt. határozat – Előterjesztés közérdekű lakáspályázat eredményéről (Rákóczi Ferenc utca 7. 1.em.2.)",
-    "datum": "2026-06-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-129",
     "mellekletek": [],
@@ -1909,19 +1779,15 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/129-2026-Hatarozat-Kozerdeku-lakaspalyazat-ZART-Rakoczi-u-7-2026-06-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "130/2026. Kt. határozat – Interpelláció elfogadása",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-130",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/130-2026-Melleklet-01-Interpellacio-Kun-Cs-2026-06-24.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/130-2026-Melleklet-02-Interpellacio-Kun-Csaba.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/130-2026-Melleklet-03-valasz-parkolasi-rendelet.pdf"
-    ],
+    "mellekletek": [],
     "szam": "130/2026",
     "temak": [
       "képviselő-testület"
@@ -1932,41 +1798,37 @@
   },
   {
     "cim": "131/2026. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. „Élelmezési nyersanyag beszerzés” és „Pékáru beszerzés” tárgyú közbeszerzési eljárásainak lezárásáról",
-    "datum": "2026-07-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-131",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/131-2026-Melleklet-01-elelm-nyersanyag-osszegezes.pdf"
-    ],
+    "mellekletek": [],
     "szam": "131/2026",
     "temak": [
       "cégek",
       "közbeszerzés"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/131-2026-Hatarozat-Elelm-nyersa-kozbesz-lezarasa-I-2026-07-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "132/2026. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. „Élelmezési nyersanyag beszerzés” és „Pékáru beszerzés” tárgyú közbeszerzési eljárásainak lezárásáról",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-132",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/132-2026-Melleklet-01-osszegezes-pekaru-1.pdf"
-    ],
+    "mellekletek": [],
     "szam": "132/2026",
     "temak": [
       "cégek",
       "közbeszerzés"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/132-2026-Hatarozat-Pekaru-kozbesz-lezarasa-II-2026-07-29-1.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "133/2026. Kt. határozat – Előterjesztés ingatlanok értékesítésre való kijelöléséről Kossuth Lajos utca 4. (hrsz 987), Petőfi Sándor utca 2. (hrsz 986) és Rákóczi Ferenc utca 23. (hrsz 2920), valamint az önkormányzat vagyonáról és az önkormányzati vagyon feletti tulajdonosi jogok gyakorlásáról szóló 9/2018. (III.26.) önkormányzati rendelet módosításáról",
-    "datum": "2026-07-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-133",
     "mellekletek": [],
@@ -1976,12 +1838,12 @@
       "vagyon"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/133-2026-Hatarozat-Ing-ertekesites-I-Kossuth-u-4-hrsz-987-2026-07-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "134/2026. Kt. határozat – Előterjesztés ingatlanok értékesítésre való kijelöléséről Kossuth Lajos utca 4. (hrsz 987), Petőfi Sándor utca 2. (hrsz 986) és Rákóczi Ferenc utca 23. (hrsz 2920), valamint az önkormányzat vagyonáról és az önkormányzati vagyon feletti tulajdonosi jogok gyakorlásáról szóló 9/2018. (III.26.) önkormányzati rendelet módosításáról",
-    "datum": "2026-07-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-134",
     "mellekletek": [],
@@ -1991,12 +1853,12 @@
       "vagyon"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/134-2026-Hatarozat-Ing-ertekesites-II-Petofi-u-2-hrsz-986-2026-07-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "135/2026. Kt. határozat – Előterjesztés ingatlanok értékesítésre való kijelöléséről Kossuth Lajos utca 4. (hrsz 987), Petőfi Sándor utca 2. (hrsz 986) és Rákóczi Ferenc utca 23. (hrsz 2920), valamint az önkormányzat vagyonáról és az önkormányzati vagyon feletti tulajdonosi jogok gyakorlásáról szóló 9/2018. (III.26.) önkormányzati rendelet módosításáról",
-    "datum": "2026-07-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-135",
     "mellekletek": [],
@@ -2006,82 +1868,77 @@
       "vagyon"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/135-2026-Hatarozat-Ing-ertekesites-III-Rakoczi-u-23-hrsz-2920-2026-07-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "136/2026. Kt. határozat – Előterjesztés a polgármester és az alpolgármesterek költségtérítésének megszüntetéséről",
-    "datum": "2026-07-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-136",
     "mellekletek": [],
     "szam": "136/2026",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/136-2026-Hatarozat-Polgarmester-koltsegteritese-I-2026-07-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "137/2026. Kt. határozat – Előterjesztés a polgármester és az alpolgármesterek költségtérítésének megszüntetéséről",
-    "datum": "2026-07-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-137",
     "mellekletek": [],
     "szam": "137/2026",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/137-2026-Hatarozat-Alpolgarmester-koltsegteritese-II-2026-07-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "138/2026. Kt. határozat – Előterjesztés a polgármester és az alpolgármesterek költségtérítésének megszüntetéséről",
-    "datum": "2026-07-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-138",
     "mellekletek": [],
     "szam": "138/2026",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/138-2026-Hatarozat-Alpolgarmester-koltsegteritese-III-2026-07-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "139/2026. Kt. határozat – Előterjesztés Szentendre Város Önkormányzat és a Szentendrei Közös Önkormányzati Hivatal Beszerzési Szabályzatának módosításáról",
-    "datum": "2026-07-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-139",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/139-2026-Melleklet-01-Beszerzesi-Szabalyzat-hatalyos-2026-08-01-tol.pdf"
-    ],
+    "mellekletek": [],
     "szam": "139/2026",
     "temak": [
       "közbeszerzés"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/139-2026-Hatarozat-Beszerzesi-Szabalyzat-mod-2026-07-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "140/2026. Kt. határozat – Előterjesztés a „Versenyképes Járások Program I. a támogatás maradványából Ultrahang eszközök beszerzése tárgyú közbeszerzési eljárás megindításáról",
-    "datum": "2026-07-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-140",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/140-2026-Melleklet-01-KM09-ASZ07-DBR-RONTGEN21-1-kivonva.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/140-2026-Melleklet-02-KM01-ASZ07-DBR-RONTGEN21-kivonva.pdf"
-    ],
+    "mellekletek": [],
     "szam": "140/2026",
     "temak": [
       "közbeszerzés",
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/140-2026-Hatarozat-Versenyk-J-Program-I-maradv-ultrahang-eszk-kozbesz-2026-07-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "141/2026. Kt. határozat – Előterjesztés a Bursa Hungarica Felsőoktatási Ösztöndíjpályázat intézményi támogatási összegének felülvizsgálatára és emelésére irányuló kezdeményezésről",
-    "datum": "2026-07-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-141",
     "mellekletek": [],
@@ -2090,12 +1947,12 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/141-2026-Hatarozat-Bursa-Hungarica-tam-emeles-kezdemenyezes-2026-07-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "142/2026. Kt. határozat – Előterjesztés a Dumtsa Jenő utca 9. szám alatti (2354 hrsz) ingatlan hasznosításáról",
-    "datum": "2026-07-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-142",
     "mellekletek": [],
@@ -2104,12 +1961,12 @@
       "ingatlan"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/142-2026-Hatarozat-Dumtsa-J-9-ing-hasznositas-2026-07-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "143/2026. Kt. határozat – Előterjesztés ingatlanok szociális (és közérdekű) bérlakásként történő hasznosításának megszüntetéséről Batthyány Lajos utca 4. (1825 hrsz) és Dumtsa Jenő utca 3. (2346 hrsz)",
-    "datum": "2026-07-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-143",
     "mellekletek": [],
@@ -2119,19 +1976,15 @@
       "szociális"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/143-2026-Hatarozat-Szoc-berlakas-megszunt-Batthyany-4-Dumtsa-3-2026-07-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "144/2026. Kt. határozat – Előterjesztés a Bükkös part 36. szám alatti, 1041, 1041/A hrsz-ú ingatlan (volt Egészségház) értékesítésével kapcsolatos 160/2021. (VI.16.) Kt. sz. határozat hatályon kívül helyezéséről és új értékesítési pályázat kiírásáról",
-    "datum": "2026-07-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-144",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/144-2026-Melleklet-01-palyazati-kiiras-1-nyilatkozat.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/144-2026-Melleklet-02-palyazati-kiiras-2-nyilatkozat.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/144-2026-Melleklet-03-palyazati-kiiras-Bukkos-part-36.pdf"
-    ],
+    "mellekletek": [],
     "szam": "144/2026",
     "temak": [
       "egészségügy",
@@ -2139,12 +1992,12 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/144-2026-Hatarozat-Egeszseghaz-ert-hat-mod-Bukkos-36-2026-07-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "145/2026. Kt. határozat – Előterjesztés a Görög utca 6. (1862 hrsz.) szám alatti épület emeleti helyiségre vonatkozó helyiségbérleti pályázatának eredményéről",
-    "datum": "2026-07-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-145",
     "mellekletek": [],
@@ -2154,12 +2007,12 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/145-2026-Hatarozat-Gorog-u-6-helyisegberl-palyazat-eredmenye-2026-07-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "146/2026. Kt. határozat – Előterjesztés a Bogdányi út 1. (1865 hrsz.) szám alatti ingatlanra vonatkozó helyiségbérleti pályázatának eredményéről",
-    "datum": "2026-07-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-146",
     "mellekletek": [],
@@ -2169,12 +2022,12 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/146-2026-Hatarozat-Bogdanyi-ut-1-helyisegberl-palyazat-eredm-2026-07-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "147/2026. Kt. határozat – Sürgősségi indítvány a 0002. számú házi gyermekorvosi körzet betöltéséről",
-    "datum": "2026-07-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-147",
     "mellekletek": [],
@@ -2183,12 +2036,12 @@
       "egészségügy"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/147-2026-Hatarozat-0002-hazi-gyermekorv-korzet-betolt-I-2026-07-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "148/2026. Kt. határozat – Sürgősségi indítvány a 0002. számú házi gyermekorvosi körzet betöltéséről",
-    "datum": "2026-07-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-148",
     "mellekletek": [],
@@ -2197,12 +2050,12 @@
       "egészségügy"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/148-2026-Hatarozat-0002-hazi-gyermekorv-korzet-betolt-II-2026-07-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "149/2026. Kt. határozat – Előterjesztés a Szentendre, Dumtsa Jenő utca 6. szám alatti, 1840 hrsz-ú ingatlanra vonatkozó elővásárlási joggal történő rendelkezéséről",
-    "datum": "2026-07-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-149",
     "mellekletek": [],
@@ -2211,8 +2064,8 @@
       "ingatlan"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/149-2026-Hatarozat-Dumtsa-J-6-ing-elovasarlasi-jog-ZART-2026-07-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "150/2026. Kt. határozat – Sürgősségi indítvánv a Pest Vármegyei Kitüntető díj adományozásának javaslattételéről",
@@ -2228,19 +2081,19 @@
   },
   {
     "cim": "151/2026. Kt. határozat – Előterjesztés a Szentendrei Rendőrkapitányság kapitányságvezetői feladatainak betöltésére tett javaslat véleményezéséről",
-    "datum": "2026-09-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-151",
     "mellekletek": [],
     "szam": "151/2026",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/151-2026-Hatarozat-Rendorkapitany-jav-vel-2026-09-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "152/2026. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. közszolgáltatási tevékenységének 2026. év I. félévi beszámolójáról és elszámolásáról",
-    "datum": "2026-09-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-152",
     "mellekletek": [],
@@ -2250,26 +2103,24 @@
       "közszolgáltatás"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/152-2026-Hatarozat-VSz-NZrt-kozszolg-tev-I-felevi-elszamolasa-2026-09-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "153/2026. Kt. határozat – Előterjesztés a közétkeztetési szolgáltatási szerződés módosításáról",
-    "datum": "2026-09-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-153",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/153-2026-Melleklet-01-kozetkeztetesi-szolg-szerzodes-2026.pdf"
-    ],
+    "mellekletek": [],
     "szam": "153/2026",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/153-2026-Hatarozat-Kozetkeztetesi-szerzodes-modositas-2026-09-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "154/2026. Kt. határozat – Előterjesztés a Szentendre belterület 453/9 és 453/10 helyrajzi számú ingatlanok (Városi Szolgáltató NZrt. telephelye) más közcélú hasznosításának előkészítéséről",
-    "datum": "2026-09-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-154",
     "mellekletek": [],
@@ -2278,26 +2129,15 @@
       "ingatlan"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/154-2026-Hatarozat-VSz-NZrt-telephelye-kozcelu-haszn-elokeszites-2026-09-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "155/2026. Kt. határozat – Előterjesztés Szentendre Város Önkormányzat és a Városi Szolgáltató Nonprofit Zrt., a Szentendrei Kulturális Központ NKft., valamint a Szentendre és Térsége TDM NKft. között fennálló közszolgáltatási szerződések, illetve közművelődési megállapodás egységes módosításáról",
-    "datum": "2026-09-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-155",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/155-2026-Melleklet-01-1-Vsz-szerzodes-modositas-teli-utuzem.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/155-2026-Melleklet-02-3-Vsz-szerzodes-modositas-varosgazdalkodas.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/155-2026-Melleklet-03-4-Vsz-szerzodes-modositas-vizek.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/155-2026-Melleklet-04-5-Vsz-szerzodes-modositas-zoldfeluletek.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/155-2026-Melleklet-05-6-Vsz-szerzodes-modositas-epuletfenntartas.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/155-2026-Melleklet-06-8-Vsz-szerzodes-modositas-koztisztasasgi.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/155-2026-Melleklet-07-9-Vsz-szerzodes-modositas-informatika.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/155-2026-Melleklet-08-TDM-szerzodes-modositas-kozszolgaltatas.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/155-2026-Melleklet-09-Kult-szerzodes-modositas-kozmuvelodesi.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/155-2026-Melleklet-10-mellleklet-1-7-Vsz-szerzodes-modositas-gondnoksag.pdf"
-    ],
+    "mellekletek": [],
     "szam": "155/2026",
     "temak": [
       "cégek",
@@ -2305,45 +2145,41 @@
       "közszolgáltatás"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/155-2026-Hatarozat-VSz-NZrt-Kult-NKft-TDM-NKft-kozszolg-es-kozmuv-megall-mod-2026-09-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "156/2026. Kt. határozat – Előterjesztés Szentendre településképi rendeletének a reklámhordozók és reklámhordozót tartó berendezések elhelyezhetőségére vonatkozó szabályok bevezetése érdekében történő módosításának elindításáról",
-    "datum": "2026-09-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-156",
     "mellekletek": [],
     "szam": "156/2026",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/156-2026-Hatarozat-Telepuleskepi-rend-reklamhordozok-szab-mod-elinditasa-2026-09-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "157/2026. Kt. határozat – Előterjesztés a Játszóeszköz beszerzés és telepítés tárgyú közbeszerzési eljárás lezárásáról",
-    "datum": "2026-09-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-157",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/157-2026-Melleklet-01-Jatszoeszkoz-osszegezes.pdf"
-    ],
+    "mellekletek": [],
     "szam": "157/2026",
     "temak": [
       "közbeszerzés"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/157-2026-Hatarozat-Jatszoeszkoz-beszerzes-telepites-kozbesz-lezarasa-2026-09-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "158/2026. Kt. határozat – Előterjesztés a „Versenyképes Járások Program megvalósításához szükséges orvostechnikai és egyéb eszközök beszerzése Szentendre Város Egészségügyi Intézményei részére” tárgyú Uniós nyílt közbeszerzési eljárás lezárásáról",
-    "datum": "2026-09-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-158",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/158-2026-Melleklet-01-Vegso-biralati-jkv-Kepalkoto-diagnosztikai-eszkozok-1.pdf"
-    ],
+    "mellekletek": [],
     "szam": "158/2026",
     "temak": [
       "egészségügy",
@@ -2351,32 +2187,27 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/158-2026-Hatarozat-VJP-Orvostechn-eszk-beszerzes-unios-kozbesz-lezarasa-2026-09-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "159/2026. Kt. határozat – Előterjesztés az „Orvostechnikai eszközfejlesztés II. tárgyú Uniós nyílt közbeszerzési eljárás megindításáról",
-    "datum": "2026-09-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-159",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/159-2026-Melleklet-01-Ajanlati-felhivas-VJP-II.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/159-2026-Melleklet-02-Kozbeszerzesi-dokumentacio-2026-VJP-II.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/159-2026-Melleklet-03-muszaki-specifikacio-VJP-II-EPK.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/159-2026-Melleklet-04-VJP-II-Szerzodestervezet.pdf"
-    ],
+    "mellekletek": [],
     "szam": "159/2026",
     "temak": [
       "egészségügy",
       "közbeszerzés"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/159-2026-Hatarozat-VJP-II-orvostechn-eszkozfejl-unios-kozbesz-megind-2026-09-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "160/2026. Kt. határozat – Előterjesztés Turisztikai látogatóközpont kialakítása a MűvészetMalomban beruházásról tárgyú közbeszerzési eljárás lezárásáról",
-    "datum": "2026-09-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-160",
     "mellekletek": [],
@@ -2387,17 +2218,15 @@
       "turizmus"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/160-2026-Hatarozat-Surg-i-Turisztikai-latogatokp-kozbesz-I-MuveszetMalom-2026-09-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "161/2026. Kt. határozat – Előterjesztés Turisztikai látogatóközpont kialakítása a MűvészetMalomban beruházásról tárgyú közbeszerzési eljárás lezárásáról",
-    "datum": "2026-09-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-161",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/161-2026-Melleklet-01-osszegezes-Turisztikai-latogatokozpont.pdf"
-    ],
+    "mellekletek": [],
     "szam": "161/2026",
     "temak": [
       "kultúra",
@@ -2405,12 +2234,12 @@
       "turizmus"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/161-2026-Hatarozat-Surg-i-Turisztikai-latogatokp-kozbesz-II-MuveszetMalom-2026-09-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "162/2026. Kt. határozat – Sürgősségi indítvány Közmosdók kialakítása Szentendrén tárgyú közbeszerzési eljárás lezárásának kiegészítéséről",
-    "datum": "2026-09-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-162",
     "mellekletek": [],
@@ -2419,12 +2248,12 @@
       "közbeszerzés"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/162-2026-Hatarozat-Surg-i-Kozmosdo-kozbesz-lezaras-kieg-2026-09-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "163/2026. Kt. határozat – Előterjesztés a Szentendre 2920 hrsz-ú, Rákóczi Ferenc utca 23. szám alatti ingatlan értékesítési pályázat eredményéről",
-    "datum": "2026-09-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-163",
     "mellekletek": [],
@@ -2434,12 +2263,12 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/163-2026-Hatarozat-Rakoczi-F-u-23-ing-ert-palyazat-eredm-2920-hrsz-2026-09-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "164/2026. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt., az AQUAPALACE Kereskedelmi és Szolgáltató Kft., a Szentendrei Kulturális Központ Nonprofit Kft., valamint a Szentendre és Térsége TDM Nonprofit Kft. könyvvizsgálójának megválasztásáról, a Városi Szolgáltató NZrt. alapszabályának, az AQUAPALACE Kereskedelmi és Szolgáltató Kft. alapító okiratának és a Szentendre és Térsége TDM Nonprofit Kft. társasági szerződésének módosításáról",
-    "datum": "2026-09-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-164",
     "mellekletek": [],
@@ -2450,28 +2279,26 @@
       "sport"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/164-2026-Hatarozat-Gazd-tarsasagok-konyvvizsgalo-valaszt-es-tars-szerz-mod-2026-09-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "165/2026. Kt. határozat – Előterjesztés a Szentendre Városi Óvodák igazgatói pályázatának kiírásáról",
-    "datum": "2026-09-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-165",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/165-2026-Melleklet-01-Allaspalyazat-Ovodaigazgato.pdf"
-    ],
+    "mellekletek": [],
     "szam": "165/2026",
     "temak": [
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/165-2026-Hatarozat-Varosi-Ovodak-igazgatoi-palyazat-kiirasa-2026-09-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "166/2026. Kt. határozat – Előterjesztés a 2027. évi Városrészi és Ifjúsági Költségvetés program indításáról",
-    "datum": "2026-09-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-166",
     "mellekletek": [],
@@ -2481,12 +2308,12 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/166-2026-Hatarozat-Varosreszi-es-ifjusagi-k-program-inditasa-2026-09-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "167/2026. Kt. határozat – Sürgősségi indítvány az Ars Et Vita Művészet és Élet Alapítvány támogatásáról",
-    "datum": "2026-09-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-167",
     "mellekletek": [],
@@ -2496,12 +2323,12 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/167-2026-Hatarozat-Surg-i-Ars-Et-Vita-tamogatas-2026-09-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "168/2026. Kt. határozat – Sürgősségi indítvány a 2027/2028. tanévre vonatkozó általános iskolai felvételi körzethatár kijelölésének véleményezéséről",
-    "datum": "2026-09-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-168",
     "mellekletek": [],
@@ -2510,68 +2337,62 @@
       "oktatás"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/168-2026-Hatarozat-Surg-i-Alt-isk-felveteli-korzethatar-velem-2026-09-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "169/2026. Kt. határozat – Előterjesztés a BURSA HUNGARICA Felsőoktatási Önkormányzati Ösztöndíjpályázat 2027. évi fordulójáról",
-    "datum": "2026-09-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-169",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/169-2026-Melleklet-01-Bursa-A-tipusu-palyazati-kiiras.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/169-2026-Melleklet-02-Bursa-B-tipusu-palyazati-kiiras.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/169-2026-Melleklet-03-Bursa-Csatlakozasi-nyilatkozat.pdf"
-    ],
+    "mellekletek": [],
     "szam": "169/2026",
     "temak": [
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/169-2026-Hatarozat-Bursa-Hungarica-osztondijpaly-2026-09-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "170/2026. Kt. határozat – Beszámoló a Fenntartható Energia- és Klíma Akciótervben megfogalmazott javaslatok és feladatok végrehajtásának megvalósulásáról",
-    "datum": "2026-09-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-170",
     "mellekletek": [],
     "szam": "170/2026",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/170-2026-Hatarozat-SECAP-vegrehajt-2026-09-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "171/2026. Kt. határozat – Beszámoló a Közösségi Részvételért és Városfejlesztésért felelős tanácsnok 2026. április – 2026. augusztus közötti időszakban végzett munkájáról.",
-    "datum": "2026-09-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-171",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/171-2026-Melleklet-01-tanacsnoki-beszamolo.pdf"
-    ],
+    "mellekletek": [],
     "szam": "171/2026",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/171-2026-Hatarozat-Tanacsnoki-beszamolo-2026-09-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "172/2026. Kt. határozat – Jelentés a lejárt határidejű önkormányzati határozatok végrehajtásáról",
-    "datum": "2026-09-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-172",
     "mellekletek": [],
     "szam": "172/2026",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/172-2026-Hatarozat-Lejart-h-onkorm-hat-vegreh-2026-09-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "173/2026. Kt. határozat – Előterjesztés közérdekű lakáspályázat eredményéről (Hamvas Béla utca 14. I.em.4.)",
-    "datum": "2026-09-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-173",
     "mellekletek": [],
@@ -2581,12 +2402,12 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/173-2026-Hatarozat-Kozerd-lakaspaly-ZART-Hamvas-B-14-I-4-2026-09-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "174/2026. Kt. határozat – Előterjesztés közérdekű lakáspályázat eredményéről (Hamvas Béla utca 10. II.em.7.)",
-    "datum": "2026-09-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-174",
     "mellekletek": [],
@@ -2596,8 +2417,8 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/174-2026-Hatarozat-Kozerd-lakaspaly-ZART-Hamvas-B-10-II-7-2026-09-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "175/2026. Kt. határozat – Előterjesztés Pest Vármegyei Kitüntető díjak adományozásának javaslattételéről",
@@ -2628,11 +2449,7 @@
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-177",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/177-2026-Melleklet-01-Interpellacio-elfogadasa-2026-09-24.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/177-2026-Melleklet-02-Interpellacio-2025-09-24.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/177-2026-Melleklet-03-Valasz.pdf"
-    ],
+    "mellekletek": [],
     "szam": "177/2026",
     "temak": [
       "képviselő-testület"
@@ -2643,81 +2460,73 @@
   },
   {
     "cim": "179/2026. Kt. határozat – Előterjesztés a V8 Uszoda és Szabadidőközp ont energetikai korszerűsítés tárgyú közbeszerzési eljárásról",
-    "datum": "2026-10-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-179",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/179-2026-Melleklet-Szerzodes-tervezet-v8.pdf"
-    ],
+    "mellekletek": [],
     "szam": "179/2026",
     "temak": [
       "közbeszerzés",
       "sport"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/179-2026-Hatarozat-V8-Uszoda-energ-korszerus%C3%ADtes-kozbesz-2026-10-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "180/2026. Kt. határozat – Sürgősségi indítvány az ideiglenes mobil jégpálya-komplexum kialakításáról (2026/2027. téli próbaszezon)",
-    "datum": "2026-10-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-180",
     "mellekletek": [],
     "szam": "180/2026",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/180-2026-Hatarozat-Surg-ind-Jegpalya-2026-10-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "181/2026. Kt. határozat – Sürgősségi indítvány a Szentendre Város Közvilágítási aktív elemek 2027-2028. évi üzemeltetéséről",
-    "datum": "2026-10-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-181",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/181-2026-Melleklet-2259112026_EEL_2610241111_eekd-kozvilagitas.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/181-2026-Melleklet-Kozvilagitas-szerzodes%20tervezet.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/181-2026-Melleklet-Kozvilagitas_szakmai_melleklet.pdf"
-    ],
+    "mellekletek": [],
     "szam": "181/2026",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/181-2026-Hatarozat-ind-kozvilagitas-uzem-2026-10-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "182/2026. Kt. határozat – Előterjesztés a Városi Szolgáltató NZrt. átszervezéséről I. ütem (gondnoksági tevékenység kiszervezése)",
-    "datum": "2026-10-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-182",
     "mellekletek": [],
     "szam": "182/2026",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/182-2026-Hatarozat-VSz-NZrt-gondnoks%C3%A1g-kiszervezes-2026-10-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "183/2026. Kt. határozat – Előterjesztés a Hamvas Béla Pest Megyei Könyvtár Kávézó kialakításáról és hasznosításáról szóló pályázat újbóli kiírásáról",
-    "datum": "2026-10-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-183",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/183-2026-Melleklet-Palyazat_PMK_kavezo.pdf"
-    ],
+    "mellekletek": [],
     "szam": "183/2026",
     "temak": [
       "kultúra",
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/183-2026-Hatarozat-HBPMK-Kavezo-palyazat-ujboli-kiirasa-2026-10-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "184/2026. Kt. határozat – Előterjesztés Szentendre Város Önkormányzat és a Református Szeretetszolgálat között szociális szolgáltatás nyújtására és hozzáférés biztosítására kötendő ellátási szerződésről",
-    "datum": "2026-10-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-184",
     "mellekletek": [],
@@ -2726,22 +2535,20 @@
       "szociális"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/184-2026-Hatarozat-Reform-Szeretetszolg-ellatasi-szerz-hajl-szallo-2026-10-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "185/2026. Kt. határozat – Előterjesztés a Pilisi és Dunakanyari Rendészeti Társulásról",
-    "datum": "2026-10-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-185",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/185-2026-Melleklet-tarsulasi_megallapodas_PDRT_2027.01.01-t%C5%91l.pdf"
-    ],
+    "mellekletek": [],
     "szam": "185/2026",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/185-2026-Hatarozat-Pilisi-es-Dunakanyari-Rendeszeti-Tarsulas-2026-10-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "186/2026. Kt. határozat – Előterjesztés Döntés a „Szentendre, Duna korzó és kapcsolódó közterületeinek megújítása” című, nyílt ötletpályázat meghirdetéséről és a pályázati kiírás tervezetének jóváhagyásáról",
@@ -2754,12 +2561,12 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/186-2026-Hatarozat-Duna-korzo-otletpalyazat-2026-10-29_P%C3%81LY%C3%81ZAT%20M%C3%93DOSULT.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "187/2026. Kt. határozat – Előterjesztés a Szentendre 987 hrsz-ú, Kossuth Lajos utca 4. szám alatti ingatlan értékesítési pályázat eredményéről",
-    "datum": "2026-10-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-187",
     "mellekletek": [],
@@ -2769,12 +2576,12 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/187-2026-Hatarozat-Kossuth-u-4-ing-987-hrsz-ert-palyazat-eredmenyerol-2026-10-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "188/2026. Kt. határozat – Előterjesztés a 10052 hrsz-ú (Rozmaring utca része) ingatlan művelési ágának, megnevezésének módosítása helyi közútra",
-    "datum": "2026-10-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-188",
     "mellekletek": [],
@@ -2783,43 +2590,39 @@
       "ingatlan"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/188-2026-Hatarozat-Rozmaring-u-10052-hrsz-ing-muvelesi-ag-mod-2026-10-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "189/2026. Kt. határozat – Előterjesztés az Izbégi Sportpálya egy részének nyilvános pályázati kiírásáról",
-    "datum": "2026-10-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-189",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/189-2026-Melleklet-Kt-altal%20modos%C3%ADtott%20palyazat_Izbeg%208503_2%20egy%20resz%20berletere.pdf"
-    ],
+    "mellekletek": [],
     "szam": "189/2026",
     "temak": [
       "pályázat",
       "sport"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/189-2026-Hatarozat-Izbegi-Sportpalya%20egy%20resze-paly-kiirasa-2026-10-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "190/2026. Kt. határozat – Előterjesztés a Kőhegy Alapítvány közfeladatellátási (üzemeltetési) szerződés módosításáról",
-    "datum": "2026-10-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-190",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/190-2026-Melleklet-melleklet-kohegy_kozhasznu_alapitvany_kozfeladat_ellatasi_szerzodes.pdf"
-    ],
+    "mellekletek": [],
     "szam": "190/2026",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/190-2026-Hatarozat-Kohegy-Alap%C3%ADtvany-uzem-szerz-mod-2026-10-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "191/2026. Kt. határozat – Előterjesztés a HORIZON-NEB-2026-01-PARTICIPATION-02 pályázaton való részvételről",
-    "datum": "2026-10-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-191",
     "mellekletek": [],
@@ -2828,52 +2631,50 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/191-2026-Hatarozat-HORIZON-NEB-2026-01-PARTICIPATION-02-palyazati-reszvetel-2026-10-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "192/2026. Kt. határozat – Előterjesztés Helyi Esélyegyenlőségi Program felülvizsgálat jóváhagyásáról",
-    "datum": "2026-10-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-192",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/192-2026-Melleklet-intezkedesek_HEP_Szentendre_2026.%20felulvizsgalat.pdf"
-    ],
+    "mellekletek": [],
     "szam": "192/2026",
     "temak": [
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/192-2026-Hatarozat-HEP-felulvizsg-jovahagyas-2026-10-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "193/2026. Kt. határozat – Előterjesztés felterjesztési jog gyakorlásáról a szolidaritási hozzájárulás szabályainak megváltoztatása érdekében",
-    "datum": "2026-10-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-193",
     "mellekletek": [],
     "szam": "193/2026",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/193-2026-Hatarozat-Felterjesztesi-jog-gyakorlasa-2026-10-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "194/2026. Kt. határozat – Jelentés a lejárt határidejű önkormányzati határozatok végrehajtásáról",
-    "datum": "2026-10-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-194",
     "mellekletek": [],
     "szam": "194/2026",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/194-2026-Hatarozat-Lejart-h-onkor-hat-vegrehajtasa-2026-10-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "195/2026. Kt. határozat – Előterjesztés cserelakás felajánlásáról",
-    "datum": "2026-10-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-195",
     "mellekletek": [],
@@ -2882,33 +2683,29 @@
       "ingatlan"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/195-2026-Hatarozat-Cserelakas-felajanlas-ZART-2026-10-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "197/2026. Kt. határozat – Interpelláció elfogadása",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-197",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/197-2026-Melleklet-valasz_spar_kisajatitasok-dr-Filo.pdf"
-    ],
+    "mellekletek": [],
     "szam": "197/2026",
     "temak": [
       "képviselő-testület"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/197-2026-Hatarozat-hez-melleklet-dr_Filo_Andras_interpellacio.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "198/2026. Kt. határozat – Interpelláció elfogadása",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-198",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/198-2026-Melleklet-interpellacio_valasz_Kun_csaba.pdf"
-    ],
+    "mellekletek": [],
     "szam": "198/2026",
     "temak": [
       "képviselő-testület"

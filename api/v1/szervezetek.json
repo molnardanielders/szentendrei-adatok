@@ -1,0 +1,156 @@
+[
+  {
+    "cim": "Szentendrei Rendészeti Igazgatóság",
+    "datum": "2026-12-06",
+    "forras": "https://szentendre.hu/varoshaza/varosi-intezmenyek/koltsegvetesi-szervek",
+    "id": "szervezet-75e80aa691",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "intézmény"
+    ],
+    "tipus": "szervezet",
+    "url": "https://szentendre.hu/varoshaza/varosi-intezmenyek/koltsegvetesi-szervek/szentendrei-rendeszeti-igazgatosag",
+    "van_szoveg": true
+  },
+  {
+    "cim": "Szentendre Városi Óvodák",
+    "datum": "2026-12-06",
+    "forras": "https://szentendre.hu/varoshaza/varosi-intezmenyek/koltsegvetesi-szervek",
+    "id": "szervezet-fb7d2a6f7c",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "intézmény"
+    ],
+    "tipus": "szervezet",
+    "url": "https://szentendreiovodak.hu/",
+    "van_szoveg": true
+  },
+  {
+    "cim": "Püspökmajor Lakótelepi Bölcsőde",
+    "datum": "2026-12-06",
+    "forras": "https://szentendre.hu/varoshaza/varosi-intezmenyek/koltsegvetesi-szervek",
+    "id": "szervezet-588c318fb2",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "intézmény"
+    ],
+    "tipus": "szervezet",
+    "url": "https://www.szentendrebolcsode.hu/",
+    "van_szoveg": true
+  },
+  {
+    "cim": "Ferenczy Múzeumi Centrum",
+    "datum": "2026-12-06",
+    "forras": "https://szentendre.hu/varoshaza/varosi-intezmenyek/koltsegvetesi-szervek",
+    "id": "szervezet-25ee61049d",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "intézmény"
+    ],
+    "tipus": "szervezet",
+    "url": "https://femuz.hu/",
+    "van_szoveg": true
+  },
+  {
+    "cim": "Hamvas Béla Pest Megyei Könyvtár",
+    "datum": "2026-12-06",
+    "forras": "https://szentendre.hu/varoshaza/varosi-intezmenyek/koltsegvetesi-szervek",
+    "id": "szervezet-d3b00bf593",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "intézmény"
+    ],
+    "tipus": "szervezet",
+    "url": "https://hbpmk.hu/",
+    "van_szoveg": true
+  },
+  {
+    "cim": "Szentendre Város Egészségügyi Intézményei",
+    "datum": "2026-12-06",
+    "forras": "https://szentendre.hu/varoshaza/varosi-intezmenyek/koltsegvetesi-szervek",
+    "id": "szervezet-002fd415a1",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "intézmény"
+    ],
+    "tipus": "szervezet",
+    "url": "https://www.szeirendelo.hu/",
+    "van_szoveg": true
+  },
+  {
+    "cim": "Dunakanyari Család- és Gyermekjóléti Intézmény",
+    "datum": "2026-12-06",
+    "forras": "https://szentendre.hu/varoshaza/varosi-intezmenyek/koltsegvetesi-szervek",
+    "id": "szervezet-ae5e3c4033",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "intézmény"
+    ],
+    "tipus": "szervezet",
+    "url": "https://szentendre.hu/elet-a-varosban/szocialis-szolgaltatasok/dunakanyari-csalad-es-gyermekjoleti-intezmeny",
+    "van_szoveg": true
+  },
+  {
+    "cim": "Városi Szolgáltató Nonprofit Zrt.",
+    "datum": "2026-12-06",
+    "forras": "https://szentendre.hu/varoshaza/varosi-intezmenyek/gazdasagi-tarsasagok/varosi-szolgaltato",
+    "id": "szervezet-d8823e64c6",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "intézmény"
+    ],
+    "tipus": "szervezet",
+    "url": "https://www.vszzrt.hu",
+    "van_szoveg": true
+  },
+  {
+    "cim": "Szentendrei Kulturális Központ Nonprofit Kft.",
+    "datum": "2026-12-06",
+    "forras": "https://szentendre.hu/varoshaza/varosi-intezmenyek/gazdasagi-tarsasagok",
+    "id": "szervezet-0ba5b551c3",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "intézmény"
+    ],
+    "tipus": "szervezet",
+    "url": "https://szentendreprogram.hu/",
+    "van_szoveg": true
+  },
+  {
+    "cim": "Szentendre és Térsége TDM Nonprofit Kft.",
+    "datum": "2026-12-06",
+    "forras": "https://szentendre.hu/varoshaza/varosi-intezmenyek/gazdasagi-tarsasagok",
+    "id": "szervezet-3eeade98b5",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "intézmény"
+    ],
+    "tipus": "szervezet",
+    "url": "https://iranyszentendre.hu/",
+    "van_szoveg": true
+  },
+  {
+    "cim": "AQUAPALACE Kereskedelmi és Szolgáltató Kft.",
+    "datum": "2026-12-06",
+    "forras": "https://szentendre.hu/varoshaza/varosi-intezmenyek/gazdasagi-tarsasagok",
+    "id": "szervezet-0037a1b32b",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "intézmény"
+    ],
+    "tipus": "szervezet",
+    "url": "https://v-8.hu/",
+    "van_szoveg": true
+  }
+]

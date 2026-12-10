@@ -1,6 +1,6 @@
 {
   "cim": "75/2025. Kt. határozat – Sürgősségi indítvány Szentendre új településtervének elkészítésére vonatkozó beszerzési eljárás lezárásáról",
-  "datum": "2025-04-24",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
   "id": "hatarozat-2025-075",
   "mellekletek": [],
@@ -10,6 +10,6 @@
     "közbeszerzés"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/075-2025-Hatarozat-Telepulesterv-beszerz-lezarasa-2025-04-24.pdf"
+  "ures_link": true,
+  "url": ""
 }

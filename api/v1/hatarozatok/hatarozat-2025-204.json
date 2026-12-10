@@ -1,6 +1,6 @@
 {
   "cim": "204/2025. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. folyószámlahitel szerződéséről",
-  "datum": "2025-12-11",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
   "id": "hatarozat-2025-204",
   "mellekletek": [],
@@ -10,6 +10,6 @@
     "cégek"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/204-2025-Hatarozat-VSz-NZrt-folyoszlahitel-szerz-2025-12-11.pdf"
+  "ures_link": true,
+  "url": ""
 }

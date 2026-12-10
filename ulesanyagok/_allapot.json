@@ -1,4 +1,9 @@
 {
+  "ules-bizottsagi-00fb53d202cb": {
+    "etag": "c8dedba6b2f22705d77fd03a0c9b023f",
+    "letoltve": "2026-12-10",
+    "sha256": "efbeb70cb3cdcd7d79f7ae1e26c3aba920932074ed27eb1026e3439242977547"
+  },
   "ules-bizottsagi-01f7016051f8": {
     "etag": "8323363878bf88bfc94bdd1edee324ca",
     "letoltve": "2026-12-09",
@@ -8,6 +13,16 @@
     "etag": "bf49825e2998809499406ce8350b4fb9",
     "letoltve": "2026-12-09",
     "sha256": "4eaeeaba973250983c92d70dac8fb39b2459b7b0f545709495953525763f4993"
+  },
+  "ules-bizottsagi-04274160acd5": {
+    "etag": "a9b131c4ae9707f52a06b9fcf8f9099c",
+    "letoltve": "2026-12-10",
+    "sha256": "689db9c01259ae5fa32a8d9411230ff42706bbcd4b371823aff7c54726027d68"
+  },
+  "ules-bizottsagi-0510fda1822e": {
+    "etag": "d154647883b365104067bc1d62ff28de",
+    "letoltve": "2026-12-10",
+    "sha256": "40078e849e547bc0cff9598128636e1abb5c9427c9d816c4a700c4c445b9b22b"
   },
   "ules-bizottsagi-07e34ffed9fb": {
     "etag": "bd58d9fd33c77b428a10283d9062b533",
@@ -24,10 +39,25 @@
     "letoltve": "2026-12-09",
     "sha256": "c18a8ea5d0d293d21a3b62bb777242aaff0540f2fd849ba47eb0ca8d87104ad2"
   },
+  "ules-bizottsagi-0d2531b36f77": {
+    "etag": "3b1c35f942cf62cc5810b6e7ec8c2ed8",
+    "letoltve": "2026-12-10",
+    "sha256": "7fbd15e108566f8444649d3dae44febf1df1d07a896cebaa86cabb5aad6337b3"
+  },
   "ules-bizottsagi-0d4e6e17bcda": {
     "etag": "79b0c898f7ef3c5eb7ef1f68e55c62ab",
     "letoltve": "2026-12-09",
     "sha256": "9391efa9f39eb2dabe6510abf6de633620e0f519fd551742be6b6841e2edb4aa"
+  },
+  "ules-bizottsagi-0d66dfe0cc8d": {
+    "etag": "8f94816ec9ec159872b6a15c00192c69",
+    "letoltve": "2026-12-10",
+    "sha256": "c9b09852bbf1a0b4f32b87fecc16d4f4775f0d10d0f4f6c4a5e8756defff0ba5"
+  },
+  "ules-bizottsagi-0df04cd44441": {
+    "etag": "2cd1d6e5c8d3d43314a559a1c8d77c8c",
+    "letoltve": "2026-12-10",
+    "sha256": "27570a30d25d293d11a45afb9fc9ffeb4023b2d2a1da11a0e43dece517598d14"
   },
   "ules-bizottsagi-0e49149474d3": {
     "etag": "06758ebd700375f57abf2cf0c7f9bba3",
@@ -54,10 +84,20 @@
     "letoltve": "2026-12-09",
     "sha256": "7f287911c5396f4075ae1ff72a133f076a82468bc24e1b454e91b8fdc1c62686"
   },
+  "ules-bizottsagi-0fca574333a5": {
+    "etag": "48c26fdfea18bc0b00e7eba8838180e5",
+    "letoltve": "2026-12-10",
+    "sha256": "7e2ee29f73f67b654c9a959c272a6b8ae4c578b4927cf7bcbb9f919c1dc2ecc3"
+  },
   "ules-bizottsagi-10febd257dd6": {
     "etag": "32fa70c1433cea48a879aaa99b6bf9f6",
     "letoltve": "2026-12-09",
     "sha256": "fcccb28b54dda4fd910293302a9818d977ebfd54d25ffe78d63d89a45ab04809"
+  },
+  "ules-bizottsagi-1138a5128244": {
+    "etag": "d3fdd8cb977a5e40698bd87231dc4bf3",
+    "letoltve": "2026-12-10",
+    "sha256": "ab1952a1f8c5aeab6f9051e3c4874b0311114dd5b57c1956b0346e9d65b12d4f"
   },
   "ules-bizottsagi-11408ea27b9d": {
     "etag": "59cb743c2e2f3745a91ab2c472607443",
@@ -169,6 +209,11 @@
     "letoltve": "2026-12-09",
     "sha256": "cc155e48f0209f72120cf40026a804c2c8d96009c29b2fe4b89c469ffa1d545a"
   },
+  "ules-bizottsagi-245b59bcf250": {
+    "etag": "49a5269e4b6036a05f01962bdae312c1",
+    "letoltve": "2026-12-10",
+    "sha256": "a445d4badf7cfb3f28dff86e6eef5a6cf93fc54c547fc264f1b90f44a804c926"
+  },
   "ules-bizottsagi-24782dfaaa72": {
     "etag": "c8c27f36fd18078d1fb82093ffa1ad6f",
     "letoltve": "2026-12-09",
@@ -244,6 +289,11 @@
     "letoltve": "2026-12-09",
     "sha256": "810af7043001460d4ab79764b41fe676c6167a833bc3af64b824096eb8947ca0"
   },
+  "ules-bizottsagi-329981cb96bd": {
+    "etag": "dfb75778845175e674e99789339d143e",
+    "letoltve": "2026-12-10",
+    "sha256": "373ad4ea0e623647de555c53f14e80d0fd3f6feafbaf0616621e9394a35d4efb"
+  },
   "ules-bizottsagi-347e976aab1c": {
     "etag": "d8e05a92006336444a0e9d2310cc43cc",
     "letoltve": "2026-12-09",
@@ -254,10 +304,20 @@
     "letoltve": "2026-12-09",
     "sha256": "1c9bfbdb3c2563fa2fe3a767f1e296029ec73c7c0de433078a9990289c965ff1"
   },
+  "ules-bizottsagi-364a43a0f25d": {
+    "etag": "182459de7fbc4becbf7dc2ba2edfed51",
+    "letoltve": "2026-12-10",
+    "sha256": "b9bd493efdfbaa57b82c7433569a9951d3db73e5b3a426415c3674b7347177f9"
+  },
   "ules-bizottsagi-36be7f6fe85a": {
     "etag": "8ace4a1848ccd804a39036d02af411c4",
     "letoltve": "2026-12-09",
     "sha256": "421cf6dea84a65ccb74fee18aa4a616e4ac90f3c6707da6ee26684c9ce9d0c17"
+  },
+  "ules-bizottsagi-3950fc4ba906": {
+    "etag": "3625f1282d4aafa3f6d99876bb31e4db",
+    "letoltve": "2026-12-10",
+    "sha256": "621a69335ba204f8cf9a9db0a29cdd75da16df80cf39aa9816c70ff2bb0d0454"
   },
   "ules-bizottsagi-3a46ff6ff5bd": {
     "etag": "7e07a0e8ddc2d38555f695970a8f0b83",
@@ -324,6 +384,11 @@
     "letoltve": "2026-12-09",
     "sha256": "52b9f723c90eb5298e9605ffcb6748da05c484017ac47202286c24cb51a4486c"
   },
+  "ules-bizottsagi-491566b281f0": {
+    "etag": "313f692a5b6f847d7c1a7f3909b9953b",
+    "letoltve": "2026-12-10",
+    "sha256": "82335e2c08d1a4c958759373949958a4cd0907241d2becbe7b5c11f85a4807ce"
+  },
   "ules-bizottsagi-4a11350894ff": {
     "etag": "a7a712ce83daed82edfd4bc2bd916b5f",
     "letoltve": "2026-12-09",
@@ -339,10 +404,20 @@
     "letoltve": "2026-12-09",
     "sha256": "574283cc0c8e78882226f7fd462c358035f14b35b3fb1d72dac3be297534b9dc"
   },
+  "ules-bizottsagi-500f22e60b29": {
+    "etag": "7f19b38a9b13e44ab35cab3efd0ba713",
+    "letoltve": "2026-12-10",
+    "sha256": "80d64c7a03005bf51ff80d2f0833bf309c6f96584ed815772bedb9b5ba5b22d0"
+  },
   "ules-bizottsagi-5329f8037650": {
     "etag": "8e63947ad4c03e2a579b65886d735a12",
     "letoltve": "2026-12-09",
     "sha256": "3051eaa9401598e90d709bdf086dd236f35a3b113fb1a4100bad144041f9d967"
+  },
+  "ules-bizottsagi-5415e51eb505": {
+    "etag": "da88164489225534a8c395cbb72bfa10",
+    "letoltve": "2026-12-10",
+    "sha256": "9ebddd197281593374ff080ad4897b543018263697fe331b22ebb78280a6d90c"
   },
   "ules-bizottsagi-5495a3d4830b": {
     "etag": "ec0fdcfe8d654904f134f038204a464d",
@@ -354,6 +429,16 @@
     "letoltve": "2026-12-09",
     "sha256": "e51ae17d6185eaf46a7bec6e18129e129e2ed3b21814a4e6c2d5790db7ea890c"
   },
+  "ules-bizottsagi-5ae260466016": {
+    "etag": "e804116d60a0186d81d2dee323984d2a",
+    "letoltve": "2026-12-10",
+    "sha256": "ffbe4c6b245533d642572c5959b4156994e18c4f9743440e896100baad6fba32"
+  },
+  "ules-bizottsagi-5aebe1a7a7d9": {
+    "etag": "8089f0d679fb3b2c315f8988f5cecb14",
+    "letoltve": "2026-12-10",
+    "sha256": "11b211d75062514a01dcbdd1291ad2f7b1b346c9a5ee0ab1427a2c0a315f2ed9"
+  },
   "ules-bizottsagi-5b183ae602d0": {
     "etag": "11a662d1552fcd9b1efdad3dd0aea10a",
     "letoltve": "2026-12-09",
@@ -363,6 +448,11 @@
     "etag": "ebd8532a3e479386dde7c8723a1b1248",
     "letoltve": "2026-12-09",
     "sha256": "5e0bdbd22380f15502ae30ad1a44c9b8a57a28748d0634366a556330f90749d1"
+  },
+  "ules-bizottsagi-5daeb170eb81": {
+    "etag": "c5c0da657aebbeba6e07fbc699b9cc3b",
+    "letoltve": "2026-12-10",
+    "sha256": "cbe4553243d2142786f8605af7386125980b45c15f281c2ac46059be9ab442ae"
   },
   "ules-bizottsagi-5db8bedb427b": {
     "etag": "f3e00b68cfe0343d8ad7930bdcf87359",
@@ -409,15 +499,30 @@
     "letoltve": "2026-12-09",
     "sha256": "55700109e0419ab63ddc963f10ba8bbf795739ab42062957f8f1333545c0c7c2"
   },
+  "ules-bizottsagi-6c003f2b10dc": {
+    "etag": "4bd39c93294a93622535ca3f41825a26",
+    "letoltve": "2026-12-10",
+    "sha256": "eb48a9b0243e4148c557e33d13605e729bcc0191527f56c3982b97998ef02a45"
+  },
   "ules-bizottsagi-6e9e67e4bc2d": {
     "etag": "7db032e59399da4c76ac547ca7958afb",
     "letoltve": "2026-12-09",
     "sha256": "493390cea9cb02d5cca5ab4277e630d5a9383fc3746e5d7d378c53b428108c4a"
   },
+  "ules-bizottsagi-6f38dacbc9b7": {
+    "etag": "649114d6864cc5559b426f2ff63f14e1",
+    "letoltve": "2026-12-10",
+    "sha256": "c2c4bbaa8be373d7ebb47306152c84f33a21fb871184d05e124d5d53e914a50f"
+  },
   "ules-bizottsagi-6f6ca82e4eec": {
     "etag": "4bba3c9420bf44ee0dacabb94d7dc3c4",
     "letoltve": "2026-12-09",
     "sha256": "67908ee9cf94c62a86d749a11973796e137099136336892c9efc9cf861a73510"
+  },
+  "ules-bizottsagi-717623938515": {
+    "etag": "9c6048db5d7eb6ba6ae9a115ef9ba019",
+    "letoltve": "2026-12-10",
+    "sha256": "322ed60cec3c67230a1352f6d2f3b5d9d0f3d949051b35b24e89419bd930076c"
   },
   "ules-bizottsagi-7239996f7337": {
     "etag": "765cd536cb1bb9391cf9d8ee73d022ce",
@@ -444,6 +549,11 @@
     "letoltve": "2026-12-09",
     "sha256": "747a8dbeac1478ea63e0074fde7ab3805420d69fbdacb86d760bfbd4254f38de"
   },
+  "ules-bizottsagi-7685d1f563b3": {
+    "etag": "16fd1c7cafcd47f9239693c6588ceafd",
+    "letoltve": "2026-12-10",
+    "sha256": "43698269130269dac029091b65f304c2158f172609652ad8284dd55c9831a9f3"
+  },
   "ules-bizottsagi-77a0099396a5": {
     "etag": "1338fc47fe449da509058e93a5b81123",
     "letoltve": "2026-12-09",
@@ -458,6 +568,11 @@
     "etag": "cf16cc9bb424d11e58bc86d1d34734be",
     "letoltve": "2026-12-09",
     "sha256": "c9450cdd8d0314a6be960b3d4c54454b2fda7442150041e3bba7b82166341774"
+  },
+  "ules-bizottsagi-7e809698dbdd": {
+    "etag": "9f80b17555be64a9e52be3c9647705d0",
+    "letoltve": "2026-12-10",
+    "sha256": "30fb75d03cba368a7691605349f06863c6239bf7f9d8f5f49cb5e1a9f70f41b2"
   },
   "ules-bizottsagi-7ee8a32dff36": {
     "etag": "677ada2ecf3b8d59c92427dec6f3942e",
@@ -484,6 +599,16 @@
     "letoltve": "2026-12-09",
     "sha256": "36a9e7f1c95b82ffb99743e0c5c4ce95d83c9a430aac59f84ef3cbfab6145068"
   },
+  "ules-bizottsagi-8464a2c15480": {
+    "etag": "2bde1dde21392d8e5befcac9c99d8f26",
+    "letoltve": "2026-12-10",
+    "sha256": "71ec14452ae2b913f0a2f66cec5cf5af8ac8e32d79a6870cfb0cf812e027264f"
+  },
+  "ules-bizottsagi-861945cd8469": {
+    "etag": "f7fc8e06589e3b4564da761a76510990",
+    "letoltve": "2026-12-10",
+    "sha256": "8540786628ed959cdf012ad4cbd90457bab5259b4d3c9319d4baaabeecca067a"
+  },
   "ules-bizottsagi-886ca5bd2ef3": {
     "etag": "fe400ec5ea3e8cd897c886c71322052a",
     "letoltve": "2026-12-09",
@@ -503,6 +628,11 @@
     "etag": "39c86eee5bba11bcdb8a4895c1af60b2",
     "letoltve": "2026-12-09",
     "sha256": "05e57ee564896f934a7e5f936a7cc4277fc0f3c948b58260240908c5dbf432d8"
+  },
+  "ules-bizottsagi-8f990bd447f7": {
+    "etag": "47e5310bb50fc7478b514d8cc7d0fbd7",
+    "letoltve": "2026-12-10",
+    "sha256": "fd0be4dd3b1d854d732d9d446101ccd886ec7fc3b04a6f709576de5fa33fed14"
   },
   "ules-bizottsagi-902d20162bf6": {
     "etag": "8e64cb90ccdeca587cae4c5a53436f2c",
@@ -544,6 +674,11 @@
     "letoltve": "2026-12-09",
     "sha256": "b271332d503b2f7d5a059981c133dbedf479d99b0a5b919e44bb424ecc557762"
   },
+  "ules-bizottsagi-947aff0a14e8": {
+    "etag": "98ee7c84cd71be4142806c168c3dd507",
+    "letoltve": "2026-12-10",
+    "sha256": "f54872afc07e21957d603a6cb2c6b4a3f09339c90200550fdf3f52022eb88392"
+  },
   "ules-bizottsagi-956118dc8964": {
     "etag": "0c062fbde2b469d5f10d52aa0d082628",
     "letoltve": "2026-12-09",
@@ -558,6 +693,11 @@
     "etag": "dc6b3f16f99b1ffeffa6837aa89466f3",
     "letoltve": "2026-12-09",
     "sha256": "bcf0800865ca1b786ec7e58883c9f67aa562c83574570aebb1ce473647d924f2"
+  },
+  "ules-bizottsagi-99b33bd99504": {
+    "etag": "9ecc1b3eb70767668ec411a3d9a24325",
+    "letoltve": "2026-12-10",
+    "sha256": "50c2bf07cdaa52b621c3b876fb9750b96e0594a4f9c94f8238e56ff59c6a0913"
   },
   "ules-bizottsagi-9aee5b35e9a3": {
     "etag": "0bf93fb2fef29b6cb06ed98925ad9708",
@@ -609,6 +749,11 @@
     "letoltve": "2026-12-09",
     "sha256": "17d518ef3104d46c5cd5afbc180a01a0b9d8053a4aefa8aaa1b0c589eb3d6586"
   },
+  "ules-bizottsagi-a5823a55f98a": {
+    "etag": "f3c13dd9ab20c80e8fe7dd59e118fb0c",
+    "letoltve": "2026-12-10",
+    "sha256": "310bc009565ccf6be0d88b1df0ca84d46bc4937ee21aa66ce232d1190b720976"
+  },
   "ules-bizottsagi-aa6595f0c7ed": {
     "etag": "ad8d0eee119b7d687fab7235ae311f8b",
     "letoltve": "2026-12-09",
@@ -634,6 +779,11 @@
     "letoltve": "2026-12-09",
     "sha256": "31ad59a6b6600cafb6145069370d136acfe56a35381321cfdbaf0ceba873408e"
   },
+  "ules-bizottsagi-adfd556a6e39": {
+    "etag": "cd84e9d23e8c06cdac4d66ff18f84e5b",
+    "letoltve": "2026-12-10",
+    "sha256": "fdfc1e1660c17c8ad65ab6304bd8643e0495d144ac2596fafd8d2411980e7a86"
+  },
   "ules-bizottsagi-ae165aa34bf1": {
     "etag": "786ad2cdf19e90ddf6b9041c19a43ba6",
     "letoltve": "2026-12-09",
@@ -643,6 +793,11 @@
     "etag": "8ce358576d540f137f624908ecb52024",
     "letoltve": "2026-12-09",
     "sha256": "b79fdad99801dc266db7e5422bfe6e4da539f12f75a487025ebe814dd52f4b0c"
+  },
+  "ules-bizottsagi-b180c8083871": {
+    "etag": "bf15e0ff8baf2a73a8c58c9493c4617a",
+    "letoltve": "2026-12-10",
+    "sha256": "f8a860061b725b4f52e988cabd8016462f71b633d6a79114296b20fceb440606"
   },
   "ules-bizottsagi-b27daaf60bc0": {
     "etag": "c4c138077cd7294d81cd479ae4809425",
@@ -669,6 +824,11 @@
     "letoltve": "2026-12-09",
     "sha256": "df9cad0159fd1dd71f7f248c5e9c27dd9cfadd55a35c5df1e37122529585cb56"
   },
+  "ules-bizottsagi-b771014c0e3a": {
+    "etag": "080be7c2026a904d0e1e40e0dd00fec4",
+    "letoltve": "2026-12-10",
+    "sha256": "45f6ce9744676c3a6bf64d04a10d7e9383ea60c24cd06d640e1b0834974eb1b0"
+  },
   "ules-bizottsagi-b812272f5866": {
     "etag": "b258eb05081aee43c661c25240f24cf3",
     "letoltve": "2026-12-09",
@@ -694,10 +854,20 @@
     "letoltve": "2026-12-09",
     "sha256": "36a9e7f1c95b82ffb99743e0c5c4ce95d83c9a430aac59f84ef3cbfab6145068"
   },
+  "ules-bizottsagi-be4a66d2d1bb": {
+    "etag": "10030b661d698d47cafdb4c141d3b50f",
+    "letoltve": "2026-12-10",
+    "sha256": "5902d895c684d57afaba9b144086dfb151084d3b84ef57479f8107d390170fce"
+  },
   "ules-bizottsagi-be4bf8252b1e": {
     "etag": "44291bd6cd3b8e7beae33eae54d3f454",
     "letoltve": "2026-12-09",
     "sha256": "f843d2123aaddb8d33335b75220711a368644f3fa3b14784827c515cdf9d5ed0"
+  },
+  "ules-bizottsagi-bf1f99bc3719": {
+    "etag": "2b81dbc24cf24133f9841975beef4c6e",
+    "letoltve": "2026-12-10",
+    "sha256": "f549b1c7ce721a6a748c75f4660590f6a20621b26d2e8c2d30cf057bea643435"
   },
   "ules-bizottsagi-bf773e9f9022": {
     "etag": "e8096e29803a0e32210ac343b0647648",
@@ -739,6 +909,11 @@
     "letoltve": "2026-12-09",
     "sha256": "63afb3cbd39462962791791281d539dd3bc0e28a95c201d2b013c957bcaeac42"
   },
+  "ules-bizottsagi-c24e2be80d7b": {
+    "etag": "a919b877bf0b47dba23ea170f44cf161",
+    "letoltve": "2026-12-10",
+    "sha256": "ebfa184490b92d8559469f3f023848831e7432d96400054c03f105a4347d1f51"
+  },
   "ules-bizottsagi-c3bd880201b4": {
     "etag": "14b3ec918e50ea72c3ad534e65f2403c",
     "letoltve": "2026-12-09",
@@ -754,10 +929,20 @@
     "letoltve": "2026-12-09",
     "sha256": "d426a8c95cd7d593795b8395fa7e8d438013ea714aea2055627b2a806aeeac0f"
   },
+  "ules-bizottsagi-c6e72bb8b592": {
+    "etag": "6d6a01dd2e44e0ed74f0943d02eed8d1",
+    "letoltve": "2026-12-10",
+    "sha256": "3cd597af3f924410e49b8c1aff63cc77ea110e3707bc46fecfdc2b98ea78b382"
+  },
   "ules-bizottsagi-c7773124dd92": {
     "etag": "e7d00477a809527e5492b7c81149cb9e",
     "letoltve": "2026-12-09",
     "sha256": "c0c9bfa91bacfb0ac5d17c9b5c50820927b1826cc3f6228a050054b42f8afcfb"
+  },
+  "ules-bizottsagi-ccaddc084810": {
+    "etag": "85e4fa1f73faf6589e0bbe972163d1e7",
+    "letoltve": "2026-12-10",
+    "sha256": "d31ae5e721e73ef4ad6d3a4b395b63b4c140501fb62989d7830e35dc26bc7b53"
   },
   "ules-bizottsagi-cd0e6bbaccad": {
     "etag": "b6c34d1554632941d71f2a41092b0a91",
@@ -774,6 +959,11 @@
     "letoltve": "2026-12-09",
     "sha256": "b361107fb4d1235f388bf5a6a8d3e0fe8133d38742e2bd880187e89c6f291877"
   },
+  "ules-bizottsagi-d4ece4b6cd87": {
+    "etag": "153bc7511ea4147b12e74eca80bcc354",
+    "letoltve": "2026-12-10",
+    "sha256": "733684e80ca59097a8b73c9ec5ebf24668decb5b62b8db66c982614bc5ba2a5a"
+  },
   "ules-bizottsagi-d5bfcf614548": {
     "etag": "d71401f76a914c530f7fe9d26062bf1e",
     "letoltve": "2026-12-09",
@@ -783,6 +973,11 @@
     "etag": "44474e449098f9a7716397d24e9181b5",
     "letoltve": "2026-12-09",
     "sha256": "7782d520e35204aeae190b7fb4450c587e3cf8fca306a1176fb3382bc93ace73"
+  },
+  "ules-bizottsagi-dcbbf6629e96": {
+    "etag": "c40d65f863431bb1fe571617514a711e",
+    "letoltve": "2026-12-10",
+    "sha256": "e4d82c2927af89c144d33d3663214162cd283e6b90c593471df8c4c3bc0d9191"
   },
   "ules-bizottsagi-dd7410830094": {
     "etag": "2a92474bf1b482ebcd443b2f807375c9",
@@ -819,6 +1014,16 @@
     "letoltve": "2026-12-09",
     "sha256": "48382ca8bc3702c2a92b1f33d95637342dafc86a6d98094e8fb06e6940d8ef3b"
   },
+  "ules-bizottsagi-e608561a26f9": {
+    "etag": "91f2cd08ecf25289708cb6d09bbfa1d6",
+    "letoltve": "2026-12-10",
+    "sha256": "1e5f6199632c08ccc3044d977dd48212cd59f39ff6c7516d322cddf2c2d69c21"
+  },
+  "ules-bizottsagi-e60b07afe7b0": {
+    "etag": "fb3e991a5c2246aee00bb0604534ed52",
+    "letoltve": "2026-12-10",
+    "sha256": "1354475bffe9795294196c2695c21e82706e1eab299eea60a5deac54b312e162"
+  },
   "ules-bizottsagi-e699227b4f0f": {
     "etag": "0f274e84f3219e0d53b30debb09e4ee1",
     "letoltve": "2026-12-09",
@@ -833,6 +1038,11 @@
     "etag": "74bd1f8439242a1c4e6ce291847b6cef",
     "letoltve": "2026-12-09",
     "sha256": "f86342e5928924c8df61ba67947616baa35b49eb18fb8653c885ad35319d9364"
+  },
+  "ules-bizottsagi-e814c711198c": {
+    "etag": "50bc945e222b3c5ad86c13472e56ccf1",
+    "letoltve": "2026-12-10",
+    "sha256": "267a0a558a73ce4229b85a31537d6e0d2907f3f130ae43e473acdc409edcc126"
   },
   "ules-bizottsagi-ead27e640958": {
     "etag": "b403e8dcc6eae67d9e45861a19dd63e7",
@@ -889,6 +1099,16 @@
     "letoltve": "2026-12-09",
     "sha256": "bfbee61bcdce4270b829be724c3199418fd3a19a35468314f35d4c82eb14cfce"
   },
+  "ules-bizottsagi-f77546c867b4": {
+    "etag": "4e28c768beeae65b1676193925352ffd",
+    "letoltve": "2026-12-10",
+    "sha256": "bc734f1ff7beb8f2b2ce80334fddf27055e184abb6ba8b3b702d9f1617249739"
+  },
+  "ules-bizottsagi-faad231ba6ab": {
+    "etag": "7de6c014d0a858462290e8d886edc0e8",
+    "letoltve": "2026-12-10",
+    "sha256": "2453305a7db8548ea9c38894a3c43ea3a78db8030a9aa09146ff46b475c14c9d"
+  },
   "ules-bizottsagi-fe5bd07d6986": {
     "etag": "4aefa83f8d7d2f83094b448ff98581ad",
     "letoltve": "2026-12-09",
@@ -939,10 +1159,20 @@
     "letoltve": "2026-12-09",
     "sha256": "bc1d550e9251f3affcacb4fec6fce35d143501ef732dc5262e40f7ac120bd327"
   },
+  "ules-bizottsagi_jkv-0398756ac9ad": {
+    "etag": "6b479df5022e462466dc404f7f34eebb",
+    "letoltve": "2026-12-10",
+    "sha256": "2ff3d80999aeb6699b25044ffb3dcb6c322d9cf144b11e7ba6a50b7c0e34890e"
+  },
   "ules-bizottsagi_jkv-03c729806265": {
     "etag": "263c5de102ff96969a6fb98adce45015",
     "letoltve": "2026-12-09",
     "sha256": "b938a5e776902e2a0798f49a636fdae72a204649467104f90f96acdc3788648c"
+  },
+  "ules-bizottsagi_jkv-03c8ab7b07bd": {
+    "etag": "aacb2c8411b4f146ea3cb7e207c50a91",
+    "letoltve": "2026-12-10",
+    "sha256": "ce057ac0bb17690b6bdeab455d50930878b8687d164c57257a6b94ddb896d0a8"
   },
   "ules-bizottsagi_jkv-03cd58effd58": {
     "etag": "9d43a1610e57b47252297563ea3822a7",
@@ -974,6 +1204,11 @@
     "letoltve": "2026-12-09",
     "sha256": "c4706c4bf8f8327a00a429e726a5b71e4491177e2f267cc242ed8c7cd668e5cd"
   },
+  "ules-bizottsagi_jkv-06abbc1a7dbf": {
+    "etag": "2bc9fcf3f6459e980b4d1414ee89e4c9",
+    "letoltve": "2026-12-10",
+    "sha256": "a8d4b8db13c30eddf2918a1bc276ce222fb8d7b30266eff172c2afac9346890b"
+  },
   "ules-bizottsagi_jkv-073339786d33": {
     "etag": "354cce7fd7af17ebbc9a2ba807b9adb4",
     "letoltve": "2026-12-09",
@@ -988,6 +1223,11 @@
     "etag": "b2ec557570695cfb51e28769908126ab",
     "letoltve": "2026-12-09",
     "sha256": "e96c12de1c9484d843a048fd01f4ccd2e8e43e46b747204ab90f9eda12a7aa54"
+  },
+  "ules-bizottsagi_jkv-08c206b76aa6": {
+    "etag": "3437988d82c8725ce018d589a0c13db6",
+    "letoltve": "2026-12-10",
+    "sha256": "0a093c54e525b5ed22b7e7eb452b63be7c90f3cec3bf7fbf1915aa2e08853a51"
   },
   "ules-bizottsagi_jkv-08e1d474b02a": {
     "etag": "fe84b448440a9bd63e4bd962ae42f39d",
@@ -1004,6 +1244,16 @@
     "letoltve": "2026-12-09",
     "sha256": "3f187071f1b4b4fd2e895752f8b045b57be131c874af103c08b70109d78bf61d"
   },
+  "ules-bizottsagi_jkv-0b2cd49df0ed": {
+    "etag": "dd8ff4f52c51d214a16b5e66cb00bc87",
+    "letoltve": "2026-12-10",
+    "sha256": "95a90ebe6f6dd4e666472545524faae6b0993a61b8b29ad79ae271772771e653"
+  },
+  "ules-bizottsagi_jkv-0c92037074ec": {
+    "etag": "9efb68d7b2f05775a9ea2ea0b51f4e5e",
+    "letoltve": "2026-12-10",
+    "sha256": "37bfc680c9e4a31f4e9eb694863d07867908f74d844e1d080870e7812e07695b"
+  },
   "ules-bizottsagi_jkv-0cd80fbc2a68": {
     "etag": "0932adcdd8e476a0f0c1c6fff70c696f",
     "letoltve": "2026-12-09",
@@ -1018,6 +1268,11 @@
     "etag": "48c542a11ef578d5f6c74dce807d94e7",
     "letoltve": "2026-12-09",
     "sha256": "a7f0abb9e3b820cba01d4a25fe94e8ab20f90f54b4b76166f241a5c8d70632fd"
+  },
+  "ules-bizottsagi_jkv-0f2f9b2526f8": {
+    "etag": "87441f3bb11475cf4ddcbfd890b1fdc2",
+    "letoltve": "2026-12-10",
+    "sha256": "3442a0911840462caf7bcbe2997d6e2928d807f3a308273a18bc98c7c240f9df"
   },
   "ules-bizottsagi_jkv-102250594932": {
     "etag": "813550a3274bc707cbcaf42a075f2aec",
@@ -1068,6 +1323,11 @@
     "etag": "496841bc72a9eaf3fd8eba78c40265eb",
     "letoltve": "2026-12-09",
     "sha256": "1f9b896095ad8f7ca48597a5573eb5d36cfb0d4a9ee2961fcbcfbbcdba22ec61"
+  },
+  "ules-bizottsagi_jkv-18d50c5b4513": {
+    "etag": "0926d93592de9aa20d510a7548b387b4",
+    "letoltve": "2026-12-10",
+    "sha256": "8b4f5ce399581a3355dba49aed2ce5bcc7f24abc10cd3e5892706524a90a3c85"
   },
   "ules-bizottsagi_jkv-18e6b96af53b": {
     "etag": "e56c1b8f22e7325156bfe4324c5797ee",
@@ -1124,6 +1384,16 @@
     "letoltve": "2026-12-09",
     "sha256": "ab19d415e89fc32e3c855f163db212bd761763484900092bdecf070cc7debb11"
   },
+  "ules-bizottsagi_jkv-22c2f1d59c9a": {
+    "etag": "1a38389359e4044592f3a2b28d4b3f91",
+    "letoltve": "2026-12-10",
+    "sha256": "fa27a06624a3312450a4bbbbd916a8b45fc04c6168c939750af2751441d109b0"
+  },
+  "ules-bizottsagi_jkv-24a89e1c48f1": {
+    "etag": "1111a238e03e2c431c67bc0a2fd0a2cf",
+    "letoltve": "2026-12-10",
+    "sha256": "09625e8b30763373b6968538b03fc20f89342c8653ec2c761b157a622f2a7f12"
+  },
   "ules-bizottsagi_jkv-24bd405d12c2": {
     "etag": "44989501330e5d4351d5cefef9f69503",
     "letoltve": "2026-12-09",
@@ -1138,6 +1408,11 @@
     "etag": "b61818490f05cae7f00344e60b4b58c5",
     "letoltve": "2026-12-09",
     "sha256": "e9ce436c9ca674080c04891f9e5b9b9528a88e99c178fc3edb0cb7cea2b9eb0d"
+  },
+  "ules-bizottsagi_jkv-28019e5be6c9": {
+    "etag": "6e0b511d7bc2d5599d39b417a53af004",
+    "letoltve": "2026-12-10",
+    "sha256": "83a2883891c01e7de536cb24acfa86bbe69490c42960377c5edf7fbc13ab697d"
   },
   "ules-bizottsagi_jkv-28d029229362": {
     "etag": "3f1b06d10cf08a89d9eed9b3b3d2bdea",
@@ -1224,6 +1499,16 @@
     "letoltve": "2026-12-09",
     "sha256": "358dbe683abb49bf6c5cb7f072f30da67331381b38f87a0ba6c3d4a617b5ee54"
   },
+  "ules-bizottsagi_jkv-336a517a1ca9": {
+    "etag": "506de90cb86c33b8ee68497f1fd91f2b",
+    "letoltve": "2026-12-10",
+    "sha256": "00b6ab0be9ed218577700e8a6d6ba4b2126bca32d6bc23eaf9e05462a372e6ee"
+  },
+  "ules-bizottsagi_jkv-33a850ccfb44": {
+    "etag": "abba87b533d51df75851a12bdf65c1dc",
+    "letoltve": "2026-12-10",
+    "sha256": "15714f7208147361075fc54122ddd15e85a0c39eb6b576e4432b22b2d9672e5c"
+  },
   "ules-bizottsagi_jkv-33b268baa204": {
     "etag": "2da9a63c9fdac45830d957c40692470c",
     "letoltve": "2026-12-09",
@@ -1269,15 +1554,35 @@
     "letoltve": "2026-12-09",
     "sha256": "615001afaa32ad2f810d34540e06b3687a0f90126a97c815b5ad47257b37901c"
   },
+  "ules-bizottsagi_jkv-38d9729f6e3f": {
+    "etag": "5391bac5dbee6950e900bbfb690a392c",
+    "letoltve": "2026-12-10",
+    "sha256": "b378b7b443e7cc70caf4da6ff739d28b4fcbc6094f4ddfc447207cbdd760511f"
+  },
+  "ules-bizottsagi_jkv-397691e743f4": {
+    "etag": "16c883ce3d8acd168a9699dd4b7a45da",
+    "letoltve": "2026-12-10",
+    "sha256": "20f5a0da2a437f02ae5db8a72dbe8ebb38735156e597395a8b60b4bd48c56894"
+  },
   "ules-bizottsagi_jkv-3a61e6430119": {
     "etag": "d524f6750d88ab2bb2bc1b99b3cbd53b",
     "letoltve": "2026-12-09",
     "sha256": "89956df1dad256d18e658efff91afb0264ab74aa298966860ea4e4f5f2b92b7b"
   },
+  "ules-bizottsagi_jkv-3aac452844a9": {
+    "etag": "ab3439449eac86825feb1bf626f72daf",
+    "letoltve": "2026-12-10",
+    "sha256": "134a04b874493b70cabf7affde84016285e40fa55861a1f9c5d7c4fdb4720734"
+  },
   "ules-bizottsagi_jkv-3b1f2c664c72": {
     "etag": "f007aba4cdc7ab0df49df32252e9a012",
     "letoltve": "2026-12-09",
     "sha256": "029dbcda460010f64218ef97646190c03cebe0e4b8c7e8b862ab17e5c758b157"
+  },
+  "ules-bizottsagi_jkv-3c3c093fcc9f": {
+    "etag": "0c979b4656d06f1f210f3d5ecf76ef34",
+    "letoltve": "2026-12-10",
+    "sha256": "614664995876f288ef40bcd716e4b47ac66741b4496ef4c97fb5a30d74bebeb1"
   },
   "ules-bizottsagi_jkv-3cfe531fc804": {
     "etag": "d4005843b50d44ebbfa1278b87499cc5",
@@ -1293,6 +1598,11 @@
     "etag": "6201eda0560a120b78232f1296cffe9b",
     "letoltve": "2026-12-09",
     "sha256": "5fdc9eb8acd8da6617600429685b7c0b4fbc657a0414191227fea0d13913bd04"
+  },
+  "ules-bizottsagi_jkv-3faa2d2523dc": {
+    "etag": "f6e48bc28bb119878c7470194fffe837",
+    "letoltve": "2026-12-10",
+    "sha256": "c7317181d8c6382dcfd79dac9424de728c606c3059bb5c99f537e894c390b990"
   },
   "ules-bizottsagi_jkv-400c4c947e13": {
     "etag": "3d56fc799dabff1daa483877f56528ee",
@@ -1344,10 +1654,20 @@
     "letoltve": "2026-12-09",
     "sha256": "dbb96f2969f419e1a0052733755c75809859d1d7a305f4983b72b6d7d807d79f"
   },
+  "ules-bizottsagi_jkv-4697289532f6": {
+    "etag": "0d7879331205cf98a9db4c18f153cf29",
+    "letoltve": "2026-12-10",
+    "sha256": "ce78ee90f5b9f3f579bc368791dd02d9ac4a3bea48397ab96fb2f99090434b4d"
+  },
   "ules-bizottsagi_jkv-47162f71aa4c": {
     "etag": "e8e61e56c17e63365e47e780a7e94049",
     "letoltve": "2026-12-09",
     "sha256": "effdb2da371d160ae85605862b9f702e4969a2d926841e3fc7a22326cdd67932"
+  },
+  "ules-bizottsagi_jkv-479cabf210c6": {
+    "etag": "60e6c96cc88e2ef2c658ddefd4c3e22d",
+    "letoltve": "2026-12-10",
+    "sha256": "8028f8404e590568d23334edd13aad0c80efa65ceab2ce3f69429cd374416662"
   },
   "ules-bizottsagi_jkv-47ab4c620dcf": {
     "etag": "400cd3ec75b952ba7371b15aa29ddf32",
@@ -1379,6 +1699,11 @@
     "letoltve": "2026-12-09",
     "sha256": "0fce9caca44e63c75e82536b1299a878278fcc9f3af265a6ec38fd1e348efd5e"
   },
+  "ules-bizottsagi_jkv-4b43c7c0dc85": {
+    "etag": "a93631d7b9495ff43322d2f80257e2c8",
+    "letoltve": "2026-12-10",
+    "sha256": "ebf40934906e9f679a2d2ca09488cd5b03c6dfc68b9f5e431cefe04e8752f7f7"
+  },
   "ules-bizottsagi_jkv-4c5e07016706": {
     "etag": "25e20b79a642079ba848f78c969f5df2",
     "letoltve": "2026-12-09",
@@ -1393,6 +1718,11 @@
     "etag": "60d105b5974de5a3991f892dc9b5fca7",
     "letoltve": "2026-12-09",
     "sha256": "fbcf708c0c2786dc05262542ec459644ab8936140975a74b8ea5af485bd8522c"
+  },
+  "ules-bizottsagi_jkv-4cb0729a0169": {
+    "etag": "17f95a1e81d9c80270ff14d323289615",
+    "letoltve": "2026-12-10",
+    "sha256": "8351bb481e1f405bef0ff5b8bfe5db4582b22fedec4918472b16040998cab59e"
   },
   "ules-bizottsagi_jkv-4cdbf41977e9": {
     "etag": "64faa4b75b5a376423088798f40ac241",
@@ -1439,6 +1769,11 @@
     "letoltve": "2026-12-09",
     "sha256": "ffc38aff876c2a01236a7ef744e08392087c20b6960b1230dc1548ffdd2461cf"
   },
+  "ules-bizottsagi_jkv-52c1c4ba4126": {
+    "etag": "5735548e2809994f78a53153d35ad5b9",
+    "letoltve": "2026-12-10",
+    "sha256": "0d6e32324045203666e3519cef6d05ad3c7ec901c0029aa5139afe0f296b479f"
+  },
   "ules-bizottsagi_jkv-539ee5dca882": {
     "etag": "d95434694c13ab51ab38deef6e2aff15",
     "letoltve": "2026-12-09",
@@ -1448,6 +1783,21 @@
     "etag": "799b55b50d947efde58a6c4b6700170f",
     "letoltve": "2026-12-09",
     "sha256": "f1dbf2ed9523e144c31edafa5f61e79fb7c4748bbd263eb73e61caddf41493b0"
+  },
+  "ules-bizottsagi_jkv-562858b54b53": {
+    "etag": "572db109aac48f1bfe30ca2591a874f0",
+    "letoltve": "2026-12-10",
+    "sha256": "b56426c61f8f050242285ed23efe497bca747e0b146b6f140502738f7c98743c"
+  },
+  "ules-bizottsagi_jkv-5718d7d830aa": {
+    "etag": "775d535afdd4e09e9ed0c647ad9c3857",
+    "letoltve": "2026-12-10",
+    "sha256": "a6436bab29366dd906a0f756d27dd079f8021c1bf2311ec15ce61e7f0133623b"
+  },
+  "ules-bizottsagi_jkv-5859cde9082c": {
+    "etag": "5d0975e9e60f181b1d3af1809b4a21e1",
+    "letoltve": "2026-12-10",
+    "sha256": "9c366e3019908a759bf755ddcaf87aec53ded9f3e8a2c8c86528b7f9ec344e6e"
   },
   "ules-bizottsagi_jkv-5934b7fe97d7": {
     "etag": "de05e61775c2227acdb2e494a1fd8083",
@@ -1464,6 +1814,11 @@
     "letoltve": "2026-12-09",
     "sha256": "c235a467fb31f884234edd08b08d5f791398ea9192593a2da29b6746f1c45394"
   },
+  "ules-bizottsagi_jkv-5a1042a1db7c": {
+    "etag": "3c96d655ae770497026dbdb356bf208d",
+    "letoltve": "2026-12-10",
+    "sha256": "3d389d8d7403f181a507c17fdc322d5362de07e980762c708601870c4bb26462"
+  },
   "ules-bizottsagi_jkv-5af36ef57e6d": {
     "etag": "ba2399fde3892f0f109ead87ff3a3d3e",
     "letoltve": "2026-12-09",
@@ -1473,6 +1828,11 @@
     "etag": "4ec9c2b5bfa1832fe3db676b12cc5a32",
     "letoltve": "2026-12-09",
     "sha256": "a15b0e14eb6d3e8ead84df3f8356b42abde7e9472a3b0ba39ef67766327237f8"
+  },
+  "ules-bizottsagi_jkv-5d7fd847bee2": {
+    "etag": "c3c628f6034678e6b2c054b667b922c1",
+    "letoltve": "2026-12-10",
+    "sha256": "19bd02e4bcf56d957ee438c230ce1dd6edc79aae018755446d15eb61b711cee1"
   },
   "ules-bizottsagi_jkv-5dfef82068b9": {
     "etag": "ebe631eda9771fd521b36f42657a61e5",
@@ -1529,6 +1889,11 @@
     "letoltve": "2026-12-09",
     "sha256": "64e4e142be82ce83c0e5eef96aa51abb11b52f29e4f2c4f813e7a398d532d3e5"
   },
+  "ules-bizottsagi_jkv-69d3d501298f": {
+    "etag": "8b2ecf528d164e1aaae9914c043bc580",
+    "letoltve": "2026-12-10",
+    "sha256": "2c9a7d19e6b41e49666dda435d873f0a0b5e154daf19d993da4b257fdf64105d"
+  },
   "ules-bizottsagi_jkv-6ad8512978ee": {
     "etag": "95bc24ad59709aac75dcdea19c77cdbd",
     "letoltve": "2026-12-09",
@@ -1539,6 +1904,11 @@
     "letoltve": "2026-12-09",
     "sha256": "4165d6b1d0b6a3bf1494f78ba8497e823fdab520fb3bd2566adb58da4bb10472"
   },
+  "ules-bizottsagi_jkv-6b87097ab07b": {
+    "etag": "101ee48f3007a4c37e939c284d413d4f",
+    "letoltve": "2026-12-10",
+    "sha256": "13d6291c191014a8e920b2662167e82f1e2612a427cf1fae38e5af34783f08dc"
+  },
   "ules-bizottsagi_jkv-6ba1f8b5a57c": {
     "etag": "af7399a5a4bace83396e64c3a5f18a59",
     "letoltve": "2026-12-09",
@@ -1548,6 +1918,11 @@
     "etag": "ab3973e6d44854b041e113931cb95c9f",
     "letoltve": "2026-12-09",
     "sha256": "a1c11b193924f07a5c1c56f8e57ba690c8e613694c24170c37f37731b4755902"
+  },
+  "ules-bizottsagi_jkv-6f9e1ca09475": {
+    "etag": "d82d478f27e0133c241bf9b9341b8cc7",
+    "letoltve": "2026-12-10",
+    "sha256": "bb88f9b45dc6d9e34c97a705ab6077514e1a3a2c2fcec8ae4731d98aafb33ba4"
   },
   "ules-bizottsagi_jkv-70c0cbe9cc30": {
     "etag": "a158d37724c689f36af1dcef2d63802e",
@@ -1563,6 +1938,11 @@
     "etag": "825d9f0e28176f04cdd96c0d438cd083",
     "letoltve": "2026-12-09",
     "sha256": "33a1176e7703743b717015effaf75f9e95af8cfe4baf204a7823b59113ef056f"
+  },
+  "ules-bizottsagi_jkv-73d7079682fd": {
+    "etag": "14bf24d4e5a5dff6c3c2fd67ddf1e1f9",
+    "letoltve": "2026-12-10",
+    "sha256": "4c5cb49324a3e73d61c732658157d89eeb0563fee43a21c3f85f1fbd808fd56f"
   },
   "ules-bizottsagi_jkv-7436020e217f": {
     "etag": "c83a31335ae838d6c87750a6f4733e97",
@@ -1629,6 +2009,11 @@
     "letoltve": "2026-12-09",
     "sha256": "46775d8d8637b654d905b332b806b18e0b49670663866abd207f9f691f75b145"
   },
+  "ules-bizottsagi_jkv-7c2d8508e8d5": {
+    "etag": "3df084ad920eb1bb7e42ae119100f4df",
+    "letoltve": "2026-12-10",
+    "sha256": "6cd279c6c91487a51cceee5dad68af14af43685749d559e55199741df6a35700"
+  },
   "ules-bizottsagi_jkv-7c7990ea994e": {
     "etag": "8bf49ddbcd4a5aa61904dbe0e5fb748f",
     "letoltve": "2026-12-09",
@@ -1644,15 +2029,30 @@
     "letoltve": "2026-12-09",
     "sha256": "1dfd8411b29b678d473e05ae2bb517e6bafa2f74bbfeaacc03d4bf45c3d168c0"
   },
+  "ules-bizottsagi_jkv-7e4723365557": {
+    "etag": "0bb02870607fde325686c7ba8920d31a",
+    "letoltve": "2026-12-10",
+    "sha256": "c45d7852131e1c7f3e52fca6fc6316c002eb64d6f386363807cc11a3832648cd"
+  },
   "ules-bizottsagi_jkv-7ec782717e3b": {
     "etag": "557125e60886d052f7803de40cc42ffe",
     "letoltve": "2026-12-09",
     "sha256": "062406c2f66e9ea886bc4f44c0d40868ef0a4069d0869b0de88a25d203c6ba19"
   },
+  "ules-bizottsagi_jkv-7f6732348e3a": {
+    "etag": "8c06825e631458e1173a2788b0f509fd",
+    "letoltve": "2026-12-10",
+    "sha256": "21dad5c43dc827b97f105f5002e11d9a371b2d2f96d3822032082c0c3a7378f6"
+  },
   "ules-bizottsagi_jkv-7f6b07c00204": {
     "etag": "b40491718dde2a0720ccbd2774d6e5b8",
     "letoltve": "2026-12-09",
     "sha256": "9eca04fc442b8a3877f009226e8a44b56736fcd6ed159a397ffaba879a503c35"
+  },
+  "ules-bizottsagi_jkv-7f98886636ee": {
+    "etag": "14d3a7bfbc5ff17e91aba94e37d616f5",
+    "letoltve": "2026-12-10",
+    "sha256": "22982b9c3e3b668cd0c07507bca76bf97dabb7b8e946b2d3ccac096239a40121"
   },
   "ules-bizottsagi_jkv-8019c8efd7db": {
     "etag": "1cdd3485b770ed7b491dc7274513c5a7",
@@ -1663,6 +2063,11 @@
     "etag": "7fb68c3bce53f1df7414b2f3af585767",
     "letoltve": "2026-12-09",
     "sha256": "29d7055f399ae477e5875106ec0dac51d5ba9a16f313878a1a834d82ccb0caa4"
+  },
+  "ules-bizottsagi_jkv-810e245acbc4": {
+    "etag": "a9ff3266f85750a54691fa324fc1c2d0",
+    "letoltve": "2026-12-10",
+    "sha256": "124e8418b48fb90c56f5b5cd65c9dfc512e497c44634c524e95f981ccac34e36"
   },
   "ules-bizottsagi_jkv-814e59146f2f": {
     "etag": "3723c49fa8faf6d936f503d0fb5f4172",
@@ -1708,6 +2113,11 @@
     "etag": "f0e806f5e5b034ffe5fc791d177cb17d",
     "letoltve": "2026-12-09",
     "sha256": "cea671ce35edab02bc8f9a4cc449863d7780cff26c6b55a9cd37593ff9562dc2"
+  },
+  "ules-bizottsagi_jkv-890af4caaae8": {
+    "etag": "561bbcff1a01eea8cba5dcc3527108fb",
+    "letoltve": "2026-12-10",
+    "sha256": "c4c674dfbb46db66419aeac0cb59837a1dccd2415094821c6b71594b84eacb0a"
   },
   "ules-bizottsagi_jkv-8a1b80e0a635": {
     "etag": "83b1c2feb32a5f71f1f0b030f4c0cceb",
@@ -1799,10 +2209,20 @@
     "letoltve": "2026-12-09",
     "sha256": "b95290809edbc18ddf4ed2b745307eea6b8e711fd31b317bce32ffea39d2b7b5"
   },
+  "ules-bizottsagi_jkv-9ae2ff3026e1": {
+    "etag": "2f1ca9de6d4e1633eb4ca50e33255fba",
+    "letoltve": "2026-12-10",
+    "sha256": "92366e04106a914ea5e1053440f197606032065861c5e1a3c0b8fddf27fbaadd"
+  },
   "ules-bizottsagi_jkv-9b9682c586ec": {
     "etag": "34ea784246ead8e9740e723cd6b5970e",
     "letoltve": "2026-12-09",
     "sha256": "59759ecd0d2cb06ba8c29c8a5e0295bceeddd996b98745123abb99c383fb2fe1"
+  },
+  "ules-bizottsagi_jkv-9cb976842a71": {
+    "etag": "2ef4b3d8968c6128d0267b634a7f04e8",
+    "letoltve": "2026-12-10",
+    "sha256": "0089dc2752994da6bbf1f8c833e36603299f86e005e14c978a5b990091599b35"
   },
   "ules-bizottsagi_jkv-9d79c643efb8": {
     "etag": "4376f7ccf8f01984739349792057f850",
@@ -1818,6 +2238,11 @@
     "etag": "dd674e08eb72bbadbc4cb7f9e1c1c4a5",
     "letoltve": "2026-12-09",
     "sha256": "bf57450b721ba5761e60f9fbd6d3b859c589645e9cdbb6f5b859d2ff9bfcf3c5"
+  },
+  "ules-bizottsagi_jkv-a01c7f44325e": {
+    "etag": "52ca2c7509617292584bff3320760584",
+    "letoltve": "2026-12-10",
+    "sha256": "25c5909a2448b3143977a8a4c521fb474fbf5e31d5c5c42fed2dd845e62d86ad"
   },
   "ules-bizottsagi_jkv-a0324d4fc454": {
     "etag": "28ec07624aa76cfd3570931ca43a1ee2",
@@ -1889,6 +2314,11 @@
     "letoltve": "2026-12-09",
     "sha256": "939554fcc7f276b64c11e5d85670312400c8bc8e0e5dc19ad629cff9449f91ed"
   },
+  "ules-bizottsagi_jkv-a75c294d6484": {
+    "etag": "47c66922b87aff1e844c347d8515ffe6",
+    "letoltve": "2026-12-10",
+    "sha256": "172ac546901285cc63b7d225b866aa2efc41ec7931cb330a6a92ab620fe09432"
+  },
   "ules-bizottsagi_jkv-a767bb83d502": {
     "etag": "21468befe54583f224ccb5edc966415a",
     "letoltve": "2026-12-09",
@@ -1898,6 +2328,16 @@
     "etag": "869fd8568ca879962b709db2326254c0",
     "letoltve": "2026-12-09",
     "sha256": "5469621f4aa105103775271bb151705884ea9fba04459a0f73e833ba7f6ae5cb"
+  },
+  "ules-bizottsagi_jkv-a8305c2cfeba": {
+    "etag": "71aed2500a220063515b8bb89ff2cedb",
+    "letoltve": "2026-12-10",
+    "sha256": "815d9268dc8bcd9a484021d32f065eb499abe4f655c4191e4d144877c4271df4"
+  },
+  "ules-bizottsagi_jkv-a8a6a81286d9": {
+    "etag": "2477d32abf6bc8652b1a540c14a9e994",
+    "letoltve": "2026-12-10",
+    "sha256": "94bc92b5d19493f3be45ed54fd17bdd33e65b8bdb610798d2996830ae5124e27"
   },
   "ules-bizottsagi_jkv-a95cdae6ff00": {
     "etag": "3007dc95f0e455ec7fb389323616fe0a",
@@ -1954,6 +2394,16 @@
     "letoltve": "2026-12-09",
     "sha256": "899b9516ec356b432152158f89844c73e550c677256fe1bf608c9b8d63e10a66"
   },
+  "ules-bizottsagi_jkv-b0f4045f28ea": {
+    "etag": "2bdeacca50c23780881d7ffc898ab8c3",
+    "letoltve": "2026-12-10",
+    "sha256": "d0fe6662f989cccd8c57c9a17c0de3da10db31c8ea2f1bc8de0185a3bec633e0"
+  },
+  "ules-bizottsagi_jkv-b1cbd6175e00": {
+    "etag": "dee2090b1c22f21d3c8a03c85869da92",
+    "letoltve": "2026-12-10",
+    "sha256": "e10cdde897bd3fda24387562585f7186fff47884453e433eb6c4d6671637b675"
+  },
   "ules-bizottsagi_jkv-b1d55b446a80": {
     "etag": "336ca62c59f9d0dfb74232fbb8cd8eaa",
     "letoltve": "2026-12-09",
@@ -1989,6 +2439,11 @@
     "letoltve": "2026-12-09",
     "sha256": "341403c9e0a216ea585ef95f1847f997f319272bfa64491a23028f3e5a861922"
   },
+  "ules-bizottsagi_jkv-b5aa21dec00b": {
+    "etag": "c3720e41cd8bc56533278a5ee479d338",
+    "letoltve": "2026-12-10",
+    "sha256": "fa9e8e0c8b25ae220ac3ce09370356eb02f4e886a9405b72e2d2aaaad4a8f15a"
+  },
   "ules-bizottsagi_jkv-b708820acf36": {
     "etag": "47a4518b0b6091a94177e258ce6e9f87",
     "letoltve": "2026-12-09",
@@ -1998,6 +2453,16 @@
     "etag": "d9f83f3adb22d4784ced62812cf62826",
     "letoltve": "2026-12-09",
     "sha256": "a3afd9917916a3318d343e26049af69f38b940dd1ee2d14e9aa774c99174449d"
+  },
+  "ules-bizottsagi_jkv-b7b650158c4d": {
+    "etag": "83763b9ee3b49d88d7c0d7f580a91a40",
+    "letoltve": "2026-12-10",
+    "sha256": "da0a9dc6c700145fa2725135b55adc916430e0872e2f763db1ea22d7aab2d02c"
+  },
+  "ules-bizottsagi_jkv-b90cc6f51a39": {
+    "etag": "d76996e4d8141cf107d8630a50ce4cd1",
+    "letoltve": "2026-12-10",
+    "sha256": "abe0cde41c5ce1994e942f9af33c2c73334f814af7de8b324b2f6edf7bc1008f"
   },
   "ules-bizottsagi_jkv-b9a8c4de3f3c": {
     "etag": "9a20d91060f54e220a10f50d062132b7",
@@ -2028,6 +2493,16 @@
     "etag": "ba27c0096222ac182d9aacc97231eb68",
     "letoltve": "2026-12-09",
     "sha256": "83976b9a9890b83a43326c2686adff7eddc6ef1ce7d10c27a20be2f7482d7d66"
+  },
+  "ules-bizottsagi_jkv-bd451e5bc92f": {
+    "etag": "51eaca50fbc9b38c6e240fbed0f3f868",
+    "letoltve": "2026-12-10",
+    "sha256": "805db5ff6760e20f39890bd3194ea4f07d1f000a9c5d15ff5892a70b40d3e3f0"
+  },
+  "ules-bizottsagi_jkv-bd4723379954": {
+    "etag": "9094ce86a9ea2c19e9651ca73c030883",
+    "letoltve": "2026-12-10",
+    "sha256": "d23da8fe5751def59c7fe0199f4c9d65d0b8e141fe47109e2949b43e17ac1ce6"
   },
   "ules-bizottsagi_jkv-be5a062243ad": {
     "etag": "1f54dfab77e87caa6641fa046a75b5b4",
@@ -2064,6 +2539,11 @@
     "letoltve": "2026-12-09",
     "sha256": "c3f5527cee62ab64f398a23f008fd5e0613d7d6714ee07071968293533a8a087"
   },
+  "ules-bizottsagi_jkv-c4e0b808dc99": {
+    "etag": "de85bc8f3ef14e0e074ed8857c91bbd4",
+    "letoltve": "2026-12-10",
+    "sha256": "d5d8cf6e83284c8fac2ac66c374fcb78f762dbbb8e0545e757bc6abdb6ed7d84"
+  },
   "ules-bizottsagi_jkv-c52d9e95c85e": {
     "etag": "088209254a056923f59e3f25aa2ad658",
     "letoltve": "2026-12-09",
@@ -2079,6 +2559,11 @@
     "letoltve": "2026-12-09",
     "sha256": "3a5a91cbf6ec39404d070a3263c4a4e3a4b0dc15e602bb8a303ab631efa595d9"
   },
+  "ules-bizottsagi_jkv-c61d4e85d89c": {
+    "etag": "b47613aaaa5be12e07e184f1425539d8",
+    "letoltve": "2026-12-10",
+    "sha256": "5795747bcd729129cb912f44dc6fc399f07d0a3cb63f652e7cf116511dab2f9f"
+  },
   "ules-bizottsagi_jkv-c6daedae4356": {
     "etag": "e7dcf23ee9c70ba638bb85d879cdb7a6",
     "letoltve": "2026-12-09",
@@ -2089,20 +2574,45 @@
     "letoltve": "2026-12-09",
     "sha256": "1596cee656c70f152a929aedb8bfc39dfe5578e4a13dec30431fc60223c0185f"
   },
+  "ules-bizottsagi_jkv-c796f930fb4a": {
+    "etag": "f0839fca9b904df97f230f361f072ab1",
+    "letoltve": "2026-12-10",
+    "sha256": "902b43a6caca7d7fb054733a96ea84d99aa92226d8d3cf922d3cecdd6eb35612"
+  },
   "ules-bizottsagi_jkv-c80ba95a8115": {
     "etag": "f5e3f0250d47c845c0b64ca07ccb284f",
     "letoltve": "2026-12-09",
     "sha256": "a15d1da854a3123397993c4b9f985ff8485d183120446c53d19d4a15ee501515"
+  },
+  "ules-bizottsagi_jkv-c8c787413c5f": {
+    "etag": "5c08c2b53b62e66ef9b5454a146424e5",
+    "letoltve": "2026-12-10",
+    "sha256": "91ba65343d04873bf7a8f1864b8cf05462c448dd02652519e379e61caba81ba3"
   },
   "ules-bizottsagi_jkv-ca10490812a1": {
     "etag": "b2720bf8e2337edb4ddfc2b828f264c4",
     "letoltve": "2026-12-09",
     "sha256": "55ddbe2995368dfbb0146388b6f53fec75f17f9f374a4cf7f0a4ec83e142af89"
   },
+  "ules-bizottsagi_jkv-ca47869cc348": {
+    "etag": "5832c252c501bf38a1f5e6f721d8f632",
+    "letoltve": "2026-12-10",
+    "sha256": "4fecf912d18887148b0543ef4c4e37ecbffb699fa22eb6004b6f2c246afcc977"
+  },
   "ules-bizottsagi_jkv-cb614e31ef7e": {
     "etag": "57f1b1dd248f5e630ed7e1706cce4ea5",
     "letoltve": "2026-12-09",
     "sha256": "77bd6fd434c319a5c2a4a0d2bf345891b4d86fe5906a93d034b57066ed66f7f9"
+  },
+  "ules-bizottsagi_jkv-cbe7d6b3f7af": {
+    "etag": "7bfb92590fb2fe819bfe1c65de14b38d",
+    "letoltve": "2026-12-10",
+    "sha256": "dc15c5ec14ce2fffdbce98215c5af76e8cb2c65528ba970b11945644820cc016"
+  },
+  "ules-bizottsagi_jkv-cc6956f8a1c9": {
+    "etag": "1de48113e2d495069078ace67aa46ebb",
+    "letoltve": "2026-12-10",
+    "sha256": "75e22615b38c489593266a35959a7fdbd1278b4feacd75f6cef78cbd0ea95a29"
   },
   "ules-bizottsagi_jkv-ccb0e9ce0fd7": {
     "etag": "3803e5419da7df8a73edccb6c7ef9f42",
@@ -2123,6 +2633,11 @@
     "etag": "417fabf4f176a2a7d328a22c7a252f88",
     "letoltve": "2026-12-09",
     "sha256": "685dbe3c072ee0c1a44017d10ae9af4bec6f2ed17c5043159b7931fe302125f3"
+  },
+  "ules-bizottsagi_jkv-d0b3efceff26": {
+    "etag": "325a8cab89181ab27ade006780f3e0e7",
+    "letoltve": "2026-12-10",
+    "sha256": "65b26d3a3de356b1488c7a4edd85ca20bfcbd37112af0574d68a8d6cb57933b8"
   },
   "ules-bizottsagi_jkv-d1207b49802f": {
     "etag": "223b24e86bb9516b24430d0d56689b62",
@@ -2149,6 +2664,11 @@
     "letoltve": "2026-12-09",
     "sha256": "818d6fa141400ff0faca98712490da4ca54aa79e5f5cfb0ed27d6e43d8a7cde7"
   },
+  "ules-bizottsagi_jkv-d41766baaad1": {
+    "etag": "272ce7efcb2f764d285f323691094d21",
+    "letoltve": "2026-12-10",
+    "sha256": "7479f46477fff8f32ffef9923825cd0336282ae2d493f915f868cf868f764db9"
+  },
   "ules-bizottsagi_jkv-d4f644cae872": {
     "etag": "7a8d90fb879b8533e1c3afa1ea9baeb0",
     "letoltve": "2026-12-09",
@@ -2168,6 +2688,11 @@
     "etag": "011b1b49747339f16c11640882d2cd48",
     "letoltve": "2026-12-09",
     "sha256": "f39627d5b15fb7650dc1991ea8aed458c2245cd43fc39ee2046377105f378765"
+  },
+  "ules-bizottsagi_jkv-d71f882039cf": {
+    "etag": "4fa227ab1bb5f9b7cedf13a7d6d4fd41",
+    "letoltve": "2026-12-10",
+    "sha256": "770d0ffd711bf6bc57c30f96e8e302423a32f44b9d9a4aee4a48243862226545"
   },
   "ules-bizottsagi_jkv-d78fea094094": {
     "etag": "d6062b89fe7a62e4aa4ed2451daae2a3",
@@ -2199,6 +2724,11 @@
     "letoltve": "2026-12-09",
     "sha256": "c5a66200829fb37a5ef3d19f85c3b2a787ac892aa7bf0a0fae398c59ac0a1772"
   },
+  "ules-bizottsagi_jkv-df437b571e1c": {
+    "etag": "7e365cee21bfd4ed1d507140b4d453da",
+    "letoltve": "2026-12-10",
+    "sha256": "8945febb7d2d5e685569515b4ded2e35268980dc6f8c31f7725b08946a135134"
+  },
   "ules-bizottsagi_jkv-dfa151929c4b": {
     "etag": "f75bb2b59c1e5a5c549c22a6d76162f7",
     "letoltve": "2026-12-09",
@@ -2208,6 +2738,11 @@
     "etag": "107bc03e8aa1694d23e17e486d50a948",
     "letoltve": "2026-12-09",
     "sha256": "e6a24c79882be16d182f30b512a412f199ec4c8d1ebfa693849840aecdbb4cb1"
+  },
+  "ules-bizottsagi_jkv-e238a58927bf": {
+    "etag": "8a173d0f099646a672e46e2d7089d965",
+    "letoltve": "2026-12-10",
+    "sha256": "ce941e67efc2e96c8209bc35bc8ef363ceb6bf76453438d37a1d258678197a5e"
   },
   "ules-bizottsagi_jkv-e409861a4e8b": {
     "etag": "062102f84c4c241e1c9d32100149dc67",
@@ -2219,6 +2754,16 @@
     "letoltve": "2026-12-09",
     "sha256": "fb7241f191ea0449658eea1c5a3f1515531f3e9d29a5e224112894df203c2a5e"
   },
+  "ules-bizottsagi_jkv-e51a79f123fb": {
+    "etag": "7eb4c69b7a3555dabf409b361b7a648d",
+    "letoltve": "2026-12-10",
+    "sha256": "582bd4fe0165d5252bc39e843c6703c7851b688f506325a0efea96f8b8899e04"
+  },
+  "ules-bizottsagi_jkv-e547b0807628": {
+    "etag": "16eeccc77c2d71e2b7d38373c7ea91cc",
+    "letoltve": "2026-12-10",
+    "sha256": "d8ee057beaa353b438c75e6464034a5be05cc843888dffdaa81022319794d6bd"
+  },
   "ules-bizottsagi_jkv-e5ee6176b8af": {
     "etag": "8a60fe83d37c6e2c6c5b2c43b3375a8b",
     "letoltve": "2026-12-09",
@@ -2229,10 +2774,20 @@
     "letoltve": "2026-12-09",
     "sha256": "fdf0638b2482e4ae35acbe1f7f74b2b06bd22470581319ff998757fb4a8ee8fa"
   },
+  "ules-bizottsagi_jkv-e7644058f348": {
+    "etag": "0c8a69606a23b9d14f1732c6cbf56c1f",
+    "letoltve": "2026-12-10",
+    "sha256": "8f77709ccf701f8652ef98f022fd02e4aa7c5029bc59f3b07f07baee118250f8"
+  },
   "ules-bizottsagi_jkv-e8636b827d87": {
     "etag": "88039cd32fbcde69220454aab23d8912",
     "letoltve": "2026-12-09",
     "sha256": "3d9bd7aa84fd40bb9c381e55274e5cbcc35475f427a497d7c6733949fb57af22"
+  },
+  "ules-bizottsagi_jkv-e88de69cb5e5": {
+    "etag": "8a91b57a37c842ce0c077e861cbba207",
+    "letoltve": "2026-12-10",
+    "sha256": "e42fe978349f61a4c9ad970529a3ce6975c327dbf43c70035c41941e6b2f62b8"
   },
   "ules-bizottsagi_jkv-e9f18ab1a80f": {
     "etag": "20debeff38e0d0f7c8f94c1729a46829",
@@ -2284,6 +2839,11 @@
     "letoltve": "2026-12-09",
     "sha256": "9803829c60c68c76f9c71f2d7701c47701a9970937a5ea9f0d6997df16725e6c"
   },
+  "ules-bizottsagi_jkv-eddd067f798f": {
+    "etag": "6c3b00f6f167c3cfa5357c87e65228e1",
+    "letoltve": "2026-12-10",
+    "sha256": "3dbd5df0ec81f7687b8638496d4f9c0d120310e27452320909a2a8b7ba4d02da"
+  },
   "ules-bizottsagi_jkv-ef1babb82ab0": {
     "etag": "8f6ce5427a61c40dc116b3edeb9aab1a",
     "letoltve": "2026-12-09",
@@ -2298,6 +2858,16 @@
     "etag": "e6157d0597a25a60cc65fb020f24b288",
     "letoltve": "2026-12-09",
     "sha256": "810ad111eb8ef144dc5dc89157f8339653f6038e0ff9328a1b99e6804525ebf3"
+  },
+  "ules-bizottsagi_jkv-efc3c690edf7": {
+    "etag": "c11f57cabaef5f004a0a8ff317607ec4",
+    "letoltve": "2026-12-10",
+    "sha256": "73e295d7c01baaa47f1d9c2b353d50c9f74629a91fe865119b7514b3ca73be33"
+  },
+  "ules-bizottsagi_jkv-f0acb680be35": {
+    "etag": "e1f4b372eb547c08ab8514af2aa05155",
+    "letoltve": "2026-12-10",
+    "sha256": "aae5412d6b2a8e79289914ca8bfff8526d67c52134a1ae3e6a1d33c6e3e31d3b"
   },
   "ules-bizottsagi_jkv-f18f761cad8a": {
     "etag": "6b28b1540561a5965a1d7b1754d65185",
@@ -2338,6 +2908,11 @@
     "etag": "a02ca0c144968c3a0b2209818f5ef55d",
     "letoltve": "2026-12-09",
     "sha256": "0cace67e1cd3d2ba0425afa066d2c42f7d335cf92c557108f8c8e6e0c9f23da3"
+  },
+  "ules-bizottsagi_jkv-f82051413af8": {
+    "etag": "eb633ed0a514cac7cf9ce486b13058a6",
+    "letoltve": "2026-12-10",
+    "sha256": "87c61bda756265a1dfe9e20a48d4d2b3b5dad282ce0e49596a1c78bd45e70c28"
   },
   "ules-bizottsagi_jkv-f847d3811230": {
     "etag": "101f538e266744f9e522adbd2c294918",
@@ -2429,6 +3004,11 @@
     "letoltve": "2026-12-09",
     "sha256": "66967ca0ee4294000203d107ed198e2018aa8857ca1179a29b375da158f03fae"
   },
+  "ules-interpellaciok-67961123b590": {
+    "etag": "4aee2b9a748a3fa835f29a4807ebecf1",
+    "letoltve": "2026-12-10",
+    "sha256": "0cbdf7734300828761814c4e07818255af0a679294ecc912eff4640c5f296ff0"
+  },
   "ules-interpellaciok-80c4fd0330db": {
     "etag": "631bbc16069721672f1a6bf248ea7dee",
     "letoltve": "2026-12-09",
@@ -2483,6 +3063,11 @@
     "etag": "baaee654aa0159d1e69fd02ce0758ea8",
     "letoltve": "2026-12-09",
     "sha256": "6a44975d07ec1a33682ff272288d5931d13c33f42eeb17e86d70fbfe2c6471a3"
+  },
+  "ules-jegyzokonyvek-03d84b73d7b3": {
+    "etag": "4634ed1be56fe0643a6bc11663c4f5e6",
+    "letoltve": "2026-12-10",
+    "sha256": "6cb362c7562772a2f0326567bf0c97fecdde19e228e26fd4abb0bdeb1fba443c"
   },
   "ules-jegyzokonyvek-0483fa0eb32b": {
     "etag": "12059ce3331a9313c5e67cd1872ce868",
@@ -2619,6 +3204,11 @@
     "letoltve": "2026-12-09",
     "sha256": "2c040a17340819ac1d6f5b131a96f00cd2204bcc37e0adf56afc6dd50eee9f4e"
   },
+  "ules-jegyzokonyvek-570e674c7c0c": {
+    "etag": "9d016ff31e55d6caa94cdea6434b4539",
+    "letoltve": "2026-12-10",
+    "sha256": "9ba1a61a413c218790fa996a959a1c0e74a7ff5c4e41950638f3ffedf09ed5a2"
+  },
   "ules-jegyzokonyvek-5e6434205861": {
     "etag": "561496299dc5ee930762fa516d20e132",
     "letoltve": "2026-12-09",
@@ -2633,6 +3223,11 @@
     "etag": "e68c36603c9ad757a17bfd3f846f14fe",
     "letoltve": "2026-12-09",
     "sha256": "56dcf90600659ae8ede06c4df910ec36e8a956dd9ce6030ba603f015f5da993f"
+  },
+  "ules-jegyzokonyvek-67cced136ba3": {
+    "etag": "444b2ac78c8d8c1a90ee933936b458e9",
+    "letoltve": "2026-12-10",
+    "sha256": "559ce3c738e5ebac8f95fe1e618e2b6e1e586dca56244e7a245a9f108eef20cd"
   },
   "ules-jegyzokonyvek-697cb9b4a9e2": {
     "etag": "41d016bb06cd7d4d62e101f8d019ca9c",
@@ -2669,6 +3264,16 @@
     "letoltve": "2026-12-09",
     "sha256": "d72994f5e196eb5c9c83b4d6d041b7d9442e069d8d615ec5f66dc7487260a0ec"
   },
+  "ules-jegyzokonyvek-8073449b6414": {
+    "etag": "d370664f711233c6759168a31745fe9b",
+    "letoltve": "2026-12-10",
+    "sha256": "df603315060b781a7e70c9bb703c3404e7ca1b067b926dc021dd2cbbeb4a21e0"
+  },
+  "ules-jegyzokonyvek-8468c0fcb53a": {
+    "etag": "2e01e5f993ac0d888f78a26eedae85c3",
+    "letoltve": "2026-12-10",
+    "sha256": "5d7c820934c227588448b40a2e561580c0603f79b34d8b2f6b8c590b9171614e"
+  },
   "ules-jegyzokonyvek-8bfd2c530b6c": {
     "etag": "5c49c304db2d108bdb5cbeb622030a53",
     "letoltve": "2026-12-09",
@@ -2678,6 +3283,11 @@
     "etag": "0f7896f063ba6fa1064402cbe92d39e5",
     "letoltve": "2026-12-09",
     "sha256": "bcd3c92a0b55424b718818029b7b12d8613c7aa3b05b26ccf1f5797a27678474"
+  },
+  "ules-jegyzokonyvek-94ffa82699e6": {
+    "etag": "1a9e4a3f110a99d90a35dfd5b47ef38f",
+    "letoltve": "2026-12-10",
+    "sha256": "5e7198fea2d92af2a2aa0b0b6a2bb3488a9d245478ef0013ffe13cdcf3cfe1ba"
   },
   "ules-jegyzokonyvek-968880b4db6f": {
     "etag": "7f07be43d695e68281a8e57bd3bc327d",
@@ -2709,10 +3319,20 @@
     "letoltve": "2026-12-09",
     "sha256": "bfbaf97bdc632c808355b306e0b512fc69e5a3a929961551f514f9a131669416"
   },
+  "ules-jegyzokonyvek-b186b4baf8b8": {
+    "etag": "df60a2a94b7f964751b9d45432367397",
+    "letoltve": "2026-12-10",
+    "sha256": "8acdaf5927d28f2b2f4a3a1e0a3199b93a82f0fcd69bb675ada96063be8e2904"
+  },
   "ules-jegyzokonyvek-b4874109352c": {
     "etag": "f3e3cb27833815c563a531318acdcc01",
     "letoltve": "2026-12-09",
     "sha256": "3811e337ae73069d0311794146631236fe0407700fd68337af0dd9b5cb94c8d6"
+  },
+  "ules-jegyzokonyvek-b8f7aa7b4395": {
+    "etag": "03d7ca955c7364471514a40e224b7db8",
+    "letoltve": "2026-12-10",
+    "sha256": "2d787a6e747b39fea11d8d4221068e0004bf2db0fdfb596b93633430aec2297f"
   },
   "ules-jegyzokonyvek-b9491456171d": {
     "etag": "0bf143a66506820f2348c40f404bc548",
@@ -2753,6 +3373,11 @@
     "etag": "fe49492d70ca41bba586b1798f9ef186",
     "letoltve": "2026-12-09",
     "sha256": "68ce7b5434a5c5fc57c3b0f1b43eedec2dc36373ea0c1088f729ec4b9975ab19"
+  },
+  "ules-jegyzokonyvek-ca37e176e6ee": {
+    "etag": "48c17aa90d54a0d7ca5eec46c5f3c602",
+    "letoltve": "2026-12-10",
+    "sha256": "c66573b744d1a7ab4934f4ed21b18ce22fe77d00cb70f8d969d08e9fb98d4d9d"
   },
   "ules-jegyzokonyvek-cc6ccce11dc6": {
     "etag": "d0ff8a926b4a11805bf24fc519d078e7",
@@ -2799,6 +3424,11 @@
     "letoltve": "2026-12-09",
     "sha256": "2239af54f421de07c5d887d6d8f5064fbf60b0ceef51f02fc4913af31c584e75"
   },
+  "ules-jegyzokonyvek-ed5a45e89246": {
+    "etag": "3e18b1e423694b4d86b0387b23477a12",
+    "letoltve": "2026-12-10",
+    "sha256": "49f7d33d7392a7cd151d42583e821db26c13a4c9b38e29e81c5640f300eebc71"
+  },
   "ules-jegyzokonyvek-f1f2c7eb2db6": {
     "etag": "6e48b30f3b323dbf4793f610529f01d9",
     "letoltve": "2026-12-09",
@@ -2814,6 +3444,11 @@
     "letoltve": "2026-12-09",
     "sha256": "d4b9e646a2759dcaa983912ee2b7622e2d5704717f7ce03902b69c87384629ea"
   },
+  "ules-jegyzokonyvek-f650e4c48146": {
+    "etag": "4b7b9eed4ddcad3fa6527b6a10262074",
+    "letoltve": "2026-12-10",
+    "sha256": "42d9093fd045d67d507d758b1fbbdbff71c0ce3a1e85c3932f0ed6b2742d2b06"
+  },
   "ules-jegyzokonyvek-fa3f00ababf0": {
     "etag": "c274e88bf3a75ec532835fd6624ed7c4",
     "letoltve": "2026-12-09",
@@ -2823,6 +3458,11 @@
     "etag": "fdb2e263f734893b964abff5cff139dd",
     "letoltve": "2026-12-09",
     "sha256": "4dec1ce604425796c1e1341340f24d22cdad70cd006029041f684f1298a760df"
+  },
+  "ules-jegyzokonyvek-fcdaab1fc1c8": {
+    "etag": "100706866b3d73c6f10a062b104422f3",
+    "letoltve": "2026-12-10",
+    "sha256": "a385c317651bac459666b3340b6a611ff3053d9ee31bc129bf3e620e7e501ed0"
   },
   "ules-jegyzokonyvek-fee33d0e7c09": {
     "etag": "608de6ea056481343b40c25ce97cda3a",

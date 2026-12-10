@@ -1,6 +1,6 @@
 {
   "cim": "196/2025. Kt. határozat – Előterjesztés a Dunakanyar Cserkész Egyesület részére pályázaton történő induláshoz megadott tulajdonosi hozzájáruláshoz utólagos hozzájárulásról (Stéger köz 2056/11 hrsz-ú ingatlan fejlesztése)",
-  "datum": "2025-11-20",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
   "id": "hatarozat-2025-196",
   "mellekletek": [],
@@ -11,6 +11,6 @@
     "pályázat"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/196-2025-Hatarozat-Dunakanyar-Cserkesz-E-paly-tulajd-hozzajarulas-2025-11-20.pdf"
+  "ures_link": true,
+  "url": ""
 }

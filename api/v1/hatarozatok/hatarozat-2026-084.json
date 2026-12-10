@@ -1,6 +1,6 @@
 {
   "cim": "84/2026. Kt. határozat – Sürgősségi indítvány a Kőzúzó utcai sporttelep – Dunakanyar SE általi fejlesztését célzó tulajdonosi hozzájárulás kiegészítéséről, ingatlanhasználat térítésmentes biztosításáról",
-  "datum": "2026-05-20",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
   "id": "hatarozat-2026-084",
   "mellekletek": [],
@@ -11,6 +11,6 @@
     "sport"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/084-2026-Hatarozat-Surg-in-Kozuzo-u-Sporttelep-Dunakanyar-SE-altali-fejlesztes-2026-05-20.pdf"
+  "ures_link": true,
+  "url": ""
 }

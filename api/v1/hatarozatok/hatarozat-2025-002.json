@@ -1,11 +1,9 @@
 {
   "cim": "2/2025. Kt. határozat – Előterjesztés Szentendre Város Egészségügyi Intézményei intézményvezetői pályázat kiírásáról",
-  "datum": "2025-01-30",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
   "id": "hatarozat-2025-002",
-  "mellekletek": [
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/002-2025-Melleklet-01-Palyazati-kiiras-SZEI-intezmenyvezeto.pdf"
-  ],
+  "mellekletek": [],
   "szam": "2/2025",
   "szoveg": "",
   "temak": [
@@ -13,6 +11,6 @@
     "pályázat"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/002-2025-Hatarozat-SZEI-int-vez-paly-kiiras-2025-01-30.pdf"
+  "ures_link": true,
+  "url": ""
 }

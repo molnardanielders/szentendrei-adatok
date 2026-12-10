@@ -1,17 +1,13 @@
 {
   "cim": "181/2026. Kt. határozat – Sürgősségi indítvány a Szentendre Város Közvilágítási aktív elemek 2027-2028. évi üzemeltetéséről",
-  "datum": "2026-10-29",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
   "id": "hatarozat-2026-181",
-  "mellekletek": [
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/181-2026-Melleklet-2259112026_EEL_2610241111_eekd-kozvilagitas.pdf",
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/181-2026-Melleklet-Kozvilagitas-szerzodes%20tervezet.pdf",
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/181-2026-Melleklet-Kozvilagitas_szakmai_melleklet.pdf"
-  ],
+  "mellekletek": [],
   "szam": "181/2026",
   "szoveg": "",
   "temak": [],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/181-2026-Hatarozat-ind-kozvilagitas-uzem-2026-10-29.pdf"
+  "ures_link": true,
+  "url": ""
 }

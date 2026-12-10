@@ -339,8 +339,8 @@
     "url": ""
   },
   {
-    "cim": "Szentendre Város Önkormányzata Képviselő-testületének 26/2026. (IX. 24.) önkormányzati rendelete a személyes gondoskodás körébe tartozó szociális és gyermekjóléti ellátásokról, valamint a fizetendő térítési díjakról szóló 10/2018. (IV. 23.) önkormányzati rendelet módosításáról",
-    "datum": "2026-09-24",
+    "cim": "Szentendre Város Önkormányzata Képviselő-testületének 26/2026. (IX. 29.) önkormányzati rendelete a személyes gondoskodás körébe tartozó szociális és gyermekjóléti ellátásokról, valamint a fizetendő térítési díjakról szóló 10/2018. (IV. 23.) önkormányzati rendelet módosításáról",
+    "datum": "2026-09-29",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/2026-os-rendeletek",
     "id": "rendelet-2026-26",
     "mellekletek": [],
@@ -352,8 +352,8 @@
     "url": ""
   },
   {
-    "cim": "Szentendre Város Önkormányzata Képviselő-testületének 27/2026. (IX. 24.) önkormányzati rendelete Szentendre Város Önkormányzat Szervezeti és Működési Szabályzatáról szóló 15/2025. (VI. 3.) önkormányzati rendelet módosításáról",
-    "datum": "2026-09-24",
+    "cim": "Szentendre Város Önkormányzata Képviselő-testületének 27/2026. (IX. 29.) önkormányzati rendelete Szentendre Város Önkormányzat Szervezeti és Működési Szabályzatáról szóló 15/2025. (VI. 3.) önkormányzati rendelet módosításáról",
+    "datum": "2026-09-29",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/2026-os-rendeletek",
     "id": "rendelet-2026-27",
     "mellekletek": [],
@@ -412,7 +412,7 @@
       "parkolás"
     ],
     "tipus": "rendelet",
-    "url": "https://ph.szentendre.hu/nextcloud/index.php/s/G8C5pLo29RaqXGF"
+    "url": ""
   },
   {
     "cim": "Szentendre Város Önkormányzata Képviselő-testületének 32/2026. (XI. 30.) önkormányzati rendelete a nem közművel összegyűjtött háztartási szennyvízzel kapcsolatos közszolgáltatásról szóló 4/2021. (II. 15.) önkormányzati rendelet módosításáról",
@@ -426,6 +426,6 @@
       "közszolgáltatás"
     ],
     "tipus": "rendelet",
-    "url": "https://ph.szentendre.hu/nextcloud/index.php/s/38cC9Dq7TJSHsZz"
+    "url": ""
   }
 ]

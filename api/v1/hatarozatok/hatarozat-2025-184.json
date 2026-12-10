@@ -1,18 +1,15 @@
 {
   "cim": "184/2025. Kt. határozat – Előterjesztés Szentendre Város Egészségügyi Intézményei alapító okiratának módosításáról",
-  "datum": "2025-10-30",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
   "id": "hatarozat-2025-184",
-  "mellekletek": [
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/184-2025-Melleklet-01-SZEI-modosito-okirat-202510.pdf",
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/184-2025-Melleklet-02-SZEI-alapito-okirat-egyseges-202510.pdf"
-  ],
+  "mellekletek": [],
   "szam": "184/2025",
   "szoveg": "",
   "temak": [
     "egészségügy"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/184-2025-Hatarozat-SZEI-AOK-mod-2025-10-30.pdf"
+  "ures_link": true,
+  "url": ""
 }

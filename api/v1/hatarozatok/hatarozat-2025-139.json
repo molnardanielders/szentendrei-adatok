@@ -1,6 +1,6 @@
 {
   "cim": "139/2025. Kt. határozat – Előterjesztés Szentendre várost 2025. július 7-én sújtó viharkárok miatti Vis maior pályázat benyújtása tárgyában",
-  "datum": "2025-08-14",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
   "id": "hatarozat-2025-139",
   "mellekletek": [],
@@ -10,6 +10,6 @@
     "pályázat"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/139-2025-Hatarozat-Viharkar-vis-maior-palyazat-2025-08-14.pdf"
+  "ures_link": true,
+  "url": ""
 }

@@ -1,22 +1,15 @@
 {
   "cim": "101/2026. Kt. határozat – Előterjesztés a közterületi játszótéri eszközök beszerzéséről",
-  "datum": "2026-05-20",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
   "id": "hatarozat-2026-101",
-  "mellekletek": [
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/101-2026-Melleklet-01-ajanlati-felhivas-jatszoter.pdf",
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/101-2026-Melleklet-02-muleiras-jatszoter.pdf",
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/101-2026-Melleklet-03-artabla-jatszoter.pdf",
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/101-2026-Melleklet-04-szerzodes-tervezet-jatszoter.pdf",
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/101-2026-Melleklet-05-utmutato-jatszoter.pdf",
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/101-2026-Melleklet-06-urlapok-jatszoter.pdf"
-  ],
+  "mellekletek": [],
   "szam": "101/2026",
   "szoveg": "",
   "temak": [
     "közbeszerzés"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/101-2026-Hatarozat-Jatszoteri-eszkozok-beszerzese-2026-05-20.pdf"
+  "ures_link": true,
+  "url": ""
 }

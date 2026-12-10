@@ -1,15 +1,13 @@
 {
   "cim": "96/2026. Kt. határozat – Előterjesztés Szentendre Város Településképi Arculati Kézikönyve felülvizsgálatának elindításáról",
-  "datum": "2026-05-20",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
   "id": "hatarozat-2026-096",
-  "mellekletek": [
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/096-2026-Melleklet-01-foep-szakmai-osszefoglalo-kivonva.pdf"
-  ],
+  "mellekletek": [],
   "szam": "96/2026",
   "szoveg": "",
   "temak": [],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/096-2026-Hatarozat-TAK-felulvizsg-inditasa-2026-05-20.pdf"
+  "ures_link": true,
+  "url": ""
 }

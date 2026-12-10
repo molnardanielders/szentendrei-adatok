@@ -1,15 +1,13 @@
 {
   "cim": "83/2025. Kt. határozat – Beszámoló a Közösségi Részvételért és Városfejlesztésért felelős tanácsnok munkájáról 2025. január – 2025. március közötti időszakban",
-  "datum": "2025-04-24",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
   "id": "hatarozat-2025-083",
-  "mellekletek": [
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/083-2025-Melleklet-01-tanacsnoki-beszamolo.pdf"
-  ],
+  "mellekletek": [],
   "szam": "83/2025",
   "szoveg": "",
   "temak": [],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/083-2025-Hatarozat-Tanacsnok-beszamolo-2025-04-24.pdf"
+  "ures_link": true,
+  "url": ""
 }

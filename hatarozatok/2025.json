@@ -1,7 +1,7 @@
 [
   {
     "cim": "1/2025. Kt. határozat – Sürgősségi indítvány az Izbégi Sporttelep, valamint a Kőzúzó utcai Sporttelep – Dunakanyar SE általi 2025. évi TAO fejlesztését célzó tulajdonosi hozzájárulás megadásáról",
-    "datum": "2025-01-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-001",
     "mellekletek": [],
@@ -10,67 +10,63 @@
       "sport"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/001-2025-Hatarozat-Dunakanyar-SE-TAO-fejl-celzo-tul-hozzajarulas-2025-01-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "2/2025. Kt. határozat – Előterjesztés Szentendre Város Egészségügyi Intézményei intézményvezetői pályázat kiírásáról",
-    "datum": "2025-01-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-002",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/002-2025-Melleklet-01-Palyazati-kiiras-SZEI-intezmenyvezeto.pdf"
-    ],
+    "mellekletek": [],
     "szam": "2/2025",
     "temak": [
       "egészségügy",
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/002-2025-Hatarozat-SZEI-int-vez-paly-kiiras-2025-01-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "3/2025. Kt. határozat – Előterjesztés az önkormányzati adóhatóság 2025. évi ellenőrzési tervéről",
-    "datum": "2025-01-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-003",
     "mellekletek": [],
     "szam": "3/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/003-2025-Hatarozat-Adohatosag-ellenorzesi-terv-2025-01-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "4/2025. Kt. határozat – Előterjesztés a SPAR beruházás Szentendre Dunakanyar krt. ráépítési szerződés módosításáról, földhasználati jog bejegyzéséről",
-    "datum": "2025-01-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-004",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/004-2025-Melleklet-01-epuletfeltuntetes-parkolohasznalat-szolgalmi-jog-szerzodes.pdf"
-    ],
+    "mellekletek": [],
     "szam": "4/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/004-2025-Hatarozat-SPAR-foldhaszn-jog-bejegyzes-2025-01-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "5/2025. Kt. határozat – Előterjesztés Szentendre új településterve készítésének elindításáról",
-    "datum": "2025-01-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-005",
     "mellekletek": [],
     "szam": "5/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/005-2025-Hatarozat-Szentendre-uj-telepulesterv-k-elind-2025-01-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "6/2025. Kt. határozat – Előterjesztés az Izbégi sportpálya telekalakítási eljárásáról",
-    "datum": "2025-01-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-006",
     "mellekletek": [],
@@ -79,12 +75,12 @@
       "sport"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/006-2025-Hatarozat-Izbegi-sportpalya-telekalakitasi-eljaras-2025-01-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "7/2025. Kt. határozat – Előterjesztés a Szentendre 0272/35 hrsz.-ú ingatlan értékesítésre történő kijelöléséről szóló 95/2019. (VI.13.) Kt. sz. határozat 2-5. pontjainak hatályon kívül helyezéséről",
-    "datum": "2025-01-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-007",
     "mellekletek": [],
@@ -93,24 +89,24 @@
       "ingatlan"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/007-2025-Hatarozat-Ing-ert-kijel-hat-2-5-pont-hatalyon-kivul-helyezes-0272-35-hrsz-2025-01-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "8/2025. Kt. határozat – Előterjesztés „Szentendre Újszülöttje” cím adományozásáról",
-    "datum": "2025-01-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-008",
     "mellekletek": [],
     "szam": "8/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/008-2025-Hatarozat-Szentendre-ujszulottje-2025-01-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "9/2025. Kt. határozat – Előterjesztés a 2025/2026. tanévre vonatkozó általános iskolai felvételi körzethatár kijelölésének véleményezéséről",
-    "datum": "2025-01-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-009",
     "mellekletek": [],
@@ -119,12 +115,12 @@
       "oktatás"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/009-2025-Hatarozat-Alt-isk-felveteli-korzethatar-2025-01-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "10/2025. Kt. határozat – Előterjesztés a nem közművel összegyűjtött háztartási szennyvíz begyűjtésére, elszállítására és ártalmatlanításra történő átadására vonatkozó közszolgáltatás tárgyú koncessziós beszerzési eljárás lezárásáról",
-    "datum": "2025-01-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-010",
     "mellekletek": [],
@@ -135,38 +131,36 @@
       "közszolgáltatás"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/010-2025-Hatarozat-Haztart-szennyviz-koncesszios-beszerz-elj-lezarasa-2025-01-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "11/2025. Kt. határozat – Beszámoló a Közösségi Részvételért és Városfejlesztésért felelős tanácsnok munkájáról 2024. október – 2024. december közötti időszakban",
-    "datum": "2025-01-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-011",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/011-2025-Melleklet-01-tanacsnoki-beszamolo.pdf"
-    ],
+    "mellekletek": [],
     "szam": "11/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/011-2025-Hatarozat-Tanacsnoki-beszamolo-2025-01-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "12/2025. Kt. határozat – Jelentés a lejárt határidejű önkormányzati határozatok végrehajtásáról",
-    "datum": "2025-01-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-012",
     "mellekletek": [],
     "szam": "12/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/012-2025-Hatarozat-Lejart-hat-onk-hatarozatok-vegrehajt-2025-01-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "13/2025. Kt. határozat – Előterjesztés cserelakás felajánlásáról (Bogdányi út 41-ből a Bogdányi út 26-ba)",
-    "datum": "2025-01-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-013",
     "mellekletek": [],
@@ -175,12 +169,12 @@
       "ingatlan"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/013-2025-Hatarozat-Cserelakas-felajanlas-ZART-Bogdanyi-41-bol-26-ba-2025-01-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "14/2025. Kt. határozat – Előterjesztés a Ferenczy Múzeumi Centrum gazdasági vezetőjének választásáról",
-    "datum": "2025-01-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-014",
     "mellekletek": [],
@@ -189,19 +183,15 @@
       "kultúra"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/014-2025-Hatarozat-FMC-gazdasagi-vezeto-valasztasa-ZART-2025-01-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "15/2025. Kt. határozat – Interpelláció elfogadása",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-015",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/015-2025-Melleklet-01-Interpellacio-elfogadasa-I-Tablaerdo-2025-01-30.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/015-2025-Melleklet-02-Interpellacio-I.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/015-2025-Melleklet-03-valasz-interpellaciora-I.pdf"
-    ],
+    "mellekletek": [],
     "szam": "15/2025",
     "temak": [
       "képviselő-testület"
@@ -215,12 +205,7 @@
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-016",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/016-2025-Melleklet-01-Interpellacio-elfogadasa-II-Spar-2025-01-30.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/016-2025-Melleklet-02-interpelllacio-2-1-melleklete.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/016-2025-Melleklet-03-interpelllacio-2-2-melleklete.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/016-2025-Melleklet-04-interpellacio-II.pdf"
-    ],
+    "mellekletek": [],
     "szam": "16/2025",
     "temak": [
       "képviselő-testület"
@@ -231,7 +216,7 @@
   },
   {
     "cim": "17/2025. Kt. határozat – Előterjesztés Szentendre Város Önkormányzat Képviselő-testületének az Önkormányzat 2025. évi költségvetéséről szóló ../2025. (..) önkormányzati rendelete megalkotásáról",
-    "datum": "2025-02-27",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-017",
     "mellekletek": [],
@@ -240,76 +225,67 @@
       "költségvetés"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/017-2025-Hatarozat-Koltsegveteshez-2025-02-27.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "18/2025. Kt. határozat – Előterjesztés a Szentendre Város Önkormányzat tulajdonában álló 1919/2 helyrajzi szám alatt felvett, természetben a Duna korzó – Korniss Dezső sétány mentén fekvő, az ingatlan-nyilvántartás szerint kivett étterem, udvar megnevezésű ingatlan hasznosítási koncepciójáról (Teátrum) I. forduló és a Budapesti Gazdasági Egyetemmel kötött használati megállapodás megszüntetéséről",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-018",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/018-2025-Melleklet-01-1-szamu-melleklet-BGE-hasznalatbaveteli-eng-jogeros-kivonva.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/018-2025-Melleklet-02-2-sz-melleklet-BGE-beruhazas-konyv-szerinti-ertek.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/018-2025-Melleklet-03-3-szamu-melleklet-BGE-dokumentumok.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/018-2025-Melleklet-04-BGE-kozos-megegyezes.pdf"
-    ],
+    "mellekletek": [],
     "szam": "18/2025",
     "temak": [
       "ingatlan"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/018-2025-Hatarozat-BGE-haszn-megall-megszunt-haszn-koncepcio-1919-2-hrsz-2025-02-27-1.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "19/2025. Kt. határozat – Előterjesztés Dumtsa Kézműves Kirakodóról",
-    "datum": "2025-02-27",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-019",
     "mellekletek": [],
     "szam": "19/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/019-2025-Hatarozat-Dumtsa-kiradodo-vasar-2025-02-27.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "20/2025. Kt. határozat – Előterjesztés a Szentendrei Kulturális Központ Nonprofit Kft. 2025. évi üzleti tervének elfogadásáról",
-    "datum": "2025-02-27",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-020",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/020-2025-Melleklet-01-Kult-NKft-2025-uzleti-terv-kivonva.pdf"
-    ],
+    "mellekletek": [],
     "szam": "20/2025",
     "temak": [
       "cégek",
       "kultúra"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/020-2025-Hatarozat-Kult-NKft-uzleti-terv-2025-02-27.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "21/2025. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. 2025. évi üzleti tervének elfogadásáról",
-    "datum": "2025-02-27",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-021",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/021-2025-Melleklet-01-VSz-NZrt-2025-Uzleti-terv-2025-kivonva.pdf"
-    ],
+    "mellekletek": [],
     "szam": "21/2025",
     "temak": [
       "cégek"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/021-2025-Hatarozat-VSz-NZrt-uzleti-terv-2025-02-27.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "22/2025. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. és a Magyar Távhőszolgáltatók Szakmai Szövetségének közös földgáz és áram beszerzéséről",
-    "datum": "2025-02-27",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-022",
     "mellekletek": [],
@@ -320,12 +296,12 @@
       "közszolgáltatás"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/022-2025-Hatarozat-VSz-NZrt-foldgaz-es-aram-beszerzes-2025-02-27.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "23/2025. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. közszolgáltatási tevékenységének 2024. évi beszámolójáról és elszámolásáról",
-    "datum": "2025-02-27",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-023",
     "mellekletek": [],
@@ -335,58 +311,54 @@
       "közszolgáltatás"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/023-2025-Hatarozat-VSz-NZrt-kozszolg-beszamolo-elszamolas-2025-02-27.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "24/2025. Kt. határozat – Előterjesztés Szentendre Város Önkormányzat és a Városi Szolgáltató Nonprofit Zrt. között létrejött vagyonkezelési szerződések 2024. évi elszámolásáról",
-    "datum": "2025-02-27",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-024",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/024-2025-Melleklet-01-VSZ-vagyonkezelesi-beszamolo-teljes.pdf"
-    ],
+    "mellekletek": [],
     "szam": "24/2025",
     "temak": [
       "cégek",
       "vagyon"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/024-2025-Hatarozat-VSz-NZrt-vagyonkezelesi-szerz-elszamolas-2025-02-27.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "25/2025. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. 2025. évi közbeszerzési tervéről",
-    "datum": "2025-02-27",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-025",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/025-2025-Melleklet-01-VSZ-NZrt-kozbesz-terv-2025.pdf"
-    ],
+    "mellekletek": [],
     "szam": "25/2025",
     "temak": [
       "cégek",
       "közbeszerzés"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/025-2025-Hatarozat-VSz-NZrt-kozbesz-terv-2025-02-27.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "26/2025. Kt. határozat – Előterjesztés a Szentendre, Ipar utcai hulladékátrakó üzemeltetéséről szóló szerződésről",
-    "datum": "2025-02-27",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-026",
     "mellekletek": [],
     "szam": "26/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/026-2025-Hatarozat-Ipar-u-hulladekatrako-szerzodes-2025-02-27.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "27/2025. Kt. határozat – Előterjesztés a MOHU BUDAPEST Zrt. és a Városi Szolgáltató Nonprofit Zrt. közötti régiókoordinátori közreműködői szerződés módosításáról",
-    "datum": "2025-02-27",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-027",
     "mellekletek": [],
@@ -395,12 +367,12 @@
       "cégek"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/027-2025-Hatarozat-MOHU-regiokoordin-szerz-modositas-2025-02-27.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "28/2025. Kt. határozat – Előterjesztés az Aquapalace Kft. távhő alapdíjának módosításáról",
-    "datum": "2025-02-27",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-028",
     "mellekletek": [],
@@ -411,12 +383,12 @@
       "sport"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/028-2025-Hatarozat-Aquapalace-Kft-tavho-alapdij-mod-2025-02-27.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "29/2025. Kt. határozat – Előterjesztés az önkormányzat tulajdonában álló lakások és nem lakás céljára szolgáló helyiségek bérletéről, valamint elidegenítésükről szóló 24/2018. (X.16.) önkormányzati rendelet módosításáról",
-    "datum": "2025-02-27",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-029",
     "mellekletek": [],
@@ -425,12 +397,12 @@
       "ingatlan"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/029-2025-Hatarozat-Dumtsa-u-3-lakasall-kivonas-2025-02-27.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "30/2025. Kt. határozat – Sürgősségi indítvány Szentendre településrendezési eszközeinek módosítását előkészítő folyamat kiegészítéséről",
-    "datum": "2025-02-27",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-030",
     "mellekletek": [],
@@ -439,85 +411,76 @@
       "építés"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/030-2025-Hatarozat-Tel-rend-eszk-mod-elokeszites-NEREK-2025-02-27.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "31/2025. Kt. határozat – Előterjesztés az 1+1 programról",
-    "datum": "2025-02-27",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-031",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/031-2025-Melleklet-01-felhivas-2025.pdf"
-    ],
+    "mellekletek": [],
     "szam": "31/2025",
     "temak": [
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/031-2025-Hatarozat-Az-11-programrol-2025-02-27.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "32/2025. Kt. határozat – Előterjesztés a DMRV Zrt. javára alapítandó szolgalmi jogokról",
-    "datum": "2025-02-27",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-032",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/032-2025-Melleklet-01-DMRV-1-sz-melleklet-szerzodes-tervezet.pdf"
-    ],
+    "mellekletek": [],
     "szam": "32/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/032-2025-Hatarozat-DMRV-javara-szolgalmi-jogok-2025-02-27.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "33/2025. Kt. határozat – Előterjesztés Szentendre Város Polgármestere szabadságának jóváhagyásáról",
-    "datum": "2025-02-27",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-033",
     "mellekletek": [],
     "szam": "33/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/033-2025-Hatarozat-Polgarmester-szabadsaga-2025-02-27.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "34/2025. Kt. határozat – Jelentés a lejárt határidejű önkormányzati határozatok végrehajtásáról",
-    "datum": "2025-02-27",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-034",
     "mellekletek": [],
     "szam": "34/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/034-2025-Hatarozat-Lejart-h-hatarozatok-vegreh-2025-02-27.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "35/2025. Kt. határozat – Beszámoló a Képviselő-testület mellett működő bizottságok, valamint a Családvédelmi Munkacsoport 2024. évben végzett munkájáról",
-    "datum": "2025-02-27",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-035",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/035-2025-Melleklet-01-CSVMCS-beszamolo-2024.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/035-2025-Melleklet-02-KJK-beszamolo-2024.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/035-2025-Melleklet-03-PEB-beszamolo-2024.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/035-2025-Melleklet-04-VVKB-beszamolo-2024.pdf"
-    ],
+    "mellekletek": [],
     "szam": "35/2025",
     "temak": [
       "képviselő-testület"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/035-2025-Hatarozat-Bizottsagok-Cs-Munkacsoport-beszamoloi-2025-02-27.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "36/2025. Kt. határozat – Sürgősségi indítvány a Szentendre, Alkotmány utca 2. szám alatti, 2302 hrsz-ú ingatlanon rendeltetésváltozásra vonatkozó településképi bejelentés tudomásul vétele határozat ellen benyújtott fellebbezésről",
-    "datum": "2025-02-27",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-036",
     "mellekletek": [],
@@ -526,19 +489,15 @@
       "ingatlan"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/036-2025-Hatarozat-Alkotmany-u-2-tel-kep-fellebbezes-ZART-2025-02-27.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "37/2025. Kt. határozat – Interpelláció elfogadása",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-037",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/037-2025-Melleklet-01-Interpellacio-elfogadasa-feltett-kerdesek-2025-02-27.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/037-2025-Melleklet-02-38-39-hez-hez-melleklet-Interpellaciok-dr-Filo-Andras-kivonva.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/037-2025-Melleklet-03-38-39-hez-mellekletek-dr-Filo-Andras-interpellaciok-valaszai.pdf"
-    ],
+    "mellekletek": [],
     "szam": "37/2025",
     "temak": [
       "képviselő-testület"
@@ -552,9 +511,7 @@
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-038",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/038-2025-Melleklet-01-Interpellacio-elfogadasa-Pilis-Daniel-vegzettsege-2025-02-27.pdf"
-    ],
+    "mellekletek": [],
     "szam": "38/2025",
     "temak": [
       "képviselő-testület"
@@ -568,9 +525,7 @@
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-039",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/039-2025-Melleklet-01-Interpellacio-elfogadasa-jegyzo-mukodese-2025-02-27.pdf"
-    ],
+    "mellekletek": [],
     "szam": "39/2025",
     "temak": [
       "képviselő-testület"
@@ -581,12 +536,10 @@
   },
   {
     "cim": "40/2025. Kt. határozat – Sürgősségi indítvány a Városi Szolgáltató Nonprofit Zrt. fűtőmű ingatlan rész hasznosítási pályázatának lezárásáról",
-    "datum": "2025-03-27",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-040",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/040-2025-Melleklet-01-1-2-melleklet-E-ON-kivonva.pdf"
-    ],
+    "mellekletek": [],
     "szam": "40/2025",
     "temak": [
       "cégek",
@@ -594,12 +547,12 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/040-2025-Hatarozat-VSz-futomu-ing-resz-palyazat-ZART-2025-03-27.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "41/2025. Kt. határozat – Előterjesztés a „Szentendrei Technológiai Park” cím elnyeréséhez szükséges pályázat kidolgozásáról és benyújtásáról",
-    "datum": "2025-03-27",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-041",
     "mellekletek": [],
@@ -608,28 +561,26 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/041-2025-Hatarozat-Technologiai-Pak-palyazat-2025-03-27.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "42/2025. Kt. határozat – Előterjesztés Szentendre Város Önkormányzat Gazdasági Programjáról 2025-2029",
-    "datum": "2025-03-27",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-042",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/042-2025-Melleklet-01-Gazdasagi-Program-2025-2029-04-08.pdf"
-    ],
+    "mellekletek": [],
     "szam": "42/2025",
     "temak": [
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/042-2025-Hatarozat-Gazdasagi-Program-25-29-2025-03-27.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "43/2025. Kt. határozat – Előterjesztés Szentendre Város Önkormányzat Szervezeti és Működési Szabályzatáról szóló 22/2016. (IX.13.) önkormányzati rendelet módosításáról",
-    "datum": "2025-03-27",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-043",
     "mellekletek": [],
@@ -638,45 +589,41 @@
       "képviselő-testület"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/043-2025-Hatarozat-SzMSz-modositas-2025-03-27.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "44/2025. Kt. határozat – Előterjesztés az Aquapalace Kft. 2025. évi üzleti tervének elfogadásáról",
-    "datum": "2025-03-27",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-044",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/044-2025-Melleklet-01-Aquapalace-Kft-2025-uzleti-terv.pdf"
-    ],
+    "mellekletek": [],
     "szam": "44/2025",
     "temak": [
       "cégek",
       "sport"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/044-2025-Hatarozat-Aquapalace-Kft-uzleti-terv-2025-03-27.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "45/2025. Kt. határozat – Előterjesztés a Szentendre és Térsége TDM Nonprofit Kft. 2025. évi üzleti tervének elfogadásáról",
-    "datum": "2025-03-27",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-045",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/045-2025-Melleklet-01-TDM-uzleti-terv-2025-20250224.pdf"
-    ],
+    "mellekletek": [],
     "szam": "45/2025",
     "temak": [
       "cégek"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/045-2025-Hatarozat-TDM-uzleti-terv-2025-03-27.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "46/2025. Kt. határozat – Előterjesztés Szentendre Város Önkormányzat tartozásai rendezésére rendkívüli önkormányzati támogatás igényléséről",
-    "datum": "2025-03-27",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-046",
     "mellekletek": [],
@@ -685,12 +632,12 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/046-2025-Hatarozat-Rk-onkorm-tamogatas-igenyles-2025-03-27.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "47/2025. Kt. határozat – Előterjesztés a Szentendre, Fő tér 18. szám alatti, 2339 hrsz-ú ingatlanra vonatkozó elővásárlási joggal történő rendelkezéséről",
-    "datum": "2025-03-27",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-047",
     "mellekletek": [],
@@ -699,12 +646,12 @@
       "ingatlan"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/047-2025-Hatarozat-Fo-ter-18-elovas-jog-2339-hrsz-2025-03-27.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "48/2025. Kt. határozat – Előterjesztés a Hamvas Béla Pest Megyei Könyvtár Kávézó kialakításáról és hasznosításáról szóló pályáztatás hatályon kívül helyezéséről",
-    "datum": "2025-03-27",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-048",
     "mellekletek": [],
@@ -713,12 +660,12 @@
       "kultúra"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/048-2025-Hatarozat-HBPMK-Kavezo-paly-hatalyon-kivul-hely-2025-03-27.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "49/2025. Kt. határozat – Előterjesztés az Arany János u. 5. (2425 hrsz) ingatlanon balesetveszély elhárításáról, lakók elhelyezéséről a TOP Plusz Bodor udvar felújítása pályázattal összefüggésben",
-    "datum": "2025-03-27",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-049",
     "mellekletek": [],
@@ -728,12 +675,12 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/049-2025-Hatarozat-Arany-J-5-2425-hrsz-lakok-elhelyezese-Bodor-udvar-2025-03-27.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "50/2025. Kt. határozat – Előterjesztés a személyes gondoskodás körébe tartozó szociális és gyermekjóléti ellátásokról, valamint a fizetendő térítési díjakról szóló 10/2018. (IV.23.) önkormányzati rendeletben foglalt térítési díjak felülvizsgálatáról",
-    "datum": "2025-03-27",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-050",
     "mellekletek": [],
@@ -742,12 +689,12 @@
       "szociális"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/050-2025-Hatarozat-Teritesi-dijak-felulvizsg-bolcsode-gond-kp-2025-03-27.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "51/2025. Kt. határozat – Előterjesztés fogorvosi és házi gyermekorvosi feladatellátási szerződés megszüntetéséről",
-    "datum": "2025-03-27",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-051",
     "mellekletek": [],
@@ -756,12 +703,12 @@
       "egészségügy"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/051-2025-Hatarozat-Fogorvosi-feladatell-szerzodes-megszunt-I-2025-03-27.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "52/2025. Kt. határozat – Előterjesztés fogorvosi és házi gyermekorvosi feladatellátási szerződés megszüntetéséről",
-    "datum": "2025-03-27",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-052",
     "mellekletek": [],
@@ -770,55 +717,50 @@
       "egészségügy"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/052-2025-Hatarozat-Haziorvosi-feladatell-szerzodes-megszunt-II-2025-03-27.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "53/2025. Kt. határozat – Előterjesztés a 2025. évi összesített közbeszerzési terv elfogadásáról",
-    "datum": "2025-03-27",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-053",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/053-2025-Melleklet-01-1-sz-melleklet-2025-evi-kozbesz-terv-ONK.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/053-2025-Melleklet-02-2-sz-melleklet-2025-evi-kozbesz-terv-FMC.pdf"
-    ],
+    "mellekletek": [],
     "szam": "53/2025",
     "temak": [
       "közbeszerzés"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/053-2025-Hatarozat-Ossz-kozbesz-terv-2025-03-27.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "54/2025. Kt. határozat – Előterjesztés Csíkszentmihályi Róbert „Társak” című köztéri szobrának SPAR áruház előtti kialakítás alatt álló parkban történő felállítása tárgyában",
-    "datum": "2025-03-27",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-054",
     "mellekletek": [],
     "szam": "54/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/054-2025-Hatarozat-Tarsak-szobor-elvi-tamogatas-2025-03-27.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "55/2025. Kt. határozat – Előterjesztés a Japánkert Magyarország Egyesülettel kötött együttműködésről",
-    "datum": "2025-03-27",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-055",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/055-2025-Melleklet-01-tul-hozzajarulas-japankert-KG.pdf"
-    ],
+    "mellekletek": [],
     "szam": "55/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/055-2025-Hatarozat-Japankert-Magyarorszag-Egyesulettel-egyuttm-2025-03-27.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "56/2025. Kt. határozat – Sürgősségi indítvány a Dunán 2024. szeptemberében levonuló árhullám miatti árvízi helyreállítási munkáira vonatkozó 635 470 ebr42 azonosítójú Vis maior pályázat tárgyában",
-    "datum": "2025-03-27",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-056",
     "mellekletek": [],
@@ -827,24 +769,24 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/056-2025-Hatarozat-Arhullam-vis-maior-2025-03-27.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "57/2025. Kt. határozat – Előterjesztés a Kisforrás patak forrásainak és medrének helyi védelem alá helyezésére vonatkozó kezdeményezésről",
-    "datum": "2025-03-27",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-057",
     "mellekletek": [],
     "szam": "57/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/057-2025-Hatarozat-Kisforras-patak-helyi-vedelme-2025-03-27.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "58/2025. Kt. határozat – Sürgősségi indítvány a Szentendre Város Egészségügyi Intézményei gazdasági igazgatójának ideiglenes megbízásáról",
-    "datum": "2025-03-27",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-058",
     "mellekletek": [],
@@ -853,36 +795,36 @@
       "egészségügy"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/058-2025-Hatarozat-SZEI-gazd-igazgato-ideigl-mb-ZART-2025-03-27.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "59/2025. Kt. határozat – Jelentés a lejárt határidejű önkormányzati határozatok végrehajtásáról",
-    "datum": "2025-03-27",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-059",
     "mellekletek": [],
     "szam": "59/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/059-2025-Hatarozat-Lejart-hatarideju-onk-hat-vegrehajt-2025-03-27.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "60/2025. Kt. határozat – Beszámoló a Magyar Kajak-Kenu Szövetséggel kötött együttműködési megállapodásról",
-    "datum": "2025-03-27",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-060",
     "mellekletek": [],
     "szam": "60/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/060-2025-Hatarozat-Kajak-kenu-Szov-egyuttmuk-megall-beszamolo-2025-03-27.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "61/2025. Kt. határozat – Beszámoló a képviselők vagyonnyilatkozat-tételi kötelezettségének ellenőrzéséről",
-    "datum": "2025-03-27",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-061",
     "mellekletek": [],
@@ -891,20 +833,15 @@
       "vagyon"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/061-2025-Hatarozat-Kepviselok-vagyonnyilatkozata-2025-03-27.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "62/2025. Kt. határozat – Interpelláció elfogadása",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-062",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/062-2025-Melleklet-01-Interpellacio-elfogadasa-Tablaerdo-2025-03-27.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/062-2025-Melleklet-02-Interpellacio-dr-Filo-Andras-kivonva.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/062-2025-Melleklet-03-interpell-valasz-tablaerdo-2-1.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/062-2025-Melleklet-04-interp-valasz-melleklete.pdf"
-    ],
+    "mellekletek": [],
     "szam": "62/2025",
     "temak": [
       "képviselő-testület"
@@ -915,7 +852,7 @@
   },
   {
     "cim": "63/2025. Kt. határozat – Tájékoztató a Versenyképes Járások Programban való részvételről",
-    "datum": "2025-04-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-063",
     "mellekletek": [],
@@ -924,12 +861,12 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/063-2025-Hatarozat-Versenykepes-Jarasok-Program-2025-04-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "64/2025. Kt. határozat – Előterjesztés Szentendre Város Egészségügyi Intézményei intézményvezetőjének megválasztásáról",
-    "datum": "2025-04-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-064",
     "mellekletek": [],
@@ -938,31 +875,27 @@
       "egészségügy"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/064-2025-Hatarozat-SZEI-int-vezeto-megvalasztas-2025-04-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "65/2025. Kt. határozat – Előterjesztés Szentendre Város Egészségterv 2025. évi Cselekvési Programjáról",
-    "datum": "2025-04-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-065",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/065-2025-Melleklet-01-egeszsegugyi-kerekasztal-emlekezteto.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/065-2025-Melleklet-02-EFI-programterv-2025.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/065-2025-Melleklet-03-Egeszseges-varosert-programterv-2025.pdf"
-    ],
+    "mellekletek": [],
     "szam": "65/2025",
     "temak": [
       "egészségügy",
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/065-2025-Hatarozat-Egeszsegterv-cselekvesi-program-2025-04-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "66/2025. Kt. határozat – Előterjesztés az Együttműködési Megállapodás megkötéséről a Magyar Fejlesztésösztönző Iroda Nonprofit Korlátolt Felelősségű Társasággal",
-    "datum": "2025-04-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-066",
     "mellekletek": [],
@@ -971,29 +904,27 @@
       "cégek"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/066-2025-Hatarozat-MFOI-Egyuttm-megall-2025-04-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "67/2025. Kt. határozat – Előterjesztés a Szentendre, Fő tér 11. alatti ingatlanok hasznosítási pályázatának kiírásáról",
-    "datum": "2025-04-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-067",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/067-2025-Melleklet-01-palyazati-kiiras-Fo-ter-11-javitott.pdf"
-    ],
+    "mellekletek": [],
     "szam": "67/2025",
     "temak": [
       "ingatlan",
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/067-2025-Hatarozat-Fo-ter-11-ing-haszn-paly-kiiras-2025-04-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "68/2025. Kt. határozat – Előterjesztés a MAFRACHT Nemzetközi Hajózási, Szállítmányozási és Ügynöki Korlátolt Felelősségű Társaság területhasználati szerződésének megszűntetéséről",
-    "datum": "2025-04-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-068",
     "mellekletek": [],
@@ -1002,12 +933,12 @@
       "cégek"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/068-2025-Hatarozat-MAFRACHT-Kft-terhaszn-szerz-megszunt-ZART-2025-04-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "69/2025. Kt. határozat – Előterjesztés a DIMOP Plusz-2.1.1-24 pályázatról, Szentendrei energia menedzsment rendszer bevezetéséről",
-    "datum": "2025-04-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-069",
     "mellekletek": [],
@@ -1016,78 +947,74 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/069-2025-Hatarozat-DIMOP-PLUSZ-paly-energia-menedzsment-2025-04-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "70/2025. Kt. határozat – Előterjesztés a Fürj utca és Vasvári Pál utca útépítés, közvilágítás kiépítés és vízelvezetés tárgyú közbeszerzési eljárás megindításáról",
-    "datum": "2025-04-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-070",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/070-2025-Melleklet-01-Furj-Vasvari-u-kozbeszerzesi-dokumentumok.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/070-2025-Melleklet-02-Furj-Vasvari-u-szerzodes-tervezet.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/070-2025-Melleklet-03-Furj-Vasvari-u-utmutato.pdf"
-    ],
+    "mellekletek": [],
     "szam": "70/2025",
     "temak": [
       "közbeszerzés"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/070-2025-Hatarozat-Furj-u-Vasvari-u-kozbesz-2025-04-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "71/2025. Kt. határozat – Előterjesztés Szentendre Város Önkormányzat tulajdonában lévő gazdasági társaságok vezetői 2025. évi prémium feltételeinek meghatározásáról",
-    "datum": "2025-04-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-071",
     "mellekletek": [],
     "szam": "71/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/071-2025-Hatarozat-Premiumfeltetel-Kult-NKft-I-2025-04-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "72/2025. Kt. határozat – Előterjesztés Szentendre Város Önkormányzat tulajdonában lévő gazdasági társaságok vezetői 2025. évi prémium feltételeinek meghatározásáról",
-    "datum": "2025-04-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-072",
     "mellekletek": [],
     "szam": "72/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/072-2025-Hatarozat-Premiumfeltetel-TDM-NKft-II-2025-04-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "73/2025. Kt. határozat – Előterjesztés Szentendre Város Önkormányzat tulajdonában lévő gazdasági társaságok vezetői 2025. évi prémium feltételeinek meghatározásáról",
-    "datum": "2025-04-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-073",
     "mellekletek": [],
     "szam": "73/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/073-2025-Hatarozat-Premiumfeltetel-Aquapalace-Kft-III-2025-04-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "74/2025. Kt. határozat – Előterjesztés Szentendre Város Önkormányzat tulajdonában lévő gazdasági társaságok vezetői 2025. évi prémium feltételeinek meghatározásáról",
-    "datum": "2025-04-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-074",
     "mellekletek": [],
     "szam": "74/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/074-2025-Hatarozat-Premiumfeltetel-VSz-NKft-IV-2025-04-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "75/2025. Kt. határozat – Sürgősségi indítvány Szentendre új településtervének elkészítésére vonatkozó beszerzési eljárás lezárásáról",
-    "datum": "2025-04-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-075",
     "mellekletek": [],
@@ -1096,154 +1023,133 @@
       "közbeszerzés"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/075-2025-Hatarozat-Telepulesterv-beszerz-lezarasa-2025-04-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "76/2025. Kt. határozat – Előterjesztés a Hamvas Béla Pest Megyei Könyvtár igazgatói álláspályázat kiírásáról",
-    "datum": "2025-04-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-076",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/076-2025-Melleklet-01-palyazati-kiiras-HBPMK-igazgato.pdf"
-    ],
+    "mellekletek": [],
     "szam": "76/2025",
     "temak": [
       "kultúra",
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/076-2025-Hatarozat-HBPMK-igazg-paly-kiirasa-2025-04-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "77/2025. Kt. határozat – Előterjesztés Szentendre Város Önkormányzat és a Szentendrei Közös Önkormányzati Hivatal Beszerzési Szabályzatának módosításáról",
-    "datum": "2025-04-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-077",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/077-2025-Melleklet-01-Beszerzesi-Szabalyzat.pdf"
-    ],
+    "mellekletek": [],
     "szam": "77/2025",
     "temak": [
       "közbeszerzés"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/077-2025-Hatarozat-Beszerzesi-Szabalyzat-mod-2025-04-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "78/2025. Kt. határozat – Előterjesztés intézmények alapító okiratának módosításáról",
-    "datum": "2025-04-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-078",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/078-2025-Melleklet-01-SZEI-modosito.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/078-2025-Melleklet-02-SZEI-alapito-okirat-egyseges-szerkezetben.pdf"
-    ],
+    "mellekletek": [],
     "szam": "78/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/078-2025-Hatarozat-AOK-mod-SZEI-I-2025-04-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "79/2025. Kt. határozat – Előterjesztés intézmények alapító okiratának módosításáról",
-    "datum": "2025-04-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-079",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/079-2025-Melleklet-01-Bolcsode-modosito.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/079-2025-Melleklet-02-bolcsode-egyseges.pdf"
-    ],
+    "mellekletek": [],
     "szam": "79/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/079-2025-Hatarozat-AOK-mod-Bolcsode-II-2025-04-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "80/2025. Kt. határozat – Előterjesztés intézmények alapító okiratának módosításáról",
-    "datum": "2025-04-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-080",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/080-2025-Melleklet-01-Konyvtar-modosito.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/080-2025-Melleklet-02-Konyvtar-egyseges.pdf"
-    ],
+    "mellekletek": [],
     "szam": "80/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/080-2025-Hatarozat-AOK-mod-HBPMK-III-2025-04-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "81/2025. Kt. határozat – Előterjesztés intézmények alapító okiratának módosításáról",
-    "datum": "2025-04-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-081",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/081-2025-Melleklet-01-Gondozasi-Kozpont-modosito.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/081-2025-Melleklet-02-gondozasi-kozpont-egyseges-javitott.pdf"
-    ],
+    "mellekletek": [],
     "szam": "81/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/081-2025-Hatarozat-AOK-mod-Gondozasi-Kp-IV-2025-04-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "82/2025. Kt. határozat – Előterjesztés intézményi okiratok módosításáról",
-    "datum": "2025-04-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-082",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/082-2025-Melleklet-01-Ovoda-modosito.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/082-2025-Melleklet-02-Ovodak-egyseges.pdf"
-    ],
+    "mellekletek": [],
     "szam": "82/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/082-2025-Hatarozat-AOK-mod-Varosi-Ovodak-V-2025-04-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "83/2025. Kt. határozat – Beszámoló a Közösségi Részvételért és Városfejlesztésért felelős tanácsnok munkájáról 2025. január – 2025. március közötti időszakban",
-    "datum": "2025-04-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-083",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/083-2025-Melleklet-01-tanacsnoki-beszamolo.pdf"
-    ],
+    "mellekletek": [],
     "szam": "83/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/083-2025-Hatarozat-Tanacsnok-beszamolo-2025-04-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "84/2025. Kt. határozat – Jelentés a lejárt határidejű önkormányzati határozatok végrehajtásáról",
-    "datum": "2025-04-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-084",
     "mellekletek": [],
     "szam": "84/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/084-2025-Hatarozat-Lejart-hatarideju-onk-hat-vegreh-2025-04-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "85/2025. Kt. határozat – Sürgősségi indítvány Dr. Marosvölgyi Ildikó földi hamvainak díszsírhelyben történő elhelyezése",
-    "datum": "2025-04-24",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-085",
     "mellekletek": [],
     "szam": "85/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/085-2025-Hatarozat-Diszsirhely-dr-Marosvolgyi-Ildiko-ZART-2025-04-24.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "86/2025. Kt. határozat – Előterjesztés Szentendre Város Pedagógiai Díj adományozásáról",
@@ -1254,24 +1160,24 @@
     "szam": "86/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/086-2025-Hatarozat-Pedagogiai-dij-ZART-2025-04-24-HONLAPRA.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "87/2025. Kt. határozat – Előterjesztés felterjesztési jog gyakorlásáról a szolidaritási hozzájárulás szabályainak megváltoztatása érdekében",
-    "datum": "2025-05-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-087",
     "mellekletek": [],
     "szam": "87/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/087-2025-Hatarozat-Szolid-hozzajarulas-valt-felterjesztes-2025-05-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "88/2025. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. 2024. évre szóló számviteli törvény szerinti mérleg- és eredménybeszámolójáról",
-    "datum": "2025-05-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-088",
     "mellekletek": [],
@@ -1280,12 +1186,12 @@
       "cégek"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/088-2025-Hatarozat-VSz-NZrt-merleg-es-eredm-beszamolo-2025-05-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "89/2025. Kt. határozat – Előterjesztés a Szentendrei Kulturális Központ Nonprofit Kft. 2024. évre szóló – számviteli törvény szerinti – éves beszámolójának elfogadásáról",
-    "datum": "2025-05-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-089",
     "mellekletek": [],
@@ -1295,12 +1201,12 @@
       "kultúra"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/089-2025-Hatarozat-Kult-NKft-eredm-beszamolo-2025-05-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "90/2025. Kt. határozat – Előterjesztés az Aquapalace Kft. 2024. évre szóló számviteli törvény szerinti mérleg- és eredménybeszámolójáról",
-    "datum": "2025-05-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-090",
     "mellekletek": [],
@@ -1310,48 +1216,42 @@
       "sport"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/090-2025-Hatarozat-Aquapalace-Kft-merleg-es-eredm-beszamolo-2025-05-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "91/2025. Kt. határozat – Előterjesztés a Pirk János Múzeum Kulturális Szolgáltató Nonprofit Kft. 2024. évre szóló számviteli törvény szerinti mérleg- és eredménybeszámolójáról",
-    "datum": "2025-05-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-091",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/091-2025-Melleklet-01-Pirk-eredmenykimutatas-kivonva.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/091-2025-Melleklet-02-Pirk-eves-beszamolo-merlege-kivonva.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/091-2025-Melleklet-03-Pirk-kozhanusagi-jelentes-kivonva.pdf"
-    ],
+    "mellekletek": [],
     "szam": "91/2025",
     "temak": [
       "cégek",
       "kultúra"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/091-2025-Hatarozat-Pirk-Kult-Szolg-NKft-merleg-es-eredm-beszamolo-2025-05-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "92/2025. Kt. határozat – Előterjesztés a Szentendre és Térsége TDM NKft. közszolgáltatási tevékenységének 2024. évi beszámolójáról és 2024. évi egyszerűsített mérleg- és eredmény beszámolójáról",
-    "datum": "2025-05-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-092",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/092-2025-Melleklet-01-tdm-2024-kozszolgaltatasi-beszamolo-kivonva.pdf"
-    ],
+    "mellekletek": [],
     "szam": "92/2025",
     "temak": [
       "cégek",
       "közszolgáltatás"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/092-2025-Hatarozat-TDM-NKft-merleg-es-eredm-beszamolo-2025-05-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "93/2025. Kt. határozat – Előterjesztés a Szentendre és Térsége TDM Nonprofit Kft. új felügyelő bizottsági tagjának megválasztásáról",
-    "datum": "2025-05-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-093",
     "mellekletek": [],
@@ -1361,12 +1261,12 @@
       "képviselő-testület"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/093-2025-Hatarozat-TDM-NKft-uj-fb-tag-2025-05-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "94/2025. Kt. határozat – Sürgősségi indítvány az Izbégi Tagóvoda energetikai korszerűsítése tárgyú közbeszerzési eljárás folyamán megkötött vállalkozási szerződések lezárásáról és határidő módosítás elfogadásáról",
-    "datum": "2025-05-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-094",
     "mellekletek": [],
@@ -1376,12 +1276,12 @@
       "oktatás"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/094-2025-Hatarozat-Izbegi-Tagovoda-energ-kozbesz-vallalk-szerz-hatarido-mod-2025-05-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "95/2025. Kt. határozat – Előterjesztés a Szentendre Város Egészségügyi Intézményei gazdasági vezetőjének választásáról",
-    "datum": "2025-05-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-095",
     "mellekletek": [],
@@ -1390,42 +1290,36 @@
       "egészségügy"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/095-2025-Hatarozat-SZEI-gazd-vezeto-megvalasztasa-2025-05-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "96/2025. Kt. határozat – Előterjesztés intézmények alapító okiratának módosításáról",
-    "datum": "2025-05-09",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-096",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/096-2025-Melleklet-01-SZEI-modosito.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/096-2025-Melleklet-02-SZEI-alapito-okirat-egyseges-szerkezetben.pdf"
-    ],
+    "mellekletek": [],
     "szam": "96/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/096-2025-Hatarozat-AOK-mod-I-SZEI-2025-05-09.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "97/2025. Kt. határozat – Előterjesztés intézmények alapító okiratának módosításáról",
-    "datum": "2025-05-09",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-097",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/097-2025-Melleklet-01-Ovoda-modosito-okirat.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/097-2025-Melleklet-02-Ovoda-egyseges-alapito-okirat.pdf"
-    ],
+    "mellekletek": [],
     "szam": "97/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/097-2025-Hatarozat-AOK-mod-II-Varosi-Ovodak-2025-05-09.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "98/2025. Kt. határozat – Előterjesztés az Országos Mentőszolgálat Alapítvány támogatásáról",
-    "datum": "2025-05-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-098",
     "mellekletek": [],
@@ -1434,12 +1328,12 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/098-2025-Hatarozat-OMSZ-Alapitvany-tamogatas-2025-05-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "99/2025. Kt. határozat – Előterjesztés Szentendre településszerkezeti terve (TSZT) és építési szabályzata (SZÉSZ + SZT) több részterületre szóló módosítását előkészítő folyamat módosításáról",
-    "datum": "2025-05-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-099",
     "mellekletek": [],
@@ -1448,22 +1342,20 @@
       "építés"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/099-2025-Hatarozat-TSZT-SZESZ-elokeszito-foly-mod-2025-05-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "100/2025. Kt. határozat – Beszámoló a belső ellenőrzés 2024. évi tapasztalatairól",
-    "datum": "2025-05-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-100",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/100-2025-Melleklet-01-evi-belso-ell-tevekenysegrol-kivonva.pdf"
-    ],
+    "mellekletek": [],
     "szam": "100/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/100-2025-Hatarozat-Belso-ellenorzes-beszamolo-2025-05-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "101/2025. Kt. határozat – Tájékoztató a távfűtési üzletág gazdálkodási helyzetéről – 2024. II. félév",
@@ -1474,8 +1366,8 @@
     "szam": "101/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/101-2025-Hatarozat-tavfutesi-tajekoztato-2025-05-29-1.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "102/2025. Kt. határozat – Jelentés a lejárt határidejű önkormányzati határozatok végrehajtásáról",
@@ -1486,28 +1378,26 @@
     "szam": "102/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/102-2025-Hatarozat-Lejart-h-onk-hat-vegrehajtasa-2025-05-29-1.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "103/2025. Kt. határozat – Előterjesztés felnőtt háziorvosi feladat ellátási szerződés módosításáról",
-    "datum": "2025-05-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-103",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/103-2025-Melleklet-01-ZART-feladat-ellatasi-szerzodes-modositas.pdf"
-    ],
+    "mellekletek": [],
     "szam": "103/2025",
     "temak": [
       "egészségügy"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/103-2025-Hatarozat-Haziorvosi-feladatell-szerz-mod-I-ZART-2025-05-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "104/2025. Kt. határozat – Előterjesztés felnőtt háziorvosi feladat ellátási szerződés módosításáról",
-    "datum": "2025-05-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-104",
     "mellekletek": [],
@@ -1516,24 +1406,24 @@
       "egészségügy"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/104-2025-Hatarozat-Haziorvosi-feladatell-szerz-mod-II-ZART-2025-05-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "105/2025. Kt. határozat – Előterjesztés Szentendre Város Díszpolgára Cím és PRO URBE Emlékérem adományozásáról",
-    "datum": "2025-05-29",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-105",
     "mellekletek": [],
     "szam": "105/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/105-2025-Hatarozat-Varos-Diszpolgara-PRO-URBE-emlekerem-ZART-2025-05-29.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "106/2025. Kt. határozat – Előterjesztés Szentendre Szabadtéri Néprajzi Múzeum Közalapítvány kuratóriumi tagjainak megválasztásáról",
-    "datum": "2025-06-10",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-106",
     "mellekletek": [],
@@ -1542,27 +1432,24 @@
       "kultúra"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/106-2025-Hatarozat-Skanzen-kuratoriumi-tagok-2025-06-10.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "107/2025. Kt. határozat – Beszámoló a Szentendrei Rendőrkapitányság 2024. évben végzett rendőri tevékenységéről",
-    "datum": "2025-06-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-107",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/107-2025-Melleklet-01-Szentendre-Rendorkap.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/107-2025-Melleklet-02-Szentendre-Rendorkap-diagram.pdf"
-    ],
+    "mellekletek": [],
     "szam": "107/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/107-2025-Hatarozat-Rendorkap-beszamolo-2025-06-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "108/2025. Kt. határozat – Előterjesztés a Hamvas Béla Pest Megyei Könyvtár igazgatói álláspályázat elbírálásáról",
-    "datum": "2025-06-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-108",
     "mellekletek": [],
@@ -1572,28 +1459,26 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/108-2025-Hatarozat-HBPMK-igazg-allaspalyazat-2025-06-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "109/2025. Kt. határozat – Sürgősségi indítvány a Versenyképes Járások Programban való részvételről",
-    "datum": "2025-06-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-109",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/109-2025-Melleklet-01-Versenyk-J-Program-Konzorciumi-egyuttmukodesi-megallapodas.pdf"
-    ],
+    "mellekletek": [],
     "szam": "109/2025",
     "temak": [
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/109-2025-Hatarozat-Versenykepes-Jarasok-Program-reszvetel-2025-06-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "110/2025. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. közétkeztetési divíziójának fejlesztéséről",
-    "datum": "2025-06-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-110",
     "mellekletek": [],
@@ -1602,18 +1487,15 @@
       "cégek"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/110-2025-Hatarozat-VSz-NZrt-kozetk-divizio-fejlesztes-2025-06-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "111/2025. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. fűtőmű ingatlan rész hasznosítási pályázatáról",
-    "datum": "2025-06-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-111",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/111-2025-Melleklet-01-ajanlati-felhivas-kivonva.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/111-2025-Melleklet-02-ajanlati-felhivas-melleklet.pdf"
-    ],
+    "mellekletek": [],
     "szam": "111/2025",
     "temak": [
       "cégek",
@@ -1621,29 +1503,27 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/111-2025-Hatarozat-VSz-NZrt-Futomu-ing-resz-palyazat-2025-06-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "112/2025. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. 2025. évi közbeszerzési tervének módosításáról és közbeszerzési eljárást lezáró döntések átruházásáról",
-    "datum": "2025-06-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-112",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/112-2025-Melleklet-01-VSZ-NZrt-kozbeszerzesi-terv-2025-v2.pdf"
-    ],
+    "mellekletek": [],
     "szam": "112/2025",
     "temak": [
       "cégek",
       "közbeszerzés"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/112-2025-Hatarozat-VSz-NZrt-kozbesz-terv-mod-dontesek-atruh-2025-06-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "113/2025. Kt. határozat – Előterjesztés a Szentendrei Kulturális Központ NKft. előadó-művészeti ügyvezetője és általános ügyvezetője prémiumának összegéről",
-    "datum": "2025-06-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-113",
     "mellekletek": [],
@@ -1653,12 +1533,12 @@
       "kultúra"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/113-2025-Hatarozat-Kult-NKft-ea-muv-ugyvez-premium-2025-06-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "114/2025. Kt. határozat – Előterjesztés a Szentendre és Térsége TDM NKft. ügyvezetője prémiumának összegéről",
-    "datum": "2025-06-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-114",
     "mellekletek": [],
@@ -1667,12 +1547,12 @@
       "cégek"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/114-2025-Hatarozat-TDM-NKft-ugyvezeto-premium-2025-06-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "115/2025. Kt. határozat – Előterjesztés az Aquapalace Kft. ügyvezetője prémiumának összegéről",
-    "datum": "2025-06-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-115",
     "mellekletek": [],
@@ -1682,97 +1562,78 @@
       "sport"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/115-2025-Hatarozat-Aquapalace-Kft-ugyvezeto-premium-2025-06-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "116/2025. Kt. határozat – Előterjesztés a Városi Szolgáltató NZrt. vezérigazgatója prémiumának összegéről",
-    "datum": "2025-06-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-116",
     "mellekletek": [],
     "szam": "116/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/116-2025-Hatarozat-VSz-NZrt-vezerig-premium-2025-06-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "117/2025. Kt. határozat – Előterjesztés Szentendre földgáz beszerzés 2026-2027. tárgyú közbeszerzési eljárásról",
-    "datum": "2025-06-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-117",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/117-2025-Melleklet-01-1-m-ajanlati-felhivas.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/117-2025-Melleklet-02-2-m-kozbeszerzesi-dokumentacio.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/117-2025-Melleklet-03-3-m-eekd.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/117-2025-Melleklet-04-4-m-utmutato.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/117-2025-Melleklet-05-5-m-szerzodes-tervezet.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/117-2025-Melleklet-06-6-m-szerzodes-melleklet.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/117-2025-Melleklet-07-7-m-fogyasztasi-hely-lista.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/117-2025-Melleklet-08-8-m-arkalkulacios-tabla.pdf"
-    ],
+    "mellekletek": [],
     "szam": "117/2025",
     "temak": [
       "közbeszerzés"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/117-2025-Hatarozat-Foldgaz-kozbesz-2025-06-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "118/2025. Kt. határozat – Előterjesztés Szentendre új településterve készítésének elindításáról",
-    "datum": "2025-06-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-118",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/118-2025-Melleklet-01-foep-feljegyzes-telepulesterv.pdf"
-    ],
+    "mellekletek": [],
     "szam": "118/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/118-2025-Hatarozat-Uj-telepulesterv-kesz-elinditasa-2025-06-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "119/2025. Kt. határozat – Előterjesztés Szentendre településrendezési eszközei módosításának elindításáról",
-    "datum": "2025-06-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-119",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/119-2025-Melleklet-01-feljegyzes-SZESZ-mod-elinditasahoz.pdf"
-    ],
+    "mellekletek": [],
     "szam": "119/2025",
     "temak": [
       "építés"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/119-2025-Hatarozat-Telepulesrend-eszk-mod-elinditasa-2025-06-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "120/2025. Kt. határozat – Előterjesztés a településrendezési eszközök Pannónia-tó és környékét érintő módosítása során döntés a beérkezett véleményekről és a partnerségi egyeztetés lezárásáról",
-    "datum": "2025-06-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-120",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/120-2025-Melleklet-01-Jkv-Pannonia-to-lak-forum-2024-08-26-jav-anonim.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/120-2025-Melleklet-02-Szakhat-velemenyek-osszefuzve.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/120-2025-Melleklet-03-Pannonia-Beepitesi-javaslat-mod.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/120-2025-Melleklet-04-Pannonia-Szakhatosagi-egyeztet-tervezoi-valaszok-tablazatos.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/120-2025-Melleklet-05-Pannonia-Partneri-egy-tervezoi-valaszok-anonim.pdf"
-    ],
+    "mellekletek": [],
     "szam": "120/2025",
     "temak": [
       "építés"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/120-2025-Hatarozat-Pannonia-to-partnersegi-egyeztetes-lezarasa-2025-06-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "121/2025. Kt. határozat – Előterjesztés a Barackos útról nyíló SZÉSZ szerinti útlejegyzésről (6698, 6691/2, 6697, 6701, 6702, 6703 hrsz), 6698 hrsz-ú ingatlan Üh/1 és Vi/3 részterületének törzsvagyonból történő kivonásáról",
-    "datum": "2025-06-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-121",
     "mellekletek": [],
@@ -1782,12 +1643,12 @@
       "vagyon"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/121-2025-Hatarozat-Barackos-ut-utlejegyzes-2025-06-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "122/2025. Kt. határozat – Előterjesztés a Szentendre Város Önkormányzat tulajdonában álló 1919/2 helyrajzi szám alatt felvett, természetben a Duna korzó – Korniss Dezső sétány mentén fekvő, az ingatlan-nyilvántartás szerint kivett étterem, udvar megnevezésű ingatlan hasznosítási koncepciójáról (Teátrum) II. forduló",
-    "datum": "2025-06-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-122",
     "mellekletek": [],
@@ -1796,26 +1657,24 @@
       "ingatlan"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/122-2025-Hatarozat-BGE-Teatrum-ing-haszn-1919-2-hrsz-2025-06-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "123/2025. Kt. határozat – Előterjesztés önkormányzati tulajdonú garázsok értékesítéséről",
-    "datum": "2025-06-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-123",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/123-2025-Melleklet-01-melleket-osszesites-garazsok-2025.pdf"
-    ],
+    "mellekletek": [],
     "szam": "123/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/123-2025-Hatarozat-Garazsok-ertekesitese-2025-06-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "124/2025. Kt. határozat – Előterjesztés Fürj utca és Vasvári Pál utca útépítés, közvilágítás kiépítés és vízelvezetés tárgyú közbeszerzési eljárást lezáró döntés átruházásáról",
-    "datum": "2025-06-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-124",
     "mellekletek": [],
@@ -1824,29 +1683,27 @@
       "közbeszerzés"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/124-2025-Hatarozat-Furj-u-Vasvari-u-kozbesz-atruh-2025-06-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "125/2025. Kt. határozat – Előterjesztés Aquapalace Kft. által kötendő helyiségbérleti szerződéséről (Szilvanilla SütiBár Kft.)",
-    "datum": "2025-06-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-125",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/125-2025-Melleklet-01-Szilvanilla-berleti-szerzodes-2025-07-01.pdf"
-    ],
+    "mellekletek": [],
     "szam": "125/2025",
     "temak": [
       "cégek",
       "sport"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/125-2025-Hatarozat-Aquapalace-Kft-helyisegberl-szerz-Szilvanilla-2025-06-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "126/2025. Kt. határozat – Előterjesztés a Szentendre 1926/1 hrsz-ú, Bogdányi út 41. szám alatti ingatlan értékesítési pályázat eredményéről",
-    "datum": "2025-06-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-126",
     "mellekletek": [],
@@ -1856,12 +1713,12 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/126-2025-Hatarozat-Bogdanyi-ut-41-ing-ert-palyazat-eredm-2025-06-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "127/2025. Kt. határozat – Előterjesztés a Kőzúzó utcai sporttelep átnevezéséről",
-    "datum": "2025-06-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-127",
     "mellekletek": [],
@@ -1870,12 +1727,12 @@
       "sport"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/127-2025-Hatarozat-Kozuzo-u-sporttelep-atnevezes-2025-06-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "128/2025. Kt. határozat – Előterjesztés a 2024/2025. tanév helytörténeti versenyén résztvevő középiskolák díjazásáról",
-    "datum": "2025-06-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-128",
     "mellekletek": [],
@@ -1884,12 +1741,12 @@
       "oktatás"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/128-2025-Hatarozat-Helytorteneti-verseny-kozepisk-dijazasa-2025-06-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "129/2025. Kt. határozat – Előterjesztés a polgármester és az alpolgármesterek illetményéről és költségtérítéséről",
-    "datum": "2025-06-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-129",
     "mellekletek": [],
@@ -1898,12 +1755,12 @@
       "illetmény"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/129-2025-Hatarozat-Polgarmester-illetmeny-I-2025-06-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "130/2025. Kt. határozat – Előterjesztés a polgármester és az alpolgármesterek illetményéről és költségtérítéséről",
-    "datum": "2025-06-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-130",
     "mellekletek": [],
@@ -1912,12 +1769,12 @@
       "illetmény"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/130-2025-Hatarozat-Alpolgarmester-illetmeny-MJ-II-2025-06-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "131/2025. Kt. határozat – Előterjesztés a polgármester és az alpolgármesterek illetményéről és költségtérítéséről",
-    "datum": "2025-06-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-131",
     "mellekletek": [],
@@ -1926,24 +1783,24 @@
       "illetmény"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/131-2025-Hatarozat-Alpolgarmester-illetmeny-GJ-III-2025-06-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "132/2025. Kt. határozat – Jelentés a lejárt határidejű önkormányzati határozatok végrehajtásáról",
-    "datum": "2025-06-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-132",
     "mellekletek": [],
     "szam": "132/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/132-2025-Hatarozat-Lejart-h-onk-hat-vegrehajtasa-2025-06-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "133/2025. Kt. határozat – Sürgősségi indítvány az egészségügyi alapellátások biztosításáról",
-    "datum": "2025-06-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-133",
     "mellekletek": [],
@@ -1952,12 +1809,12 @@
       "egészségügy"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/133-2025-Hatarozat-Eu-alapellatas-biztositasa-I-ZART-2025-06-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "134/2025. Kt. határozat – Sürgősségi indítvány az egészségügyi alapellátások biztosításáról",
-    "datum": "2025-06-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-134",
     "mellekletek": [],
@@ -1966,8 +1823,8 @@
       "egészségügy"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/134-2025-Hatarozat-Eu-alapellatas-biztositasa-II-ZART-2025-06-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "135/2025. Kt. határozat – Előterjesztés közérdekű lakáspályázat eredményéről",
@@ -1981,8 +1838,8 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/135-2025-Hatarozat-Kozerdeku-lakaspaly-ZART-Hamvas-B-10-2025-06-26-HONLAPRA.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "136/2025. Kt. határozat – Előterjesztés közérdekű lakáspályázat eredményéről",
@@ -1996,30 +1853,27 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/136-2025-Hatarozat-Kozerdeku-lakaspaly-ZART-Vasvari-P-41-2025-06-26-HONLAPRA.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "137/2025. Kt. határozat – Előterjesztés Szentendre Város Semmelweis Díj adományozásáról",
-    "datum": "2025-06-26",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-137",
     "mellekletek": [],
     "szam": "137/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/137-2025-Hatarozat-Semmelweis-dij-ZART-2025-06-26.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "138/2025. Kt. határozat – Interpelláció elfogadása",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-138",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/138-2025-Melleklet-01-Interpellaciora-valasz-2025-06-26.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/138-2025-Melleklet-02-interpellacio-valasz.pdf"
-    ],
+    "mellekletek": [],
     "szam": "138/2025",
     "temak": [
       "képviselő-testület"
@@ -2030,7 +1884,7 @@
   },
   {
     "cim": "139/2025. Kt. határozat – Előterjesztés Szentendre várost 2025. július 7-én sújtó viharkárok miatti Vis maior pályázat benyújtása tárgyában",
-    "datum": "2025-08-14",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-139",
     "mellekletek": [],
@@ -2039,76 +1893,68 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/139-2025-Hatarozat-Viharkar-vis-maior-palyazat-2025-08-14.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "140/2025. Kt. határozat – Előterjesztés Fürj utca és Vasvári Pál utca útépítés, közvilágítás kiépítés és vízelvezetés tárgyú közbeszerzési eljárás lezárásáról",
-    "datum": "2025-08-14",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-140",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/140-2025-Melleklet-01-m-osszegezes.pdf"
-    ],
+    "mellekletek": [],
     "szam": "140/2025",
     "temak": [
       "közbeszerzés"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/140-2025-Hatarozat-Furj-u-Vasvari-u-kozbesz-lezarasa-2025-08-14.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "141/2025. Kt. határozat – Előterjesztés a Földgáz energia 2026-2027-re tárgyú közbeszerzés lezárásáról",
-    "datum": "2025-08-14",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-141",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/141-2025-Melleklet-01-mell-osszegezes.pdf"
-    ],
+    "mellekletek": [],
     "szam": "141/2025",
     "temak": [
       "közbeszerzés"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/141-2025-Hatarozat-Foldgaz-kozbesz-2025-08-14.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "142/2025. Kt. határozat – Előterjesztés a 7. számú háziorvosi körzet praxisjog átadásának jóváhagyásáról",
-    "datum": "2025-08-14",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-142",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/142-2025-Melleklet-01-m-eloszerzodes-felnott-haziorvos-dr-Csoma-Attila-kivonva.pdf"
-    ],
+    "mellekletek": [],
     "szam": "142/2025",
     "temak": [
       "egészségügy"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/142-2025-Hatarozat-7-haziorv-k-praxisjog-atadas-2025-08-14.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "143/2025. Kt. határozat – Előterjesztés fogorvosi körzet praxisjog átadásának jóváhagyásáról",
-    "datum": "2025-08-14",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-143",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/143-2025-Melleklet-01-m-eloszerzodes-fogorvosi-kivonva.pdf"
-    ],
+    "mellekletek": [],
     "szam": "143/2025",
     "temak": [
       "egészségügy"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/143-2025-Hatarozat-Fogorvosi-k-praxisjog-atadas-2025-08-14.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "144/2025. Kt. határozat – Sürgősségi indítvány a 2026/2027. tanévre vonatkozó általános iskolai felvételi körzethatár kijelölésének véleményezéséről",
-    "datum": "2025-09-25",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-144",
     "mellekletek": [],
@@ -2117,12 +1963,12 @@
       "oktatás"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/144-2025-Hatarozat-Surg-i-alt-isk-felv-k-hatar-velemeny-2025-09-25.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "145/2025. Kt. határozat – Sürgősségi indítvány Szentendre várost 2025. július 7-én sújtó viharkárok miatti vis maior pályázat benyújtása tárgyában",
-    "datum": "2025-09-25",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-145",
     "mellekletek": [],
@@ -2131,12 +1977,12 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/145-2025-Hatarozat-Surg-i-viharkar-vis-maior-paly-2025-09-25.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "146/2025. Kt. határozat – Sürgősségi indítvány a Városi Szolgáltató Nonprofit Zrt. síkosságmentesítési és hóeltakarítási munkák tárgyú közbeszerzéséről",
-    "datum": "2025-09-25",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-146",
     "mellekletek": [],
@@ -2146,12 +1992,12 @@
       "közbeszerzés"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/146-2025-Hatarozat-Surg-i-Varosi-Szolg-NZrt-sikossag-hoeltak-kozbesz-2025-09-25.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "147/2025. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. közszolgáltatási tevékenységének 2025. év I. félévi beszámolójáról és elszámolásáról",
-    "datum": "2025-09-25",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-147",
     "mellekletek": [],
@@ -2161,45 +2007,41 @@
       "közszolgáltatás"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/147-2025-Hatarozat-VSz-NZrt-kozszolg-I-felevi-beszamolo-2025-09-25.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "148/2025. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. Kaszálási feladatok ellátása tárgyú közbeszerzéséről",
-    "datum": "2025-09-25",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-148",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/148-2025-Melleklet-01-osszegezes-kaszalas.pdf"
-    ],
+    "mellekletek": [],
     "szam": "148/2025",
     "temak": [
       "cégek",
       "közbeszerzés"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/148-2025-Hatarozat-VSz-NZrt-kaszalasi-kozbesz-2025-09-25.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "149/2025. Kt. határozat – Előterjesztés Szentendre Város Önkormányzatának tulajdonában és fenntartásában álló közterületek kapcsán felmerülő köztisztasági feladatok, valamint gyepmesteri feladatok ellátásáról szóló közszolgáltatási szerződés módosításáról",
-    "datum": "2025-09-25",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-149",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/149-2025-Melleklet-01-kozszolg-szerz-1-koztiszta.pdf"
-    ],
+    "mellekletek": [],
     "szam": "149/2025",
     "temak": [
       "közszolgáltatás"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/149-2025-Hatarozat-Vsz-NZrt-koztisztasagi-kozszolg-szerz-mod-2025-09-25.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "150/2025. Kt. határozat – Előterjesztés Szentendrei Kulturális Központ Nonprofit Kft. alapító okiratának módosításáról",
-    "datum": "2025-09-25",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-150",
     "mellekletek": [],
@@ -2209,12 +2051,12 @@
       "kultúra"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/150-2025-Hatarozat-Kult-NKft-OAK-mod-2025-09-25.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "151/2025. Kt. határozat – Előterjesztés a 2026. évi Városrészi és Ifjúsági Költségvetés program indításáról",
-    "datum": "2025-09-25",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-151",
     "mellekletek": [],
@@ -2224,12 +2066,12 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/151-2025-Hatarozat-Varosreszi-es-ifjusagi-koltsegv-prog-inditas-2025-09-25.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "152/2025. Kt. határozat – Előterjesztés a településrendezési eszközök Pannónia-tó és környékét érintő egyszerűsített eljárással történő módosítása során az egyeztetési eljárás záró szakaszának kezdeményezéséről",
-    "datum": "2025-09-25",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-152",
     "mellekletek": [],
@@ -2238,12 +2080,12 @@
       "építés"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/152-2025-Hatarozat-Pannonia-to-egysz-elj-mod-zaro-szakasz-kezd-2025-09-25.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "153/2025. Kt. határozat – Előterjesztés Szentendre Építési Szabályzatának a mezőgazdasági területekre vonatkozó módosítási eljárásának lezárásáról és az ahhoz kapcsolódó változtatási tilalom megszüntetéséről",
-    "datum": "2025-09-25",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-153",
     "mellekletek": [],
@@ -2252,106 +2094,83 @@
       "építés"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/153-2025-Hatarozat-SZESZ-mezogazd-ter-mod-elj-lezaras-2025-09-25.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "154/2025. Kt. határozat – Előterjesztés Villamos energia 2026-2027-re tárgyú közbeszerzési eljárásról",
-    "datum": "2025-09-25",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-154",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/154-2025-Melleklet-01-ajanlati-felhivas-vill-energia.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/154-2025-Melleklet-02-dokumentacio-vill-energia.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/154-2025-Melleklet-03-vill-energia-EEKD1.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/154-2025-Melleklet-04-szerzodes-tervezet-vill-energia.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/154-2025-Melleklet-05-utmutato-vill-energia.pdf"
-    ],
+    "mellekletek": [],
     "szam": "154/2025",
     "temak": [
       "közbeszerzés"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/154-2025-Hatarozat-Villamos-energia-2026-2027-kozbesz-2025-09-25.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "155/2025. Kt. határozat – Előterjesztés a BURSA HUNGARICA Felsőoktatási Önkormányzati Ösztöndíjpályázat 2026. évi fordulójáról",
-    "datum": "2025-09-25",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-155",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/155-2025-Melleklet-01-BURSA-A-tipusu-palyazat.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/155-2025-Melleklet-02-BURSA-B-tipusu-palyazat.pdf"
-    ],
+    "mellekletek": [],
     "szam": "155/2025",
     "temak": [
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/155-2025-Hatarozat-Bursa-Hungarica-2025-09-25.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "156/2025. Kt. határozat – Előterjesztés Panoráma utca vízvezeték szolgalmi jog bejegyzésről, 7134 és 7191/3 hrsz",
-    "datum": "2025-09-25",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-156",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/156-2025-Melleklet-01-Panorama-utca.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/156-2025-Melleklet-02-Panorama-utca-kivonva.pdf"
-    ],
+    "mellekletek": [],
     "szam": "156/2025",
     "temak": [
       "ingatlan"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/156-2025-Hatarozat-Panorama-u-vizvez-szolg-jog-7134-es-7191-3-hrsz-2025-09-25.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "157/2025. Kt. határozat – Előterjesztés Szentendre Izbégi Tagóvoda energetikai korszerűsítés tárgyú közbeszerzési eljárás megindításáról",
-    "datum": "2025-09-25",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-157",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/157-2025-Melleklet-01-Izbegi-Tagovoda-eljaras-alapadatai.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/157-2025-Melleklet-02-Izbegi-Tagovoda-elokeszites.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/157-2025-Melleklet-03-Izbegi-Tagovoda-felhivas.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/157-2025-Melleklet-04-Izbegi-Tagovoda-kozbeszerzesi-dokumentacio.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/157-2025-Melleklet-05-Izbegi-Tagovoda-Rehabilitacio-kivonva.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/157-2025-Melleklet-06-Izbegi-Tagovoda-szerzodes-tervezet.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/157-2025-Melleklet-07-Izbegi-Tagovoda-utmutato.pdf"
-    ],
+    "mellekletek": [],
     "szam": "157/2025",
     "temak": [
       "közbeszerzés",
       "oktatás"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/157-2025-Hatarozat-Izbegi-Tagovoda-energetikai-kozbesz-2025-09-25.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "158/2025. Kt. határozat – Előterjesztés Szentendre Város Egészségügyi Intézményei alapító okiratának módosításáról",
-    "datum": "2025-09-25",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-158",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/158-2025-Melleklet-01-SZEI-modosito-okirat.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/158-2025-Melleklet-02-SZEI-alapito-okirat-egyseges-202509.pdf"
-    ],
+    "mellekletek": [],
     "szam": "158/2025",
     "temak": [
       "egészségügy"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/158-2025-Hatarozat-SZEI-AOK-mod-2025-09-25.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "159/2025. Kt. határozat – Előterjesztés a Csalogány utca szilárd burkolattal történő kiépítésének támogatásáról",
-    "datum": "2025-09-25",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-159",
     "mellekletek": [],
@@ -2360,12 +2179,12 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/159-2025-Hatarozat-Csalogany-u-szilard-burkolat-tamogatasa-2025-09-25.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "160/2025. Kt. határozat – Előterjesztés Fundamenta Lakáskassza szerződések megszüntetéséről",
-    "datum": "2025-09-25",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-160",
     "mellekletek": [],
@@ -2374,12 +2193,12 @@
       "ingatlan"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/160-2025-Hatarozat-Fundamenta-szerzodesek-megszuntetese-2025-09-25.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "161/2025. Kt. határozat – Előterjesztés a Hamvas Béla Pest Megyei Könyvtár igazgatói kinevezéséről szóló 108/2025. (VI.26.) Kt. sz. határozat módosításáról",
-    "datum": "2025-09-25",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-161",
     "mellekletek": [],
@@ -2388,38 +2207,36 @@
       "kultúra"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/161-2025-Hatarozat-HBPMK-igazgato-kinev-hat-mod-2025-09-25.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "162/2025. Kt. határozat – Beszámoló a Közösségi Részvételért és Városfejlesztésért felelős tanácsnok munkájáról 2025. április – 2025. augusztus közötti időszakban",
-    "datum": "2025-09-25",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-162",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/162-2025-Melleklet-01-krv-tanacsnoki-beszamolo.pdf"
-    ],
+    "mellekletek": [],
     "szam": "162/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/162-2025-Hatarozat-Tanacsnoki-beszamolo-2025-09-25.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "163/2025. Kt. határozat – Jelentés a lejárt határidejű önkormányzati határozatok végrehajtásáról",
-    "datum": "2025-09-25",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-163",
     "mellekletek": [],
     "szam": "163/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/163-2025-Hatarozat-Lejart-h-onkorm-hat-vegreh-2025-09-25.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "164/2025. Kt. határozat – Előterjesztés a Szentendre Szabadtéri Néprajzi Múzeum Közalapítvány felügyelő bizottsági tagjainak megválasztásáról",
-    "datum": "2025-09-25",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-164",
     "mellekletek": [],
@@ -2429,12 +2246,12 @@
       "képviselő-testület"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/164-2025-Hatarozat-Sz-Neprajzi-Muzeum-Fb-tagok-ZART-2025-09-25.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "165/2025. Kt. határozat – Előterjesztés közérdekű lakáspályázat eredményéről (Rákóczi Ferenc utca 7. II. em. 2.)",
-    "datum": "2025-09-25",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-165",
     "mellekletek": [],
@@ -2444,29 +2261,27 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/165-2025-Hatarozat-Kozerdeku-lakaspalyazat-Rakoczi-u-7-ZART-2025-09-25.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "166/2025. Kt. határozat – Előterjesztés a Városi Kitüntető díjak adományozásáról",
-    "datum": "2025-09-25",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-166",
     "mellekletek": [],
     "szam": "166/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/166-2025-Hatarozat-Varosi-kitunteto-dijak-ZART-2025-09-25.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "167/2025. Kt. határozat – Interpelláció elfogadása",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-167",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/167-2025-Melleklet-01-Interpellacio-Torvenyesseg-ZART-2025-09-25.pdf"
-    ],
+    "mellekletek": [],
     "szam": "167/2025",
     "temak": [
       "képviselő-testület"
@@ -2477,7 +2292,7 @@
   },
   {
     "cim": "168/2025. Kt. határozat – Sürgősségi indítvány a 2026. évi Versenyképes Járások Programban való részvételről",
-    "datum": "2025-10-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-168",
     "mellekletek": [],
@@ -2486,41 +2301,36 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/168-2025-Hatarozat-Versenykepes-Jarasok-Program-2025-10-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "169/2025. Kt. határozat – Előterjesztés a közétkeztetési szolgáltatási szerződés módosításáról",
-    "datum": "2025-10-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-169",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/169-2025-Melleklet-01-Kozetkeztetesi-szolg-szerz-bolcsode-2025-10.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/169-2025-Melleklet-02-Kozetkeztetesi-szolg-szerz-gond-kozp-2025-10.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/169-2025-Melleklet-03-Kozetkeztetesi-szolg-szerz-ovoda-2025-10.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/169-2025-Melleklet-04-Kozetk-szolgaltatasi-szerzodes-2025-10.pdf"
-    ],
+    "mellekletek": [],
     "szam": "169/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/169-2025-Hatarozat-Kozetkeztetesi-szerz-mod-I-2025-10-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "170/2025. Kt. határozat – Előterjesztés a közétkeztetési szolgáltatási szerződés módosításáról",
-    "datum": "2025-10-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-170",
     "mellekletek": [],
     "szam": "170/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/170-2025-Hatarozat-Vezerig-premiumf-mod-II-2025-10-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "171/2025. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. közétkeztetési divíziójának fejlesztéséről",
-    "datum": "2025-10-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-171",
     "mellekletek": [],
@@ -2529,12 +2339,12 @@
       "cégek"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/171-2025-Hatarozat-Kozetkezt-Divizio-fejlesztes-2025-10-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "172/2025. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. hulladékgazdálkodási ágazatáról",
-    "datum": "2025-10-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-172",
     "mellekletek": [],
@@ -2543,29 +2353,27 @@
       "cégek"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/172-2025-Hatarozat-VSz-NZrt-hulladekgazd-agazatarol-2025-10-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "173/2025. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. síkosságmentesítési és hóeltakarítási munkák tárgyú közbeszerzéséről",
-    "datum": "2025-10-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-173",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/173-2025-Melleklet-01-osszegezes1.pdf"
-    ],
+    "mellekletek": [],
     "szam": "173/2025",
     "temak": [
       "cégek",
       "közbeszerzés"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/173-2025-Hatarozat-VSz-NZrt-hoeltakaritas-kozbesz-2025-10-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "174/2025. Kt. határozat – Előterjesztés a településrendezési eszközök (TSZT, SZÉSZ és SZT) 119/2025 (VI.26.) Kt. sz. határozattal elindított módosításához környezeti vizsgálat és értékelés szükségességéről",
-    "datum": "2025-10-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-174",
     "mellekletek": [],
@@ -2574,12 +2382,12 @@
       "építés"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/174-2025-Hatarozat-Telepulesrend-eszk-korny-vizsg-es-ertekeles-2025-10-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "175/2025. Kt. határozat – Előterjesztés a Fürj köz szilárd burkolattal történő kiépítésének támogatásáról",
-    "datum": "2025-10-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-175",
     "mellekletek": [],
@@ -2588,28 +2396,26 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/175-2025-Hatarozat-Furj-koz-szilard-burk-kiep-tamogatas-2025-10-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "176/2025. Kt. határozat – Előterjesztés a Kálvária utat érintő (1396 hrsz-ú ingatlan előtti szakasz) SZÉSZ módosítási szándékról",
-    "datum": "2025-10-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-176",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/176-2025-Melleklet-01-Kalvaria-ut-Egyezseg-Bardoczi-Bimbo-vegleges-kivonva.pdf"
-    ],
+    "mellekletek": [],
     "szam": "176/2025",
     "temak": [
       "ingatlan"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/176-2025-Hatarozat-Kalvaria-utat-erinto-SzESz-mod-szandek-2025-10-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "177/2025. Kt. határozat – Előterjesztés a Teátrum épületében (Teátrum u. 3., 1919/2 hrsz) büfé kialakításáról és pályáztatásáról",
-    "datum": "2025-10-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-177",
     "mellekletek": [],
@@ -2618,17 +2424,15 @@
       "ingatlan"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/177-2025-Hatarozat-Teatrum-bufe-palyaztatas-2025-10-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "178/2025. Kt. határozat – Előterjesztés a Szentendrei Kulturális Központ Nonprofit Kft. előadó-művészeti ügyvezetői pályázat kiírásáról",
-    "datum": "2025-10-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-178",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/178-2025-Melleklet-01-Palyazati-kiiras-eloado-ugyv-2025.pdf"
-    ],
+    "mellekletek": [],
     "szam": "178/2025",
     "temak": [
       "cégek",
@@ -2636,12 +2440,12 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/178-2025-Hatarozat-Kult-NKft-ea-muv-ugyvez-paly-kiiras-2025-10-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "179/2025. Kt. határozat – Előterjesztés a Szentendrei Kulturális Központ Nonprofit Kft-vel kötött közművelődési megállapodás módosításáról",
-    "datum": "2025-10-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-179",
     "mellekletek": [],
@@ -2651,12 +2455,12 @@
       "kultúra"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/179-2025-Hatarozat-Kult-NKft-kozmuv-megall-mod-2025-10-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "180/2025. Kt. határozat – Előterjesztés a 6589 hrsz-ú „kivett vízfolyás” megnevezésű ingatlanból 162 m² nagyságú területrész törzsvagyonból történő kivonásáról, telekkiegészítésként történő értékesítéséről (Erdész köz)",
-    "datum": "2025-10-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-180",
     "mellekletek": [],
@@ -2666,12 +2470,12 @@
       "vagyon"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/180-2025-Hatarozat-Erdesz-koz-teruletresz-telekkieg-ert-2025-10-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "181/2025. Kt. határozat – Előterjesztés a Szentendre Duna korzó 4. (hrsz 1886), és a Bogdányi út 17. (hrsz 1885) szám alatti ingatlanok újbóli értékesítési pályázatáról",
-    "datum": "2025-10-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-181",
     "mellekletek": [],
@@ -2681,12 +2485,12 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/181-2025-Hatarozat-Duna-korzo-4-es-Bogdanyi-17-ujboli-ert-paly-2025-10-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "182/2025. Kt. határozat – Előterjesztés a 11-es főút mentén fekvő, 2466 hrsz-ú, Áchim András utca 7/A szám alatti ingatlan törzsvagyonból történő kivonásáról",
-    "datum": "2025-10-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-182",
     "mellekletek": [],
@@ -2696,72 +2500,65 @@
       "vagyon"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/182-2025-Hatarozat-Achim-u-7-A-torzsvagyonbol-kivonas-2025-10-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "183/2025. Kt. határozat – Előterjesztés a Szentendréért Közalapítvány kuratóriumi elnöke megbízásának meghosszabbításáról",
-    "datum": "2025-10-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-183",
     "mellekletek": [],
     "szam": "183/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/183-2025-Hatarozat-Kozalap-kuratoriumi-elnok-megbiz-hosszabbitasa-2025-10-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "184/2025. Kt. határozat – Előterjesztés Szentendre Város Egészségügyi Intézményei alapító okiratának módosításáról",
-    "datum": "2025-10-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-184",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/184-2025-Melleklet-01-SZEI-modosito-okirat-202510.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/184-2025-Melleklet-02-SZEI-alapito-okirat-egyseges-202510.pdf"
-    ],
+    "mellekletek": [],
     "szam": "184/2025",
     "temak": [
       "egészségügy"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/184-2025-Hatarozat-SZEI-AOK-mod-2025-10-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "185/2025. Kt. határozat – Jelentés a lejárt határidejű önkormányzati határozatok végrehajtásáról",
-    "datum": "2025-10-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-185",
     "mellekletek": [],
     "szam": "185/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/185-2025-Hatarozat-Lejart-h-onkorm-hat-vegreh-2025-10-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "186/2025. Kt. határozat – Előterjesztés a Pest Vármegyei Kitüntető díjak adományozásának javaslattételéről",
-    "datum": "2025-10-30",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-186",
     "mellekletek": [],
     "szam": "186/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/186-2025-Hatarozat-Pest-Varm-Kitunteto-dijak-ZART-2025-10-30.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "187/2025. Kt. határozat – Interpelláció elfogadása",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-187",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/187-2025-Melleklet-01-Interpellacio-kozmegh-kerdesek-2025-10-30.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/187-2025-Melleklet-02-Interpellacio-Kozmeghallg-2025-09-25.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/187-2025-Melleklet-03-Valasz-interpellaciora-Kozmeghallg-2025-oktober-1.pdf"
-    ],
+    "mellekletek": [],
     "szam": "187/2025",
     "temak": [
       "képviselő-testület"
@@ -2775,11 +2572,7 @@
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-188",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/188-2025-Melleklet-01-Interpellacio-lakossagi-tajekoztatas-i-kerdes-2025-10-30.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/188-2025-Melleklet-02-Interpellacio-lak-tajekozt-2025-10-30.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/188-2025-Melleklet-03-Valasz-interpellaciora-lak-tajekozt-2025-oktober-2.pdf"
-    ],
+    "mellekletek": [],
     "szam": "188/2025",
     "temak": [
       "képviselő-testület"
@@ -2790,7 +2583,7 @@
   },
   {
     "cim": "189/2025. Kt. határozat – Sürgősségi indítvány a településrendezési eszközök (TSZT, SZÉSZ és SZT) 119/2025. (VI.26.) Kt. sz. határozattal elindított módosításának véleményezésre bocsátásáról",
-    "datum": "2025-11-20",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-189",
     "mellekletek": [],
@@ -2799,76 +2592,66 @@
       "építés"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/189-2025-Hatarozat-Surg-i-telepulesrend-eszk-velemenyezesre-bocsatasa-2025-11-20.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "190/2025. Kt. határozat – Sürgősségi indítvány a Szentendre, 2413 hrsz-ú – természetben Bükköspart 29. és Bajcsy-Zsilinszky utca 6. szám alatti – ingatlanra vonatkozó elővásárlási joggal való rendelkezéséről",
-    "datum": "2025-11-20",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-190",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/190-2025-Melleklet-01-hrsz-terkep-251118-154000154000.pdf"
-    ],
+    "mellekletek": [],
     "szam": "190/2025",
     "temak": [
       "ingatlan"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/190-2025-Hatarozat-Surg-i-ing-elovasarl-jog-2413-hrsz-2025-11-20.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "191/2025. Kt. határozat – Előterjesztés folyószámlahitel szerződés megkötéséről",
-    "datum": "2025-11-20",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-191",
     "mellekletek": [],
     "szam": "191/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/191-2025-Hatarozat-Folyoszla-hitel-szerzodes-2025-11-20.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "192/2025. Kt. határozat – Előterjesztés a Szentendrei Rendészeti Igazgatóság „Közterületi feladatokat támogató ügyviteli rendszer és kapcsolódó szolgáltatások biztosítása” tárgyú közbeszerzési eljárásáról",
-    "datum": "2025-11-20",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-192",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/192-2025-Melleklet-01-kerdesek-eszrevetelek-SZERI.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/192-2025-Melleklet-02-kimarado-funkciok-dokumentacio-1.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/192-2025-Melleklet-03-EPK-valaszok.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/192-2025-Melleklet-04-ajanlati-felhivas-MOD-1.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/192-2025-Melleklet-05-utmutato-MOD.pdf"
-    ],
+    "mellekletek": [],
     "szam": "192/2025",
     "temak": [
       "közbeszerzés"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/192-2025-Hatarozat-SZERI-ugyviteli-rendsz-kozbesz-inditas-2025-11-20.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "193/2025. Kt. határozat – Előterjesztés a villamos energia 2026-2027-re tárgyú közbeszerzési eljárás lezárásáról",
-    "datum": "2025-11-20",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-193",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/193-2025-Melleklet-01-osszegezes-vill-energia-PONTOSITOTT.pdf"
-    ],
+    "mellekletek": [],
     "szam": "193/2025",
     "temak": [
       "közbeszerzés"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/193-2025-Hatarozat-Vill-energia-2026-2027-kozbesz-lezaras-2025-11-20.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "194/2025. Kt. határozat – Előterjesztés a MűvészetMalom beruházásról",
-    "datum": "2025-11-20",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-194",
     "mellekletek": [],
@@ -2877,12 +2660,12 @@
       "kultúra"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/194-2025-Hatarozat-MuveszetMalom-beruhazas-2025-11-20.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "195/2025. Kt. határozat – Előterjesztés a térítésmentesen tulajdonba kapott ingatlanokkal kapcsolatos, az MNV Zrt.-hez benyújtandó nyilatkozatról",
-    "datum": "2025-11-20",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-195",
     "mellekletek": [],
@@ -2891,12 +2674,12 @@
       "ingatlan"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/195-2025-Hatarozat-Teritesm-tul-ing-kapcs-MNV-hez-nyilatk-2025-11-20.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "196/2025. Kt. határozat – Előterjesztés a Dunakanyar Cserkész Egyesület részére pályázaton történő induláshoz megadott tulajdonosi hozzájáruláshoz utólagos hozzájárulásról (Stéger köz 2056/11 hrsz-ú ingatlan fejlesztése)",
-    "datum": "2025-11-20",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-196",
     "mellekletek": [],
@@ -2906,12 +2689,12 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/196-2025-Hatarozat-Dunakanyar-Cserkesz-E-paly-tulajd-hozzajarulas-2025-11-20.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "197/2025. Kt. határozat – Előterjesztés a Félkör Alapítvány támogatásáról",
-    "datum": "2025-11-20",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-197",
     "mellekletek": [],
@@ -2920,49 +2703,42 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/197-2025-Hatarozat-Felkor-Alapitvany-tamogatasa-2025-11-20.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "198/2025. Kt. határozat – Jelentés a lejárt határidejű önkormányzati határozatok végrehajtásáról",
-    "datum": "2025-11-20",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-198",
     "mellekletek": [],
     "szam": "198/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/198-2025-Hatarozat-Lejart-h-onk-hat-vegrehajt-2025-11-20.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "199/2025. Kt. határozat – Előterjesztés az AQUAPALACE Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság ügyvezetőjéről",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-199",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/199-2025-Melleklet-01-Aquapalace-Kft-ugyvezeto-palyazati-kiiras-2025.pdf"
-    ],
+    "mellekletek": [],
     "szam": "199/2025",
     "temak": [
       "cégek",
       "sport"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/199-2025-Hatarozat-Aquapalace-Kft-ugyvez-palyazat-2025-11-20-1.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "200/2025. Kt. határozat – Előterjesztés a „Versenyképes Járások Program megvalósításához szükséges orvostechnikai és egyéb eszközök beszerzése a Szentendre Város Önkormányzat fenntartásában lévő Szentendre Város Egészségügyi Intézményei részére” tárgyú feltételes közbeszerzési eljárás megindításáról",
-    "datum": "2025-12-11",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-200",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/200-2025-Melleklet-01-VJP-keretmegallpoldas-KM05-ASZ07-DBR-RONTGEN21-kivonva.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/200-2025-Melleklet-02-VJP-KM15-ASZ07-DBR-RONTGEN21-kivonva.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/200-2025-Melleklet-03-VJP-Megrendeles-export-20251128-0820-Ultrahang-kivonva.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/200-2025-Melleklet-04-VJP-Vizsgalofejek-Megrendeles-export-20251128-0822-kivonva.pdf"
-    ],
+    "mellekletek": [],
     "szam": "200/2025",
     "temak": [
       "egészségügy",
@@ -2970,38 +2746,36 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/200-2025-Hatarozat-VJP-orvostech-eszk-felt-kozbesz-2025-12-11.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "201/2025. Kt. határozat – Előterjesztés a Szentendre közvilágítás korszerűsítéséről szóló Prezentációs Terv elfogadásáról",
-    "datum": "2025-12-11",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-201",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/201-2025-Melleklet-01-Szentendre-Prezentacios-terv-1107-1.pdf"
-    ],
+    "mellekletek": [],
     "szam": "201/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/201-2025-Hatarozat-Kozvilagitas-Prezentacios-terv-2025-12-11.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "202/2025. Kt. határozat – Előterjesztés a további hulladékgazdálkodási kérdésekről",
-    "datum": "2025-12-11",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-202",
     "mellekletek": [],
     "szam": "202/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/202-2025-Hatarozat-Hulladekgazd-kerdesek-2025-12-11.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "203/2025. Kt. határozat – Előterjesztés a Városi Szolgálató Nonprofit Zrt. hulladékgazdálkodási tevékenységéről szóló határozat módosításáról",
-    "datum": "2025-12-11",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-203",
     "mellekletek": [],
@@ -3010,12 +2784,12 @@
       "cégek"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/203-2025-Hatarozat-Varosi-Szolgaltato-NZrt-hull-gazd-hatarozat-mod-2025-12-11.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "204/2025. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. folyószámlahitel szerződéséről",
-    "datum": "2025-12-11",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-204",
     "mellekletek": [],
@@ -3024,43 +2798,38 @@
       "cégek"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/204-2025-Hatarozat-VSz-NZrt-folyoszlahitel-szerz-2025-12-11.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "205/2025. Kt. határozat – Előterjesztés a Szentendre Város Önkormányzat 2026. évi belső ellenőrzési tervének elfogadásáról",
-    "datum": "2025-12-11",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-205",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/205-2025-Melleklet-01-Belso-ell.pdf",
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/205-2025-Melleklet-02-Belso-ell.pdf"
-    ],
+    "mellekletek": [],
     "szam": "205/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/205-2025-Hatarozat-Onkorm-2026-evi-belso-ell-terv-2025-12-11.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "206/2025. Kt. határozat – Előterjesztés a Lido Sport és Szabadidő Kft-vel – 08/799-2/2024 számon – kötött közfeladat-ellátási (üzemeltetési) szerződés hosszabbításáról",
-    "datum": "2025-12-11",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-206",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/206-2025-Melleklet-01-Lido-kft-kozfeladatellatas-mod.pdf"
-    ],
+    "mellekletek": [],
     "szam": "206/2025",
     "temak": [
       "sport"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/206-2025-Hatarozat-LIDO-KFT-kozfeladatell-szerz-hosszabbitas-2025-12-11.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "207/2025. Kt. határozat – Előterjesztés a pályázatfigyelés, pályázatírás, projektmenedzsment tárgyú közbeszerzési eljárás megindításáról",
-    "datum": "2025-12-11",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-207",
     "mellekletek": [],
@@ -3070,12 +2839,12 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/207-2025-Hatarozat-Palyazatfigyeles-palyazatiras-menedzsment-kozbesz-megind-2025-12-11.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "208/2025. Kt. határozat – Előterjesztés a Szarvashegy 10092 hrsz-ú ingatlan törzsvagyonból történő kivonásáról, a 10091, 10092 és 10098 hrsz-ú ingatlanok értékesítéséről, valamint közforgalom számára megnyitott magánút létesítéséről",
-    "datum": "2025-12-11",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-208",
     "mellekletek": [],
@@ -3085,12 +2854,12 @@
       "vagyon"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/208-2025-Hatarozat-Szarvashegy-ing-ert-maganut-10091-10092-10098-hrsz-2025-12-11.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "209/2025. Kt. határozat – Előterjesztés a térítésmentesen tulajdonba kapott ingatlanokkal kapcsolatos, az MNV Zrt.-hez benyújtandó nyilatkozatról – kiegészítés",
-    "datum": "2025-12-11",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-209",
     "mellekletek": [],
@@ -3099,12 +2868,12 @@
       "ingatlan"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/209-2025-Hatarozat-MNV-Zrt-nyilatkozat-kieg-teritesm-t-kapott-ing-2025-12-11.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "210/2025. Kt. határozat – Előterjesztés az ingatlan értékesítési pályázat eredményéről Szentendre Duna korzó 4. (hrsz 1886), Bogdányi út 17. (hrsz 1885) alatti ingatlanegyüttesre vonatkozóan",
-    "datum": "2025-12-11",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-210",
     "mellekletek": [],
@@ -3114,24 +2883,24 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/210-2025-Hatarozat-Dunakorzo-3-Bogdanyi-17-ing-ert-paly-eredmenye-2025-12-11.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "211/2025. Kt. határozat – Előterjesztés a Fürj köz szilárd burkolattal történő kiépítése lebonyolítási feladatainak átvállalásáról",
-    "datum": "2025-12-11",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-211",
     "mellekletek": [],
     "szam": "211/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/211-2025-Hatarozat-Furj-koz-szilard-burk-bonyolitas-atvallalas-2025-12-11.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "212/2025. Kt. határozat – Előterjesztés a Hamvas Béla Pest Megyei Könyvtár Kávézó kialakításáról és hasznosításáról",
-    "datum": "2025-12-11",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-212",
     "mellekletek": [],
@@ -3140,12 +2909,12 @@
       "kultúra"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/212-2025-Hatarozat-HBPMK-Kavezo-kialakitas-hasznositas-2025-12-11.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "213/2025. Kt. határozat – Előterjesztés a Szentendre Városi Óvodák, Óvoda Központ csoportlétszám túllépés engedélyezéséről",
-    "datum": "2025-12-11",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-213",
     "mellekletek": [],
@@ -3154,12 +2923,12 @@
       "oktatás"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/213-2025-Hatarozat-Ovoda-Kozpont-csoportletszam-tullepes-eng-2025-12-11.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "214/2025. Kt. határozat – Sürgősségi indítvány a Nemzetközi Interreg Danube Region Programme pályázatban való részvételről",
-    "datum": "2025-12-11",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-214",
     "mellekletek": [],
@@ -3168,72 +2937,68 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/214-2025-Hatarozat-Interreg-Danube-Region-Program-2025-12-11.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "215/2025. Kt. határozat – Előterjesztés a Képviselő-testület 2026. évi munkatervének elfogadásáról",
-    "datum": "2025-12-11",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-215",
     "mellekletek": [],
     "szam": "215/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/215-2025-Hatarozat-Kepviselo-testulet-2026-evi-munkaterve-2025-12-11.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "216/2025. Kt. határozat – Előterjesztés a 2026. évi igazgatási szünet elrendeléséről",
-    "datum": "2025-12-11",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-216",
     "mellekletek": [],
     "szam": "216/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/216-2025-Hatarozat-Igazgatasi-szunet-2026-ban-2025-12-11.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "217/2025. Kt. határozat – Beszámoló a Közösségi Részvételért és Városfejlesztésért felelős tanácsnok munkájáról 2025. szeptember – 2025. november közötti időszakban",
-    "datum": "2025-12-11",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-217",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/217-2025-Melleklet-01-tanacsnoki-beszamolo.pdf"
-    ],
+    "mellekletek": [],
     "szam": "217/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/217-2025-Hatarozat-Tanacsnoki-beszamolo-2025-12-11.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "218/2025. Kt. határozat – Beszámoló a külügyi kapcsolatokról a 2025. január 1. – december 2. közötti időszakban",
-    "datum": "2025-12-11",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-218",
-    "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/218-2025-Melleklet-01-kulkapcsolati-beszamolo-2025.pdf"
-    ],
+    "mellekletek": [],
     "szam": "218/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/218-2025-Hatarozat-Kulugyi-kapcs-beszamolo-2025-12-11.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "219/2025. Kt. határozat – Jelentés a lejárt határidejű önkormányzati határozatok végrehajtásáról",
-    "datum": "2025-12-11",
+    "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
     "id": "hatarozat-2025-219",
     "mellekletek": [],
     "szam": "219/2025",
     "temak": [],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/219-2025-Hatarozat-Lejart-h-onk-hatarozatok-vegrehajt-2025-12-11.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "220/2025. Kt. határozat – Előterjesztés közérdekű lakáspályázat eredményéről",
@@ -3247,8 +3012,8 @@
       "pályázat"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/220-2025-Hatarozat-Kozerdeku-lakaspalyazat-ZART-2025-12-11-H.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "221/2025. Kt. határozat – Előterjesztés cserelakások felajánlásáról",
@@ -3261,8 +3026,8 @@
       "ingatlan"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/221-2025-Hatarozat-Cserelakas-felajanlas-I-ZART-2025-12-11-H.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "222/2025. Kt. határozat – Előterjesztés cserelakások felajánlásáról",
@@ -3275,8 +3040,8 @@
       "ingatlan"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/222-2025-Hatarozat-Cserelakas-felajanlas-II-ZART-2025-12-11-H.pdf"
+    "ures_link": true,
+    "url": ""
   },
   {
     "cim": "223/2025. Kt. határozat – Előterjesztés cserelakások felajánlásáról",
@@ -3289,7 +3054,7 @@
       "ingatlan"
     ],
     "tipus": "hatarozat",
-    "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/223-2025-Hatarozat-Cserelakas-felajanlas-III-ZART-2025-12-11-H.pdf"
+    "ures_link": true,
+    "url": ""
   }
 ]

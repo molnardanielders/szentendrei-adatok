@@ -1,11 +1,9 @@
 {
   "cim": "118/2026. Kt. határozat – Előterjesztés Szentendre, Bogdányi út 1. szám alatti ingatlan bérbeadási pályázatáról és annak elbírálásáról",
-  "datum": "2026-06-24",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
   "id": "hatarozat-2026-118",
-  "mellekletek": [
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/118-2026-Melleklet-01-berbeadasi-palyazati-kiiras-Bogdanyi-1.pdf"
-  ],
+  "mellekletek": [],
   "szam": "118/2026",
   "szoveg": "",
   "temak": [
@@ -13,6 +11,6 @@
     "pályázat"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/118-2026-Hatarozat-Bogdanyi-ut-1-berbeadasi-palyazat-2026-06-24.pdf"
+  "ures_link": true,
+  "url": ""
 }

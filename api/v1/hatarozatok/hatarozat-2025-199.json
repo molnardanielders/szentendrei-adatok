@@ -3,9 +3,7 @@
   "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
   "id": "hatarozat-2025-199",
-  "mellekletek": [
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/199-2025-Melleklet-01-Aquapalace-Kft-ugyvezeto-palyazati-kiiras-2025.pdf"
-  ],
+  "mellekletek": [],
   "szam": "199/2025",
   "szoveg": "",
   "temak": [
@@ -13,6 +11,6 @@
     "sport"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/199-2025-Hatarozat-Aquapalace-Kft-ugyvez-palyazat-2025-11-20-1.pdf"
+  "ures_link": true,
+  "url": ""
 }

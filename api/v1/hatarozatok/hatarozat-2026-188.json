@@ -1,6 +1,6 @@
 {
   "cim": "188/2026. Kt. határozat – Előterjesztés a 10052 hrsz-ú (Rozmaring utca része) ingatlan művelési ágának, megnevezésének módosítása helyi közútra",
-  "datum": "2026-10-29",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
   "id": "hatarozat-2026-188",
   "mellekletek": [],
@@ -10,6 +10,6 @@
     "ingatlan"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/188-2026-Hatarozat-Rozmaring-u-10052-hrsz-ing-muvelesi-ag-mod-2026-10-29.pdf"
+  "ures_link": true,
+  "url": ""
 }

@@ -1,12 +1,9 @@
 {
   "cim": "140/2026. Kt. határozat – Előterjesztés a „Versenyképes Járások Program I. a támogatás maradványából Ultrahang eszközök beszerzése tárgyú közbeszerzési eljárás megindításáról",
-  "datum": "2026-07-29",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
   "id": "hatarozat-2026-140",
-  "mellekletek": [
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/140-2026-Melleklet-01-KM09-ASZ07-DBR-RONTGEN21-1-kivonva.pdf",
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/140-2026-Melleklet-02-KM01-ASZ07-DBR-RONTGEN21-kivonva.pdf"
-  ],
+  "mellekletek": [],
   "szam": "140/2026",
   "szoveg": "",
   "temak": [
@@ -14,6 +11,6 @@
     "pályázat"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/140-2026-Hatarozat-Versenyk-J-Program-I-maradv-ultrahang-eszk-kozbesz-2026-07-29.pdf"
+  "ures_link": true,
+  "url": ""
 }

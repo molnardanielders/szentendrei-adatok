@@ -1,6 +1,6 @@
 {
   "cim": "149/2026. Kt. határozat – Előterjesztés a Szentendre, Dumtsa Jenő utca 6. szám alatti, 1840 hrsz-ú ingatlanra vonatkozó elővásárlási joggal történő rendelkezéséről",
-  "datum": "2026-07-29",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
   "id": "hatarozat-2026-149",
   "mellekletek": [],
@@ -10,6 +10,6 @@
     "ingatlan"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/149-2026-Hatarozat-Dumtsa-J-6-ing-elovasarlasi-jog-ZART-2026-07-29.pdf"
+  "ures_link": true,
+  "url": ""
 }

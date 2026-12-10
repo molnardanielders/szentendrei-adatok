@@ -1,12 +1,9 @@
 {
   "cim": "74/2026. Kt. határozat – Előterjesztés adásvételi szerződéstervezet jóváhagyásáról az eredményes ingatlan értékesítési pályázatot követően a Szentendre Duna korzó 4. (hrsz 1886), Bogdányi út 17. (hrsz 1885) alatti ingatlanegyüttesre vonatkozóan",
-  "datum": "2026-04-30",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
   "id": "hatarozat-2026-074",
-  "mellekletek": [
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/074-2026-Melleklet-01-adasveteli-szerzodes.pdf",
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/074-2026-Melleklet-02-sz-haromoldalu-megallapodas-visszavasarlasrol.pdf"
-  ],
+  "mellekletek": [],
   "szam": "74/2026",
   "szoveg": "",
   "temak": [
@@ -14,6 +11,6 @@
     "pályázat"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/074-2026-Hatarozat-Adasveteli-szerzodestervezet-1885-1886-hrsz-2026-04-30.pdf"
+  "ures_link": true,
+  "url": ""
 }

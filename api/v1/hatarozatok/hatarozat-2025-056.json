@@ -1,6 +1,6 @@
 {
   "cim": "56/2025. Kt. határozat – Sürgősségi indítvány a Dunán 2024. szeptemberében levonuló árhullám miatti árvízi helyreállítási munkáira vonatkozó 635 470 ebr42 azonosítójú Vis maior pályázat tárgyában",
-  "datum": "2025-03-27",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
   "id": "hatarozat-2025-056",
   "mellekletek": [],
@@ -10,6 +10,6 @@
     "pályázat"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/056-2025-Hatarozat-Arhullam-vis-maior-2025-03-27.pdf"
+  "ures_link": true,
+  "url": ""
 }

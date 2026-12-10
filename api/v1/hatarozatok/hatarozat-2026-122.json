@@ -1,6 +1,6 @@
 {
   "cim": "122/2026. Kt. határozat – Előterjesztés a Szentendre 4442, 4443 és 4444 hrsz-ú, Ady Endre út 9. szám alatti Magyar Állam tulajdonában lévő, korábban a Regionális Környezetvédelmi Központnak helyet adó ingatlanok hasznosításának elősegítéséről",
-  "datum": "2026-06-24",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
   "id": "hatarozat-2026-122",
   "mellekletek": [],
@@ -10,6 +10,6 @@
     "ingatlan"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/122-2026-Hatarozat-Ady-9-ingatlanok-haszn-elosegitese-I-2026-06-24.pdf"
+  "ures_link": true,
+  "url": ""
 }

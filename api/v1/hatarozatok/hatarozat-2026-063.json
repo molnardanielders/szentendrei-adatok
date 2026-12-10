@@ -1,6 +1,6 @@
 {
   "cim": "63/2026. Kt. határozat – Előterjesztés a Szentendre, Görög utca 6. (hrsz 1862) emeleti helyiségre vonatkozó helyiségbérleti pályázat kiírásáról",
-  "datum": "2026-04-30",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
   "id": "hatarozat-2026-063",
   "mellekletek": [],
@@ -11,6 +11,6 @@
     "pályázat"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/063-2026-Hatarozat-Gorog-u-helyisegberleti-palyazat-kiiras-2026-04-30.pdf"
+  "ures_link": true,
+  "url": ""
 }

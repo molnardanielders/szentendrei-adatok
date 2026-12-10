@@ -1,14 +1,9 @@
 {
   "cim": "65/2026. Kt. határozat – Sürgősségi indítvány a Versenyképes Járások Program megvalósításához szükséges, Szentendre Város Önkormányzata fenntartásában lévő Szentendre Város Egészségügyi Intézményei részére ”Képalkotó diagnosztikai eszközök beszerzése” tárgyú közbeszerzési eljárás megindításáról",
-  "datum": "2026-04-30",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
   "id": "hatarozat-2026-065",
-  "mellekletek": [
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/065-2026-Melleklet-01-Kepalkoto-Kozbeszerzesi-dokumentacio-II-RTG.pdf",
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/065-2026-Melleklet-02-Kepalkoto-Adasveteli-szerzodes-RTG.pdf",
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/065-2026-Melleklet-03-Kepalkoto-Muszaki-specifikacio-RTG.pdf",
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/065-2026-Melleklet-04-Kepalkoto-810032026-EEL-2604201250-felhivas.pdf"
-  ],
+  "mellekletek": [],
   "szam": "65/2026",
   "szoveg": "",
   "temak": [
@@ -17,6 +12,6 @@
     "pályázat"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/065-2026-Hatarozat-Surg-ind-II-SZEI-kozbesz-2026-04-30.pdf"
+  "ures_link": true,
+  "url": ""
 }

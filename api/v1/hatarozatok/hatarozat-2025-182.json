@@ -1,6 +1,6 @@
 {
   "cim": "182/2025. Kt. határozat – Előterjesztés a 11-es főút mentén fekvő, 2466 hrsz-ú, Áchim András utca 7/A szám alatti ingatlan törzsvagyonból történő kivonásáról",
-  "datum": "2025-10-30",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
   "id": "hatarozat-2025-182",
   "mellekletek": [],
@@ -11,6 +11,6 @@
     "vagyon"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/182-2025-Hatarozat-Achim-u-7-A-torzsvagyonbol-kivonas-2025-10-30.pdf"
+  "ures_link": true,
+  "url": ""
 }

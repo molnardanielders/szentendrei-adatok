@@ -1,11 +1,9 @@
 {
   "cim": "76/2025. Kt. határozat – Előterjesztés a Hamvas Béla Pest Megyei Könyvtár igazgatói álláspályázat kiírásáról",
-  "datum": "2025-04-24",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
   "id": "hatarozat-2025-076",
-  "mellekletek": [
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/076-2025-Melleklet-01-palyazati-kiiras-HBPMK-igazgato.pdf"
-  ],
+  "mellekletek": [],
   "szam": "76/2025",
   "szoveg": "",
   "temak": [
@@ -13,6 +11,6 @@
     "pályázat"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/076-2025-Hatarozat-HBPMK-igazg-paly-kiirasa-2025-04-24.pdf"
+  "ures_link": true,
+  "url": ""
 }

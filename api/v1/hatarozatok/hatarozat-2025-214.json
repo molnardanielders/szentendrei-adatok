@@ -1,6 +1,6 @@
 {
   "cim": "214/2025. Kt. határozat – Sürgősségi indítvány a Nemzetközi Interreg Danube Region Programme pályázatban való részvételről",
-  "datum": "2025-12-11",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
   "id": "hatarozat-2025-214",
   "mellekletek": [],
@@ -10,6 +10,6 @@
     "pályázat"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/214-2025-Hatarozat-Interreg-Danube-Region-Program-2025-12-11.pdf"
+  "ures_link": true,
+  "url": ""
 }

@@ -1,11 +1,9 @@
 {
   "cim": "40/2025. Kt. határozat – Sürgősségi indítvány a Városi Szolgáltató Nonprofit Zrt. fűtőmű ingatlan rész hasznosítási pályázatának lezárásáról",
-  "datum": "2025-03-27",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
   "id": "hatarozat-2025-040",
-  "mellekletek": [
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/040-2025-Melleklet-01-1-2-melleklet-E-ON-kivonva.pdf"
-  ],
+  "mellekletek": [],
   "szam": "40/2025",
   "szoveg": "",
   "temak": [
@@ -14,6 +12,6 @@
     "pályázat"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/040-2025-Hatarozat-VSz-futomu-ing-resz-palyazat-ZART-2025-03-27.pdf"
+  "ures_link": true,
+  "url": ""
 }

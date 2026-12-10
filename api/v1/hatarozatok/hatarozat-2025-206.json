@@ -1,17 +1,15 @@
 {
   "cim": "206/2025. Kt. határozat – Előterjesztés a Lido Sport és Szabadidő Kft-vel – 08/799-2/2024 számon – kötött közfeladat-ellátási (üzemeltetési) szerződés hosszabbításáról",
-  "datum": "2025-12-11",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
   "id": "hatarozat-2025-206",
-  "mellekletek": [
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/206-2025-Melleklet-01-Lido-kft-kozfeladatellatas-mod.pdf"
-  ],
+  "mellekletek": [],
   "szam": "206/2025",
   "szoveg": "",
   "temak": [
     "sport"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/206-2025-Hatarozat-LIDO-KFT-kozfeladatell-szerz-hosszabbitas-2025-12-11.pdf"
+  "ures_link": true,
+  "url": ""
 }

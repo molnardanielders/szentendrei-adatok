@@ -1,11 +1,9 @@
 {
   "cim": "131/2026. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. „Élelmezési nyersanyag beszerzés” és „Pékáru beszerzés” tárgyú közbeszerzési eljárásainak lezárásáról",
-  "datum": "2026-07-29",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
   "id": "hatarozat-2026-131",
-  "mellekletek": [
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/131-2026-Melleklet-01-elelm-nyersanyag-osszegezes.pdf"
-  ],
+  "mellekletek": [],
   "szam": "131/2026",
   "szoveg": "",
   "temak": [
@@ -13,6 +11,6 @@
     "közbeszerzés"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/131-2026-Hatarozat-Elelm-nyersa-kozbesz-lezarasa-I-2026-07-29.pdf"
+  "ures_link": true,
+  "url": ""
 }

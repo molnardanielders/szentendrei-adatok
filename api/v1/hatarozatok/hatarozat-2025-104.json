@@ -1,6 +1,6 @@
 {
   "cim": "104/2025. Kt. határozat – Előterjesztés felnőtt háziorvosi feladat ellátási szerződés módosításáról",
-  "datum": "2025-05-29",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
   "id": "hatarozat-2025-104",
   "mellekletek": [],
@@ -10,6 +10,6 @@
     "egészségügy"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/104-2025-Hatarozat-Haziorvosi-feladatell-szerz-mod-II-ZART-2025-05-29.pdf"
+  "ures_link": true,
+  "url": ""
 }

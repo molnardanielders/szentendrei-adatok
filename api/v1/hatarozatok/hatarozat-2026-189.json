@@ -1,11 +1,9 @@
 {
   "cim": "189/2026. Kt. határozat – Előterjesztés az Izbégi Sportpálya egy részének nyilvános pályázati kiírásáról",
-  "datum": "2026-10-29",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
   "id": "hatarozat-2026-189",
-  "mellekletek": [
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/189-2026-Melleklet-Kt-altal%20modos%C3%ADtott%20palyazat_Izbeg%208503_2%20egy%20resz%20berletere.pdf"
-  ],
+  "mellekletek": [],
   "szam": "189/2026",
   "szoveg": "",
   "temak": [
@@ -13,6 +11,6 @@
     "sport"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/189-2026-Hatarozat-Izbegi-Sportpalya%20egy%20resze-paly-kiirasa-2026-10-29.pdf"
+  "ures_link": true,
+  "url": ""
 }

@@ -1,6 +1,6 @@
 {
   "cim": "10/2025. Kt. határozat – Előterjesztés a nem közművel összegyűjtött háztartási szennyvíz begyűjtésére, elszállítására és ártalmatlanításra történő átadására vonatkozó közszolgáltatás tárgyú koncessziós beszerzési eljárás lezárásáról",
-  "datum": "2025-01-30",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
   "id": "hatarozat-2025-010",
   "mellekletek": [],
@@ -12,6 +12,6 @@
     "közszolgáltatás"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/010-2025-Hatarozat-Haztart-szennyviz-koncesszios-beszerz-elj-lezarasa-2025-01-30.pdf"
+  "ures_link": true,
+  "url": ""
 }

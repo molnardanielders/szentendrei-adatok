@@ -1,6 +1,6 @@
 {
   "cim": "143/2026. Kt. határozat – Előterjesztés ingatlanok szociális (és közérdekű) bérlakásként történő hasznosításának megszüntetéséről Batthyány Lajos utca 4. (1825 hrsz) és Dumtsa Jenő utca 3. (2346 hrsz)",
-  "datum": "2026-07-29",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
   "id": "hatarozat-2026-143",
   "mellekletek": [],
@@ -11,6 +11,6 @@
     "szociális"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/143-2026-Hatarozat-Szoc-berlakas-megszunt-Batthyany-4-Dumtsa-3-2026-07-29.pdf"
+  "ures_link": true,
+  "url": ""
 }

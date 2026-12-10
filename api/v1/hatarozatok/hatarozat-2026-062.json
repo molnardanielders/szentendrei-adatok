@@ -1,11 +1,9 @@
 {
   "cim": "62/2026. Kt. határozat – Előterjesztés a Szentendre Város Egészségterv 2026. évi Cselekvési Programjáról",
-  "datum": "2026-04-30",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
   "id": "hatarozat-2026-062",
-  "mellekletek": [
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/062-2026-Melleklet-01-EFI-PROGRAMTERV.pdf"
-  ],
+  "mellekletek": [],
   "szam": "62/2026",
   "szoveg": "",
   "temak": [
@@ -13,6 +11,6 @@
     "pályázat"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/062-2026-Hatarozat-Egeszsegterv-Cselekvesi-Program-2026-04-30.pdf"
+  "ures_link": true,
+  "url": ""
 }

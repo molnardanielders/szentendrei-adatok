@@ -1,6 +1,6 @@
 {
   "cim": "36/2025. Kt. határozat – Sürgősségi indítvány a Szentendre, Alkotmány utca 2. szám alatti, 2302 hrsz-ú ingatlanon rendeltetésváltozásra vonatkozó településképi bejelentés tudomásul vétele határozat ellen benyújtott fellebbezésről",
-  "datum": "2025-02-27",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
   "id": "hatarozat-2025-036",
   "mellekletek": [],
@@ -10,6 +10,6 @@
     "ingatlan"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/036-2025-Hatarozat-Alkotmany-u-2-tel-kep-fellebbezes-ZART-2025-02-27.pdf"
+  "ures_link": true,
+  "url": ""
 }

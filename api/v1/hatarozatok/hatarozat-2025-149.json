@@ -1,17 +1,15 @@
 {
   "cim": "149/2025. Kt. határozat – Előterjesztés Szentendre Város Önkormányzatának tulajdonában és fenntartásában álló közterületek kapcsán felmerülő köztisztasági feladatok, valamint gyepmesteri feladatok ellátásáról szóló közszolgáltatási szerződés módosításáról",
-  "datum": "2025-09-25",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
   "id": "hatarozat-2025-149",
-  "mellekletek": [
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/149-2025-Melleklet-01-kozszolg-szerz-1-koztiszta.pdf"
-  ],
+  "mellekletek": [],
   "szam": "149/2025",
   "szoveg": "",
   "temak": [
     "közszolgáltatás"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/149-2025-Hatarozat-Vsz-NZrt-koztisztasagi-kozszolg-szerz-mod-2025-09-25.pdf"
+  "ures_link": true,
+  "url": ""
 }

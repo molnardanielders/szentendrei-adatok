@@ -1,6 +1,6 @@
 {
   "cim": "152/2026. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. közszolgáltatási tevékenységének 2026. év I. félévi beszámolójáról és elszámolásáról",
-  "datum": "2026-09-24",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
   "id": "hatarozat-2026-152",
   "mellekletek": [],
@@ -11,6 +11,6 @@
     "közszolgáltatás"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/152-2026-Hatarozat-VSz-NZrt-kozszolg-tev-I-felevi-elszamolasa-2026-09-24.pdf"
+  "ures_link": true,
+  "url": ""
 }

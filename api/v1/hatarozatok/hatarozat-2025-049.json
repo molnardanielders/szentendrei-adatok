@@ -1,6 +1,6 @@
 {
   "cim": "49/2025. Kt. határozat – Előterjesztés az Arany János u. 5. (2425 hrsz) ingatlanon balesetveszély elhárításáról, lakók elhelyezéséről a TOP Plusz Bodor udvar felújítása pályázattal összefüggésben",
-  "datum": "2025-03-27",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
   "id": "hatarozat-2025-049",
   "mellekletek": [],
@@ -11,6 +11,6 @@
     "pályázat"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/049-2025-Hatarozat-Arany-J-5-2425-hrsz-lakok-elhelyezese-Bodor-udvar-2025-03-27.pdf"
+  "ures_link": true,
+  "url": ""
 }

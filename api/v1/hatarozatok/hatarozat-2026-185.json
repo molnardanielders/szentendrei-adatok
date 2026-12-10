@@ -1,15 +1,13 @@
 {
   "cim": "185/2026. Kt. határozat – Előterjesztés a Pilisi és Dunakanyari Rendészeti Társulásról",
-  "datum": "2026-10-29",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
   "id": "hatarozat-2026-185",
-  "mellekletek": [
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/185-2026-Melleklet-tarsulasi_megallapodas_PDRT_2027.01.01-t%C5%91l.pdf"
-  ],
+  "mellekletek": [],
   "szam": "185/2026",
   "szoveg": "",
   "temak": [],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/185-2026-Hatarozat-Pilisi-es-Dunakanyari-Rendeszeti-Tarsulas-2026-10-29.pdf"
+  "ures_link": true,
+  "url": ""
 }

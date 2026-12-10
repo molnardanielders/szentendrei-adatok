@@ -1,6 +1,6 @@
 {
   "cim": "171/2025. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. közétkeztetési divíziójának fejlesztéséről",
-  "datum": "2025-10-30",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
   "id": "hatarozat-2025-171",
   "mellekletek": [],
@@ -10,6 +10,6 @@
     "cégek"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/171-2025-Hatarozat-Kozetkezt-Divizio-fejlesztes-2025-10-30.pdf"
+  "ures_link": true,
+  "url": ""
 }

@@ -1,79 +1,79 @@
 {
-  "ceg-vsz": "2026-12-09",
-  "forrasfigyelo": "2026-12-09",
+  "ceg-vsz": "2026-12-10",
+  "forrasfigyelo": "2026-12-10",
   "forrasok": {
     "ceg-vsz": {
       "besorolatlan": 0,
-      "ellenorizve": "2026-12-09",
+      "ellenorizve": "2026-12-10",
       "forras": "https://www.vszzrt.hu",
       "osszes": 281
     },
     "forrasfigyelo": {
       "dokumentumok": 500,
       "elerhetetlen": 0,
-      "ellenorizve": "2026-12-09",
+      "ellenorizve": "2026-12-10",
       "oldalak": 20
     },
     "hatalyos": {
-      "ellenorizve": "2026-12-09",
+      "ellenorizve": "2026-12-10",
       "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
       "hibas": 0,
       "osszes": 56
     },
     "hatarozatok": {
-      "ellenorizve": "2026-12-09",
+      "ellenorizve": "2026-12-10",
       "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
-      "link_nelkul": 44,
+      "link_nelkul": 445,
       "osszes": 8490
     },
     "hulladeknaptar": {
-      "ellenorizve": "2026-12-09",
+      "ellenorizve": "2026-12-10",
       "forras": "https://mohubudapest.hu/szentendre",
       "naptarak": 4,
       "uj": 1
     },
     "kozteruletek": {
-      "ellenorizve": "2026-12-09",
+      "ellenorizve": "2026-12-10",
       "forras": "OpenStreetMap; 2/2019. (I.22.) rendelet 1. melléklete",
       "osm_letoltve": "2026-12-06",
       "osszes": 792
     },
     "rendeletek": {
-      "ellenorizve": "2026-12-09",
+      "ellenorizve": "2026-12-10",
       "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/2026-os-rendeletek",
       "osszes": 987,
       "regi_honlap": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/",
       "regi_honlap_ures": []
     },
     "tervezetek": {
-      "ellenorizve": "2026-12-09",
+      "ellenorizve": "2026-12-10",
       "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/tarsadalmi-vitara-bocsatott-rendelettervezetek",
-      "oldalon": 2,
+      "oldalon": 1,
       "osszes": 2
     },
     "ulesanyagok": {
-      "archivalva": 802,
-      "ellenorizve": "2026-12-09",
+      "archivalva": 930,
+      "ellenorizve": "2026-12-10",
       "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
-      "hatravan": 1758
+      "hatravan": 1642
     },
     "ulesdokumentumok": {
-      "dokumentum": 2382,
-      "ellenorizve": "2026-12-09",
-      "hatravan": 507,
-      "ocr_var": 283
+      "dokumentum": 3058,
+      "ellenorizve": "2026-12-10",
+      "hatravan": 503,
+      "ocr_var": 430
     }
   },
-  "hatalyos": "2026-12-09",
-  "hatarozatok": "2026-12-09",
+  "hatalyos": "2026-12-10",
+  "hatarozatok": "2026-12-10",
   "hatarozatok_forras": [
     "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok"
   ],
   "hatarozatok_link_nelkul": 113,
-  "hulladeknaptar": "2026-12-09",
-  "kozteruletek": "2026-12-09",
-  "rendeletek": "2026-12-09",
-  "tervezetek": "2026-12-09",
-  "ulesanyagok": "2026-12-09",
-  "ulesdokumentumok": "2026-12-09"
+  "hulladeknaptar": "2026-12-10",
+  "kozteruletek": "2026-12-10",
+  "rendeletek": "2026-12-10",
+  "tervezetek": "2026-12-10",
+  "ulesanyagok": "2026-12-10",
+  "ulesdokumentumok": "2026-12-10"
 }

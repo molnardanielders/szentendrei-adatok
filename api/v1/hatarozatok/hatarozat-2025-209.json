@@ -1,6 +1,6 @@
 {
   "cim": "209/2025. Kt. határozat – Előterjesztés a térítésmentesen tulajdonba kapott ingatlanokkal kapcsolatos, az MNV Zrt.-hez benyújtandó nyilatkozatról – kiegészítés",
-  "datum": "2025-12-11",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
   "id": "hatarozat-2025-209",
   "mellekletek": [],
@@ -10,6 +10,6 @@
     "ingatlan"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/209-2025-Hatarozat-MNV-Zrt-nyilatkozat-kieg-teritesm-t-kapott-ing-2025-12-11.pdf"
+  "ures_link": true,
+  "url": ""
 }

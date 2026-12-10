@@ -1,6 +1,6 @@
 {
   "cim": "160/2025. Kt. határozat – Előterjesztés Fundamenta Lakáskassza szerződések megszüntetéséről",
-  "datum": "2025-09-25",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
   "id": "hatarozat-2025-160",
   "mellekletek": [],
@@ -10,6 +10,6 @@
     "ingatlan"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/160-2025-Hatarozat-Fundamenta-szerzodesek-megszuntetese-2025-09-25.pdf"
+  "ures_link": true,
+  "url": ""
 }

@@ -1,6 +1,6 @@
 {
   "cim": "154/2026. Kt. határozat – Előterjesztés a Szentendre belterület 453/9 és 453/10 helyrajzi számú ingatlanok (Városi Szolgáltató NZrt. telephelye) más közcélú hasznosításának előkészítéséről",
-  "datum": "2026-09-24",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
   "id": "hatarozat-2026-154",
   "mellekletek": [],
@@ -10,6 +10,6 @@
     "ingatlan"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/154-2026-Hatarozat-VSz-NZrt-telephelye-kozcelu-haszn-elokeszites-2026-09-24.pdf"
+  "ures_link": true,
+  "url": ""
 }

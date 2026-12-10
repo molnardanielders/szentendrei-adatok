@@ -1,11 +1,9 @@
 {
   "cim": "179/2026. Kt. határozat – Előterjesztés a V8 Uszoda és Szabadidőközp ont energetikai korszerűsítés tárgyú közbeszerzési eljárásról",
-  "datum": "2026-10-29",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
   "id": "hatarozat-2026-179",
-  "mellekletek": [
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/179-2026-Melleklet-Szerzodes-tervezet-v8.pdf"
-  ],
+  "mellekletek": [],
   "szam": "179/2026",
   "szoveg": "",
   "temak": [
@@ -13,6 +11,6 @@
     "sport"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/179-2026-Hatarozat-V8-Uszoda-energ-korszerus%C3%ADtes-kozbesz-2026-10-29.pdf"
+  "ures_link": true,
+  "url": ""
 }

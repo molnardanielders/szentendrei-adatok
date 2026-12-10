@@ -1,11 +1,9 @@
 {
   "cim": "178/2025. Kt. határozat – Előterjesztés a Szentendrei Kulturális Központ Nonprofit Kft. előadó-művészeti ügyvezetői pályázat kiírásáról",
-  "datum": "2025-10-30",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
   "id": "hatarozat-2025-178",
-  "mellekletek": [
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/178-2025-Melleklet-01-Palyazati-kiiras-eloado-ugyv-2025.pdf"
-  ],
+  "mellekletek": [],
   "szam": "178/2025",
   "szoveg": "",
   "temak": [
@@ -14,6 +12,6 @@
     "pályázat"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/178-2025-Hatarozat-Kult-NKft-ea-muv-ugyvez-paly-kiiras-2025-10-30.pdf"
+  "ures_link": true,
+  "url": ""
 }

@@ -1,17 +1,9 @@
 {
   "cim": "157/2025. Kt. határozat – Előterjesztés Szentendre Izbégi Tagóvoda energetikai korszerűsítés tárgyú közbeszerzési eljárás megindításáról",
-  "datum": "2025-09-25",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
   "id": "hatarozat-2025-157",
-  "mellekletek": [
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/157-2025-Melleklet-01-Izbegi-Tagovoda-eljaras-alapadatai.pdf",
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/157-2025-Melleklet-02-Izbegi-Tagovoda-elokeszites.pdf",
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/157-2025-Melleklet-03-Izbegi-Tagovoda-felhivas.pdf",
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/157-2025-Melleklet-04-Izbegi-Tagovoda-kozbeszerzesi-dokumentacio.pdf",
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/157-2025-Melleklet-05-Izbegi-Tagovoda-Rehabilitacio-kivonva.pdf",
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/157-2025-Melleklet-06-Izbegi-Tagovoda-szerzodes-tervezet.pdf",
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/157-2025-Melleklet-07-Izbegi-Tagovoda-utmutato.pdf"
-  ],
+  "mellekletek": [],
   "szam": "157/2025",
   "szoveg": "",
   "temak": [
@@ -19,6 +11,6 @@
     "oktatás"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/157-2025-Hatarozat-Izbegi-Tagovoda-energetikai-kozbesz-2025-09-25.pdf"
+  "ures_link": true,
+  "url": ""
 }

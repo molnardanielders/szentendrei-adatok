@@ -1,20 +1,9 @@
 {
   "cim": "155/2026. Kt. határozat – Előterjesztés Szentendre Város Önkormányzat és a Városi Szolgáltató Nonprofit Zrt., a Szentendrei Kulturális Központ NKft., valamint a Szentendre és Térsége TDM NKft. között fennálló közszolgáltatási szerződések, illetve közművelődési megállapodás egységes módosításáról",
-  "datum": "2026-09-24",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
   "id": "hatarozat-2026-155",
-  "mellekletek": [
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/155-2026-Melleklet-01-1-Vsz-szerzodes-modositas-teli-utuzem.pdf",
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/155-2026-Melleklet-02-3-Vsz-szerzodes-modositas-varosgazdalkodas.pdf",
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/155-2026-Melleklet-03-4-Vsz-szerzodes-modositas-vizek.pdf",
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/155-2026-Melleklet-04-5-Vsz-szerzodes-modositas-zoldfeluletek.pdf",
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/155-2026-Melleklet-05-6-Vsz-szerzodes-modositas-epuletfenntartas.pdf",
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/155-2026-Melleklet-06-8-Vsz-szerzodes-modositas-koztisztasasgi.pdf",
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/155-2026-Melleklet-07-9-Vsz-szerzodes-modositas-informatika.pdf",
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/155-2026-Melleklet-08-TDM-szerzodes-modositas-kozszolgaltatas.pdf",
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/155-2026-Melleklet-09-Kult-szerzodes-modositas-kozmuvelodesi.pdf",
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/155-2026-Melleklet-10-mellleklet-1-7-Vsz-szerzodes-modositas-gondnoksag.pdf"
-  ],
+  "mellekletek": [],
   "szam": "155/2026",
   "szoveg": "",
   "temak": [
@@ -23,6 +12,6 @@
     "közszolgáltatás"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/155-2026-Hatarozat-VSz-NZrt-Kult-NKft-TDM-NKft-kozszolg-es-kozmuv-megall-mod-2026-09-24.pdf"
+  "ures_link": true,
+  "url": ""
 }

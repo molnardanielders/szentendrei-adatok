@@ -1,11 +1,9 @@
 {
   "cim": "70/2026. Kt. határozat – Előterjesztés a pályázatfigyelés, pályázatírás, projektmenedzsment tárgyú közbeszerzési eljárás lezárásáról",
-  "datum": "2026-04-30",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
   "id": "hatarozat-2026-070",
-  "mellekletek": [
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/070-2026-Melleklet-01-osszegezes-palyazatfigyeles.pdf"
-  ],
+  "mellekletek": [],
   "szam": "70/2026",
   "szoveg": "",
   "temak": [
@@ -13,6 +11,6 @@
     "pályázat"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/070-2026-Hatarozat-Palyazatfigyeles-iras-kozbesz-lezaras-2026-04-30.pdf"
+  "ures_link": true,
+  "url": ""
 }

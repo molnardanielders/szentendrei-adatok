@@ -1,19 +1,15 @@
 {
   "cim": "169/2026. Kt. határozat – Előterjesztés a BURSA HUNGARICA Felsőoktatási Önkormányzati Ösztöndíjpályázat 2027. évi fordulójáról",
-  "datum": "2026-09-24",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
   "id": "hatarozat-2026-169",
-  "mellekletek": [
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/169-2026-Melleklet-01-Bursa-A-tipusu-palyazati-kiiras.pdf",
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/169-2026-Melleklet-02-Bursa-B-tipusu-palyazati-kiiras.pdf",
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/169-2026-Melleklet-03-Bursa-Csatlakozasi-nyilatkozat.pdf"
-  ],
+  "mellekletek": [],
   "szam": "169/2026",
   "szoveg": "",
   "temak": [
     "pályázat"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/169-2026-Hatarozat-Bursa-Hungarica-osztondijpaly-2026-09-24.pdf"
+  "ures_link": true,
+  "url": ""
 }

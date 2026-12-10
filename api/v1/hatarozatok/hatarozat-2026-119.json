@@ -1,6 +1,6 @@
 {
   "cim": "119/2026. Kt. határozat – Előterjesztés a településrendezési eszközök 119/2025. (VI.26.) Kt. határozattal elindított módosítására vonatkozó környezeti vizsgálat és környezeti értékelés elkészítésének szükségességéről szóló döntés kiegészítéséről",
-  "datum": "2026-06-24",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
   "id": "hatarozat-2026-119",
   "mellekletek": [],
@@ -10,6 +10,6 @@
     "építés"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/119-2026-Hatarozat-Tel-rend-eszkozok-dontes-kieg-2026-06-24.pdf"
+  "ures_link": true,
+  "url": ""
 }

@@ -1,17 +1,15 @@
 {
   "cim": "42/2025. Kt. határozat – Előterjesztés Szentendre Város Önkormányzat Gazdasági Programjáról 2025-2029",
-  "datum": "2025-03-27",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
   "id": "hatarozat-2025-042",
-  "mellekletek": [
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/042-2025-Melleklet-01-Gazdasagi-Program-2025-2029-04-08.pdf"
-  ],
+  "mellekletek": [],
   "szam": "42/2025",
   "szoveg": "",
   "temak": [
     "pályázat"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/042-2025-Hatarozat-Gazdasagi-Program-25-29-2025-03-27.pdf"
+  "ures_link": true,
+  "url": ""
 }

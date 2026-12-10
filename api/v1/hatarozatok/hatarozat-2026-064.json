@@ -1,6 +1,6 @@
 {
   "cim": "64/2026. Kt. határozat – Sürgősségi indítvány a Versenyképes Járások Program megvalósításához szükséges, Szentendre Város Önkormányzata fenntartásában lévő Szentendre Város Egészségügyi Intézményei részére ”Képalkotó diagnosztikai eszközök beszerzése” tárgyú közbeszerzési eljárás megindításáról",
-  "datum": "2026-04-30",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
   "id": "hatarozat-2026-064",
   "mellekletek": [],
@@ -12,6 +12,6 @@
     "pályázat"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/064-2026-Hatarozat-Surg-ind-I-SZEI-kozbesz-2026-04-30.pdf"
+  "ures_link": true,
+  "url": ""
 }

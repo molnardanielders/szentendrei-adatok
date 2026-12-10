@@ -1,21 +1,15 @@
 {
   "cim": "154/2025. Kt. határozat – Előterjesztés Villamos energia 2026-2027-re tárgyú közbeszerzési eljárásról",
-  "datum": "2025-09-25",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
   "id": "hatarozat-2025-154",
-  "mellekletek": [
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/154-2025-Melleklet-01-ajanlati-felhivas-vill-energia.pdf",
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/154-2025-Melleklet-02-dokumentacio-vill-energia.pdf",
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/154-2025-Melleklet-03-vill-energia-EEKD1.pdf",
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/154-2025-Melleklet-04-szerzodes-tervezet-vill-energia.pdf",
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/154-2025-Melleklet-05-utmutato-vill-energia.pdf"
-  ],
+  "mellekletek": [],
   "szam": "154/2025",
   "szoveg": "",
   "temak": [
     "közbeszerzés"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/154-2025-Hatarozat-Villamos-energia-2026-2027-kozbesz-2025-09-25.pdf"
+  "ures_link": true,
+  "url": ""
 }

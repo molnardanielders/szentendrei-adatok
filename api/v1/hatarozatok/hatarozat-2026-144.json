@@ -1,13 +1,9 @@
 {
   "cim": "144/2026. Kt. határozat – Előterjesztés a Bükkös part 36. szám alatti, 1041, 1041/A hrsz-ú ingatlan (volt Egészségház) értékesítésével kapcsolatos 160/2021. (VI.16.) Kt. sz. határozat hatályon kívül helyezéséről és új értékesítési pályázat kiírásáról",
-  "datum": "2026-07-29",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
   "id": "hatarozat-2026-144",
-  "mellekletek": [
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/144-2026-Melleklet-01-palyazati-kiiras-1-nyilatkozat.pdf",
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/144-2026-Melleklet-02-palyazati-kiiras-2-nyilatkozat.pdf",
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/144-2026-Melleklet-03-palyazati-kiiras-Bukkos-part-36.pdf"
-  ],
+  "mellekletek": [],
   "szam": "144/2026",
   "szoveg": "",
   "temak": [
@@ -16,6 +12,6 @@
     "pályázat"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/144-2026-Hatarozat-Egeszseghaz-ert-hat-mod-Bukkos-36-2026-07-29.pdf"
+  "ures_link": true,
+  "url": ""
 }

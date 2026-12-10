@@ -1,11 +1,9 @@
 {
   "cim": "67/2025. Kt. határozat – Előterjesztés a Szentendre, Fő tér 11. alatti ingatlanok hasznosítási pályázatának kiírásáról",
-  "datum": "2025-04-24",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
   "id": "hatarozat-2025-067",
-  "mellekletek": [
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/067-2025-Melleklet-01-palyazati-kiiras-Fo-ter-11-javitott.pdf"
-  ],
+  "mellekletek": [],
   "szam": "67/2025",
   "szoveg": "",
   "temak": [
@@ -13,6 +11,6 @@
     "pályázat"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/067-2025-Hatarozat-Fo-ter-11-ing-haszn-paly-kiiras-2025-04-24.pdf"
+  "ures_link": true,
+  "url": ""
 }

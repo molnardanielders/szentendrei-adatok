@@ -1,6 +1,6 @@
 {
   "cim": "64/2025. Kt. határozat – Előterjesztés Szentendre Város Egészségügyi Intézményei intézményvezetőjének megválasztásáról",
-  "datum": "2025-04-24",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
   "id": "hatarozat-2025-064",
   "mellekletek": [],
@@ -10,6 +10,6 @@
     "egészségügy"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/064-2025-Hatarozat-SZEI-int-vezeto-megvalasztas-2025-04-24.pdf"
+  "ures_link": true,
+  "url": ""
 }

@@ -1,16 +1,13 @@
 {
   "cim": "78/2025. Kt. határozat – Előterjesztés intézmények alapító okiratának módosításáról",
-  "datum": "2025-04-24",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
   "id": "hatarozat-2025-078",
-  "mellekletek": [
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/078-2025-Melleklet-01-SZEI-modosito.pdf",
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/078-2025-Melleklet-02-SZEI-alapito-okirat-egyseges-szerkezetben.pdf"
-  ],
+  "mellekletek": [],
   "szam": "78/2025",
   "szoveg": "",
   "temak": [],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/078-2025-Hatarozat-AOK-mod-SZEI-I-2025-04-24.pdf"
+  "ures_link": true,
+  "url": ""
 }

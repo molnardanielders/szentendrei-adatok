@@ -1,6 +1,6 @@
 {
   "cim": "166/2026. Kt. határozat – Előterjesztés a 2027. évi Városrészi és Ifjúsági Költségvetés program indításáról",
-  "datum": "2026-09-24",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
   "id": "hatarozat-2026-166",
   "mellekletek": [],
@@ -11,6 +11,6 @@
     "pályázat"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/166-2026-Hatarozat-Varosreszi-es-ifjusagi-k-program-inditasa-2026-09-24.pdf"
+  "ures_link": true,
+  "url": ""
 }

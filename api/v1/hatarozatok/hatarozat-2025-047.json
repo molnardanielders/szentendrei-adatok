@@ -1,6 +1,6 @@
 {
   "cim": "47/2025. Kt. határozat – Előterjesztés a Szentendre, Fő tér 18. szám alatti, 2339 hrsz-ú ingatlanra vonatkozó elővásárlási joggal történő rendelkezéséről",
-  "datum": "2025-03-27",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
   "id": "hatarozat-2025-047",
   "mellekletek": [],
@@ -10,6 +10,6 @@
     "ingatlan"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/047-2025-Hatarozat-Fo-ter-18-elovas-jog-2339-hrsz-2025-03-27.pdf"
+  "ures_link": true,
+  "url": ""
 }

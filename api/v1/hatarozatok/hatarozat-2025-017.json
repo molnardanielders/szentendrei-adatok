@@ -1,6 +1,6 @@
 {
   "cim": "17/2025. Kt. határozat – Előterjesztés Szentendre Város Önkormányzat Képviselő-testületének az Önkormányzat 2025. évi költségvetéséről szóló ../2025. (..) önkormányzati rendelete megalkotásáról",
-  "datum": "2025-02-27",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
   "id": "hatarozat-2025-017",
   "mellekletek": [],
@@ -10,6 +10,6 @@
     "költségvetés"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/017-2025-Hatarozat-Koltsegveteshez-2025-02-27.pdf"
+  "ures_link": true,
+  "url": ""
 }

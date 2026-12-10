@@ -1,6 +1,6 @@
 {
   "cim": "165/2025. Kt. határozat – Előterjesztés közérdekű lakáspályázat eredményéről (Rákóczi Ferenc utca 7. II. em. 2.)",
-  "datum": "2025-09-25",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
   "id": "hatarozat-2025-165",
   "mellekletek": [],
@@ -11,6 +11,6 @@
     "pályázat"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/165-2025-Hatarozat-Kozerdeku-lakaspalyazat-Rakoczi-u-7-ZART-2025-09-25.pdf"
+  "ures_link": true,
+  "url": ""
 }

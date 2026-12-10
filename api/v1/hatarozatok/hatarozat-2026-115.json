@@ -1,17 +1,15 @@
 {
   "cim": "115/2026. Kt. határozat – Előterjesztés a nyári időszak közbeszerzési döntéseivel kapcsolatos hatáskörök átruházásról",
-  "datum": "2026-06-24",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
   "id": "hatarozat-2026-115",
-  "mellekletek": [
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/115-2026-Melleklet-01-EOKR-2606141123-osszegezes-SZEI.pdf"
-  ],
+  "mellekletek": [],
   "szam": "115/2026",
   "szoveg": "",
   "temak": [
     "közbeszerzés"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/115-2026-Hatarozat-Surg-ind-SZEI-eszkozbeszerzes-2026-06-24.pdf"
+  "ures_link": true,
+  "url": ""
 }

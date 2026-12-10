@@ -1,18 +1,15 @@
 {
   "cim": "156/2025. Kt. határozat – Előterjesztés Panoráma utca vízvezeték szolgalmi jog bejegyzésről, 7134 és 7191/3 hrsz",
-  "datum": "2025-09-25",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
   "id": "hatarozat-2025-156",
-  "mellekletek": [
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/156-2025-Melleklet-01-Panorama-utca.pdf",
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/156-2025-Melleklet-02-Panorama-utca-kivonva.pdf"
-  ],
+  "mellekletek": [],
   "szam": "156/2025",
   "szoveg": "",
   "temak": [
     "ingatlan"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/156-2025-Hatarozat-Panorama-u-vizvez-szolg-jog-7134-es-7191-3-hrsz-2025-09-25.pdf"
+  "ures_link": true,
+  "url": ""
 }

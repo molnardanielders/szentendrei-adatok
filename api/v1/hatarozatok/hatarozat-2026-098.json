@@ -1,6 +1,6 @@
 {
   "cim": "98/2026. Kt. határozat – Előterjesztés ingatlanok értékesítésre való kijelöléséről György utca 14. földszint 3., hrsz 1748/A/3 Szentlászlói út 89. hrsz 3330, 3331",
-  "datum": "2026-05-20",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
   "id": "hatarozat-2026-098",
   "mellekletek": [],
@@ -10,6 +10,6 @@
     "ingatlan"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/098-2026-Hatarozat-Gyorgy-u-I-ing-ert-kijel-1748-A-3-hrsz-2026-05-20.pdf"
+  "ures_link": true,
+  "url": ""
 }

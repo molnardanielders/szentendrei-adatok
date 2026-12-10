@@ -1,20 +1,15 @@
 {
   "cim": "117/2026. Kt. határozat – Előterjesztés Szentendre Közvilágítási feladatátvállalás tárgyú közbeszerzési eljárás indító dokumentumainak Képviselő-testület általi elfogadásáról",
-  "datum": "2026-06-24",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
   "id": "hatarozat-2026-117",
-  "mellekletek": [
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/117-2026-Melleklet-01-Reszveteli-felhivas.pdf",
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/117-2026-Melleklet-02-Szerzodes-tervezet.pdf",
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/117-2026-Melleklet-03-Utmutato.pdf",
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/117-2026-Melleklet-04-Kozbeszerzesi-dokumentumok.pdf"
-  ],
+  "mellekletek": [],
   "szam": "117/2026",
   "szoveg": "",
   "temak": [
     "közbeszerzés"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/117-2026-Hatarozat-Kozvilagitasi-kozbesz-indito-doku-elfogadasa-2026-06-24.pdf"
+  "ures_link": true,
+  "url": ""
 }

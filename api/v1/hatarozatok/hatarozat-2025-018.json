@@ -3,18 +3,13 @@
   "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
   "id": "hatarozat-2025-018",
-  "mellekletek": [
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/018-2025-Melleklet-01-1-szamu-melleklet-BGE-hasznalatbaveteli-eng-jogeros-kivonva.pdf",
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/018-2025-Melleklet-02-2-sz-melleklet-BGE-beruhazas-konyv-szerinti-ertek.pdf",
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/018-2025-Melleklet-03-3-szamu-melleklet-BGE-dokumentumok.pdf",
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/018-2025-Melleklet-04-BGE-kozos-megegyezes.pdf"
-  ],
+  "mellekletek": [],
   "szam": "18/2025",
   "szoveg": "",
   "temak": [
     "ingatlan"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/018-2025-Hatarozat-BGE-haszn-megall-megszunt-haszn-koncepcio-1919-2-hrsz-2025-02-27-1.pdf"
+  "ures_link": true,
+  "url": ""
 }

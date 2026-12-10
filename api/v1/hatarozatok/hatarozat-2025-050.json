@@ -1,6 +1,6 @@
 {
   "cim": "50/2025. Kt. határozat – Előterjesztés a személyes gondoskodás körébe tartozó szociális és gyermekjóléti ellátásokról, valamint a fizetendő térítési díjakról szóló 10/2018. (IV.23.) önkormányzati rendeletben foglalt térítési díjak felülvizsgálatáról",
-  "datum": "2025-03-27",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
   "id": "hatarozat-2025-050",
   "mellekletek": [],
@@ -10,6 +10,6 @@
     "szociális"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/050-2025-Hatarozat-Teritesi-dijak-felulvizsg-bolcsode-gond-kp-2025-03-27.pdf"
+  "ures_link": true,
+  "url": ""
 }

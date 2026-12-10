@@ -1,17 +1,15 @@
 {
   "cim": "119/2025. Kt. határozat – Előterjesztés Szentendre településrendezési eszközei módosításának elindításáról",
-  "datum": "2025-06-26",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
   "id": "hatarozat-2025-119",
-  "mellekletek": [
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/119-2025-Melleklet-01-feljegyzes-SZESZ-mod-elinditasahoz.pdf"
-  ],
+  "mellekletek": [],
   "szam": "119/2025",
   "szoveg": "",
   "temak": [
     "építés"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/119-2025-Hatarozat-Telepulesrend-eszk-mod-elinditasa-2025-06-26.pdf"
+  "ures_link": true,
+  "url": ""
 }

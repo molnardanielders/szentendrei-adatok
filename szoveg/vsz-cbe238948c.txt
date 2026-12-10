@@ -1,0 +1,252 @@
+ADATVÉDELMI TÁJÉKOZTATÓ ÉS FOLYAMATLEÍRÁS A KÖZ- ÉS GYERMEKÉTKEZTETÉSI 
+SZOLGÁLTATÁSSAL ÖSSZEFÜGGŐ ADATKEZELÉSEKRŐL 
+A Városi Szolgáltató Nonprofit Zrt. (a továbbiakban: Társaság) az Európai Parlament és a Tanács 
+(EU) 2016/679 rendelete (2016. április 27.) a  természetes személyeknek a személyes adatok kezelése 
+tekintetében történő védelméről és az ilyen adatok szabad áramlásáról, valamint a 95/46/EK irányelv 
+hatályon kívül helyezéséről (általános adatvédelmi rendelet, a továbbiakban GDPR) előírásai szerint 
+ezúton tájékoztatja Önt, jelen tájékoztatóval és folyamatleírással az Ön személyes adatai kezelésével 
+kapcsolatos minden tényről. A folyamatban való részvétellel Ön, mint érintett a jelen folyamatleírás 
+szerint válik az adatkezelés érintettjévé. 
+AZ ADATKEZELŐ PONTOS MEGNEVEZÉSE, ELÉRHETŐSÉGEI: 
+Adatkezelő megnevezése:  Városi Szolgáltató Nonprofit Zrt. 
+Adatkezelő cégjegyzékszáma: 13-10-040159 
+Adatkezelő adószáma: 10822612-2-13 
+Adatkezelő székhelye: 2000 Szentendre, Szabadkai u 9. 
+Adatkezelő e-elérhetősége: vszzrt@szentendre.hu 
+Adatvédelmi tisztviselő: Dr. Kada -Huszár Adrienn 
+Adatvédelmi tisztviselő elérhetősége:  dr.huszar.adrienn@szentendre.hu 
+ALKALMAZOTT JOGSZABÁLYOK 
+AZ EURÓPAI PARLAMENT ÉS A TANÁCS (EU) 2016/679 RENDELETE a természetes 
+személyeknek a személyes adatok kezelése tekintetében történő védelméről és az ilyen adatok szabad 
+áramlásáról, valamint a 95/46/EK rendelet hatályon kívül helyezéséről (GDPR rendelet) 
+Magyarország Alaptörvénye (továbbiakban: Alaptörvény) 
+az információs önrendelkezési jogról és az információszabadságról szóló 2011. évi CXII. törvény (Info.tv) 
+az általános forgalmi adóról szóló 2007. évi CXXVII. törvény (Áfatv) 
+a gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény (Gytv.) 
+a személyes gondoskodást nyújtó gyermekjóléti alapellátások és gyermekvédelmi szakellátások 
+térítési díjáról és az igénylésükhöz felhasználható bizonyítékokról szóló 328/2011. (XII. 29.) Korm. 
+rendelet 
+a közétkeztetésre vonatkozó tápl álkozás-egészségügyi előírásokról szóló 37/2014. (IV. 30.) EMMI 
+rendelet 
+Szentendre Város Önkormányzat Képviselő -testületének a személyes gondoskodás körébe tartozó 
+szociális és gyermekjóléti ellátásokról, valamint a fizetendő térítési díjakról szóló 10/20 18. (IV.23.) 
+önkormányzati rendelete (R.) 
+SZÁMLÁZÁSSAL, KÖVETELÉSKEZELÉSSEL ÖSSZEFÜGGŐ ADATKEZELÉS  
+AZ ADATKEZELÉS CÉLJA: 
+A gyermekétkeztetési szolgáltatás igénybevétele alapján a jogszabályban meghatározott összegű számla 
+kibocsátása, nemfizetés esetén fe lszólítás küldése, a befizetési adatok továbbítása az Önkormányzat felé, a 
+gyermek neve (iskola, osztály) a befizetés beazonosítása érdekében, esetleges kedvezményre jogosultság gal 
+kapcsolatos személyes adatok 
+AZ ADATKEZELÉS JOGALAPJA: 
+a GDPR 6. cikk (1) e) az adatkezelés közérdekű vagy az adatkezelőre ruházott közhatalmi jogosítvány 
+gyakorlásának keretében végzett feladat végrehajtásához szükséges, amely MINTEGY MAGÁBA 
+OLVASZTJA, ELNYELI A TOVÁBBI ADATKEZELÉSI JOGALAPOKAT, ebben az esetben aGDPR 6. cikk (1) c) az adatkezelés az adatkezelőre vonatkozó jogi kötelezettség teljesítéséhez 
+szükséges. (NAIH B/4542. számú beszámolójában foglalt elnöki álláspont alapján)  
+A jogi kötelezettséget a Gytv és a R. határozza meg.  
+A kapcsolattartás érdekében megadott telefonszám, emailcím  jogalapja GDPR 6. cikk (1) bekezdés a) 
+pontja, az érintett önkéntes hozzájárulása.  
+ADATKEZELÉSSEL ÉRINTETTEK KÖRE: 
+A gyermekétkeztetési szolgáltatást igénybe vevő felhasználók és díjfizetők 
+KEZELT ADATOK KÖRE: 
+Számla kiállítása felszólítás küldése, a befizetési adatok  Önkormányzat felé továbbítása érdekében: 
+név és cím; 
+A gyermekétkeztetés biztosítása és a beazonosíthatóság érdekében: a gyermek neve (iskola, osztály) 
+Ingyenes vagy 50 % normatív támogatás melletti étkeztetésben részesülők kedvezménye megállapítása 
+és el számolása érdekében: Név, születési hely, születési idő, anyja neve,  lakcím, gyermek születési 
+helye, ideje, anyja neve , egészségügyi és szociális állapotra vonatkozó adatok végzések, határozatok 
+formájában, egyéb, a megállapításhoz szükséges adatok 
+106/2022. (III. 12.) Korm.r. szerinti kedvezmény  érdekében: a menedékesség ténye, név, születési 
+hely, születési idő, anyja neve, lakcím, gyermek születési helye, ideje, anyja neve, egészségügyi és 
+szociális állapotra vonatkozó adatok végzések, határozatok formá jában, egyéb, a megállapításhoz 
+szükséges adatok 
+Diétás étkeztetés biztosítása érdekében: Gyermek egészségi állapotára vonatkozó adat (szakorvosi 
+igazolás a diétás étkeztetés igénybevételéhez) 
+Kapcsolattartás, ideértve a hátralékkezelést is:  cím, telefonszám, m ail-cím (hozzájárulás alapján 
+történő adatkezelés) 
+A VSZ NZrt. az étkeztetés lemondását e -mail útján fogadja, azonban ezen adatok csak az érintett  
+kifejezett hozzájárulása esetén használhatók fel egyéb kapcsolattartásra. 
+A VSZ NZrt. az étkeztetés lemondásá t Szentendre városi mobilapplikáción keresztül is fogadja  
+(szülő neve, e -mail címe, telefonszáma, gyermek neve, iskolája, osztálya, címe)  Az applikáció 
+üzemeltetője Szentendre Város Önkormányzat. 
+AZ ADATKEZELÉS SORÁN AZ ADAT AZ ALÁBBI HARMADIK SZEMÉLYEK RÉSZÉRE , A MEGJELÖLT 
+JOGALAPPAL KERÜL TOVÁBBÍTÁSRA: 
+A Társaság az adatokat harmadik fél részére csak a lent megjelölt esetekben továbbítja, ám felhívja az 
+érintettek figyelmét, hogy személyes adatok bíróság és hatóság részére történő kiadását előírhatja 
+jogszabály. Amennyiben bíróság vagy hatóság jogszabályban rögzített eljárása során személyes adatok 
+átadására kötelezi Társaság, úgy Társaság jogszabályi kötelezettségét teljesítve, köteles a kért 
+adatokat az eljáró bíróság vagy hatóság rendelkezésére bocsájtani. 
+Tekintettel arra, hogy a számlát a VSZ NZrt. az Önkormányzat nevében állítja ki, azonban a befizetés 
+jogosultja az Önkormányzat, így az Önkormányzat is adatkezelő, a számlázással kapcsolatos adatokat 
+a VSZ NZrt. továbbítja az Önkormányzatnak.  
+Az önkéntesen megadott személyes adatokat (e -mail cím, telefonszám) kizárólag a VSZ NZrt. kezeli, 
+csak külön hozzájárulás alapján továbbítja azokat az Önkormányzat részére. 
+A VSZ NZrt. jogosult egyes, a szolgáltatás ellátásához kapcsolódó részfeladatai tekintetében 
+adatfeldolgozót megbízni. 
+A további adatkezelő elérhetősége: 
+Szentendre Város Önkormányzata 
+2000 Szentendre, Városház tér 1-3. 
+Ügyfélszolgálat: 2000 Szentendre, Dunakorzó 18.Telefon: +36-26/300-407 
+E-mail: ugyfelszolgalat@szentendre.hu 
+ 
+Az adatfeldolgozók neve, elérhetősége 
+Az adatfeldolgozó megnevezése: Multi Informatika Kft. 
+Az adatkezeléssel összefüggő tevékenysége: Könyvelő szoftver karbantartás 
+Az adatfeldolgozó címe: 1196 Budapest, Fő út 116. 
+Az adatfeldolgozás helye (webhely vagy pontos cím): 1196 Budapest, Fő út 116. 
+Az adatfeldolgozás technológiája (kézi vagy informatikai rendszerrel): informatikai 
+rendszerrel 
+A SZEMÉLYES ADATOK TÁROLÁSÁNAK IDŐTARTAMA: 
+A VSZ  NZrt. a megadott számlázáshoz szükséges adatokat a számla törvényben meghatározott 
+megőrzési idejéig, illetve – ha az korábban következik be - az Önkormányzattal fennálló szolgáltatási 
+szerződés megszűnéséig kezeli. Az Önkormányzat a számlázási adatokat a követelés elévüléséig, 
+illetve a számla törvényben meghatározott megőrzési idejéig kezeli. 
+A V SZ NZrt. az önkéntesen megadott adatokat mindaddig kezeli, amíg az érintett nem kéri ezen 
+személyes adatainak a törlését vagy zárolását, továbbá amíg a gyermekétkeztetésre jogosult gyermek a 
+szolgáltatást igénybe veszi, illetve amíg az Önkormányzattal kötött szerződés meg nem szűnik. 
+AUTOMATIZÁLT DÖNTÉSHOZATAL TÉNYE:  
+Az adatkezelés során automatizált döntéshozatal nem történik. 
+AZ ADATKEZELÉS FOLYAMATÁNAK LEÍRÁSA: 
+A VSZ  NZrt. szerződésben foglalt kötelezettsége a gyermekétkeztetés – ideértve az arra szorul ó 
+gyermek diétás étkeztetését is – önkormányzati közfeladat biztosítása, gyermekétkeztetés díjának 
+Szentendre Város Önkormányzata nevében történő beszedése, az ehhez kapcsolódó kedvezmények 
+(ingyenes vagy 50 % normatív támogatás melletti étkeztetésben részesülők kedvezménye) 
+megállapítása, a térítési díjról a számla kiállítása, a fizetés elmulasztása esetén felszólítás megküldése.  
+Ennek érdekében kezeli a számla befizetőjének számla kiállításához szükséges adatait (a családi és 
+utónév, lakcím) továbbá a be fizetés beazonosítása érdekében az érintett gyermek nevét, továbbá a 
+Gytv. 21/B § alapján járó kedvezmények adatait is. Ezen adatok kezelésére a számla kiállítója részére 
+az Áfatv. felhatalmazást ad.  
+A kedvezményre jogosultság a Gytv. 21/B. § szerinti ingyenes és kedvezményes intézményi 
+gyermekétkeztetésre jogosultság meglétét jelenti. A VSZ  NZrt. a személyes gondoskodás körébe 
+tartozó szociális és gyermekjóléti ellátásokról, valamint a fizetendő térítési díjakról szóló 10/2018. 
+(IV.23.) önkormányzati rendelet alapján kezeli ezeket az adatokat. A gyermekétkeztetés biztosítása 
+során figyelemmel kell lenni a közétkeztetésre vonatkozó táplálkozás-egészségügyi előírásokról szóló 
+37/2014. (IV. 30.) EMMI rendelet előírásaira, mely szerint az arra rászorulóknak – amennyiben arról 
+szakorvosi vélemény áll rendelkezésre - biztosítani kell a megfelelő diétás étrendet, ennek megfelelően a 
+VSZ NZrt. kezeli a gyermek erre vonatkozó személyes adatait is. Tehát amennyiben a szülő/gondviselő 
+diétás étrendet kér, úgy ez ezzel kapcsolatos személyes adatokat is kezeli a VSZ NZrt.  
+A fenti feladatokkal összefüggően, a VSZ NZrt. kezeli 106/2022. (III. 12.) Korm.r. szerinti 
+kedvezmény biztosítása érdekében (menedékesek ellátása) a Korm.r. szerint a kedvezményhez 
+szükséges adatokat.  
+Minden egyéb személyes adat kezelését a VSZ  NZrt. önkéntes hozzájárulás mellett, célhoz kötöt ten 
+végzi. Ide tartozik különösen a telefonszám, mobiltelefonszám és e -mail cím (GDPR rendelet 6. cikk 
+(1) bek. a) pont). A VSZ  NZrt. az étkeztetés lemondását e -mail útján fogadja, azonban ezen adatok 
+csak az érintett kifejezett hozzájárulása esetén használhatók fel egyéb kapcsolattartásra. 
+A VSZ NZrt. az étkeztetés lemondását Szentendre városi mobilapplikáción keresztül is fogadja. 
+Az applikáció üzem eltetője és adatkezelője Szentendre Város Önkormányzata, mely a 
+lemondással kapcsolatos adatokat továbbítja a VSZ NZrt -nek. A VSZ NZrt. ezen adatoktekintetében önálló adatkezelőnek minősül, közös adatkezelésre nem kerül sor. Szentendre 
+Város Önkormányzata applikációval kapcsolatos adatkezelése részletes szabályait az applikáció 
+adatkezelési tájékoztatója tartalmazza. 
+ADATBIZTONSÁG: 
+A Társaság gondoskodik az adatok biztonságáról, megteszi továbbá mindazon technikai és szervezési 
+intézkedéseket, amelyek a GDPR és az egyéb adat -, és titokvédelmi szabályok érvényre juttatásához 
+szükségesek. Az adatokat védi a jogosulatlan hozzáférés, megváltoztatás, továbbítás, nyilvánosságra 
+hozatal, törlés vagy megsemmisítés, valamint a véletlen megsemmisülés és sérülés ellen. 
+AZ ÉRINTETTI JOGGYAKORLÁSRA VONATKOZÓ SZABÁLYOK: 
+A Társaság tájékoztatja, hogy a GDPR alapján Ön, személyazonosságának igazolását követően az 
+alábbi jogérvényesítési lehetőségekkel élhet: 
+− kérheti tájékoztatását személyes adatai kezeléséről, 
+− kérheti személyes adatainak helyesbítését, 
+− kérheti személyes adatai törlését, ha azok kezelése véleménye szerint jogellenes vagy az 
+azokkal elérendő célból a Társaságnak már nincs rá szüksége, 
+− kérheti személyes adatai kezelésének korlátozását 
+− tiltakozhat az adatkezelés ellen. 
+A JOGÉRVÉNYESÍTÉS MÓDJA, ÁLTALÁNOS ELŐÍRÁSOK 
+ÉRTELMEZŐ RENDELKEZÉSEK 
+A jelen nyilatkozat alkalmazása során használt fogalmak alatt a vonatkozó jogszabályok 
+meghatározásai szerinti fogalmakat kell érteni. 
+Az adatkezelés jogalapja 
+Személyes adatok kezelése a GDPR rendelet 6. cikk (1) bekezdés szerint  kizárólag akkor és annyiban 
+jogszerű, amennyiben legalább az alábbiak egyike teljesül:  
+a) az érintett hozzájárulását adta személyes adatainak egy vagy több konkrét célból történő 
+kezeléséhez;  
+b) az adatkezelés olyan szerződés teljesítéséhez szükséges, amelyben az érintett az egyik fél, vagy az 
+a szerződés megkötését megelőzően az érintett kérésére történő lépések megtételéhez szükséges;  
+c) az adatkezelés az adatkezelőre vonatkozó jogi kötelezettség teljesítéséhez szükséges;  
+d) az adatkezelés az érintett vagy egy másik természetes személy létfontosságú érdekeinek védelme 
+miatt szükséges; 
+e)  az adatkezelés közérdekű vagy az adatkezelőre ruházott közhatalmi jogosítvány gyakorlásának 
+keretében végzett feladat végrehajtásához szükséges;  
+f) az adatkezelés az adatkezelő vagy egy harmadik fél jogos érdekeinek érvényesítéséhez szükséges, 
+kivéve, ha ezen érdekekkel szemben elsőbbséget élveznek az érintett olyan érdekei vagy alapvető 
+jogai és szabadságai, amelyek személyes adatok védelmét teszik szükségessé, különösen, ha az 
+érintett gyermek. 
+A fentieket az Infotv. 5. § (1) bekezdése kiegészíti azzal, hogy személyes adat akkor kezelhető, ha 
+a) azt törvény vagy - törvény felhatalmazása alapján, az abban meghatározott körben, különleges 
+adatnak vagy bűnügyi személyes adatnak nem minősülő adat esetén - helyi önkormányzat 
+rendelete közérdeken alapuló célból elrendeli,b) az a) pontban meghatározottak hiányában az az adatkezelő törvényben meghatározott feladatainak 
+ellátásához feltétlenül szükséges és az érintett a személyes adatok kezeléséhez kifejezetten 
+hozzájárult, 
+c) az a) pontban meghatározottak hiányában az az érintett vagy más személy létfontosságú érdekeinek 
+védelméhez, valamint a személyek életét, testi épségét vagy javait fenyegető közvetlen veszély 
+elhárításához vagy megelőzéséhez szükséges és azzal arányos, vagy 
+d) az a) pontban meghatározottak hiányában a személyes adatot az érintett kifejezetten nyilvánosságra 
+hozta és az az adatkezelés céljának megvalósulásához szükséges és azzal arányos. 
+Személyes adat kizárólag egyértelműen meghatározott, jogszerű célból, jog gyakorlása és 
+kötelezettség teljesítése érdekében kezelhető. Az adatkezelésnek minden szakaszában meg kell felelnie 
+az adatkezelés céljának, az adatok gyűjtésének és kezelésének tisztességesnek és törvényesnek kell 
+lennie. 
+Csak olyan személyes adat kezelhető, amely az adatkezelés céljának megvalósulásához 
+elengedhetetlen, a cél elérésére alkalmas. A személyes adat csak a cél megvalósulásához szükséges 
+mértékben és ideig kezelhető. 
+A Társaság törekszik arra, hogy az Önnek adott tájékoztatás minden esetben a GDPR által 
+meghatározott szabályok teljesítése mellett is a lehetőségekhez mérten tömör, átlátható, érthető, 
+könnyen hozzáférhető, világos és közérthető legyen. 
+Önt, mint érintettet a szem élyes adatai kezel ésével összefüggésben megilleti a hozz áféréshez, a 
+helyesbítéshez, a t örléshez, az adatkezel és korl átozásához, az adathordozhatósághoz és a 
+tiltakozáshoz való jog. 
+A hozzáféréshez való jog  alapján Ön mint érintett jogosult arra, hogy az adatkezelőtől visszajelzést 
+kapjon arra vonatkozóan, hogy személyes adatainak kezelése folyamatban van -e, és ha ilyen 
+adatkezelés folyamatban van, jogosult arra, hogy tájékoztatást kapjon az adatkezelés céljáról, az 
+érintett személyes adatok kategóriáiról, a címzettekről, akikkel a személyes adatokat közölték vagy 
+közölni fogják, a személyes adatok tárolásának időtartamáról, valamint a személyes adatok 
+gyűjtésének módjáról. A hozzáféréshez való jog keretén belül az adatkezelő az adatkezelés tárgyát 
+képező személyes adatok másolatát az érintett rendelkezésére bocsátja. Ön, mint érintett bármikor 
+jogosult továbbá a pontatlanul, tévesen kezelt adatai helyesbítését kérni. 
+Az adatkezelés korlátozásához való jog  alapján Ön, mint érintett jogosult arra, hogy kérésére az 
+adatkezelő korlátozza az adatkezelést. Ha az érintett vitatja a személyes adatok pontosságát, a 
+korlátozás arra az időtartamra vonatkozik, amely lehetővé teszi, hogy az adatkezelő ellenőrizze a 
+személyes adatok pontosságát. Abban az esetben, ha az adatkezelés jogellenes és az érintett ellenzi az 
+adatok törlését, és ehelyett kéri azok felhasználásának korlátozását; vagy amennyiben az 
+adatkezelőnek már nincs szüksége a személyes adatokra az adatkezelés céljából, de az érintett igényli 
+azokat jogi igények előterjesztéséhez, érvényesítéséhez vagy védelméhez; továbbá abban az esetben, 
+ha az érintett tiltakozott az adatkezelés ellen; akkor a korlátozás arra az időtartamra vonatkozik, amíg 
+megállapításra nem kerül, hogy az adatkezelő jogos indokai elsőbbséget élveznek -e az érintett jogos 
+indokaival szemben. 
+A hozzájárulása alapján kezelt adatai tekintetében Ön, mint érintett élhet az adathordozhatósághoz 
+való jogával , ennek kapcsán kérheti az adatainak tagolt, széles körben használt, géppel olvasható 
+formátumban történő kiadását vagy - amennyiben ez technikailag lehetséges - az Ön által megjelölt 
+harmadik személy részére történő átadását. 
+Tiltakozáshoz való joga alapján Ön, mint érintett jogosult arra, hogy a saját helyzetével kapcsolatos 
+okokból bármikor tiltakozzon személyes adatainak a GDPR 6. cikk (1) bekezdésének a) pontján 
+alapuló kezelése ellen. Ebben az esetben az adatkezelő a személyes adatokat nem kezelheti tovább, 
+kivéve, ha az adatkezelő bizonyítja, hogy az adatkezelést olyan kényszerítő erejű jogos okok 
+indokolják, amelyek elsőbbséget élveznek az érintett érdekeivel, jogaival és szabadságaival szemben, 
+vagy amelyek jogi igények előterjesztéséhez, érvényesítéséhez vagy védelméhez kapcsolódnak.A kapcsolattartási adatai kezeléséhez adott hozzájárulását bármikor visszavonhatja , ebben az 
+esetben az adatait az adatkezelő 3 munkanapon belül törli. Adatait az adatkezelő automatizált 
+döntéshozatalhoz, profilalkotáshoz nem használja fel. 
+Az a személyes adatai kezelésével összefüggő jogsérelme eset én, továbbá jogainak érvényesítése 
+érdekében a VSZ NZrt. adatvédelmi tisztviselőjéhez, dr. Kada -Huszár Adriennhez  
+(dr.huszar.adrienn@szentendre.hu) fordulhat. 
+Kérelmét elsősorban írásban terjesztheti be. Amennyiben Ön azonban szóbeli tájékoztatást kér, úgy 
+személyazonossága igazolását követően a Társaság erre felhatalmazott munkatársa a tájékoztatást 
+szóban is megadhatja, ha a tájékoztatáshoz szükséges adatok részére rendelkezésére állnak. Minden 
+más esetben az igényt munkatársunk rögzíti és a kérelem beérkezésétől számított legkésőbb egy 
+hónapon belül tájékoztatjuk Önt kérelmével kapcsolatosan. Ezt a határidőt maximum további két 
+hónappal hosszabbíthatjuk meg, ha a kérelem összetettsége vagy az aktuálisan kezelt kérelmek száma 
+ezt indokolja, ellenben erről a kérelem kézhezvételétől számított egy hónapon belül, elektronikus úton 
+tájékoztatjuk. 
+Az adatkezel ővel, illetve az adatkezel éssel szemben a Nemzeti Adatv édelmi és 
+Információszabadság Hatóságnál élhet panasszal. Bíróság előtti jogérvényesítés esetén a perben az 
+adatkezelő székhelye szerint illetékes törvényszék jár el. Az érintett választása szerint a per az érintett 
+lakóhelye (tartózkodási helye) szerinti törvényszék előtt is megindítható. 
+A Nemzeti Adatvédelmi és Információszabadság Hatóság elérhetősége 
+Székhely: 1055 Budapest, Falk Miksa u. 9-11., Levelezési cím: 1363 Budapest, Pf.: 9. 
+Telefon: +36 1 391 1400,  +36 30 683-5969, +36 30 549-6838 
+Fax: +36 1 391 1410 
+Honlap: http://www.naih.hu 
+E-mail: ugyfelszolgalat@naih.hu, Hivatali kapu rövid név: NAIH, KR ID: 429616918  
+Felhívjuk azonban a figyelmét, hogy a Nemzeti Adatvédelmi és Információszabadság Hatóság 
+gyakorlata alapján panaszát akkor fogadja be a Hatóság, hogy ha előbb az adatkezelőhöz, esetünkben 
+tehát hozzánk fordult, de nem intézkedtünk a kérelmére vagy az intézkedésünket nem fogadta el. 
+Javasoljuk ezért, hogy először adatvédelmi tisztviselőnkkel vegye fel a kapcsolatot! 
+Szentendre, 2024. június 08.

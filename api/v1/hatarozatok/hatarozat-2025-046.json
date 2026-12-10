@@ -1,6 +1,6 @@
 {
   "cim": "46/2025. Kt. határozat – Előterjesztés Szentendre Város Önkormányzat tartozásai rendezésére rendkívüli önkormányzati támogatás igényléséről",
-  "datum": "2025-03-27",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
   "id": "hatarozat-2025-046",
   "mellekletek": [],
@@ -10,6 +10,6 @@
     "pályázat"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/046-2025-Hatarozat-Rk-onkorm-tamogatas-igenyles-2025-03-27.pdf"
+  "ures_link": true,
+  "url": ""
 }

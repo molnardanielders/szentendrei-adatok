@@ -1,6 +1,6 @@
 {
   "cim": "23/2025. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. közszolgáltatási tevékenységének 2024. évi beszámolójáról és elszámolásáról",
-  "datum": "2025-02-27",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
   "id": "hatarozat-2025-023",
   "mellekletek": [],
@@ -11,6 +11,6 @@
     "közszolgáltatás"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/023-2025-Hatarozat-VSz-NZrt-kozszolg-beszamolo-elszamolas-2025-02-27.pdf"
+  "ures_link": true,
+  "url": ""
 }

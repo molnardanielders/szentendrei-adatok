@@ -1,6 +1,6 @@
 {
   "cim": "184/2026. Kt. határozat – Előterjesztés Szentendre Város Önkormányzat és a Református Szeretetszolgálat között szociális szolgáltatás nyújtására és hozzáférés biztosítására kötendő ellátási szerződésről",
-  "datum": "2026-10-29",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
   "id": "hatarozat-2026-184",
   "mellekletek": [],
@@ -10,6 +10,6 @@
     "szociális"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/184-2026-Hatarozat-Reform-Szeretetszolg-ellatasi-szerz-hajl-szallo-2026-10-29.pdf"
+  "ures_link": true,
+  "url": ""
 }

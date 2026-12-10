@@ -1,21 +1,15 @@
 {
   "cim": "192/2025. Kt. határozat – Előterjesztés a Szentendrei Rendészeti Igazgatóság „Közterületi feladatokat támogató ügyviteli rendszer és kapcsolódó szolgáltatások biztosítása” tárgyú közbeszerzési eljárásáról",
-  "datum": "2025-11-20",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
   "id": "hatarozat-2025-192",
-  "mellekletek": [
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/192-2025-Melleklet-01-kerdesek-eszrevetelek-SZERI.pdf",
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/192-2025-Melleklet-02-kimarado-funkciok-dokumentacio-1.pdf",
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/192-2025-Melleklet-03-EPK-valaszok.pdf",
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/192-2025-Melleklet-04-ajanlati-felhivas-MOD-1.pdf",
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/192-2025-Melleklet-05-utmutato-MOD.pdf"
-  ],
+  "mellekletek": [],
   "szam": "192/2025",
   "szoveg": "",
   "temak": [
     "közbeszerzés"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/192-2025-Hatarozat-SZERI-ugyviteli-rendsz-kozbesz-inditas-2025-11-20.pdf"
+  "ures_link": true,
+  "url": ""
 }

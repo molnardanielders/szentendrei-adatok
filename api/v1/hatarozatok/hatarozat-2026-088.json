@@ -1,14 +1,9 @@
 {
   "cim": "88/2026. Kt. határozat – Előterjesztés a Pirk János Múzeum Kulturális Szolgáltató Nonprofit Kft. 2025. évre szóló számviteli törvény szerinti mérleg- és eredménybeszámolójáról",
-  "datum": "2026-05-20",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
   "id": "hatarozat-2026-088",
-  "mellekletek": [
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/088-2026-Melleklet-01-Pirk-Janos-Muzeum-Kft-merleg-2025.pdf",
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/088-2026-Melleklet-02-Pirk-Janos-Muzeum-Kft-merleg-2025-2.pdf",
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/088-2026-Melleklet-03-Pirk-NKft-Beszamolo-2025-evrol-kivonva.pdf",
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/088-2026-Melleklet-04-Pirk-NKft-Kiegeszito-melleklet-kozhasznu-2025-kivonva.pdf"
-  ],
+  "mellekletek": [],
   "szam": "88/2026",
   "szoveg": "",
   "temak": [
@@ -16,6 +11,6 @@
     "kultúra"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/088-2026-Hatarozat-Pirk-J-Kult-Szolg-NKft-kozhaszn-jelentes-2026-05-20.pdf"
+  "ures_link": true,
+  "url": ""
 }

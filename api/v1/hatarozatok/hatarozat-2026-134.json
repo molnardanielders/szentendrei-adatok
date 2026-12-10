@@ -1,6 +1,6 @@
 {
   "cim": "134/2026. Kt. határozat – Előterjesztés ingatlanok értékesítésre való kijelöléséről Kossuth Lajos utca 4. (hrsz 987), Petőfi Sándor utca 2. (hrsz 986) és Rákóczi Ferenc utca 23. (hrsz 2920), valamint az önkormányzat vagyonáról és az önkormányzati vagyon feletti tulajdonosi jogok gyakorlásáról szóló 9/2018. (III.26.) önkormányzati rendelet módosításáról",
-  "datum": "2026-07-29",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
   "id": "hatarozat-2026-134",
   "mellekletek": [],
@@ -11,6 +11,6 @@
     "vagyon"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/134-2026-Hatarozat-Ing-ertekesites-II-Petofi-u-2-hrsz-986-2026-07-29.pdf"
+  "ures_link": true,
+  "url": ""
 }

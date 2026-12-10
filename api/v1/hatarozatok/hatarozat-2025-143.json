@@ -1,17 +1,15 @@
 {
   "cim": "143/2025. Kt. határozat – Előterjesztés fogorvosi körzet praxisjog átadásának jóváhagyásáról",
-  "datum": "2025-08-14",
+  "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
   "id": "hatarozat-2025-143",
-  "mellekletek": [
-    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/143-2025-Melleklet-01-m-eloszerzodes-fogorvosi-kivonva.pdf"
-  ],
+  "mellekletek": [],
   "szam": "143/2025",
   "szoveg": "",
   "temak": [
     "egészségügy"
   ],
   "tipus": "hatarozat",
-  "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/143-2025-Hatarozat-Fogorvosi-k-praxisjog-atadas-2025-08-14.pdf"
+  "ures_link": true,
+  "url": ""
 }
