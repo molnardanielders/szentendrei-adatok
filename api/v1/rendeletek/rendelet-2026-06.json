@@ -2,6 +2,10 @@
   "cim": "Szentendre Város Önkormányzata Képviselő-testületének 6/2026. (III. 3.) önkormányzati rendelete a távhőszolgáltatásról és a szolgáltatási díjak alkalmazásáról",
   "datum": "2026-03-03",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/2026-os-rendeletek",
+  "hatalyba_lep": "2026-03-04",
+  "hatalyon_kivul_helyezi": [
+    "25/2024"
+  ],
   "id": "rendelet-2026-06",
   "mellekletek": [],
   "szam": "6/2026",

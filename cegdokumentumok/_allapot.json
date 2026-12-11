@@ -622,6 +622,13 @@
     "meret": 67072,
     "sha256": "a8d8b8fe7ed6395673f7dc11358ec3c204d6cef5ada5cf7a890ad8c8eee94164"
   },
+  "https://www.vszzrt.hu/wp-content/uploads/2020/07/Hőfogyasztás-2019.-december.xls": {
+    "id": "vsz-9d50201b63",
+    "karakter": 0,
+    "letoltve": "2026-12-11",
+    "meret": 62976,
+    "sha256": "290a1d6cbec33c2577f376cd28388dd91443063545baab8adaff7ece078c8d7d"
+  },
   "https://www.vszzrt.hu/wp-content/uploads/2020/07/Hőfogyasztás-2019.-február.xls": {
     "id": "vsz-8698931156",
     "karakter": 0,
@@ -636,6 +643,13 @@
     "meret": 74752,
     "sha256": "1b52325bbc92c73a4be58d40e8a2d3da09ddb72a84edda03bda1076c409e757f"
   },
+  "https://www.vszzrt.hu/wp-content/uploads/2020/07/Hőfogyasztás-2019.-május.xls": {
+    "id": "vsz-fa4c9d4586",
+    "karakter": 0,
+    "letoltve": "2026-12-11",
+    "meret": 65024,
+    "sha256": "58933aa15c47e866c8ce1428adf400e6739a5470438d2b3deb9fc25a88f1a9a4"
+  },
   "https://www.vszzrt.hu/wp-content/uploads/2020/07/Hőfogyasztás-2019.-március.xls": {
     "id": "vsz-11a79646ab",
     "karakter": 0,
@@ -643,12 +657,61 @@
     "meret": 73216,
     "sha256": "ecd662cf43c99a26b4295526673c03b22c71ab237cfefde77d211b16fdac0027"
   },
+  "https://www.vszzrt.hu/wp-content/uploads/2020/07/Hőfogyasztás-2019.-november.xls": {
+    "id": "vsz-518e4b4dce",
+    "karakter": 0,
+    "letoltve": "2026-12-11",
+    "meret": 64000,
+    "sha256": "79cd4bb9e903f973ac9111e607f6634c0928adc4b548d0c82cbc19869d411c3b"
+  },
+  "https://www.vszzrt.hu/wp-content/uploads/2020/07/Hőfogyasztás-2019.-október.xls": {
+    "id": "vsz-dc4b7d0867",
+    "karakter": 0,
+    "letoltve": "2026-12-11",
+    "meret": 64000,
+    "sha256": "f82a46914115925e592659422b988ed80372c0f71f97f99d9d94838f36ad61ba"
+  },
   "https://www.vszzrt.hu/wp-content/uploads/2020/07/Hőfogyasztás-2019.-április.xls": {
     "id": "vsz-b75adc2458",
     "karakter": 0,
     "letoltve": "2026-12-10",
     "meret": 73728,
     "sha256": "21c9b9d27efa6edbb49704314d092f85a5f2ba7a6abf19ac6c7ecc4735cb9059"
+  },
+  "https://www.vszzrt.hu/wp-content/uploads/2020/07/Hőfogyasztás-2020.-február.xls": {
+    "id": "vsz-bbd874ed4a",
+    "karakter": 0,
+    "letoltve": "2026-12-11",
+    "meret": 63488,
+    "sha256": "81c2739504b496795dee60b9797885f9c73defe10520aa2a82fdcbb319c0df01"
+  },
+  "https://www.vszzrt.hu/wp-content/uploads/2020/07/Hőfogyasztás-2020.-január.xls": {
+    "id": "vsz-e582cca408",
+    "karakter": 0,
+    "letoltve": "2026-12-11",
+    "meret": 63488,
+    "sha256": "33b02090106133bc3b05f93869ec4bd81a2c34c585de2a58f8818a3ce6bbaa4f"
+  },
+  "https://www.vszzrt.hu/wp-content/uploads/2020/07/Hőfogyasztás-2020.-május.xls": {
+    "id": "vsz-fb7e53c521",
+    "karakter": 0,
+    "letoltve": "2026-12-11",
+    "meret": 64000,
+    "sha256": "c68d3f6a64808bf68c9cf4afaab9bf4cc911f241ec95a2b1b1c415e6245417dd"
+  },
+  "https://www.vszzrt.hu/wp-content/uploads/2020/07/Hőfogyasztás-2020.-március.xls": {
+    "id": "vsz-cb1d3c2b4e",
+    "karakter": 0,
+    "letoltve": "2026-12-11",
+    "meret": 64512,
+    "sha256": "6632c7974c9520cccd2d0273f45bfcc0d342625828a03cdad2ee6cfe2a3dfe61"
+  },
+  "https://www.vszzrt.hu/wp-content/uploads/2020/07/Hőfogyasztás-2020.-április.xls": {
+    "id": "vsz-fd6a7a40ac",
+    "karakter": 0,
+    "letoltve": "2026-12-11",
+    "meret": 65536,
+    "sha256": "ccc93eeefbefdc48f60939d80ddcd22010ab94997eb87ef8a45c24645191c5c2"
   },
   "https://www.vszzrt.hu/wp-content/uploads/2020/07/Hőfogyasztás-összesítés-2016.10-2017.04.xls": {
     "id": "vsz-ee5a0e3ed2",
@@ -663,6 +726,13 @@
     "letoltve": "2026-12-10",
     "meret": 72192,
     "sha256": "881717b4af774bc917383a00e7bc812c66c9f4dd8112040c069b12f4bba6dc9f"
+  },
+  "https://www.vszzrt.hu/wp-content/uploads/2020/07/Hőfogyasztás-összesítés-2019.10.-2020.05..xls": {
+    "id": "vsz-e449980408",
+    "karakter": 0,
+    "letoltve": "2026-12-11",
+    "meret": 59392,
+    "sha256": "37f4c6a672b1f43bf92b44ea1f1b42d62d620e56efe86b766e2fc950c759f2b5"
   },
   "https://www.vszzrt.hu/wp-content/uploads/2020/07/Hőfogyasztás-összesítés2017.10-2018.04..xls": {
     "id": "vsz-30e4befcbf",
@@ -734,6 +804,55 @@
     "meret": 423271,
     "sha256": "27ac48566588510e9cd28d51e744bf723a292f742915f96d7cb1a9a7b4c78f40"
   },
+  "https://www.vszzrt.hu/wp-content/uploads/2021/04/Hokozpont-szolgaltato-2020.-December.pdf": {
+    "id": "vsz-5b14e11d80",
+    "karakter": 4283,
+    "letoltve": "2026-12-11",
+    "meret": 256817,
+    "sha256": "9bc97c772e1b7e9d8d7752b26b31da78619eb82a947166813839388b92c89399"
+  },
+  "https://www.vszzrt.hu/wp-content/uploads/2021/04/Hokozpont-szolgaltato-2020.-November.pdf": {
+    "id": "vsz-70fb753497",
+    "karakter": 4246,
+    "letoltve": "2026-12-11",
+    "meret": 255857,
+    "sha256": "73b37a4e76fb8e9f29e60ef8912fac29004f1556e8d6333d9ee7988ab38bf169"
+  },
+  "https://www.vszzrt.hu/wp-content/uploads/2021/04/Hokozpont-szolgaltato-2020.-Oktober.pdf": {
+    "id": "vsz-faef12034c",
+    "karakter": 4271,
+    "letoltve": "2026-12-11",
+    "meret": 260941,
+    "sha256": "95994a1302e9ece40dd796f28e9df0bcee2f4730205f18ddb8eb624de833f848"
+  },
+  "https://www.vszzrt.hu/wp-content/uploads/2021/05/Hokozpont-szolgaltato-2021.-Aprilis.pdf": {
+    "id": "vsz-d9421bd595",
+    "karakter": 4633,
+    "letoltve": "2026-12-11",
+    "meret": 256931,
+    "sha256": "a3abc54306041cbdf3a81a4e4ea3c833cdeec905775e9c4e9cf5b36971018576"
+  },
+  "https://www.vszzrt.hu/wp-content/uploads/2021/05/Hokozpont-szolgaltato-2021.-Februar.pdf": {
+    "id": "vsz-00f96e2abb",
+    "karakter": 4296,
+    "letoltve": "2026-12-11",
+    "meret": 255216,
+    "sha256": "401b349b6fa152b14af7fa7485ed07a54a74f6a91222503e099f30162dd05312"
+  },
+  "https://www.vszzrt.hu/wp-content/uploads/2021/05/Hokozpont-szolgaltato-2021.-Januar.pdf": {
+    "id": "vsz-09795a2fbf",
+    "karakter": 4288,
+    "letoltve": "2026-12-11",
+    "meret": 255417,
+    "sha256": "13ea43cc056fc761cbafb79c6b0d7f2d37dcaffe847a9271d989d7fc2a4d24d8"
+  },
+  "https://www.vszzrt.hu/wp-content/uploads/2021/05/Hokozpont-szolgaltato-2021.-Marcius.pdf": {
+    "id": "vsz-368657a381",
+    "karakter": 4271,
+    "letoltve": "2026-12-11",
+    "meret": 255990,
+    "sha256": "f50ff15b21d9c483c54255765e13f9ced0a219264f90dca73588dfd86cac2bc0"
+  },
   "https://www.vszzrt.hu/wp-content/uploads/2021/06/2020_evi_kozbeszerzesi_terv.pdf": {
     "id": "vsz-82bb108cac",
     "karakter": 1190,
@@ -797,12 +916,61 @@
     "meret": 132744,
     "sha256": "4461b636bae3862a3ce405bb15b48c7c966ab1cd09ffeb80d954a18f4179898c"
   },
+  "https://www.vszzrt.hu/wp-content/uploads/2022/02/Egyeb-panaszok-es-kozerdeku-bejelentesek.pdf": {
+    "id": "vsz-732ecf93af",
+    "karakter": 9111,
+    "letoltve": "2026-12-11",
+    "meret": 163917,
+    "sha256": "af72ac7e5efca79a333dd93089df09c28119be1fce85997bfdc8958c7c36383e"
+  },
   "https://www.vszzrt.hu/wp-content/uploads/2022/02/VSZ-Zrt_tavho-primer-energia-atalakitasi-tenyezo-es-megujulo-reszarany_2021.pdf": {
     "id": "vsz-4329308c70",
     "karakter": 4864,
     "letoltve": "2026-12-09",
     "meret": 174700,
     "sha256": "5ccaf55a0d21023623b1024954e2265e98c5b67fab08a52ddd729612b4e56fb8"
+  },
+  "https://www.vszzrt.hu/wp-content/uploads/2022/03/Hőközpont-szolgáltató-2020-2021.pdf": {
+    "id": "vsz-1e0841deda",
+    "karakter": 5285,
+    "letoltve": "2026-12-11",
+    "meret": 265120,
+    "sha256": "268b763bed4c74de833f1c2ead84564f59b755549742cb0871cdf09af99efbbe"
+  },
+  "https://www.vszzrt.hu/wp-content/uploads/2022/03/Hőközpont-szolgáltató-2021.-December.pdf": {
+    "id": "vsz-486953101f",
+    "karakter": 5246,
+    "letoltve": "2026-12-11",
+    "meret": 266414,
+    "sha256": "996faccf92afc86a97e08ae56f4b2846bc88ce0b7074eecacb2bd5d6b30a5eac"
+  },
+  "https://www.vszzrt.hu/wp-content/uploads/2022/03/Hőközpont-szolgáltató-2021.-November.pdf": {
+    "id": "vsz-ed12bccd60",
+    "karakter": 5233,
+    "letoltve": "2026-12-11",
+    "meret": 266148,
+    "sha256": "afee6b4b30c670fa33094ae9000b37daf5e2cb79d2cc59507abfe62aaea2b9c0"
+  },
+  "https://www.vszzrt.hu/wp-content/uploads/2022/03/Hőközpont-szolgáltató-2021.-Október.pdf": {
+    "id": "vsz-2e8cec5554",
+    "karakter": 5232,
+    "letoltve": "2026-12-11",
+    "meret": 269299,
+    "sha256": "d6125f545d4bf2135abcb4b481973c436937eab0a3ebc058bdb6917cf9f37c59"
+  },
+  "https://www.vszzrt.hu/wp-content/uploads/2022/03/Hőközpont-szolgáltató-2022.-Február.pdf": {
+    "id": "vsz-5176de4a74",
+    "karakter": 5251,
+    "letoltve": "2026-12-11",
+    "meret": 266145,
+    "sha256": "3214f83d770a07ed7079c8609adde844a99d05943ae92836b00cfb3eaaed394a"
+  },
+  "https://www.vszzrt.hu/wp-content/uploads/2022/03/Hőközpont-szolgáltató-2022.-Január.pdf": {
+    "id": "vsz-4b7af50ca0",
+    "karakter": 5244,
+    "letoltve": "2026-12-11",
+    "meret": 266100,
+    "sha256": "a4437a42dab765ac8137a1955419c9658d85b4e575293c472438430ed19ceef8"
   },
   "https://www.vszzrt.hu/wp-content/uploads/2022/06/2021_KC_KONYVVIZSGALOI_JELENTES_VSZ_Nonprofit_ZRT.pdf": {
     "id": "vsz-d6748cf080",
@@ -817,6 +985,69 @@
     "letoltve": "2026-12-10",
     "meret": 63800,
     "sha256": "612869293b6c6538e4d68d28e728bd170805ce019ed68ee4fff494eadb023069"
+  },
+  "https://www.vszzrt.hu/wp-content/uploads/2022/06/Hőközpont-szolgáltató-2021.-December.pdf": {
+    "id": "vsz-c229647ae1",
+    "karakter": 5246,
+    "letoltve": "2026-12-11",
+    "meret": 266414,
+    "sha256": "996faccf92afc86a97e08ae56f4b2846bc88ce0b7074eecacb2bd5d6b30a5eac"
+  },
+  "https://www.vszzrt.hu/wp-content/uploads/2022/06/Hőközpont-szolgáltató-2021.-November.pdf": {
+    "id": "vsz-b29cf0edea",
+    "karakter": 5233,
+    "letoltve": "2026-12-11",
+    "meret": 266148,
+    "sha256": "afee6b4b30c670fa33094ae9000b37daf5e2cb79d2cc59507abfe62aaea2b9c0"
+  },
+  "https://www.vszzrt.hu/wp-content/uploads/2022/06/Hőközpont-szolgáltató-2021.-Október.pdf": {
+    "id": "vsz-1b07df5000",
+    "karakter": 5232,
+    "letoltve": "2026-12-11",
+    "meret": 269299,
+    "sha256": "d6125f545d4bf2135abcb4b481973c436937eab0a3ebc058bdb6917cf9f37c59"
+  },
+  "https://www.vszzrt.hu/wp-content/uploads/2022/06/Hőközpont-szolgáltató-2021.-Szeptember-2022.-Május-teljes-idény-1.pdf": {
+    "id": "vsz-fbd61c9f74",
+    "karakter": 5362,
+    "letoltve": "2026-12-11",
+    "meret": 266072,
+    "sha256": "804877872a7f89fbcabcd4e5f66f5174343ae67ad748b0f36b67303c0403cff0"
+  },
+  "https://www.vszzrt.hu/wp-content/uploads/2022/06/Hőközpont-szolgáltató-2022.-Április.pdf": {
+    "id": "vsz-77625e7f5e",
+    "karakter": 5245,
+    "letoltve": "2026-12-11",
+    "meret": 266135,
+    "sha256": "5befb4e01190b3d23b24e498938be05960e2711612aa42ee12d7f6ba9489c457"
+  },
+  "https://www.vszzrt.hu/wp-content/uploads/2022/06/Hőközpont-szolgáltató-2022.-Február.pdf": {
+    "id": "vsz-9052cfa0ea",
+    "karakter": 5251,
+    "letoltve": "2026-12-11",
+    "meret": 266145,
+    "sha256": "3214f83d770a07ed7079c8609adde844a99d05943ae92836b00cfb3eaaed394a"
+  },
+  "https://www.vszzrt.hu/wp-content/uploads/2022/06/Hőközpont-szolgáltató-2022.-Január.pdf": {
+    "id": "vsz-dc449b84f8",
+    "karakter": 5244,
+    "letoltve": "2026-12-11",
+    "meret": 266100,
+    "sha256": "a4437a42dab765ac8137a1955419c9658d85b4e575293c472438430ed19ceef8"
+  },
+  "https://www.vszzrt.hu/wp-content/uploads/2022/06/Hőközpont-szolgáltató-2022.-Május.pdf": {
+    "id": "vsz-b1ff313305",
+    "karakter": 5117,
+    "letoltve": "2026-12-11",
+    "meret": 265780,
+    "sha256": "694fda2d76fcd629c3a0727c25a61c3b0c7f8b1a5d9b4d71d0fabe98da03cca3"
+  },
+  "https://www.vszzrt.hu/wp-content/uploads/2022/06/Hőközpont-szolgáltató-2022.-Március.pdf": {
+    "id": "vsz-c9abed62ae",
+    "karakter": 5255,
+    "letoltve": "2026-12-11",
+    "meret": 266387,
+    "sha256": "6869283cf00f685f25991f2bd7c14ea7a30fd41e74f34dba0fc29f300edca14e"
   },
   "https://www.vszzrt.hu/wp-content/uploads/2022/06/Hulladekszallitasi-feladatok-ellatasa-osszegzes.pdf": {
     "id": "vsz-537fe6e172",
@@ -979,6 +1210,62 @@
     "meret": 101274,
     "sha256": "9bb1c741836c60360155aded6447c58947b4e49b2780c51ba6d4ac027ba92831"
   },
+  "https://www.vszzrt.hu/wp-content/uploads/2023/06/Hokozpont-szolgaltato-2022.-december.pdf": {
+    "id": "vsz-4725b1f315",
+    "karakter": 4687,
+    "letoltve": "2026-12-11",
+    "meret": 257893,
+    "sha256": "ab8ac68dd8f0958c155d0e9a148ba35a390de92c158aeb6c51a29cb60d68b14e"
+  },
+  "https://www.vszzrt.hu/wp-content/uploads/2023/06/Hokozpont-szolgaltato-2022.-november.pdf": {
+    "id": "vsz-59d76ab039",
+    "karakter": 4668,
+    "letoltve": "2026-12-11",
+    "meret": 257608,
+    "sha256": "d392d92b5b807b3471bb22e57fd26542bcdd410c2e50ce57b666501bc6909dc1"
+  },
+  "https://www.vszzrt.hu/wp-content/uploads/2023/06/Hokozpont-szolgaltato-2022.-oktober.pdf": {
+    "id": "vsz-f890d1888f",
+    "karakter": 4649,
+    "letoltve": "2026-12-11",
+    "meret": 256958,
+    "sha256": "a7e55cd2dbf58cfda138da8d1ac0067f4654428454d62b960e07994547ada080"
+  },
+  "https://www.vszzrt.hu/wp-content/uploads/2023/06/Hokozpont-szolgaltato-2023.-aprilis.pdf": {
+    "id": "vsz-135ab999ab",
+    "karakter": 4689,
+    "letoltve": "2026-12-11",
+    "meret": 257619,
+    "sha256": "bf08661b0f1bee891a842e18a714772f46862d33a17cc2ab9ab9614d04ef7286"
+  },
+  "https://www.vszzrt.hu/wp-content/uploads/2023/06/Hokozpont-szolgaltato-2023.-februar.pdf": {
+    "id": "vsz-6532a216eb",
+    "karakter": 4695,
+    "letoltve": "2026-12-11",
+    "meret": 257616,
+    "sha256": "fe7d4e5ce06be02ffcfc4c1bb808a16a5aebd5028cc63be85970bc757d692a64"
+  },
+  "https://www.vszzrt.hu/wp-content/uploads/2023/06/Hokozpont-szolgaltato-2023.-januar.pdf": {
+    "id": "vsz-3bdc60a9d5",
+    "karakter": 4687,
+    "letoltve": "2026-12-11",
+    "meret": 257601,
+    "sha256": "75f2466540abeffdf3e11e4e0cd61184416ca2ab3a1631193e0b4492ac8b3577"
+  },
+  "https://www.vszzrt.hu/wp-content/uploads/2023/06/Hokozpont-szolgaltato-2023.-majus.pdf": {
+    "id": "vsz-825cdc8485",
+    "karakter": 4630,
+    "letoltve": "2026-12-11",
+    "meret": 257380,
+    "sha256": "1cc820743acc673550b1d24229a26b944937de75f65724b05158e423a4618f76"
+  },
+  "https://www.vszzrt.hu/wp-content/uploads/2023/06/Hokozpont-szolgaltato-2023.-marcius.pdf": {
+    "id": "vsz-eb9cc9d6b0",
+    "karakter": 4690,
+    "letoltve": "2026-12-11",
+    "meret": 257748,
+    "sha256": "f5123b9c57647af85c79763c62a6329d699e141c9ac34245163abd72b00c2a8c"
+  },
   "https://www.vszzrt.hu/wp-content/uploads/2023/06/Szentendre-energetikai-szakreferensi-osszefoglalo-jelentes_2022.pdf": {
     "id": "vsz-07cbd325f4",
     "karakter": 14688,
@@ -1126,12 +1413,96 @@
     "meret": 315888,
     "sha256": "0513e7075b4de88beedc0af17b85cbd70a9d7ab4d5d99ba44c38c1e522649db7"
   },
+  "https://www.vszzrt.hu/wp-content/uploads/2024/03/Hokozpont-szolgaltato-2023.-december.pdf": {
+    "id": "vsz-0135f54808",
+    "karakter": 4738,
+    "letoltve": "2026-12-11",
+    "meret": 257237,
+    "sha256": "10640477ae6d1acdb3dd2cbf139730376fd1103c972cbcbceeb80b837d7ad417"
+  },
+  "https://www.vszzrt.hu/wp-content/uploads/2024/03/Hokozpont-szolgaltato-2023.-november.pdf": {
+    "id": "vsz-20bb7aece2",
+    "karakter": 4719,
+    "letoltve": "2026-12-11",
+    "meret": 258087,
+    "sha256": "0a0ef9cfcfce62030ea1ebd2abacfe4794b20808e8c2642c5b36e4ab8601b84e"
+  },
+  "https://www.vszzrt.hu/wp-content/uploads/2024/03/Hokozpont-szolgaltato-2023.-oktober.pdf": {
+    "id": "vsz-0e30789088",
+    "karakter": 4663,
+    "letoltve": "2026-12-11",
+    "meret": 257459,
+    "sha256": "7b35658e4ca88524486ea11be03b4a0f4b6db3925f2aac7cb178814856eb51d7"
+  },
+  "https://www.vszzrt.hu/wp-content/uploads/2024/03/Hokozpont-szolgaltato-2024.-februar-1.pdf": {
+    "id": "vsz-ebdbe1fe1c",
+    "karakter": 4002,
+    "letoltve": "2026-12-11",
+    "meret": 239509,
+    "sha256": "8252fe9eca46e461750f9563b3bdcec8f12f3eab40b483204113946297f3a07b"
+  },
+  "https://www.vszzrt.hu/wp-content/uploads/2024/03/Hokozpont-szolgaltato-2024.-januar-1.pdf": {
+    "id": "vsz-cde9f81c28",
+    "karakter": 4113,
+    "letoltve": "2026-12-11",
+    "meret": 241697,
+    "sha256": "eb482d14ba2f84c6fcc9b5e48e8b08d9635836f8bd5a0696ba0e62e6e0651ac9"
+  },
+  "https://www.vszzrt.hu/wp-content/uploads/2024/03/I.-Az-elozo-ket-uzleti-evben-tavhoszolgaltatassal-kapcsolatban-elert-az-eredmeny-kimutatas-2022-2023.pdf": {
+    "id": "vsz-96c749c961",
+    "karakter": 2270,
+    "letoltve": "2026-12-11",
+    "meret": 89296,
+    "sha256": "98c73b72253c7de93dd8d7c800563573c189504421ddfe9323c804b63595f411"
+  },
+  "https://www.vszzrt.hu/wp-content/uploads/2024/03/II.-Az-elozo-ket-uzleti-evben-biztositott-tavhoszolgaltatas-koltsegeire-vonatkozo-informaciok-2022-2023.pdf": {
+    "id": "vsz-b2ae351667",
+    "karakter": 2075,
+    "letoltve": "2026-12-11",
+    "meret": 102291,
+    "sha256": "999e077bc2db8e1022bfd7380c1e7a5d882b9feeca1b80791012622299504ddd"
+  },
+  "https://www.vszzrt.hu/wp-content/uploads/2024/03/III.-Az-elozo-ket-uzleti-evi-teljesitmeny-gazdalkodasra-vonatkozo-informaciok-2022-2023.pdf": {
+    "id": "vsz-1d208e455d",
+    "karakter": 314,
+    "letoltve": "2026-12-11",
+    "meret": 68092,
+    "sha256": "a6426dbcdc5ce619ea99596553235a516c52f8a963b23a96a720a97e12b02fa6"
+  },
+  "https://www.vszzrt.hu/wp-content/uploads/2024/03/IV.-Tamogatott-jogi-szemelyek-neve-2022-2023.pdf": {
+    "id": "vsz-323f6f927e",
+    "karakter": 257,
+    "letoltve": "2026-12-11",
+    "meret": 56957,
+    "sha256": "720dd4bd5fe31f6f1afdcd260d01d601bc120f23b5ada90e20732c502c184d72"
+  },
+  "https://www.vszzrt.hu/wp-content/uploads/2024/03/V.-Az-elozo-ket-uzleti-evben-aktivalt-a-szolgaltato-tulajdonaban-levo-beruhazasok-2022-2023.pdf": {
+    "id": "vsz-20f0ff4f7d",
+    "karakter": 695,
+    "letoltve": "2026-12-11",
+    "meret": 105751,
+    "sha256": "0b81de17e8a004e7a0c882e3f7625d0b470eb6dd6d3fad693f92f9f7c58e25f5"
+  },
   "https://www.vszzrt.hu/wp-content/uploads/2024/04/XI.-Elszamolasi-meresek-helyet-jelento-hokozpontokban-elszamolt-koltseg-2022-MEKH.pdf": {
     "id": "vsz-740003d400",
     "karakter": 3041,
     "letoltve": "2026-12-09",
     "meret": 125723,
     "sha256": "1a28af9dcc5e0b28358b6cc11dc9bec253b4874527b650fe9de1349c2eafac4e"
+  },
+  "https://www.vszzrt.hu/wp-content/uploads/2024/05/Hokozpont-szolgaltato-2024.-aprilis.pdf": {
+    "id": "vsz-0c3f726a48",
+    "karakter": 4705,
+    "letoltve": "2026-12-11",
+    "meret": 170045,
+    "sha256": "cfddb6322bc73e16a0960a679361bc5c6b77f6f52338016b925820dfc489ef44"
+  },
+  "https://www.vszzrt.hu/wp-content/uploads/2024/05/Hokozpont-szolgaltato-2024.-marcius.pdf": {
+    "id": "vsz-ac292c2070",
+    "karakter": 4729,
+    "letoltve": "2026-12-11",
+    "meret": 170382,
+    "sha256": "3456486915a602031ee23326dc7f37ba5b20562636cc7f8a2a6847ec344dcddb"
   },
   "https://www.vszzrt.hu/wp-content/uploads/2024/05/Szentendre-energetikai-szakreferensi-osszefoglalo-jelentes_2023.pdf": {
     "id": "vsz-d4d4b02c16",
@@ -1140,6 +1511,13 @@
     "meret": 683863,
     "sha256": "8bde0def93babb147128c020c554dad8ecf8d52b284dec00470214f9a5d3810a"
   },
+  "https://www.vszzrt.hu/wp-content/uploads/2024/06/Hokozpont-szolgaltato-2024.-majus.pdf": {
+    "id": "vsz-d6e75a5933",
+    "karakter": 4654,
+    "letoltve": "2026-12-11",
+    "meret": 255162,
+    "sha256": "c94b652077c01da6d944547317b723967cade9447a55dd5d94605ad3c63fecd5"
+  },
   "https://www.vszzrt.hu/wp-content/uploads/2024/07/Etkezetes_adatkezelesi-tajekoztato-es-folyamatleiras20240708.pdf": {
     "id": "vsz-cbe238948c",
     "karakter": 19676,
@@ -1147,12 +1525,47 @@
     "meret": 203016,
     "sha256": "b4cbc9c44e8a813cee4e6efe2422456dee101fedf3bdaa2c46a3b6436b0967c7"
   },
+  "https://www.vszzrt.hu/wp-content/uploads/2024/07/Hokozpont-szolgaltato-2022-2023.-teljes-ideny.pdf": {
+    "id": "vsz-030570195d",
+    "karakter": 4810,
+    "letoltve": "2026-12-11",
+    "meret": 264189,
+    "sha256": "3070058237d0a44a0baf557c5a6591a3a24e324ac183077c084cb0dcc04e2340"
+  },
+  "https://www.vszzrt.hu/wp-content/uploads/2024/07/Hokozpont-szolgaltato-2023-2024.-teljes-ideny.pdf": {
+    "id": "vsz-bddf22b1d2",
+    "karakter": 4803,
+    "letoltve": "2026-12-11",
+    "meret": 256457,
+    "sha256": "9be20cabfa4da06919c02ffb8df1ac1f35064da36e2dce54385fa39151020c78"
+  },
   "https://www.vszzrt.hu/wp-content/uploads/2024/10/Idopontfoglalo_adatkezelesi-tajekoztato-es-folyamatleiras_20241015.pdf": {
     "id": "vsz-e5300b24c6",
     "karakter": 18454,
     "letoltve": "2026-12-10",
     "meret": 245418,
     "sha256": "e1b4d6a81789bd40683ee88e8519def895768b5a438ab9478039438f09bd8bc2"
+  },
+  "https://www.vszzrt.hu/wp-content/uploads/2025/01/Hokozpont-szolgaltato-2024.-december.pdf": {
+    "id": "vsz-8195a4dfc0",
+    "karakter": 4687,
+    "letoltve": "2026-12-11",
+    "meret": 216780,
+    "sha256": "624847e34254b67652a43dda3414837caca377627cf9847f08f9aa3678a13dc7"
+  },
+  "https://www.vszzrt.hu/wp-content/uploads/2025/01/Hokozpont-szolgaltato-2024.-november.pdf": {
+    "id": "vsz-487ed566d5",
+    "karakter": 4670,
+    "letoltve": "2026-12-11",
+    "meret": 216665,
+    "sha256": "ae789287c392d2578785cfd4c6be926f95d3109e8d56b17e5494b2b3690560d1"
+  },
+  "https://www.vszzrt.hu/wp-content/uploads/2025/01/Hokozpont-szolgaltato-2024.-oktober.pdf": {
+    "id": "vsz-21632b69ff",
+    "karakter": 4721,
+    "letoltve": "2026-12-11",
+    "meret": 216944,
+    "sha256": "43f36f0e9b2e8c06f0312b0733fcf9ed8b48cb4510ba8d8619bd6cbb95ec0514"
   },
   "https://www.vszzrt.hu/wp-content/uploads/2025/05/Szentendre-energetikai-szakreferensi-osszefoglalo-jelentes_2024.pdf": {
     "id": "vsz-35e4208d7e",
@@ -1209,6 +1622,13 @@
     "letoltve": "2026-12-09",
     "meret": 991608,
     "sha256": "f1916fa40b10fedbfe499367c74726939dd6de8e9927affcf63f2520d7ed6c2c"
+  },
+  "https://www.vszzrt.hu/wp-content/uploads/2026/02/eves_jelentes_2025.pdf": {
+    "id": "vsz-dcfd827e17",
+    "karakter": 6492,
+    "letoltve": "2026-12-11",
+    "meret": 67649,
+    "sha256": "92f96122b60d736b6b3451917371e4e3eaa7837d6853349ebae0002d8cd9131d"
   },
   "https://www.vszzrt.hu/wp-content/uploads/2026/05/Szentendre-energetikai-szakreferensi-osszefoglalo-jelentes_2025.pdf": {
     "id": "vsz-a30e1ec9a2",

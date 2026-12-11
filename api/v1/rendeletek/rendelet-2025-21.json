@@ -2,6 +2,10 @@
   "cim": "Szentendre Város Önkormányzata Képviselő-testületének 21/2025. (IX. 30.) önkormányzati rendelete a változtatási tilalom elrendeléséről szóló 11/2023 (V. 3.) önkormányzati rendelet hatályon kívül helyezéséről",
   "datum": "2025-09-30",
   "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2025-2/",
+  "hatalyba_lep": "2025-10-01",
+  "hatalyon_kivul_helyezi": [
+    "11/2023"
+  ],
   "id": "rendelet-2025-21",
   "mellekletek": [],
   "szam": "21/2025",

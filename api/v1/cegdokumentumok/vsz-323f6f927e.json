@@ -12,12 +12,12 @@
   "oldal_modositva": "2025-07-15",
   "pont": "távhő",
   "szam": "2023",
-  "szoveg": "",
+  "szoveg": "Sorszám Szervezet neve Mértékegység 2022. évi 2023. évi\n1. 0 ezer Ft 0 0\n2. 0 ezer Ft 0 0\n3. 0 ezer Ft 0 0\nÖnkormányzati tulajdonban levő távhőszolgáltatók esetén az előző két \nüzleti évben támogatott jogi személyek neve és a támogatás összege:\nIV. táblázat\n",
   "temak": [
     "VSZ",
     "távhő"
   ],
   "tipus": "cegdok",
   "url": "https://www.vszzrt.hu/wp-content/uploads/2024/03/IV.-Tamogatott-jogi-szemelyek-neve-2022-2023.pdf",
-  "van_szoveg": false
+  "van_szoveg": true
 }

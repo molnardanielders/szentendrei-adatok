@@ -1,0 +1,126 @@
+HŐKÖZPONTOKBAN és HŐFOGADÓKNÁL MÉRT HÖFELHASZNÁLÁS 
+2024. február
+mérőállás mérőállás
+KK-i intéz-
+mények
+db  GJ  GJ  GJ  GJ
+A Széchenyi tér 29-30-31
+kétcsöves 
+termoszelepes 41 5 829,17 2 783 2 902 119
+B Széchenyi tér 32-33
+kétcsöves 
+termoszelepes 28 3 979,48 9 560 9 687 127
+C Széchenyi tér 19-20-21
+kétcsöves 
+termoszelepes hőszigetelés 42 5 969,24 1 866 1 941 75
+D I Széchenyi tér 16-17-18
+kétcsöves 
+termoszelepes hőszigetelés 42 5 969,22 2 056 2 146 90
+D II Széchenyi tér 13-14-15 kétcsöves hőszigetelés 42 5 969,23 2 775 2 853 78
+E Széchenyi tér 11-12 kétcsöves hőszigetelés 28 3 979,48 2 042 2 090 48
+F Széchenyi tér 8-9-10 kétcsöves 42 6 020,92 2 698 2 820 122
+G Széchenyi tér 2-7 kétcsöves 78 9 826,92 3 420 3 760 340
+H Hamvas Béla u. 11-15 kétcsöves 33 4 147,21 1 358 1 455 97
+I Hamvas Béla u.  3-9 kétcsöves 56 7 057,53 8 900 9 039 139
+J Hamvas Béla u. 20-30 kétcsöves 60 7 538,85 2 224 2 403 179
+K Hamvas Béla u. 42-48
+kétcsöves 
+termoszelepes 32 4 006,13 4 669 4 768 99
+L Hamvas Béla u. 32-40
+kétcsöves 
+termoszelepes hőszigetelés 55 6 916,81 4 958 5 064 106
+M Hamvas Béla u. 12-18
+kétcsöves 
+termoszelepes hőszigetelés 56 7 057,87 1 183 1 269 86
+N Hamvas Béla u.  2-10 kétcsöves hőszigetelés 80 8 494,36 5 574 5 681 107
+Óvoda (almérő) kétcsöves 1 543,00 1 647 1 669 22
+Óvoda (almérő 2) Konténer kétcsöves 207,00 345 354 9
+kétcsöves 3 927,00 4 789 4 889 69
+Kondor Béla u. 26 kétcsöves 23 3 861,60 4 810 4 879 69
+Kondor Béla u. 3. kétcsöves hőszigetelés 8 1 264,80 1 107 1 128 21
+Kondor Béla u. 5. kétcsöves hőszigetelés 8 1 264,80 1 030 1 047 17
+Kondor Béla u. 7. kétcsöves hőszigetelés 8 1 264,80 1 298 1 321 23
+Kondor Béla u. 9. kétcsöves hőszigetelés 8 1 264,80 1 097 1 130 33
+Kondor Béla u. 11. kétcsöves hőszigetelés 8 1 264,80 1 281 1 306 25
+Kondor Béla u. 13. kétcsöves hőszigetelés 8 1 256,71 1 257 1 282 25
+Kálvária u. 57. kétcsöves hőszigetelés 8 1 264,80 1 488 1 516 28
+Kálvária u. 59 kétcsöves 8 1 264,80 2 073 2 102 29
+Kálvária u. 61. kétcsöves 8 1 264,80 1 634 1 666 32
+Kálvária u. 65. kétcsöves hőszigetelés 8 1 264,80 1 110 1 131 21
+Kálvária u. 67. kétcsöves hőszigetelés 8 1 264,80 1 030 1 047 17
+A2 Károly u. 24-34. egycsöves 85 11 989,00 8 535 8 769 234
+B2 Károly u. 16-22. egycsöves hőszigetelés 60 8 258,67 2 527 2 596 69
+C2 Károly u. 2-14. egycsöves 99 14 715,00 11 042 11 470 428
+Radnóti u. 1. kétcsöves hőszigetelés 6 1 078,35 1 071 1 092 17
+Radnóti u. 2.
+kétcsöves 
+termoszelepes 6 972,77 1 927 1 959 28
+Radnóti u. 3.
+kétcsöves 
+termoszelepes hőszigetelés 9 1 339,72 772 790 18
+Radnóti u. 4.
+kétcsöves 
+termoszelepes hőszigetelés 9 1 352,43 1 075 1 096 21
+Radnóti u. 5.
+kétcsöves 
+termoszelepes 9 1 432,58 1 986 2 025 39
+Radnóti u. 6. kétcsöves 
+termoszelepes hőszigetelés 8 1 359,89 1 773 1 800 27
+Radnóti u. 7.
+kétcsöves 
+termoszelepes hőszigetelés 9 1 380,67 1 085 1 106 21
+Radnóti u. 8. kétcsöves hőszigetelés 8 1 230,85 1 374 1 400 22
+Radnóti u. 9. kétcsöves 9 1 372,67 2 339 2 384 45
+Radnóti u. 10.
+kétcsöves 
+termoszelepes 10 1 563,35 1 956 1 990 34
+Radnóti u. 11.
+kétcsöves 
+termoszelepes hőszigetelés 9 1 480,88 1 079 1 098 19
+Radnóti u. 12.
+kétcsöves 
+termoszelepes 9 1 371,13 1 611 1 638 27
+Radnóti u. 13.
+kétcsöves 
+termoszelepes hőszigetelés 9 1 377,64 1 138 1 159 21
+Radnóti u. 14.
+kétcsöves 
+termoszelepes 9 1 400,08 243 261 18
+Radnóti u. 15.
+kétcsöves 
+termoszelepes 9 1 455,14 1 416 1 442 26
+E2 Fehérviz 2-8 egycsöves hőszigetelés 60 8 358,80 3 479 3 578 99
+F2 Fehérvíz utca 20-30 egycsöves termofejes szelep új 
+hőcserélő 83 11 920,90 6 595 6 808 213
+D3 Fehérvíz utca 10-18 egycsöves 70 10 017,91 8 163 8 431 268
+kétcsöves 21 011,00 16 431 16 735 304
+kétcsöves 2 156,00 1 429 1 476 47
+Barcsay Általános Iskola 
+R   
+(M,N,O)
+A32
+A32
+ III. ÜTEM
+Bölcsőde (főmérő)
+II.   Ü T  E  M
+II.   Ü T  E  M I.   Ü T  E  MIII.   Ü T  E  M
+Lászlótelepi Óvoda (Forfa)
+MÉRT Hőfogyasztások
+fogyasztás
+I. ÜTEM
+Fűtési 
+rendszer
+nem 
+lakossági
+Helyszínek
+lakosságizáró 
+ADATOK
+CÍM légtérfogat
+m3
+műszaki 
+változás, 
+jellemzők
+előző laká-sok 
+száma
+HŐKÖZPONT 
+betűJELE

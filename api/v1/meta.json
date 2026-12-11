@@ -1,6 +1,6 @@
 {
   "cegdokumentumok": 281,
-  "cegdokumentumok_szoveggel": 118,
+  "cegdokumentumok_szoveggel": 168,
   "forrasok": [
     "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2004-2/",
     "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2005-2/",
@@ -60,11 +60,11 @@
     "https://szentendre.hu/varoshaza/varosi-intezmenyek/koltsegvetesi-szervek",
     "vszzrt.hu"
   ],
-  "frissitve": "2026-12-10T05:03:38+00:00",
+  "frissitve": "2026-12-11T05:16:42+00:00",
   "hatalyos": 56,
   "hatalyos_szoveggel": 56,
   "hatarozatok": 8490,
-  "hatarozatok_szoveggel": 331,
+  "hatarozatok_szoveggel": 730,
   "licenc": "Az adattár adatai CC BY 4.0 licenccel, a forrás megjelölésével szabadon felhasználhatók; a kód licence EUPL-1.2.",
   "licenc_adat": "CC-BY-4.0",
   "licenc_kod": "EUPL-1.2",
@@ -72,7 +72,7 @@
   "rendeletek": 987,
   "teljes_szoveggel": 953,
   "tervezetek": 2,
-  "ulesanyagok": 3058,
-  "ulesanyagok_szoveggel": 3058,
+  "ulesanyagok": 4041,
+  "ulesanyagok_szoveggel": 4041,
   "verzio": "0.3.0"
 }

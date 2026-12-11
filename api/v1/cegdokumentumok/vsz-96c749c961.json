@@ -12,12 +12,12 @@
   "oldal_modositva": "2025-07-15",
   "pont": "távhő",
   "szam": "2023",
-  "szoveg": "",
+  "szoveg": "Sorszám Megnevezés Mértékegy\nség 2022.évi 2023.évi\n1. A fűtési időszak \nátlaghőmérséklete °C 14,06 14,31\n2. Lakossági felhasználók számára \nértékesített fűtési célú hő GJ 33 207 29 607\n3.\nLakossági felhasználók számára \nértékesített használati melegvíz \nfelmelegítésére felhasznált hő\nGJ 11 585 11 142\n5. Egyéb felhasználók számára \nértékesített hő GJ 10 042 11 060\n6. Értékesített villamos energia \nmennyisége, MWh 0 0\n7.\nLakossági felhasználók \nlegalacsonyabb éves fűtési \nhőfogyasztással rendelkező \ntizedének átlagos éves fajlagos \nfogyasztása\nMJ/légm3 116 141\n8.\nLakossági felhasználók \nlegmagasabb éves fűtési \nhőfogyasztással rendelkező \ntizedének átlagos éves fajlagos \nfogyasztása\nMJ/légm3 253 280\n9.\nLakossági felhasználók számára \nkiszámlázott fűtési célú hő \nértékesítéséből származó fűtési \nés melegvíz együttes alapdíj\nezer Ft 70 005 70 005\n10.\nLakossági felhasználók számára \nkiszámlázott használati \nmelegvíz alapdíj\nezer Ft 0,0 0,0\n11.\nLakossági felhasználóktól \nszármazó, fűtési célra \nértékesített hő mennyiségétől \nfüggő árbevétel\nezer Ft 95 669 85 240\n12.\nLakossági felhasználóktól, \nhasználati melegvíz \nértékesítésből származó, az \nértékesített hő mennyiségétől \nfüggő árbevétel, víz- és \ncsatornadíj nélkül\nezer Ft 33 353 32 115\nAz előző két üzleti évben távhőszolgáltatással kapcsolatban elért, az eredmény-\nkimutatásban szereplő árbevételre és egyéb bevételekre vonatkozó információk (a \nfelhasználóhoz legközelebb eső felhasználási mérő alapján):\nI. táblázat\f13.\nEgyéb felhasználóktól, hő \nértékesítésből származó, az \nértékesített hő mennyiségétől \nfüggetlen árbevétel\nezer Ft 25 560 25 560\n14.\nEgyéb felhasználóktól, hő \nértékesítésből származó, az \nértékesített hő mennyiségétől \nfüggő árbevétel\nezer Ft 185 142 251 946\n15. Villamosenergia-értékesítésből \nszármazó árbevétel ezer Ft 0\n16.\nA távhőszolgáltató nevén \nnyilvántartott, vízmérőn mért \nvíz- és csatornadíjból származó \nárbevétel (továbbszámlázott)\nezer Ft 22 409 21 657\n17. Központi költségvetésből \nszármazó állami támogatások ezer Ft 992 120 899 833\n18. Helyi önkormányzattól kapott \ntámogatások ezer Ft 0 0\n19. Egyéb támogatások (távhő) ezer Ft 0 0\n20. Egyéb árbevétel és egyéb \nbevétel ezer Ft 15 878 15 594\n21. Árbevétel és egyéb bevétel \nösszesen ezer Ft 1 440 135 1 401 950\n",
   "temak": [
     "VSZ",
     "távhő"
   ],
   "tipus": "cegdok",
   "url": "https://www.vszzrt.hu/wp-content/uploads/2024/03/I.-Az-elozo-ket-uzleti-evben-tavhoszolgaltatassal-kapcsolatban-elert-az-eredmeny-kimutatas-2022-2023.pdf",
-  "van_szoveg": false
+  "van_szoveg": true
 }

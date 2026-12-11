@@ -12,12 +12,12 @@
   "oldal_modositva": "2025-07-15",
   "pont": "távhő",
   "szam": "2023",
-  "szoveg": "",
+  "szoveg": "Sorszám Megnevezés Mértékegység 2022.évi 2023.évi\n1. Lekötött földgáz \nteljesítmény mn3/h 910 910\n2.\nAz adott évben \nmaximálisan igénybe \nvett földgáz \nteljesítmény\nmn3/h\n780 650\n3.\nMaximális \ntávhőteljesítmény \nigény\nMW\n8 7,6\nAz előző két üzleti évi teljesítmény gazdálkodásra vonatkozó információk:\nIII. táblázat\n",
   "temak": [
     "VSZ",
     "távhő"
   ],
   "tipus": "cegdok",
   "url": "https://www.vszzrt.hu/wp-content/uploads/2024/03/III.-Az-elozo-ket-uzleti-evi-teljesitmeny-gazdalkodasra-vonatkozo-informaciok-2022-2023.pdf",
-  "van_szoveg": false
+  "van_szoveg": true
 }

@@ -1,0 +1,155 @@
+HŐKÖZPONTOKBAN és HŐFOGADÓKNÁL MÉRT HÖFELHASZNÁLÁS 
+2023. március
+mérőállás mérőállás
+KK-i intéz-mények
+db  GJ  GJ  GJ  GJ
+A Széchenyi tér 29-30-31
+kétcsöves 
+termoszelepes 41 5 829,17 1 932 2 049 117
+B Széchenyi tér 32-33
+kétcsöves 
+termoszelepes 28 3 979,48 8 599 8 742 143
+C Széchenyi tér 19-20-21
+kétcsöves 
+termoszelepes hőszigetelés 42 5 969,24 1 336 1 422 86
+D I Széchenyi tér 16-17-18
+kétcsöves 
+termoszelepes hőszigetelés 42 5 969,22 1 434 1 526 92
+D II Széchenyi tér 13-14-15 kétcsöves hőszigetelés 42 5 969,23 2 223 2 299 76
+E Széchenyi tér 11-12 kétcsöves hőszigetelés 28 3 979,48 1 683 1 737 54
+F Széchenyi tér 8-9-10 kétcsöves 42 6 020,92 1 856 1 979 123
+265 19 063 19 754 691
+G Széchenyi tér 2-7 kétcsöves 78 9 826,92 1 549 1 839 290
+H Hamvas Béla u. 11-15 kétcsöves 33 4 147,21 655 761 106
+I Hamvas Béla u.  3-9 kétcsöves 56 7 057,53 7 950 8 092 142
+J Hamvas Béla u. 20-30 kétcsöves 60 7 538,85 1 076 1 245 169
+K Hamvas Béla u. 42-48
+kétcsöves 
+termoszelepes 32 4 006,13 3 981 4 081 100
+L Hamvas Béla u. 32-40
+kétcsöves 
+termoszelepes hőszigetelés 55 6 916,81 4 269 4 364 95
+M Hamvas Béla u. 12-18
+kétcsöves 
+termoszelepes hőszigetelés 56 7 057,87 581 667 86
+Hamvas Béla u.  2-10 kétcsöves hőszigetelés 80 8 494,36 95,96
+ABC kétcsöves hőszigetelés 1 590,60 17,97
+Meli-Meli kétcsöves hőszigetelés 537,03 6,07
+hőszigetelés 120
+Óvoda (almérő) kétcsöves 1 543,00 1 492 1 513 21
+Óvoda (almérő 2) Konténer kétcsöves 207,00 295 301 6
+kétcsöves 3 927,00 4 163 4 247 57
+450 30 898 32 117 1 108 84
+Szmolnyica sétány 7. (garázs) 70,5 71,5 1,00
+Kondor Béla u. 26 kétcsöves 23 3 861,60 4 333 4 397 64
+Kondor Béla u. 3. kétcsöves hőszigetelés 8 1 264,80 970 991 21
+Kondor Béla u. 5. kétcsöves hőszigetelés 8 1 264,80 908 928 20
+Kondor Béla u. 7. kétcsöves hőszigetelés 8 1 264,80 1 138 1 164 26
+Kondor Béla u. 9. kétcsöves hőszigetelés 8 1 264,80 971 992 21
+Kondor Béla u. 11. kétcsöves hőszigetelés 8 1 264,80 1 112 1 138 26
+Kondor Béla u. 13. kétcsöves hőszigetelés 8 1 256,71 1 087 1 114 27
+Kálvária u. 57. kétcsöves hőszigetelés 8 1 264,80 1 295 1 326 31
+Kálvária u. 59 kétcsöves 8 1 264,80 1 858 1 891 33
+Kálvária u. 61. kétcsöves 8 1 264,80 1 420 1 458 38
+95 15 092 15 399 308
+Kálvária u. 65. kétcsöves hőszigetelés 8 1 264,80 974 995 21
+Kálvária u. 67. kétcsöves hőszigetelés 8 1 264,80 912 932 20
+16 1 886 1 927 41
+A2 Károly u. 24-34. egycsöves 85 11 989,00 6 890 7 172 282
+B2 Károly u. 16-22. egycsöves hőszigetelés 60 8 258,67 1 964 2 043 79
+C2 Károly u. 2-14. egycsöves 99 14 715,00 8 614 9 024 410
+Radnóti u. 1. kétcsöves hőszigetelés 6 1 078,35 927 946 16
+Radnóti u. 1/7 kétcsöves hőszigetelés 1 546,02 46 49 3
+Radnóti u. 2.
+kétcsöves 
+termoszelepes 6 972,77 1 705 1 741 34
+Radnóti u. 2/1/7
+kétcsöves 
+termoszelepes 1 282,18 52 54 2
+Radnóti u. 3.
+kétcsöves 
+termoszelepes hőszigetelés 9 1 339,72 653 671 18
+Radnóti u. 4.
+kétcsöves 
+termoszelepes hőszigetelés 9 1 352,43 945 965 20
+Radnóti u. 5.
+kétcsöves 
+termoszelepes 9 1 432,58 1 742 1 777 35
+Radnóti u. 6. kétcsöves 
+termoszelepes hőszigetelés 8 1 359,89 1 578 1 606 28
+Radnóti u. 7.
+kétcsöves 
+termoszelepes hőszigetelés 9 1 380,67 947 968 21
+Radnóti 8/2/9. kétcsöves hőszigetelés 1 303,00 248 252 4
+Radnóti u. 8. kétcsöves hőszigetelés 8 1 230,85 1 208 1 232 20
+Radnóti u. 9. kétcsöves 9 1 372,67 2 024 2 077 53
+Radnóti u. 10.
+kétcsöves 
+termoszelepes 10 1 563,35 1 719 1 753 34
+Radnóti u. 11.
+kétcsöves 
+termoszelepes hőszigetelés 9 1 480,88 947 967 20
+Radnóti u. 12.
+kétcsöves 
+termoszelepes 9 1 371,13 1 439 1 467 28
+Radnóti u. 13.
+kétcsöves 
+termoszelepes hőszigetelés 9 1 377,64 996 1 016 20
+Radnóti u. 14.
+kétcsöves 
+termoszelepes 9 1 400,08 113 132 19
+Radnóti u. 15.
+kétcsöves 
+termoszelepes 9 1 455,14 1 239 1 267 28
+18 528 18 940 1 174
+E2 Fehérviz 2-8 egycsöves hőszigetelés 60 8 358,80 2 763 2 854 91
+F2 Fehérvíz utca 20-30 egycsöves termofejes szelep új 
+hőcserélő 83 11 920,90 5 156 5 378 222
+D3 Fehérvíz utca 10-18 egycsöves 70 10 017,91 6 319 6 626 307
+kétcsöves 21 011,00 14 303 14 632 329
+kétcsöves 2 156,00 1 162 1 204 42
+3 942 3715 db hőközpont ÖSSZESEN :
+Egyedi szerződéssel (nov-márc 1, okt és április 0,5)
+Hőfogadókban mért összesen :
+Barcsay Általános Iskola 
+R   
+(M,N,O)
+Hőfogadókban mért összesen :
+A32
+9 db hőközpont ÖSSZESEN :
+15 236,71
+A32
+53 464,61
+2 529,60
+ III. ÜTEM
+4 887
+II.   Ü T  E  M
+II.   Ü T  E  M
+37 716,747 db hőközpont ÖSSZESEN :
+Bölcsőde (főmérő)
+5 007
+III.   Ü T  E  M
+56 262,02
+Hőfogadókban mért összesen :
+N hőközpont összesen:
+N
+Lászlótelepi Óvoda (Forfa)
+62 850,31
+I. ÜTEM
+Fűtési 
+rendszer
+nem 
+lakossági
+I.   Ü T  E  M
+Helyszínek
+lakosságizáró 
+MÉRT Hőfogyasztások
+fogyasztásADATOK
+CÍM légtérfogat
+m3
+műszaki 
+változás, 
+jellemzők
+előző laká-sok 
+száma
+HŐKÖZPONT betűJELE

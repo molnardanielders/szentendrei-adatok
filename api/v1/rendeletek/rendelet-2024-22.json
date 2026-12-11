@@ -2,6 +2,10 @@
   "cim": "Szentendre Város Önkormányzata Képviselő-testületének 22/2024. (XI. 26.) önkormányzati rendelete a helyi adókról",
   "datum": "2024-11-26",
   "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2024-2/",
+  "hatalyba_lep": "2025-01-01",
+  "hatalyon_kivul_helyezi": [
+    "39/2009"
+  ],
   "id": "rendelet-2024-22",
   "mellekletek": [],
   "szam": "22/2024",

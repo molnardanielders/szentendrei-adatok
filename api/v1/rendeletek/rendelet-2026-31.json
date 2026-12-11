@@ -2,6 +2,12 @@
   "cim": "Szentendre Város Önkormányzata Képviselő-testületének 31/2026. (XI. 30.) önkormányzati rendelete a járművel történő behajtás és várakozás rendjéről",
   "datum": "2026-11-30",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/2026-os-rendeletek",
+  "hatalyba_lep": "2027-01-01",
+  "hatalyon_kivul_helyezi": [
+    "29/2018",
+    "2/2019",
+    "17/2021"
+  ],
   "id": "rendelet-2026-31",
   "mellekletek": [],
   "szam": "31/2026",

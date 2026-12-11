@@ -1,0 +1,115 @@
+Sorszám Megnevezés Mértékegys
+ég 2022. évi 2023. évi
+1. Felhasznált energia 
+mennyisége összesen: GJ 66 855 63 784
+2.
+Saját tulajdonú 
+berendezésekkel 
+kapcsoltan termelt hő
+GJ 0 0
+3. Saját kazánokból 
+származó hő GJ 61 507 58 681
+4.
+Egyéb forrásból 
+származó saját termelésű 
+hő (pl. geotermikus 
+alapú)
+GJ 0 0
+5.
+Távhőszolgáltató által 
+előállított hő mennyisége 
+összesen
+GJ 61 507 58 681
+6.
+Távhőszolgáltató által 
+vásárolt hő mennyisége 
+összesen
+GJ 0 0
+7.
+Távhőszolgáltató által 
+hőtermelésre felhasznált 
+összes energiahordozó 
+mennyisége
+GJ 66 855 63 784
+8. Felhasznált földgáz 
+mennyisége GJ 66 855 63 784
+9. Felhasznált szénhidrogén 
+mennyisége GJ 0 0
+10.
+Felhasznált megújuló 
+energiaforrások 
+mennyisége
+GJ 0 0
+11. Felhasznált egyéb 
+energia mennyisége GJ 0 0
+12.
+Saját termelésű hő 
+előállításának 
+hőtermelésre eső 
+költsége összesen:
+ezer Ft Nem 
+számítható
+Nem 
+számítható
+13. Felhasznált gáz 
+teljesítmény díja ezer Ft 27 163 33 702
+14. Felhasznált gáz gázdíja 
+(molekula díj) ezer Ft 1 090 406 1 045 846
+15.
+Nem földgáztüzelés 
+esetén a felhasznált 
+energiahordozó összes 
+költsége
+ezer Ft
+0 0
+16.
+Saját termelésű hő 
+előállításának egyéb 
+elszámolt költsége
+ezer Ft Nem 
+számítható
+Nem 
+számítható
+Az előző két üzleti évben biztosított távhőszolgáltatás költségeire vonatkozó 
+információk:
+II. táblázat17.
+Saját termelésű hő 
+előállításának költsége 
+összesen
+ezer Ft Nem 
+számítható
+Nem 
+számítható
+18. Vásárolt hő költsége 
+összesen: ezer Ft 0 0
+19. Vásárolt hő 
+teljesítménydíja ezer Ft 0 0
+20. Vásárolt hő energiadíja ezer Ft 0 0
+21.
+Hálózat üzemeltetés 
+energia költsége 
+összesen:
+ezer Ft 43 214 62 826
+22.
+Hálózat üzemeltetéshez 
+felhasznált villamos 
+energia költsége
+ezer Ft 34 049 42 726
+23.
+A távhőszolgáltatás 
+energián kívüli költségei 
+összesen:
+ezer Ft 238 531 219 434
+24. Értékcsökkenés ezer Ft 7 915 10 196
+25. Bérek és járulékai ezer Ft 92 340 113 167
+26.
+Távhőszolgáltatást 
+terhelő nem felosztott 
+költségek
+ezer Ft 55 490 53 637
+27.
+Távhőszolgáltatást 
+terhelő pénzügyi 
+költségek
+ezer Ft 0 0
+28. Egyéb költségek ezer Ft 82 786 42 434

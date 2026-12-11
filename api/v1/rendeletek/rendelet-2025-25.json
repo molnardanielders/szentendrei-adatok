@@ -2,6 +2,10 @@
   "cim": "Szentendre Város Önkormányzata Képviselő-testületének 25/2025. (XI. 25.) önkormányzati rendelete a közterületek használatáról",
   "datum": "2025-11-25",
   "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2025-2/",
+  "hatalyba_lep": "2026-01-01",
+  "hatalyon_kivul_helyezi": [
+    "25/2016"
+  ],
   "id": "rendelet-2025-25",
   "mellekletek": [],
   "szam": "25/2025",

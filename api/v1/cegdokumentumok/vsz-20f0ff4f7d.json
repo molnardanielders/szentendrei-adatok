@@ -12,12 +12,12 @@
   "oldal_modositva": "2025-07-15",
   "pont": "távhő",
   "szam": "2023",
-  "szoveg": "",
+  "szoveg": "Sorszám Mértékegység 2022. év 2023. év\n1.\nTávhőtermelő \nlétesítmények \nberuházásainak \naktivált értéke\nezer Ft\n70 82 092\n2.\nFelhasználói \nhőközpontok \nberuházásainak \naktivált értéke\nezer Ft\n0 0\n3.\nSzolgáltatói \nhőközpontok \nberuházásainak \naktivált értéke\nezer Ft\n0 567\n4.\nTermelői hőközpont \nberuházások aktivált \nértéke\nezer Ft\n0 0\n5.\nAktivált beruházások \nkeretében beszerzett \nhőközpontok száma\ndb\n0 0\n6.\nTávvezeték \nberuházások aktivált \nértéke\nezer Ft\n0 0\n7. Egyéb beruházások \naktivált értéke ezer Ft 710 388\n8.\nBeruházások \naktivált értéke \nösszesen\nezer Ft\n780 83 047\nAz előző két üzleti évben aktivált, a szolgáltató tulajdonában lévő beruházásokra \nvonatkozó információk:\nV. táblázat\n",
   "temak": [
     "VSZ",
     "távhő"
   ],
   "tipus": "cegdok",
   "url": "https://www.vszzrt.hu/wp-content/uploads/2024/03/V.-Az-elozo-ket-uzleti-evben-aktivalt-a-szolgaltato-tulajdonaban-levo-beruhazasok-2022-2023.pdf",
-  "van_szoveg": false
+  "van_szoveg": true
 }

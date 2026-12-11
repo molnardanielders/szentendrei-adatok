@@ -12,12 +12,12 @@
   "oldal_modositva": "2025-07-15",
   "pont": "távhő",
   "szam": "2023",
-  "szoveg": "",
+  "szoveg": "Sorszám Megnevezés Mértékegys\nég 2022. évi 2023. évi\n1. Felhasznált energia \nmennyisége összesen: GJ 66 855 63 784\n2.\nSaját tulajdonú \nberendezésekkel \nkapcsoltan termelt hő\nGJ 0 0\n3. Saját kazánokból \nszármazó hő GJ 61 507 58 681\n4.\nEgyéb forrásból \nszármazó saját termelésű \nhő (pl. geotermikus \nalapú)\nGJ 0 0\n5.\nTávhőszolgáltató által \nelőállított hő mennyisége \nösszesen\nGJ 61 507 58 681\n6.\nTávhőszolgáltató által \nvásárolt hő mennyisége \nösszesen\nGJ 0 0\n7.\nTávhőszolgáltató által \nhőtermelésre felhasznált \nösszes energiahordozó \nmennyisége\nGJ 66 855 63 784\n8. Felhasznált földgáz \nmennyisége GJ 66 855 63 784\n9. Felhasznált szénhidrogén \nmennyisége GJ 0 0\n10.\nFelhasznált megújuló \nenergiaforrások \nmennyisége\nGJ 0 0\n11. Felhasznált egyéb \nenergia mennyisége GJ 0 0\n12.\nSaját termelésű hő \nelőállításának \nhőtermelésre eső \nköltsége összesen:\nezer Ft Nem \nszámítható\nNem \nszámítható\n13. Felhasznált gáz \nteljesítmény díja ezer Ft 27 163 33 702\n14. Felhasznált gáz gázdíja \n(molekula díj) ezer Ft 1 090 406 1 045 846\n15.\nNem földgáztüzelés \nesetén a felhasznált \nenergiahordozó összes \nköltsége\nezer Ft\n0 0\n16.\nSaját termelésű hő \nelőállításának egyéb \nelszámolt költsége\nezer Ft Nem \nszámítható\nNem \nszámítható\nAz előző két üzleti évben biztosított távhőszolgáltatás költségeire vonatkozó \ninformációk:\nII. táblázat\f17.\nSaját termelésű hő \nelőállításának költsége \nösszesen\nezer Ft Nem \nszámítható\nNem \nszámítható\n18. Vásárolt hő költsége \nösszesen: ezer Ft 0 0\n19. Vásárolt hő \nteljesítménydíja ezer Ft 0 0\n20. Vásárolt hő energiadíja ezer Ft 0 0\n21.\nHálózat üzemeltetés \nenergia költsége \nösszesen:\nezer Ft 43 214 62 826\n22.\nHálózat üzemeltetéshez \nfelhasznált villamos \nenergia költsége\nezer Ft 34 049 42 726\n23.\nA távhőszolgáltatás \nenergián kívüli költségei \nösszesen:\nezer Ft 238 531 219 434\n24. Értékcsökkenés ezer Ft 7 915 10 196\n25. Bérek és járulékai ezer Ft 92 340 113 167\n26.\nTávhőszolgáltatást \nterhelő nem felosztott \nköltségek\nezer Ft 55 490 53 637\n27.\nTávhőszolgáltatást \nterhelő pénzügyi \nköltségek\nezer Ft 0 0\n28. Egyéb költségek ezer Ft 82 786 42 434\n",
   "temak": [
     "VSZ",
     "távhő"
   ],
   "tipus": "cegdok",
   "url": "https://www.vszzrt.hu/wp-content/uploads/2024/03/II.-Az-elozo-ket-uzleti-evben-biztositott-tavhoszolgaltatas-koltsegeire-vonatkozo-informaciok-2022-2023.pdf",
-  "van_szoveg": false
+  "van_szoveg": true
 }
