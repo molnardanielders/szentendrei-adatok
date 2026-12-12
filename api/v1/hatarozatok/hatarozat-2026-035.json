@@ -3,13 +3,15 @@
   "datum": "2026-02-26",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
   "id": "hatarozat-2026-035",
-  "mellekletek": [],
+  "mellekletek": [
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/035-2026-Melleklet-01-osszegezes-SZERI.pdf"
+  ],
   "szam": "35/2026",
   "szoveg": "KIVONAT\nSzentendre Város Önkormányzat Képviselő-testületének\n2026. február 26-i üléséről készült jegyzőkönyvéből\n  \n19. Előterjesztés  a  Szentendrei  Rendészeti  Igazgatóság  Közterületi  feladatokat  \ntámogató  ügyviteli  rendszer     és  kapcsolódó  szolgáltatások  biztosítása  tárgyú   \nközbeszerzési eljárásának lezárásáról\nElőadó: Fülöp Zsolt polgármester\nSzentendre Város Önkormányzat Képviselő-testületének\n35/2026. (II.26.) Kt. sz. határozata:\nSzentendre  Város  Önkormányzat  Képviselő-testülete  a  „Közterületi  feladatokat  támogató \nrendszer”  tárgyú,  EKR002071352025  azonosítójú  közbeszerzési  eljárást  lezáró  döntést  az \nalábbiak szerint hozza meg:\n1. az eljárás eredményes;\n2. a nyertes ajánlat:\nAjánlattevő neve: SESSIONBASE Szoftverfejlesztő és Tanácsadó Kft. \nSzékhelye: 1116 Budapest Fehérvári út 126-128.\nHavidíj nettó 1.700.000.-Ft/hó; \n3. elfogadja az írásbeli összegezést a határozat melléklete szerinti tartalommal;\n4. felkéri  a  Szentendrei  Rendészeti  Igazgatóságot  az  eredmény  kihirdetésére  és  a \nközbeszerzési szerződés megkötésére.\nFelelős: Polgármester\nHatáridő: azonnal\nVégrehajtásért közvetlenül felelős: Szentendrei Rendészeti Igazgatóság Igazgatója\n K. m. f.\nFülöp Zsolt s. k. dr. Ignácz Dávid s. k.\npolgármester jegyző\nKapja:\n1. Jogi Iroda – irattár\n2. A Képviselő-testület tagjai\n3. Szentendrei Rendészeti Igazgatóság, Igazgató - intézkedésre\n4. Pénzügyi Iroda, Irodavezető - intézkedésre\nKözzétéve az L/Testületi anyagok/Határozatok mappában és a Weboldalon.\nA kiadmány hiteléül:\nSzentendre, 2026. február 27.\fSimor Györgyné\njegyzőkönyvvezető\n2\n",
   "temak": [
     "közbeszerzés"
   ],
   "tipus": "hatarozat",
-  "ures_link": true,
-  "url": ""
+  "ures_link": false,
+  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/035-2026-Hatarozat-SZERI-szoftver-kozbesz-lezarasa-2026-02-26.pdf"
 }

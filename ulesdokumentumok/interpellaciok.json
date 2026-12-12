@@ -381,6 +381,82 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2026/09.%20Szeptember/Interpell%C3%A1ci%C3%B3%202025.%2009.%2024..pdf"
   },
   {
+    "belso_ut": "Kerdes_Zakar_Agnes/Kepviseloi kerdes_Zakar_Agnes.pdf",
+    "cim": "Képviselő-testület, 2023 – Kepviseloi kerdes Zakar Agnes",
+    "datum": "",
+    "fajl_id": "ules-interpellaciok-306d6fa4a83a",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "gyujtemeny": "interpellaciok",
+    "gyujtemeny_nev": "Interpellációk",
+    "id": "ules-interpellaciok-306d6fa4a83a-7a0c3088",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Képviselő-testület",
+    "tipus": "ulesanyag",
+    "ules_honap": "",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2023/Febru%C3%A1r/Kerdes_Zakar_Agnes.zip"
+  },
+  {
+    "belso_ut": "Kerdes_Zakar_Agnes/Zakar_Agnes_valasz_kerdesre.pdf",
+    "cim": "Képviselő-testület, 2023 – Zakar Agnes valasz kerdesre",
+    "datum": "",
+    "fajl_id": "ules-interpellaciok-306d6fa4a83a",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "gyujtemeny": "interpellaciok",
+    "gyujtemeny_nev": "Interpellációk",
+    "id": "ules-interpellaciok-306d6fa4a83a-a1096e0b",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Képviselő-testület",
+    "tipus": "ulesanyag",
+    "ules_honap": "",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2023/Febru%C3%A1r/Kerdes_Zakar_Agnes.zip"
+  },
+  {
+    "belso_ut": "Interpellacio_Laarne_Szaniszlo_Eva/INTERP~1.pdf",
+    "cim": "Képviselő-testület, 2023 – INTERP~1",
+    "datum": "",
+    "fajl_id": "ules-interpellaciok-38b9de2e1c3f",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "gyujtemeny": "interpellaciok",
+    "gyujtemeny_nev": "Interpellációk",
+    "id": "ules-interpellaciok-38b9de2e1c3f-28e75988",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Képviselő-testület",
+    "tipus": "ulesanyag",
+    "ules_honap": "",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2023/Febru%C3%A1r/Interpellacio_Laarne_Szaniszlo_Eva.zip"
+  },
+  {
+    "belso_ut": "Interpellacio_Laarne_Szaniszlo_Eva/Laarne_interpellaciora_valasz.pdf",
+    "cim": "Képviselő-testület, 2023 – Laarne interpellaciora valasz",
+    "datum": "",
+    "fajl_id": "ules-interpellaciok-38b9de2e1c3f",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "gyujtemeny": "interpellaciok",
+    "gyujtemeny_nev": "Interpellációk",
+    "id": "ules-interpellaciok-38b9de2e1c3f-70ab53fe",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Képviselő-testület",
+    "tipus": "ulesanyag",
+    "ules_honap": "",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2023/Febru%C3%A1r/Interpellacio_Laarne_Szaniszlo_Eva.zip"
+  },
+  {
     "belso_ut": "Interpellacio_Filo_Andras/Interpellacio_kerdes_Filo_Andras.pdf",
     "cim": "Képviselő-testület, 2026-10 – Interpellacio kerdes Filo Andras",
     "datum": "",
@@ -417,6 +493,140 @@
     "tipus": "ulesanyag",
     "ules_honap": "2026-10",
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2026/10.%20Okt%C3%B3ber/Interpellacio_Filo_Andras.zip"
+  },
+  {
+    "belso_ut": "Interpellacio_kerdes/Polgarmester interpellacio_valasz/polgarmester_interpellacio.pdf",
+    "cim": "Képviselő-testület, 2023 – polgarmester interpellacio",
+    "datum": "",
+    "fajl_id": "ules-interpellaciok-3e347a636d11",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "gyujtemeny": "interpellaciok",
+    "gyujtemeny_nev": "Interpellációk",
+    "id": "ules-interpellaciok-3e347a636d11-004c427d",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Képviselő-testület",
+    "tipus": "ulesanyag",
+    "ules_honap": "",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2023/J%C3%BAnius/Interpellacio_kerdes.zip"
+  },
+  {
+    "belso_ut": "Interpellacio_kerdes/Alpolgarmester interpellacio_valasz/valasz_interpallaciora.pdf",
+    "cim": "Képviselő-testület, 2023 – valasz interpallaciora",
+    "datum": "",
+    "fajl_id": "ules-interpellaciok-3e347a636d11",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "gyujtemeny": "interpellaciok",
+    "gyujtemeny_nev": "Interpellációk",
+    "id": "ules-interpellaciok-3e347a636d11-0773263e",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Képviselő-testület",
+    "tipus": "ulesanyag",
+    "ules_honap": "",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2023/J%C3%BAnius/Interpellacio_kerdes.zip"
+  },
+  {
+    "belso_ut": "Interpellacio_kerdes/Alpolgarmester interpellacio_valasz/alpolgarmester_interpellacio.pdf",
+    "cim": "Képviselő-testület, 2023 – alpolgarmester interpellacio",
+    "datum": "",
+    "fajl_id": "ules-interpellaciok-3e347a636d11",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "gyujtemeny": "interpellaciok",
+    "gyujtemeny_nev": "Interpellációk",
+    "id": "ules-interpellaciok-3e347a636d11-109e4116",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Képviselő-testület",
+    "tipus": "ulesanyag",
+    "ules_honap": "",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2023/J%C3%BAnius/Interpellacio_kerdes.zip"
+  },
+  {
+    "belso_ut": "Interpellacio_kerdes/Polgarmester interpellacio_valasz/Válasz interpellációra 2023.06.21..pdf",
+    "cim": "Képviselő-testület, 2023-06-21 – Válasz interpellációra 2023.06.21.",
+    "datum": "2023-06-21",
+    "fajl_id": "ules-interpellaciok-3e347a636d11",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "gyujtemeny": "interpellaciok",
+    "gyujtemeny_nev": "Interpellációk",
+    "id": "ules-interpellaciok-3e347a636d11-99723a02",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "képviselő-testület",
+      "ülés"
+    ],
+    "testulet": "Képviselő-testület",
+    "tipus": "ulesanyag",
+    "ules_honap": "2023-06",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2023/J%C3%BAnius/Interpellacio_kerdes.zip"
+  },
+  {
+    "belso_ut": "",
+    "cim": "Képviselő-testület, 2023 – interpellacio valasz Zakar Agnes",
+    "datum": "",
+    "fajl_id": "ules-interpellaciok-46cb24c0c130",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "gyujtemeny": "interpellaciok",
+    "gyujtemeny_nev": "Interpellációk",
+    "id": "ules-interpellaciok-46cb24c0c130",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Képviselő-testület",
+    "tipus": "ulesanyag",
+    "ules_honap": "",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2023/December/Interpellacio_valasz_Zakar_Agnes/interpellacio_valasz_Zakar_Agnes.pdf"
+  },
+  {
+    "belso_ut": "",
+    "cim": "Képviselő-testület, 2024 – nyugdijak vasarloertekenek valtozasarol",
+    "datum": "",
+    "fajl_id": "ules-interpellaciok-49012997e17d",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "gyujtemeny": "interpellaciok",
+    "gyujtemeny_nev": "Interpellációk",
+    "id": "ules-interpellaciok-49012997e17d",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Képviselő-testület",
+    "tipus": "ulesanyag",
+    "ules_honap": "",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2024/%C3%81prilis/nyugdijak_vasarloertekenek_valtozasarol.pdf"
+  },
+  {
+    "belso_ut": "",
+    "cim": "Képviselő-testület, 2023 – interpellacio valasz Lne",
+    "datum": "",
+    "fajl_id": "ules-interpellaciok-4fd84de1bf1a",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "gyujtemeny": "interpellaciok",
+    "gyujtemeny_nev": "Interpellációk",
+    "id": "ules-interpellaciok-4fd84de1bf1a",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Képviselő-testület",
+    "tipus": "ulesanyag",
+    "ules_honap": "",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2023/December/Interpellacio_valasz_Lne/interpellacio_valasz_Lne.pdf"
   },
   {
     "belso_ut": "",
@@ -457,6 +667,44 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2025/03.M%C3%A1rcius/Interpellacio_dr_Filo_Andras_kivonva.pdf"
   },
   {
+    "belso_ut": "Interpellacio_Laarne_Szaniszlo_Eva.pdf",
+    "cim": "Képviselő-testület, 2023 – Interpellacio Laarne Szaniszlo Eva",
+    "datum": "",
+    "fajl_id": "ules-interpellaciok-5fe834ec567e",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "gyujtemeny": "interpellaciok",
+    "gyujtemeny_nev": "Interpellációk",
+    "id": "ules-interpellaciok-5fe834ec567e-230e523c",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Képviselő-testület",
+    "tipus": "ulesanyag",
+    "ules_honap": "",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2023/Szeptember/interpellacio_szeptemberi.zip"
+  },
+  {
+    "belso_ut": "interpellacio_valasz_szeptemberi.pdf",
+    "cim": "Képviselő-testület, 2023 – interpellacio valasz szeptemberi",
+    "datum": "",
+    "fajl_id": "ules-interpellaciok-5fe834ec567e",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "gyujtemeny": "interpellaciok",
+    "gyujtemeny_nev": "Interpellációk",
+    "id": "ules-interpellaciok-5fe834ec567e-bbbc12eb",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Képviselő-testület",
+    "tipus": "ulesanyag",
+    "ules_honap": "",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2023/Szeptember/interpellacio_szeptemberi.zip"
+  },
+  {
     "belso_ut": "kepviseloi_kerdes_valasz.pdf",
     "cim": "Képviselő-testület, 2024 – kepviseloi kerdes valasz",
     "datum": "",
@@ -474,6 +722,25 @@
     "tipus": "ulesanyag",
     "ules_honap": "",
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2024/Febru%C3%A1r/kepviseloi_kerdes_valasz.zip"
+  },
+  {
+    "belso_ut": "28_napirendi_pont_interpellacio/interpellacio_valasz_Laarne_Szaniszlo_Eva.pdf",
+    "cim": "Képviselő-testület, 2023 – interpellacio valasz Laarne Szaniszlo Eva",
+    "datum": "",
+    "fajl_id": "ules-interpellaciok-67c3e88c5315",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "gyujtemeny": "interpellaciok",
+    "gyujtemeny_nev": "Interpellációk",
+    "id": "ules-interpellaciok-67c3e88c5315-51afeab1",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Képviselő-testület",
+    "tipus": "ulesanyag",
+    "ules_honap": "",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2023/M%C3%A1rcius/28_napirendi_pont_interpellacio.zip"
   },
   {
     "belso_ut": "dr_Filo_Andras_interpellacio_1/valasz_interpellaciora_1.pdf",
@@ -515,6 +782,63 @@
   },
   {
     "belso_ut": "",
+    "cim": "Képviselő-testület, 2024 – Egyuttmukodes Puspokmajoron elokert",
+    "datum": "",
+    "fajl_id": "ules-interpellaciok-87ae0fa0df44",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "gyujtemeny": "interpellaciok",
+    "gyujtemeny_nev": "Interpellációk",
+    "id": "ules-interpellaciok-87ae0fa0df44",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Képviselő-testület",
+    "tipus": "ulesanyag",
+    "ules_honap": "",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2024/%C3%81prilis/Egyuttmukodes_Puspokmajoron_elokert.pdf"
+  },
+  {
+    "belso_ut": "Valasz interpellaciora.pdf",
+    "cim": "Képviselő-testület, 2023 – Valasz interpellaciora",
+    "datum": "",
+    "fajl_id": "ules-interpellaciok-88b47186e266",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "gyujtemeny": "interpellaciok",
+    "gyujtemeny_nev": "Interpellációk",
+    "id": "ules-interpellaciok-88b47186e266-baf92baa",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Képviselő-testület",
+    "tipus": "ulesanyag",
+    "ules_honap": "",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2023/%C3%81prilis/Interpellacio_valasz.zip"
+  },
+  {
+    "belso_ut": "Interpellacio_aprilis.pdf",
+    "cim": "Képviselő-testület, 2023 – Interpellacio aprilis",
+    "datum": "",
+    "fajl_id": "ules-interpellaciok-88b47186e266",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "gyujtemeny": "interpellaciok",
+    "gyujtemeny_nev": "Interpellációk",
+    "id": "ules-interpellaciok-88b47186e266-daec27d8",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Képviselő-testület",
+    "tipus": "ulesanyag",
+    "ules_honap": "",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2023/%C3%81prilis/Interpellacio_valasz.zip"
+  },
+  {
+    "belso_ut": "",
     "cim": "Képviselő-testület, 2025-09 – Interpellacio valasz negyedev 2",
     "datum": "",
     "fajl_id": "ules-interpellaciok-8a400e6cbbd5",
@@ -531,6 +855,63 @@
     "tipus": "ulesanyag",
     "ules_honap": "2025-09",
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2025/09.Szeptember/Interpellacio_valasz_negyedev_2.pdf"
+  },
+  {
+    "belso_ut": "Kerdes_Laarne_Szaniszlo_Eva/kerdes melleklete.pdf",
+    "cim": "Képviselő-testület, 2023 – kerdes melleklete",
+    "datum": "",
+    "fajl_id": "ules-interpellaciok-92ed44d837ce",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "gyujtemeny": "interpellaciok",
+    "gyujtemeny_nev": "Interpellációk",
+    "id": "ules-interpellaciok-92ed44d837ce-04487be9",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Képviselő-testület",
+    "tipus": "ulesanyag",
+    "ules_honap": "",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2023/Febru%C3%A1r/Kerdes_Laarne_Szaniszlo_Eva.zip"
+  },
+  {
+    "belso_ut": "Kerdes_Laarne_Szaniszlo_Eva/kepviselo kerdes.pdf",
+    "cim": "Képviselő-testület, 2023 – kepviselo kerdes",
+    "datum": "",
+    "fajl_id": "ules-interpellaciok-92ed44d837ce",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "gyujtemeny": "interpellaciok",
+    "gyujtemeny_nev": "Interpellációk",
+    "id": "ules-interpellaciok-92ed44d837ce-62d08c93",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Képviselő-testület",
+    "tipus": "ulesanyag",
+    "ules_honap": "",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2023/Febru%C3%A1r/Kerdes_Laarne_Szaniszlo_Eva.zip"
+  },
+  {
+    "belso_ut": "Kerdes_Laarne_Szaniszlo_Eva/valasz_kerdesre.pdf",
+    "cim": "Képviselő-testület, 2023 – valasz kerdesre",
+    "datum": "",
+    "fajl_id": "ules-interpellaciok-92ed44d837ce",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "gyujtemeny": "interpellaciok",
+    "gyujtemeny_nev": "Interpellációk",
+    "id": "ules-interpellaciok-92ed44d837ce-6f8cbc29",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Képviselő-testület",
+    "tipus": "ulesanyag",
+    "ules_honap": "",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2023/Febru%C3%A1r/Kerdes_Laarne_Szaniszlo_Eva.zip"
   },
   {
     "belso_ut": "",
@@ -553,6 +934,25 @@
   },
   {
     "belso_ut": "",
+    "cim": "Képviselő-testület, 2023 – interpellacio valasz Laarne Szaniszlo Eva",
+    "datum": "",
+    "fajl_id": "ules-interpellaciok-96a49e9febed",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "gyujtemeny": "interpellaciok",
+    "gyujtemeny_nev": "Interpellációk",
+    "id": "ules-interpellaciok-96a49e9febed",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Képviselő-testület",
+    "tipus": "ulesanyag",
+    "ules_honap": "",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2023/M%C3%A1rcius/interpellacio_valasz_Laarne_Szaniszlo_Eva.pdf"
+  },
+  {
+    "belso_ut": "",
     "cim": "Képviselő-testület, 2026-01 – valasz interpellaciora",
     "datum": "",
     "fajl_id": "ules-interpellaciok-994cb52ca92a",
@@ -569,6 +969,406 @@
     "tipus": "ulesanyag",
     "ules_honap": "2026-01",
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2026/01.%20Janu%C3%A1r/valasz_interpellaciora.pdf"
+  },
+  {
+    "belso_ut": "Interpellacio_kerdes/valasz_dr_FA_PilisiP_Pannoniato.pdf",
+    "cim": "Képviselő-testület, 2024 – valasz dr FA PilisiP Pannoniato",
+    "datum": "",
+    "fajl_id": "ules-interpellaciok-a440ed64fee2",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "gyujtemeny": "interpellaciok",
+    "gyujtemeny_nev": "Interpellációk",
+    "id": "ules-interpellaciok-a440ed64fee2-516cddee",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Képviselő-testület",
+    "tipus": "ulesanyag",
+    "ules_honap": "",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2024/December/Interpellacio_kerdes.zip"
+  },
+  {
+    "belso_ut": "Interpellacio_kerdes/dr_Filo_Andras_kerdesek_interpellaciok_kivonva.pdf",
+    "cim": "Képviselő-testület, 2024 – dr Filo Andras kerdesek interpellaciok kivonva",
+    "datum": "",
+    "fajl_id": "ules-interpellaciok-a440ed64fee2",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "gyujtemeny": "interpellaciok",
+    "gyujtemeny_nev": "Interpellációk",
+    "id": "ules-interpellaciok-a440ed64fee2-7f11f000",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Képviselő-testület",
+    "tipus": "ulesanyag",
+    "ules_honap": "",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2024/December/Interpellacio_kerdes.zip"
+  },
+  {
+    "belso_ut": "Interpellacio_kerdes/valasz_dr_FA_EESZT_novenykert.pdf",
+    "cim": "Képviselő-testület, 2024 – valasz dr FA EESZT novenykert",
+    "datum": "",
+    "fajl_id": "ules-interpellaciok-a440ed64fee2",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "gyujtemeny": "interpellaciok",
+    "gyujtemeny_nev": "Interpellációk",
+    "id": "ules-interpellaciok-a440ed64fee2-90c4a2b9",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Képviselő-testület",
+    "tipus": "ulesanyag",
+    "ules_honap": "",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2024/December/Interpellacio_kerdes.zip"
+  },
+  {
+    "belso_ut": "Interpellacio_kerdes/valasz_dr_FA_foglalkoztatotti_adatok_nincskész.pdf",
+    "cim": "Képviselő-testület, 2024 – valasz dr FA foglalkoztatotti adatok nincskész",
+    "datum": "",
+    "fajl_id": "ules-interpellaciok-a440ed64fee2",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "gyujtemeny": "interpellaciok",
+    "gyujtemeny_nev": "Interpellációk",
+    "id": "ules-interpellaciok-a440ed64fee2-985228b7",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Képviselő-testület",
+    "tipus": "ulesanyag",
+    "ules_honap": "",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2024/December/Interpellacio_kerdes.zip"
+  },
+  {
+    "belso_ut": "Interpellacio_kerdes/Kun-Csaba_kerdes_kivonva.pdf",
+    "cim": "Képviselő-testület, 2024 – Kun-Csaba kerdes kivonva",
+    "datum": "",
+    "fajl_id": "ules-interpellaciok-a440ed64fee2",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "gyujtemeny": "interpellaciok",
+    "gyujtemeny_nev": "Interpellációk",
+    "id": "ules-interpellaciok-a440ed64fee2-a5022450",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Képviselő-testület",
+    "tipus": "ulesanyag",
+    "ules_honap": "",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2024/December/Interpellacio_kerdes.zip"
+  },
+  {
+    "belso_ut": "Interpellacio_kerdes/valasz_dr_FA_adoemeles.pdf",
+    "cim": "Képviselő-testület, 2024 – valasz dr FA adoemeles",
+    "datum": "",
+    "fajl_id": "ules-interpellaciok-a440ed64fee2",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "gyujtemeny": "interpellaciok",
+    "gyujtemeny_nev": "Interpellációk",
+    "id": "ules-interpellaciok-a440ed64fee2-ad721deb",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Képviselő-testület",
+    "tipus": "ulesanyag",
+    "ules_honap": "",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2024/December/Interpellacio_kerdes.zip"
+  },
+  {
+    "belso_ut": "Interpellacio_kerdes/valasz_Kun_Cs_sebessegjelzok_jav.pdf",
+    "cim": "Képviselő-testület, 2024 – valasz Kun Cs sebessegjelzok jav",
+    "datum": "",
+    "fajl_id": "ules-interpellaciok-a440ed64fee2",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "gyujtemeny": "interpellaciok",
+    "gyujtemeny_nev": "Interpellációk",
+    "id": "ules-interpellaciok-a440ed64fee2-c0fe7479",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Képviselő-testület",
+    "tipus": "ulesanyag",
+    "ules_honap": "",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2024/December/Interpellacio_kerdes.zip"
+  },
+  {
+    "belso_ut": "Interpellacio_kerdes/valasz_dr_FA_Pannoniato_szept_dontes.pdf",
+    "cim": "Képviselő-testület, 2024 – valasz dr FA Pannoniato szept dontes",
+    "datum": "",
+    "fajl_id": "ules-interpellaciok-a440ed64fee2",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "gyujtemeny": "interpellaciok",
+    "gyujtemeny_nev": "Interpellációk",
+    "id": "ules-interpellaciok-a440ed64fee2-d8d93b69",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Képviselő-testület",
+    "tipus": "ulesanyag",
+    "ules_honap": "",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2024/December/Interpellacio_kerdes.zip"
+  },
+  {
+    "belso_ut": "kerdes_valasz_Zakar_Agnes/kerdes_valasz_Zakar_Agnes.pdf",
+    "cim": "Képviselő-testület, 2023 – kerdes valasz Zakar Agnes",
+    "datum": "",
+    "fajl_id": "ules-interpellaciok-a98bc5bec175",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "gyujtemeny": "interpellaciok",
+    "gyujtemeny_nev": "Interpellációk",
+    "id": "ules-interpellaciok-a98bc5bec175-c9275892",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Képviselő-testület",
+    "tipus": "ulesanyag",
+    "ules_honap": "",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2023/Janu%C3%A1r/kerdes_valasz_Zakar_Agnes.zip"
+  },
+  {
+    "belso_ut": "Interpellacio_kerdes/Interpellacio/1_Interpellacio-Janos_utca_kozlekedese.pdf",
+    "cim": "Képviselő-testület, 2024 – 1 Interpellacio-Janos utca kozlekedese",
+    "datum": "",
+    "fajl_id": "ules-interpellaciok-ab505471779f",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "gyujtemeny": "interpellaciok",
+    "gyujtemeny_nev": "Interpellációk",
+    "id": "ules-interpellaciok-ab505471779f-34f7d069",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Képviselő-testület",
+    "tipus": "ulesanyag",
+    "ules_honap": "",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2024/M%C3%A1rcius/Interpellacio_kerdes.zip"
+  },
+  {
+    "belso_ut": "Interpellacio_kerdes/Interpellacio/5_Interpellacio_Tablaerdo_Szentendren.pdf",
+    "cim": "Képviselő-testület, 2024 – 5 Interpellacio Tablaerdo Szentendren",
+    "datum": "",
+    "fajl_id": "ules-interpellaciok-ab505471779f",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "gyujtemeny": "interpellaciok",
+    "gyujtemeny_nev": "Interpellációk",
+    "id": "ules-interpellaciok-ab505471779f-7abb3ea1",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Képviselő-testület",
+    "tipus": "ulesanyag",
+    "ules_honap": "",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2024/M%C3%A1rcius/Interpellacio_kerdes.zip"
+  },
+  {
+    "belso_ut": "Interpellacio_kerdes/Interpellacio/4_Interpellacio_KSH.pdf",
+    "cim": "Képviselő-testület, 2024 – 4 Interpellacio KSH",
+    "datum": "",
+    "fajl_id": "ules-interpellaciok-ab505471779f",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "gyujtemeny": "interpellaciok",
+    "gyujtemeny_nev": "Interpellációk",
+    "id": "ules-interpellaciok-ab505471779f-92af4242",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Képviselő-testület",
+    "tipus": "ulesanyag",
+    "ules_honap": "",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2024/M%C3%A1rcius/Interpellacio_kerdes.zip"
+  },
+  {
+    "belso_ut": "Interpellacio_kerdes/Interpellacio/6_Interpellacio_Varosi_iskolabuszrendszer.pdf",
+    "cim": "Képviselő-testület, 2024 – 6 Interpellacio Varosi iskolabuszrendszer",
+    "datum": "",
+    "fajl_id": "ules-interpellaciok-ab505471779f",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "gyujtemeny": "interpellaciok",
+    "gyujtemeny_nev": "Interpellációk",
+    "id": "ules-interpellaciok-ab505471779f-a8b61b59",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "oktatás",
+      "ülés"
+    ],
+    "testulet": "Képviselő-testület",
+    "tipus": "ulesanyag",
+    "ules_honap": "",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2024/M%C3%A1rcius/Interpellacio_kerdes.zip"
+  },
+  {
+    "belso_ut": "Interpellacio_kerdes/Interpellacio/2_Interpellacioo-Mobilapplikacioo_adatkezelesi_tajekoztatoja.pdf",
+    "cim": "Képviselő-testület, 2024 – 2 Interpellacioo-Mobilapplikacioo adatkezelesi tajekoztatoja",
+    "datum": "",
+    "fajl_id": "ules-interpellaciok-ab505471779f",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "gyujtemeny": "interpellaciok",
+    "gyujtemeny_nev": "Interpellációk",
+    "id": "ules-interpellaciok-ab505471779f-c06d34d7",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Képviselő-testület",
+    "tipus": "ulesanyag",
+    "ules_honap": "",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2024/M%C3%A1rcius/Interpellacio_kerdes.zip"
+  },
+  {
+    "belso_ut": "Interpellacio_kerdes/Interpellacio/3_Interpellacio_onkormanyzati_palyazatok.pdf",
+    "cim": "Képviselő-testület, 2024 – 3 Interpellacio onkormanyzati palyazatok",
+    "datum": "",
+    "fajl_id": "ules-interpellaciok-ab505471779f",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "gyujtemeny": "interpellaciok",
+    "gyujtemeny_nev": "Interpellációk",
+    "id": "ules-interpellaciok-ab505471779f-e078c5e1",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Képviselő-testület",
+    "tipus": "ulesanyag",
+    "ules_honap": "",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2024/M%C3%A1rcius/Interpellacio_kerdes.zip"
+  },
+  {
+    "belso_ut": "Interpellacio_kerdes/Kerdes_valasz_Pal_Gabor/Pal_Gabor_kerdese.pdf",
+    "cim": "Képviselő-testület, 2024 – Pal Gabor kerdese",
+    "datum": "",
+    "fajl_id": "ules-interpellaciok-ab505471779f",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "gyujtemeny": "interpellaciok",
+    "gyujtemeny_nev": "Interpellációk",
+    "id": "ules-interpellaciok-ab505471779f-ef2e1028",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Képviselő-testület",
+    "tipus": "ulesanyag",
+    "ules_honap": "",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2024/M%C3%A1rcius/Interpellacio_kerdes.zip"
+  },
+  {
+    "belso_ut": "Interpellacio_kerdes/Kerdes_valasz_Pal_Gabor/valasz_Pal_Gabor.pdf",
+    "cim": "Képviselő-testület, 2024 – valasz Pal Gabor",
+    "datum": "",
+    "fajl_id": "ules-interpellaciok-ab505471779f",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "gyujtemeny": "interpellaciok",
+    "gyujtemeny_nev": "Interpellációk",
+    "id": "ules-interpellaciok-ab505471779f-f719fba8",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Képviselő-testület",
+    "tipus": "ulesanyag",
+    "ules_honap": "",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2024/M%C3%A1rcius/Interpellacio_kerdes.zip"
+  },
+  {
+    "belso_ut": "Interpellacio_kerdes/Interpellacio/7_Interpellacio_Klimastrategia.pdf",
+    "cim": "Képviselő-testület, 2024 – 7 Interpellacio Klimastrategia",
+    "datum": "",
+    "fajl_id": "ules-interpellaciok-ab505471779f",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "gyujtemeny": "interpellaciok",
+    "gyujtemeny_nev": "Interpellációk",
+    "id": "ules-interpellaciok-ab505471779f-f958ce42",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Képviselő-testület",
+    "tipus": "ulesanyag",
+    "ules_honap": "",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2024/M%C3%A1rcius/Interpellacio_kerdes.zip"
+  },
+  {
+    "belso_ut": "Interpellacio_kerdes/Interpellacio/8_Interpellacio_Pismanyi_adootorony.pdf",
+    "cim": "Képviselő-testület, 2024 – 8 Interpellacio Pismanyi adootorony",
+    "datum": "",
+    "fajl_id": "ules-interpellaciok-ab505471779f",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "gyujtemeny": "interpellaciok",
+    "gyujtemeny_nev": "Interpellációk",
+    "id": "ules-interpellaciok-ab505471779f-fe802cfd",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Képviselő-testület",
+    "tipus": "ulesanyag",
+    "ules_honap": "",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2024/M%C3%A1rcius/Interpellacio_kerdes.zip"
+  },
+  {
+    "belso_ut": "",
+    "cim": "Képviselő-testület, 2023 – kerdes valasz Lne",
+    "datum": "",
+    "fajl_id": "ules-interpellaciok-adf08a6dcb21",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "gyujtemeny": "interpellaciok",
+    "gyujtemeny_nev": "Interpellációk",
+    "id": "ules-interpellaciok-adf08a6dcb21",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Képviselő-testület",
+    "tipus": "ulesanyag",
+    "ules_honap": "",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2023/December/kerdes_valasz_Lne/kerdes_valasz_Lne.pdf"
+  },
+  {
+    "belso_ut": "",
+    "cim": "Képviselő-testület, 2024 – valasz interpellaciora",
+    "datum": "",
+    "fajl_id": "ules-interpellaciok-b0133800415e",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "gyujtemeny": "interpellaciok",
+    "gyujtemeny_nev": "Interpellációk",
+    "id": "ules-interpellaciok-b0133800415e",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Képviselő-testület",
+    "tipus": "ulesanyag",
+    "ules_honap": "",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2024/M%C3%A1rcius/valasz_interpellaciora.pdf"
   },
   {
     "belso_ut": "",
@@ -588,6 +1388,44 @@
     "tipus": "ulesanyag",
     "ules_honap": "2026-09",
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2026/09.%20Szeptember/Valasz.pdf"
+  },
+  {
+    "belso_ut": "",
+    "cim": "Képviselő-testület, 2024 – zarszamadaasi kotelezettseg",
+    "datum": "",
+    "fajl_id": "ules-interpellaciok-b553ec95a1d3",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "gyujtemeny": "interpellaciok",
+    "gyujtemeny_nev": "Interpellációk",
+    "id": "ules-interpellaciok-b553ec95a1d3",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Képviselő-testület",
+    "tipus": "ulesanyag",
+    "ules_honap": "",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2024/%C3%81prilis/zarszamadaasi_kotelezettseg.pdf"
+  },
+  {
+    "belso_ut": "",
+    "cim": "Képviselő-testület, 2024 – valasz interpellaciora",
+    "datum": "",
+    "fajl_id": "ules-interpellaciok-c2e33e57d639",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "gyujtemeny": "interpellaciok",
+    "gyujtemeny_nev": "Interpellációk",
+    "id": "ules-interpellaciok-c2e33e57d639",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Képviselő-testület",
+    "tipus": "ulesanyag",
+    "ules_honap": "",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2024/J%C3%BAnius/valasz_interpellaciora.pdf"
   },
   {
     "belso_ut": "",
@@ -742,6 +1580,25 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2025/01.Janu%C3%A1r/dr_Filo_Andras_interpellacio_2.zip"
   },
   {
+    "belso_ut": "",
+    "cim": "Képviselő-testület, 2024 – Interpellacio valasz",
+    "datum": "",
+    "fajl_id": "ules-interpellaciok-dd886699f279",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "gyujtemeny": "interpellaciok",
+    "gyujtemeny_nev": "Interpellációk",
+    "id": "ules-interpellaciok-dd886699f279",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Képviselő-testület",
+    "tipus": "ulesanyag",
+    "ules_honap": "",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2024/Janu%C3%A1r/Interpellacio_valasz.pdf"
+  },
+  {
     "belso_ut": "Interpellacio_Kun_Csaba/Interpellacio_Kerdes_Kun_Csaba.pdf",
     "cim": "Képviselő-testület, 2026-10 – Interpellacio Kerdes Kun Csaba",
     "datum": "",
@@ -778,5 +1635,119 @@
     "tipus": "ulesanyag",
     "ules_honap": "2026-10",
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2026/10.%20Okt%C3%B3ber/Interpellacio_Kun_Csaba.zip"
+  },
+  {
+    "belso_ut": "28_Interpellacio_valasz/INTERPELLAACIO_2_KSH.pdf",
+    "cim": "Képviselő-testület, 2024 – INTERPELLAACIO 2 KSH",
+    "datum": "",
+    "fajl_id": "ules-interpellaciok-e55b1ed135fe",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "gyujtemeny": "interpellaciok",
+    "gyujtemeny_nev": "Interpellációk",
+    "id": "ules-interpellaciok-e55b1ed135fe-25a28d48",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Képviselő-testület",
+    "tipus": "ulesanyag",
+    "ules_honap": "",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2024/J%C3%BAnius/28_Interpellacio_valasz.zip"
+  },
+  {
+    "belso_ut": "28_Interpellacio_valasz/interpellacio_1_valasz.pdf",
+    "cim": "Képviselő-testület, 2024 – interpellacio 1 valasz",
+    "datum": "",
+    "fajl_id": "ules-interpellaciok-e55b1ed135fe",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "gyujtemeny": "interpellaciok",
+    "gyujtemeny_nev": "Interpellációk",
+    "id": "ules-interpellaciok-e55b1ed135fe-3e256d7f",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Képviselő-testület",
+    "tipus": "ulesanyag",
+    "ules_honap": "",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2024/J%C3%BAnius/28_Interpellacio_valasz.zip"
+  },
+  {
+    "belso_ut": "28_Interpellacio_valasz/interpellacio_1_valasz_melleklete_kivonva.pdf",
+    "cim": "Képviselő-testület, 2024 – interpellacio 1 valasz melleklete kivonva",
+    "datum": "",
+    "fajl_id": "ules-interpellaciok-e55b1ed135fe",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "gyujtemeny": "interpellaciok",
+    "gyujtemeny_nev": "Interpellációk",
+    "id": "ules-interpellaciok-e55b1ed135fe-94f64e98",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Képviselő-testület",
+    "tipus": "ulesanyag",
+    "ules_honap": "",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2024/J%C3%BAnius/28_Interpellacio_valasz.zip"
+  },
+  {
+    "belso_ut": "28_Interpellacio_valasz/INTERPELLACIO_1.pdf",
+    "cim": "Képviselő-testület, 2024 – INTERPELLACIO 1",
+    "datum": "",
+    "fajl_id": "ules-interpellaciok-e55b1ed135fe",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "gyujtemeny": "interpellaciok",
+    "gyujtemeny_nev": "Interpellációk",
+    "id": "ules-interpellaciok-e55b1ed135fe-c5b6005b",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Képviselő-testület",
+    "tipus": "ulesanyag",
+    "ules_honap": "",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2024/J%C3%BAnius/28_Interpellacio_valasz.zip"
+  },
+  {
+    "belso_ut": "",
+    "cim": "Képviselő-testület, 2024 – valasz interpellaciora",
+    "datum": "",
+    "fajl_id": "ules-interpellaciok-e6f5bdded7ce",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "gyujtemeny": "interpellaciok",
+    "gyujtemeny_nev": "Interpellációk",
+    "id": "ules-interpellaciok-e6f5bdded7ce",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Képviselő-testület",
+    "tipus": "ulesanyag",
+    "ules_honap": "",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2024/%C3%81prilis/valasz_interpellaciora.pdf"
+  },
+  {
+    "belso_ut": "",
+    "cim": "Képviselő-testület, 2023 – interpellacio valasz",
+    "datum": "",
+    "fajl_id": "ules-interpellaciok-fb8c02ed92b5",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "gyujtemeny": "interpellaciok",
+    "gyujtemeny_nev": "Interpellációk",
+    "id": "ules-interpellaciok-fb8c02ed92b5",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Képviselő-testület",
+    "tipus": "ulesanyag",
+    "ules_honap": "",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2023/Okt%C3%B3ber/interpellacio_valasz.pdf"
   }
 ]

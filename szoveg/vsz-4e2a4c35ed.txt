@@ -1,0 +1,88 @@
+2024. Október-2025. Május
+HŐKÖZPONTOKBAN és HŐFOGADÓKNÁL MÉRT HÖFELHASZNÁLÁS 
+mérőállás
+db  GJ  GJ
+A Széchenyi tér 29-30-31 41 5 829,17 4 073 1 030
+B Széchenyi tér 32-33 28 3 979,48 11 006 1 117
+C Széchenyi tér 19-20-21 42 5 969,24 2 727 671
+D I Széchenyi tér 16-17-18 42 5 969,22 3 068 782
+D II Széchenyi tér 13-14-15 42 5 969,23 685 685
+E Széchenyi tér 11-12 28 3 979,48 469 469
+F Széchenyi tér 8-9-10 42 6 020,92 4 123 1 092
+G Széchenyi tér 2-7 78 9 826,92 1 987 1 987
+H Hamvas Béla u. 11-15 33 4 147,21 2 497 896
+I Hamvas Béla u.  3-9 56 7 057,53 10 446 1 212
+J Hamvas Béla u. 20-30 60 7 538,85 4 049 1 415
+K Hamvas Béla u. 42-48 32 4 006,13 5 734 821
+L Hamvas Béla u. 32-40 55 6 916,81 6 020 821
+M Hamvas Béla u. 12-18 56 7 057,87 796 796
+N Hamvas Béla u.  2-10 80 8 494,36 6 633 794
+Óvoda (almérő) 1 543,00 1 896 194
+Óvoda (almérő 2) Konténer 207,00 431 65
+3 927,00 5 847 566
+Szmolnyica sétány 7. (garázs) 87,5 7,00
+Kondor Béla u. 26 23 3 861,60 473 609
+Kondor Béla u. 3. 8 1 264,80 1 330 175
+Kondor Béla u. 5. 8 1 264,80 1 224 153
+Kondor Béla u. 7. 8 1 264,80 1 566 209
+Kondor Béla u. 9. 8 1 264,80 1 327 172
+Kondor Béla u. 11. 8 1 264,80 216 216
+Kondor Béla u. 13. 8 1 256,71 1 527 213
+Kálvária u. 57. 8 1 264,80 1 801 246
+Kálvária u. 59 8 1 264,80 44 257
+Kálvária u. 61. 8 1 264,80 134 194
+Kálvária u. 65. 8 1 264,80 177 220
+Kálvária u. 67. 8 1 264,80 1 229 156
+Egyedi szerződéssel (nov-márc 1, okt és április 0,5)
+A32
+ III. ÜTEM
+A32
+III.   Ü T  E  M
+II.   Ü T  E  M
+II.   Ü T  E  M
+Bölcsőde (főmérő)
+I.   Ü T  E  M
+HŐKÖZPONT 
+betűJELE
+Helyszínek
+Teljes 
+elfogyasztott 
+hő
+záró 
+MÉRT Hőfogyasztások
+I. ÜTEM
+ADATOK
+CÍM légtérfogat
+m3
+laká-sok 
+számaA2 Károly u. 24-34. 85 11 989,00 1 855 1 855
+B2 Károly u. 16-22. 60 8 258,67 855 855
+C2 Károly u. 2-14. 99 14 715,00 2 895 2 895
+Radnóti u. 1. 6 1 078,35 36 130
+Radnóti u. 1/7 1 546,02 120 40
+Radnóti u. 2. 6 972,77 51 216
+Radnóti u. 2/1/7 1 282,18 135 43
+Radnóti u. 3. 9 1 339,72 33 163
+Radnóti u. 4. 9 1 352,43 33 158
+Radnóti u. 5. 9 1 432,58 60 303
+Radnóti u. 6. 8 1 359,89 31 229
+Radnóti u. 7. 9 1 380,67 31 164
+Radnóti 8/2/9. 1 303,00 311 27
+Radnóti u. 8. 8 1 230,85 1 618 155
+Radnóti u. 9. 9 1 372,67 2 832 373
+Radnóti u. 10. 10 1 563,35 2 303 268
+Radnóti u. 11. 9 1 480,88 1 283 163
+Radnóti u. 12. 9 1 371,13 233 233
+Radnóti u. 13 9 1 377,64 152 152
+Radnóti u. 14. 9 1 400,08 461 173
+Radnóti u. 15. 9 1 455,14 201 201
+E2 Fehérviz 2-8 60 8 358,80 698 698
+F2 Fehérvíz utca 20-30 83 11 920,90 1 768 1 768
+D3 Fehérvíz utca 10-18 70 10 017,91 2 312 2 312
+21 011,00 2 700 2 700
+2 156,00 365 365
+Barcsay Általános Iskola 
+R   
+(M,N,O)
+III.   Ü T  E  M
+Lászlótelepi Óvoda (Forfa)

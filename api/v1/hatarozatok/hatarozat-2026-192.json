@@ -1,15 +1,17 @@
 {
   "cim": "192/2026. Kt. határozat – Előterjesztés Helyi Esélyegyenlőségi Program felülvizsgálat jóváhagyásáról",
-  "datum": "",
+  "datum": "2026-10-29",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
   "id": "hatarozat-2026-192",
-  "mellekletek": [],
+  "mellekletek": [
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/192-2026-Melleklet-intezkedesek_HEP_Szentendre_2026.%20felulvizsgalat.pdf"
+  ],
   "szam": "192/2026",
-  "szoveg": "",
+  "szoveg": "KIVONAT\nSzentendre Város Önkormányzat Képviselő-testületének\n2026. október 29-i üléséről készült jegyzőkönyvéből\n  \n18. Előterjesztés Helyi Esélyegyenlőségi Program felülvizsgálat jóváhagyásáról\nElőadó: Fülöp Zsolt polgármester\nSzentendre Város Önkormányzat Képviselő-testületének\n192/2026. (X.29.) Kt. sz. határozata:\nSzentendre  Város  Önkormányzat  Képviselő-testülete  a  2024-2029.  évre  vonatkozó  Helyi \nEsélyegyenlőségi  Program  felülvizsgálatát  a  határozat  melléklete  szerinti  tartalommal  \njóváhagyja.\nFelelős: Polgármester\nHatáridő: azonnal\nA végrehajtásért közvetlenül felelős: Polgármesteri Kabinet, \nKöznevelési és társadalmi kapcsolatok referens\nK. m. f.\nFülöp Zsolt s. k. dr. Ignácz Dávid s. k.\npolgármester jegyző\nKapja:\n1. Jogi Iroda – irattár\n2. A Képviselő-testület tagjai\n3.  Polgármesteri Kabinet, Köznevelési és társadalmi kapcsolatok referens - intézkedésre\nKözzétéve az L/Testületi anyagok/Határozatok mappában és a Weboldalon.\nA kiadmány hiteléül:\nSzentendre, 2026. október 30.\nSimor Györgyné\njegyzőkönyvvezető\n",
   "temak": [
     "pályázat"
   ],
   "tipus": "hatarozat",
-  "ures_link": true,
-  "url": ""
+  "ures_link": false,
+  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/192-2026-Hatarozat-HEP-felulvizsg-jovahagyas-2026-10-29.pdf"
 }

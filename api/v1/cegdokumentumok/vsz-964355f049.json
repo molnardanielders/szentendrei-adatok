@@ -12,12 +12,12 @@
   "oldal_modositva": "2025-07-15",
   "pont": "távhő",
   "szam": "2023",
-  "szoveg": "",
+  "szoveg": "Sorszám Mértékegység 2022. évi 2023. évi\n1.\nA távhőszolgáltatási \ntevékenységhez \nkapcsolódó \nfoglalkoztatott \nlétszám\nfő\n17 17\n2.\nAz általános \nközüzemi szerződés \nkeretében ellátott \nlakossági díjfizetők \nszáma\ndb\n1429 1429\n3.\nEbből a költségosztás \nalapján elszámoló \nlakossági díjfizetők \nszáma\ndb\n918 918\n4.\nAz ellátott nem \nlakossági \nfelhasználók száma\ndb\n6 6\n5.\nAz üzemeltetett \ntávhővezetékek \nhossza\nkm\n3,3 3,3\n6.\nFelhasználói \nhőközponttal nem \nrendelkező épületek \nszáma\ndb\n19 19\n7.\nFelhasználói \nhőközponttal nem \nrendelkező \népületekben levő \nlakossági díjfizetők \nszáma\ndb\n286 286\nAz előző üzleti év végére vonatkozó információk:\nVI. táblázat\n",
   "temak": [
     "VSZ",
     "távhő"
   ],
   "tipus": "cegdok",
   "url": "https://www.vszzrt.hu/wp-content/uploads/2024/03/VI.-Az-elozo-uzleti-ev-vegere-vonatkozo-informaciok-2022-2023.pdf",
-  "van_szoveg": false
+  "van_szoveg": true
 }

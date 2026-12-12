@@ -3,7 +3,9 @@
   "datum": "2026-02-26",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
   "id": "hatarozat-2026-023",
-  "mellekletek": [],
+  "mellekletek": [
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/023-2026-Melleklet-01-VSz-NZrt-vagyonkezelesi-beszamolo-2025.pdf"
+  ],
   "szam": "23/2026",
   "szoveg": "KIVONAT\nSzentendre Város Önkormányzat Képviselő-testületének\n2026. február 26-i üléséről készült jegyzőkönyvéből\n  \n7. Előterjesztés Szentendre Város Önkormányzat és a Városi Szolgáltató Nonprofit  \nZrt. között létrejött vagyonkezelési szerződések 2025. évi elszámolásáról\nElőadó: Fülöp Zsolt polgármester\nSzentendre Város Önkormányzat Képviselő-testületének\n23/2026. (II.26.) Kt. sz. határozata:\nSzentendre Város Önkormányzat Képviselő-testülete \n1. jóváhagyja  a  Városi  Szolgáltató  Nonprofit  Zrt.  2025.  évi  vagyonkezelésről  szóló  \nbeszámolóját a határozat melléklete szerinti tartalommal; \n2. jóváhagyja,  hogy  a  Városi  Szolgáltató  Nonprofit  Zrt.  a  2025.  évre  fennálló,  összesen \n5 322 223 Ft összegű visszapótlási kötelezettségét a 2024. évben teljesített 13  917 873 Ft  \nértékű  beruházásból  a  visszapótlási  kötelezettség  fennmaradó  összegével  megegyező \nmértékben elszámolhassa. \nFelelős: Polgármester \nHatáridő  :   azonnal\nA végrehajtásért közvetlenül felelős: Városi Szolgáltató NZrt. Vezérigazgatója\n K. m. f.\nFülöp Zsolt s. k. dr. Ignácz Dávid s. k.\npolgármester jegyző\nKapja:\n1. Jogi Iroda – irattár\n2. A Képviselő-testület tagjai\n3. Városi Szolgáltató NZrt., Főkönyvelő - intézkedésre\n4. Pénzügyi Iroda, Irodavezető - tájékoztatásul\nKözzétéve az L/Testületi anyagok/Határozatok mappában és a Weboldalon.\nA kiadmány hiteléül:\nSzentendre, 2026. február 27.\nSimor Györgyné\njegyzőkönyvvezető\n",
   "temak": [
@@ -11,6 +13,6 @@
     "vagyon"
   ],
   "tipus": "hatarozat",
-  "ures_link": true,
-  "url": ""
+  "ures_link": false,
+  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/023-2026-Hatarozat-VSz-NZrt-vagyonkezelesi-szerz-elszam-2026-02-26.pdf"
 }

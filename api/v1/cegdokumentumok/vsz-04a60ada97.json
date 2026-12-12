@@ -12,12 +12,12 @@
   "oldal_modositva": "2025-07-15",
   "pont": "távhő",
   "szam": "2023",
-  "szoveg": "",
+  "szoveg": "Cégnév Fő tevékenység Tulajdoni arány Előző évi árbevétel\n0 0 0 0\nVII. táblázat\nTávhőszolgáltató érdekeltségei más társaságokban:\n",
   "temak": [
     "VSZ",
     "távhő"
   ],
   "tipus": "cegdok",
   "url": "https://www.vszzrt.hu/wp-content/uploads/2024/03/VII.-Tavhoszolgaltato-erdekeltsegei-mas-tarsasagokban-2023.pdf",
-  "van_szoveg": false
+  "van_szoveg": true
 }

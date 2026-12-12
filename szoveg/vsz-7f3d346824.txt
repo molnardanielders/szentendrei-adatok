@@ -1,0 +1,83 @@
+X. Elszámolási mérések helyét jelentő hőközpontokban elszámolt fogyasztás 2022
+Hőközpont egyéni 
+azonosító jele Hőközpontok címe
+Teljes elszámolt 
+hő fehasználás
+Elszámolt fűtési 
+célú hő 
+felhasználás
+Fűtéshez használt 
+1 légköbméter 
+átlagos 
+hőmennyiség
+Fűtési költségosztó 
+(vagy mérő) alapján 
+elszámolt díjfizetők 
+száma
+Melegvíz 
+költségosztó (vagy 
+mérő) alapján 
+elszámolt díjfizetők 
+száma
+GJ GJ MJ/lm3/év db db
+A Széchenyi tér 29-30-31 1404 1068 229,89 41 41
+B Széchenyi tér 32-33 1373 1199 349,33 28 28
+C Széchenyi tér 19-20-21 1062 757 104,37 42 42
+D I Széchenyi tér 16-17-18 1154 811 130,51 42 42
+D II Széchenyi tér 13-14-15 1133 719 176,17 42 42
+E Széchenyi tér 11-12 581 427 121,64 28 28
+F Széchenyi tér 8-9-10 1516 1051 157,12 42 42
+G Széchenyi tér 2-7 3022 2329 248,83 78 78
+H Hamvas Béla u. 11-15 1130 876 199,90 33 33
+I Hamvas Béla u.  3-9 1874 1503 250,96 56 56
+J Hamvas Béla u. 20-30 2109 1676 248,18 60 60
+K Hamvas Béla u. 42-48 1073 855 209,19 32 32
+L Hamvas Béla u. 32-40 1249 860 248,18 55 55
+M Hamvas Béla u. 12-18 1193 729 75,53 56 56
+N Hamvas Béla u.  2-10 1470 901 138,07 80 80
+Óvoda (almérő) 348 275 178,2242 1 1
+Óvoda (konténer) 76 62 299,5169 1 1
+Bölcsöde (főmérő) 545 415 105,6786 1 1
+Kondor Béla u. 26 1019 745 189,56 23 23
+Kondor Béla u. 3. 276 167 204,78 8 8
+Kondor Béla u. 5. 235 156 117,81 8 8
+Kondor Béla u. 7. 307 204 146,27 8 8
+Kondor Béla u. 9. 246 170 121,76 8 8
+Kondor Béla u. 11. 302 210 142,31 8 8
+Kondor Béla u. 13. 266 203 134,41 8 8
+Kálvária u. 57. 337 240 163,66 8 8
+Kálvária u. 59 368 277 261,70 8 8
+Kálvária u. 61. 336 259 182,63 8 8
+Kálvária u. 65. 341 167 127,29 8 8
+Kálvária u. 67. 233 157 115,43 8 8
+A2 Károly u. 24-34. 3027 2411 201,35 85 85
+B2 Károly u. 16-22. 1320 735 94,08 60 60
+C2 Károly u. 2-14. 3851 2946 215,69 99 99
+Radnóti u. 1. 239 172 100,35 7 7
+Radnóti u. 2. 396 277 234,27 7 7
+Radnóti u. 3. 250 156 176,16 9 9
+Radnóti u. 4. 234 163 110,91 9 9
+Radnóti u. 5. 369 309 200,34 9 9
+Radnóti u. 6. 312 252 160,31 8 8
+Radnóti u. 7. 246 170 110,09 9 9
+Radnóti u. 8. 250 199 140,17 9 9
+Radnóti u. 9. 438 369 241,86 0 9
+Radnóti u. 10. 401 287 184,86 10 10
+Radnóti u. 11. 235 159 136,18 9 9
+Radnóti u. 12. 304 235 177,23 9 9
+Radnóti u. 13 245 176 110,33 9 9
+Radnóti u. 14. 245 185 99,28 9 9
+Radnóti u. 15. 279 225 136,07 9 9
+E2 Fehérviz 2-8 1319 944 171,68 60 60
+F2 Fehérvíz utca 20-30 2366 1832 152,67 84 84
+D3 Fehérvíz utca 10-18 2867 2305 205,13 70 70
+2498 2216 109,99 1 1
+554 366 139,15 1 1
+5812 5812 346,59 1 0
+Bölcsőde, 
+Óvoda
+Lászlótelepi Óvoda (Forfa)
+R   (M,N,O)
+V8 uszoda
+A32
+Barcsay Általános Iskola

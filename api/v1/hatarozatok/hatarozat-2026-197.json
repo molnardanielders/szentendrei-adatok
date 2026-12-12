@@ -3,13 +3,16 @@
   "datum": "",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
   "id": "hatarozat-2026-197",
-  "mellekletek": [],
+  "mellekletek": [
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/197-2026-Interpellacio-elfogadasa-dr-Filo-2026-10-29.pdf",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/197-2026-Melleklet-valasz_spar_kisajatitasok-dr-Filo.pdf"
+  ],
   "szam": "197/2026",
-  "szoveg": "",
+  "szoveg": "Az interpelláció címe: Pikk Terc terület \nAz interpelláció címzettje: Fülöp Zsolt polgármester \n \nTisztelt Polgármester Úr! \n \nA HÉV-végállomás közelében álló, 2021 áprilisában leégett SPAR áruház felépítménye a Pikk-\nTerc Kft. tulajdonában volt (míg a terület az önkormányzaté), amivel kapcsolatban hosszú távú \ningatlan- és jogviták alakultak ki az érintett felek között. \nA magántulajdonú vagy bérleti joggal érintett felépítmények (kiskereskedelmi pavilonok, \nüzletsorok) sorsa a terület komplex rehabilitációjának legérzékenyebb pontja. \n \n• I. Ütem (Lezárult):  A leégett SPAR romjainak eltakarítása, a vadonatúj áruház és a \nkapcsolódó alapvető parkolókapacitás kiépítése. \n• II. Ütem (Folyamatban/Távlati):  Ez a szakasz érinti közvetlenül a HÉV -peronok és a \nSPAR közötti egyéb kereskedelmi és kiszolgáló építményeket, pavilonokat. \n \nMivel a területen lévő pavilonok és üzlethelyiségek egy része magántulajdonban vagy tartós \nbérletben van (hasonlóan a Pikk -Terc Kft. korábbi SPAR-felépítményéhez), az önkormányzat \ncélja a tulajdonjogi viszonyok végleges rendezése: \n \nKivásárlások és cserék:  Az új városközpont kialakításához az önkormányzatnak \nmegállapodásra kell jutnia a magántulajdonosokkal. A tervek szerint ez önkormányzati \nkivásárlásokkal, kártalanításokkal vagy más helyszíneken felajánlott csereingatlanokkal \nvalósulhat meg. \n \nA kérdésem arra irányul, hogy az ún II. Ütemhez kapcsolódó kisajátítások során \n- ki(k) készítették a kisajátítási értékbecslést? \n- az eddig kifizetett magántulajdonosok aggálytalanul elfogadták-e a felajánlott összeget? \n- kormányzati vagy önkormányzati kifizetés történt? \n- mekkora összeg került eddig kifizetésre? \n- melyek a jellemző m2 árak a kisajátítás (egyezség) során? \n- amennyiben még nem zajlott le a teljes kisajátítás (esetleg megállapodás) , mily en \nforrásból, és mekkora összeget szándékoznak erre fordítani? \n \nSzentendre, 2026. október 21. \n \nTisztelettel: \n \n \nDr. Filó András \nképviselő\n",
   "temak": [
     "képviselő-testület"
   ],
   "tipus": "hatarozat",
-  "ures_link": true,
-  "url": ""
+  "ures_link": false,
+  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/197-2026-Hatarozat-hez-melleklet-dr_Filo_Andras_interpellacio.pdf"
 }

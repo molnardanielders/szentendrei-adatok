@@ -1,13 +1,15 @@
 {
   "cim": "26/2020. Kt. határozat – Előterjesztés a köztemetőre vonatkozó díjak éves felülvizsgálatáról",
-  "datum": "2020-04-08",
+  "datum": "2020-02-12",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2020-as-hatarozatok",
   "id": "hatarozat-2020-026",
-  "mellekletek": [],
+  "mellekletek": [
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/3J5jc83n4c4WCgd/026-2020-Hatarozat-FMC-igazgatoi-kinevezes-2020-04-08.pdf"
+  ],
   "szam": "26/2020",
   "szoveg": "",
   "temak": [],
   "tipus": "hatarozat",
   "ures_link": false,
-  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/3J5jc83n4c4WCgd/026-2020-Hatarozat-FMC-igazgatoi-kinevezes-2020-04-08.pdf"
+  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/3J5jc83n4c4WCgd/026-2020-Hatarozat-Koztemeto-dijak-eves-felulvizsg-2020-02-12.pdf"
 }

@@ -3,13 +3,15 @@
   "datum": "2026-02-26",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
   "id": "hatarozat-2026-045",
-  "mellekletek": [],
+  "mellekletek": [
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/045-2026-Melleklet-01-SzSzB-jeloltek-ABC-sorrendben.pdf"
+  ],
   "szam": "45/2026",
   "szoveg": "KIVONAT\nSzentendre Város Önkormányzat Képviselő-testületének\n2026. február 26-i ZÁRT üléséről készült jegyzőkönyvéből\n  \n32. Előterjesztés a választások során működő szavazatszámláló bizottságok tagjainak  \nmegválasztásáról \nElőadó: Fülöp Zsolt polgármester\nSzentendre Város Önkormányzat Képviselő-testületének\n45/2026. (II.26.) Kt. sz. határozata:\nSzentendre Város Önkormányzat Képviselő-testülete úgy dönt, hogy \n1. a  választási  eljárásról  szóló  2013.  évi  XXXVI.  törvény  24.  §  (1)  bekezdésében \nbiztosított  hatáskörében  eljárva,  a  Helyi  Választási  Iroda  Vezetőjének  javaslatára  a \nSzentendrén  2026-2030  között  működő  szavazatszámláló  bizottságok  tagjainak  a \nhatározat mellékletében szereplő személyeket választja meg;\n2. felkéri a Polgármestert, hogy a választási eljárásról szóló 2013. évi XXXVI. törvény 37.  \n§ (1) bekezdésével előírt, az egyes közjogi tisztségviselők esküjéről és fogadalmáról  \nszóló 2008. évi XXVII. törvény melléklete szerinti esküt az 1. pontban megválasztott  \nszavazatszámláló bizottsági tagoktól vegye ki. \nFelelős: Jegyző, Polgármester\nHatáridő: a választási eljárásról szóló 2013. évi XXXVI. törvény által előírt határidő\nA végrehajtásért közvetlenül felelős: Jogi Iroda\n K. m. f.\nFülöp Zsolt s. k. dr. Ignácz Dávid s. k.\npolgármester jegyző\nKapja:\n1. Jogi Iroda – irattár\n2. A Képviselő-testület tagjai\n3. Aljegyző - intézkedésre\nKözzétéve az L/Testületi anyagok/Határozatok mappában és a Weboldalon.\nA kiadmány hiteléül:\nSzentendre, 2026. február 27.\nSimor Györgyné\njegyzőkönyvvezető\n",
   "temak": [
     "képviselő-testület"
   ],
   "tipus": "hatarozat",
-  "ures_link": true,
-  "url": ""
+  "ures_link": false,
+  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/045-2026-Hatarozat-Szavazatszamlalo-bizottsagok-tagjai-ZART-2026-02-26.pdf"
 }

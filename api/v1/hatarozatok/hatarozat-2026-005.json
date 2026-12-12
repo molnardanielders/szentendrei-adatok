@@ -3,7 +3,12 @@
   "datum": "2026-01-29",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
   "id": "hatarozat-2026-005",
-  "mellekletek": [],
+  "mellekletek": [
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/005-2026-Melleklet-01-adasveteli-szerz-I.pdf",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/005-2026-Melleklet-02-adasveteli-szerz-II-IV.pdf",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/005-2026-Melleklet-03-kozbesz-dokumentacio.pdf",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/005-2026-Melleklet-04-EEL-2601161430-felhivas.pdf"
+  ],
   "szam": "5/2026",
   "szoveg": "KIVONAT\nSzentendre Város Önkormányzat Képviselő-testületének\n2026. január 29-i üléséről készült jegyzőkönyvéből\n  \n6. Előterjesztés     a  „  Versenyképes  Járások  Program”  megvalósításához  szükséges   \norvostechnikai  és  egyéb  eszközök  beszerzése  Szentendre  Város  Egészségügyi  \nIntézményei részére”   tárgyú Uniós nyílt közbeszerzési eljárás megindításáról  \nElőadó: Fülöp Zsolt polgármester\nSzentendre Város Önkormányzat Képviselő-testületének\n5/2026. (I.29.) Kt. sz. határozata:\nSzentendre  Város  Önkormányzat  Képviselő-testülete  a  „Versenyképes  Járások  Program” \nmegvalósításához szükséges orvostechnikai és egyéb eszközök beszerzése Szentendre Város  \nEgészségügyi  Intézményei  részére” tárgyú  Uniós,  nyílt  közbeszerzési  eljárásban  az  alábbi \ndöntést hozza:\n1. elfogadja az ajánlati felhívást, a szerződés tervezetet, az útmutatót és a közbeszerzési  \nműszaki  dokumentumokat  a  határozat  melléklete  szerinti  tartalommal,  az  eljárás \nmegindítható;\n2. a Közbeszerzési Munkacsoport tagjai:\na) Novák Andrea, a Pénzügyi Iroda irodavezetője, mint pénzügyi szakértő,\nb) Elter István, a SZEI igazgatója, mint a közbeszerzés tárgya szerinti szakértő,\nc) dr. Kovács Lóránd ügyvéd, felelős akkreditált közbeszerzési szaktanácsadó, mint  \nközbeszerzési és jogi szakértő;\n3. a Közbeszerzési Munkacsoport elnöke: dr. Kovács Lóránd;\n4. felkéri a Polgármestert, hogy az Önkormányzat 2026. évi közbeszerzési tervébe az  \neljárást vegye fel;\n5. felkéri a Polgármestert a közbeszerzési eljárás lebonyolítására, és arra, hogy az eljárást  \nlezáró döntést terjessze a Képviselő-testület elé. \n  \nFelelős:  Polgármester\nHatáridő: Képviselő-testület 2026. áprilisi ülése\nA végrehajtásért közvetlenül felelős: Városfejlesztési Iroda\n K. m. f.\nFülöp Zsolt s. k. dr. Ignácz Dávid s. k.\npolgármester jegyző\nKapja:\n1. Jogi Iroda – irattár\n2. A Képviselő-testület tagjai\n3.Városfejlesztési Iroda, Projekt koordinátor - intézkedésre\f4. Pénzügyi Iroda, Irodavezető – intézkedésre\nKözzétéve az L/Testületi anyagok/Határozatok mappában és a Weboldalon.\nA kiadmány hiteléül:\nSzentendre, 2026. január 30.\nSimor Györgyné\njegyzőkönyvvezető\n2\n",
   "temak": [
@@ -12,6 +17,6 @@
     "pályázat"
   ],
   "tipus": "hatarozat",
-  "ures_link": true,
-  "url": ""
+  "ures_link": false,
+  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/005-2026-Hatarozat-SZEI-unios-nyilt-kozbesz-meginditasa-2026-01-29.pdf"
 }

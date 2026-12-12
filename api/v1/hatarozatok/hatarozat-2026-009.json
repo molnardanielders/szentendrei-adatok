@@ -3,13 +3,15 @@
   "datum": "2026-01-29",
   "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
   "id": "hatarozat-2026-009",
-  "mellekletek": [],
+  "mellekletek": [
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/009-2026-Melleklet-01-eloszerzodes-kivonva.pdf"
+  ],
   "szam": "9/2026",
   "szoveg": "KIVONAT\nSzentendre Város Önkormányzat Képviselő-testületének\n2026. január 29-i üléséről készült jegyzőkönyvéből\n  \n10. Előterjesztés   f  ogorvosi körzet praxisjog átadásának jóváhagyásáról  \nElőadó: Fülöp Zsolt polgármester\nSzentendre Város Önkormányzat Képviselő-testületének\n9/2026. (I.29.) Kt. sz. határozata:\nSzentendre  Város Önkormányzat  Képviselő-testülete  úgy dönt,  hogy  dr.  Antolik Marianna \npraxiseladási szándékára tekintettel \n1. a praxisjogot megszerezni kívánó orvossal – dr. Keresztessy Gitta Petra – Szentendre  \nvegyes  fogorvosi  körzet  vonatkozásában  a  határozat  1.  sz.  melléklete  szerinti  \ntartalommal feladat-ellátási szerződés megkötésének szándékáról szóló előszerződést  \nköt;\n2. dr.  Keresztessy  Gitta  Petrával  a  praxis  működtetéséhez  szükséges  engedélyek  \nmegszerzését követően határozatlan időre, de minimum öt évre a vegyes fogorvosi  \nkörzetre vonatkozóan feladat-ellátási szerződést köt; \n3. felhatalmazza a Polgármestert az 1-2. pontban foglalt szerződések aláírására, valamint a  \nfenti változással kapcsolatos egyéb dokumentumok aláírására.\nFelelős: Polgármester\nHatáridő: azonnal\nA végrehajtásért közvetlenül felelős: Aljegyző\n K. m. f.\nFülöp Zsolt s. k. dr. Ignácz Dávid s. k.\npolgármester jegyző\nKapja:\n1. Jogi Iroda – irattár\n2. A Képviselő-testület tagjai\n3. Aljegyző - intézkedésre\nKözzétéve az L/Testületi anyagok/Határozatok mappában és a Weboldalon.\nA kiadmány hiteléül:\nSzentendre, 2026. január 30.\fSimor Györgyné\njegyzőkönyvvezető\n2\n",
   "temak": [
     "egészségügy"
   ],
   "tipus": "hatarozat",
-  "ures_link": true,
-  "url": ""
+  "ures_link": false,
+  "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/009-2026-Hatarozat-Fogorvosi-praxisjog-atadasa-2026-01-29.pdf"
 }
