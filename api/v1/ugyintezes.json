@@ -1,0 +1,504 @@
+{
+  "csoportok": [
+    {
+      "azonosito": "allami",
+      "bevezeto": "Okmányok (személyi igazolvány, útlevél, jogosítvány, lakcím), gépjármű, egészségbiztosítás, családtámogatás és sok más állami ügy. Időpont: <a href=\"https://idopontfoglalo.kh.gov.hu/bejelentkezes\">idopontfoglalo.kh.gov.hu</a>; a kormányablakok telefonos ügyfélszolgálata a 1818.",
+      "cim": "Kormányablak és járási hivatal",
+      "helyek": [
+        {
+          "cim": "2000 Szentendre, Dózsa György út 8.",
+          "ellenorizve": "2026-12-13",
+          "email": "1818@1818.hu",
+          "forras": "https://kormanyhivatalok.hu/kormanyhivatalok/pest/megye/kormanyablak/szentendre-2000",
+          "megjegyzes_forras": [
+            "Sorszámot legkésőbb a nyitvatartási idő vége előtt 15 perccel lehet húzni."
+          ],
+          "nev": "Kormányablak (Szentendre)",
+          "nyitva": {
+            "csutortok": "9:00–16:00",
+            "hetfo": "8:00–18:00",
+            "kedd": "8:00–16:00",
+            "pentek": "8:00–14:00",
+            "szerda": "11:00–19:00"
+          },
+          "telefon": [
+            "1818",
+            "Külföldről: +36 (1) 550-1858"
+          ]
+        },
+        {
+          "cim": "2022 Tahitótfalu, Szabadság tér 3.",
+          "ellenorizve": "2026-12-13",
+          "email": "1818@1818.hu",
+          "forras": "https://kormanyhivatalok.hu/kormanyhivatalok/pest/megye/kormanyablak/tahitotfalu-2022",
+          "megjegyzes_forras": [
+            "Sorszámot legkésőbb a nyitvatartási idő vége előtt 15 perccel lehet húzni."
+          ],
+          "nev": "Kormányablak (Tahitótfalu)",
+          "nyitva": {
+            "csutortok": "9:00–16:00",
+            "hetfo": "8:00–18:00",
+            "kedd": "8:00–16:00",
+            "pentek": "8:00–14:00",
+            "szerda": "11:00–19:00"
+          },
+          "telefon": [
+            "1818",
+            "Külföldről: +36 (1) 550-1858"
+          ]
+        },
+        {
+          "cim": "2000 Szentendre, Dunakanyar körút 1.",
+          "ellenorizve": "2026-12-13",
+          "email": "foldhivatal.szentendre@pest.gov.hu",
+          "forras": "https://kormanyhivatalok.hu/kormanyhivatalok/pest/megye/ugyfelszolgalat/szentendre-2000-4",
+          "kiegeszites": "Tulajdoni lap, ingatlan-nyilvántartás.",
+          "megjegyzes_forras": [
+            "Sorszámosztás: 11:30-ig",
+            "Sorszámot legkésőbb a nyitvatartási idő vége előtt 15 perccel lehet húzni."
+          ],
+          "nev": "Földhivatali ügyfélszolgálat",
+          "nyitva": {
+            "csutortok": "8:00–12:30",
+            "hetfo": "8:00–12:30",
+            "szerda": "8:00–12:30"
+          },
+          "telefon": [
+            "06 26 312-413"
+          ]
+        },
+        {
+          "cim": "2000 Szentendre, Városház tér 4.",
+          "ellenorizve": "2026-12-13",
+          "email": "epites.szentendre@pest.gov.hu",
+          "forras": "https://kormanyhivatalok.hu/kormanyhivatalok/pest/megye/ugyfelszolgalat/szentendre-2000-1",
+          "megjegyzes_forras": [
+            "Sorszámot legkésőbb a nyitvatartási idő vége előtt 15 perccel lehet húzni."
+          ],
+          "nev": "Építésügyi ügyfélszolgálat",
+          "nyitva": {
+            "hetfo": "13:00–16:00",
+            "szerda": "8:00–12:00"
+          },
+          "telefon": [
+            "06 26 501 468 06 26 501 467"
+          ]
+        },
+        {
+          "cim": "2000 Szentendre, Dózsa György út 8.",
+          "ellenorizve": "2026-12-13",
+          "email": "jarasihivatal.szentendre@pest.gov.hu",
+          "forras": "https://kormanyhivatalok.hu/kormanyhivatalok/pest/megye/ugyfelszolgalat/szentendre-2000",
+          "megjegyzes_forras": [
+            "Sorszámot legkésőbb a nyitvatartási idő vége előtt 15 perccel lehet húzni."
+          ],
+          "nev": "Járási hivatal, Hatósági Osztály",
+          "nyitva": {
+            "hetfo": "8:00–12:00, 13:00–16:00",
+            "pentek": "8:00–12:00",
+            "szerda": "8:00–12:00, 13:00–16:00"
+          },
+          "telefon": [
+            "06 26 501-920"
+          ]
+        },
+        {
+          "cim": "2000 Szentendre, Dózsa György út 8.",
+          "ellenorizve": "2026-12-13",
+          "email": "gyamugy.szentendre@pest.gov.hu",
+          "forras": "https://kormanyhivatalok.hu/kormanyhivatalok/pest/megye/ugyfelszolgalat/szentendre-2000-0",
+          "megjegyzes_forras": [
+            "Sorszámot legkésőbb a nyitvatartási idő vége előtt 15 perccel lehet húzni."
+          ],
+          "nev": "Járási hivatal, Gyámügyi Osztály",
+          "nyitva": {
+            "hetfo": "13:00–16:00",
+            "pentek": "8:00–12:00",
+            "szerda": "8:00–12:00, 13:00–16:00"
+          },
+          "telefon": [
+            "06 26 501-946 06 26 501-928 06 26 501 932"
+          ]
+        },
+        {
+          "cim": "2000 Szentendre, Dunakanyar körút 1.",
+          "ellenorizve": "2026-12-13",
+          "email": "szentendre.foglalkoztatas@pest.gov.hu",
+          "forras": "https://kormanyhivatalok.hu/kormanyhivatalok/pest/megye/ugyfelszolgalat/szentendre-2000-3",
+          "kiegeszites": "Álláskeresési ügyek.",
+          "megjegyzes_forras": [
+            "Sorszámot legkésőbb a nyitvatartási idő vége előtt 15 perccel lehet húzni."
+          ],
+          "nev": "Járási hivatal, Foglalkoztatási Osztály",
+          "nyitva": {
+            "hetfo": "8:00–16:00",
+            "kedd": "8:00–15:00",
+            "pentek": "8:00–12:00",
+            "szerda": "8:00–16:00"
+          },
+          "telefon": [
+            "06 26 500-031 06 26 500-032"
+          ]
+        },
+        {
+          "cim": "2000 Szentendre, Városház tér 1.",
+          "ellenorizve": "2026-12-13",
+          "email": "antsz.szentendre@pest.gov.hu",
+          "forras": "https://kormanyhivatalok.hu/kormanyhivatalok/pest/megye/ugyfelszolgalat/szentendre-2000-2",
+          "megjegyzes_forras": [
+            "Sorszámot legkésőbb a nyitvatartási idő vége előtt 15 perccel lehet húzni."
+          ],
+          "nev": "Járási hivatal, Népegészségügyi Osztály",
+          "nyitva": {
+            "csutortok": "12:00–16:00",
+            "hetfo": "13:00–16:00",
+            "pentek": "8:00–12:00"
+          },
+          "telefon": [
+            "06 26 310-149"
+          ]
+        },
+        {
+          "cim": "2000 Szentendre, Duna korzó 25.",
+          "ellenorizve": "2026-12-13",
+          "forras": "https://kormanyhivatalok.hu/kormanyhivatalok/pest/megye/ugyfelszolgalat/szentendre-2000-5",
+          "megjegyzes_forras": [
+            "Előjegyzés, időpont kérése: 08:00-08:30",
+            "Sorszámot legkésőbb a nyitvatartási idő vége előtt 15 perccel lehet húzni."
+          ],
+          "nev": "Családvédelmi Szolgálat",
+          "nyitva": {
+            "hetfo": "13:00–15:00",
+            "pentek": "8:30–12:15"
+          },
+          "telefon": [
+            "+36 70 935 4437 előjegyzés felvétel időpontja: hétfő, péntek: 08:00-08:30"
+          ]
+        }
+      ]
+    },
+    {
+      "azonosito": "varosi",
+      "bevezeto": "Helyi adó, anyakönyv, szociális támogatás, kereskedelmi és hatósági (jegyzői) ügyek, behajtási engedély, bejelentések. Az ügyek leírása a város <a href=\"https://szentendre.hu/ugyintezes\">Ügyintézés</a> oldalán van.",
+      "cim": "Városháza és városi ügyfélszolgálatok",
+      "helyek": [
+        {
+          "cim": "2000 Szentendre, Városház tér 3",
+          "ellenorizve": "2026-12-13",
+          "email": "ugyfelszolgalat@szentendre.hu",
+          "forras": "https://szentendre.hu/kapcsolat",
+          "megjegyzes_forras": [
+            "Kedd: nincs ügyfélfogadás",
+            "Csütörtök: nincs ügyfélfogadás",
+            "Péntek: nincs ügyfélfogadás"
+          ],
+          "nev": "Szentendrei Közös Önkormányzati Hivatal (Városháza)",
+          "nyitva": {
+            "hetfo": "13:00–17:00",
+            "szerda": "9:00–12:00, 13:00–16:00"
+          },
+          "telefon": [
+            "+36 26 300 407"
+          ]
+        },
+        {
+          "cim": "„Fehér Ház”, 2000 Szentendre, Duna korzó 25.",
+          "ellenorizve": "2026-12-13",
+          "email": "ugyfelszolgalat@szentendre.hu",
+          "forras": "https://szentendre.hu/kapcsolat",
+          "kiegeszites": "Bejelentések (köztisztaság, utak, parkok, téli útüzemeltetés, önkormányzati ingatlanok), bérelhető városi ingatlanok, iratok leadása.",
+          "megjegyzes_forras": [],
+          "nev": "Városi Ügyfélszolgálat („Fehér Ház”)",
+          "nyitva": {
+            "csutortok": "8:00–16:00",
+            "hetfo": "8:00–20:00",
+            "kedd": "8:00–16:00",
+            "pentek": "8:00–12:00",
+            "szerda": "8:00–16:00"
+          },
+          "telefon": [
+            "+36 26 300 407"
+          ]
+        },
+        {
+          "cim": "2000 Szentendre, Duna korzó 25.",
+          "ellenorizve": "2026-12-13",
+          "email": "info@mohubudapest.hu",
+          "forras": "https://szentendre.hu/kapcsolat",
+          "kiegeszites": "A gyűjtési napok utcánként: <a href=\"/hulladek\">Hulladéknaptár térképen</a>.",
+          "megjegyzes_forras": [],
+          "nev": "Hulladékszállítás ügyfélszolgálata",
+          "nyitva": {
+            "hetfo": "8:00–20:00",
+            "szerda": "8:00–20:00"
+          },
+          "telefon": [
+            "+36 1 776 7777"
+          ]
+        }
+      ]
+    },
+    {
+      "azonosito": "egeszseg",
+      "bevezeto": "Életveszély esetén hívja a <strong>112</strong>-t. Rendelési időn kívül orvosi segítségért az országos ügyeleti szám a <strong>1830</strong>. Háziorvosok és gyermekorvosok: <a href=\"https://szentendre.hu/elet-a-varosban/egeszsegugy/orvosi-ellatas/haziorvosok\">háziorvosok</a>, <a href=\"https://szentendre.hu/elet-a-varosban/egeszsegugy/orvosi-ellatas/gyermekorvosok\">gyermekorvosok</a>.",
+      "cim": "Egészségügy",
+      "helyek": [
+        {
+          "cim": "2000 Szentendre, Kanonok utca 1.",
+          "ellenorizve": "2026-12-13",
+          "email": null,
+          "forras": "https://www.szeirendelo.hu/kapcsolat/",
+          "kiegeszites": "Az egyes szakrendelések rendelési ideje és az online időpontkérés: <a href=\"https://www.szeirendelo.hu/szakrendelesek/\">szeirendelo.hu</a>.",
+          "megjegyzes_forras": [],
+          "nev": "Szakrendelő (Szentendre Város Egészségügyi Intézményei)",
+          "nyitva": {
+            "csutortok": "7:00–19:00",
+            "hetfo": "7:00–19:00",
+            "kedd": "7:00–19:00",
+            "pentek": "7:00–19:00",
+            "szerda": "7:00–19:00"
+          },
+          "telefon": [
+            "+36 26 501 444 (központ)"
+          ]
+        },
+        {
+          "cim": "2000 Szentendre, Bükkös part 27.",
+          "ellenorizve": "2026-12-13",
+          "email": null,
+          "forras": "https://szentendre.hu/elet-a-varosban/egeszsegugy/orvosi-ellatas/orvosi-ugyelet",
+          "kiegeszites": "Indulás előtt is a 1830-at hívja.",
+          "megjegyzes_forras": [
+            "Fontos: ebben az időszakban a háziorvosi ügyeleten gyermekeket is fogadnak, de az ügyeletet ellátó nem gyermekorvos."
+          ],
+          "nev": "Orvosi ügyelet (személyesen is)",
+          "nyitva": {
+            "csutortok": "16:00–22:00",
+            "hetfo": "16:00–22:00",
+            "kedd": "16:00–22:00",
+            "pentek": "16:00–22:00",
+            "szerda": "16:00–22:00",
+            "szombat": "8:00–14:00",
+            "unnepnap": "8:00–14:00",
+            "vasarnap": "8:00–14:00"
+          },
+          "telefon": []
+        },
+        {
+          "cim": "2600 Vác, Argenti Döme tér 1-3.",
+          "ellenorizve": "2026-12-13",
+          "email": null,
+          "forras": "https://szentendre.hu/elet-a-varosban/egeszsegugy/orvosi-ellatas/orvosi-ugyelet",
+          "kiegeszites": "Indulás előtt is a 1830-at hívja.",
+          "megjegyzes_forras": [],
+          "nev": "Gyermekorvosi ügyelet",
+          "nyitva": {
+            "csutortok": "16:00–22:00",
+            "hetfo": "16:00–22:00",
+            "kedd": "16:00–22:00",
+            "pentek": "16:00–22:00",
+            "szerda": "16:00–22:00",
+            "szombat": "8:00–22:00",
+            "unnepnap": "8:00–22:00",
+            "vasarnap": "8:00–22:00"
+          },
+          "telefon": [
+            "1830"
+          ]
+        }
+      ]
+    },
+    {
+      "azonosito": "gyogyszertar",
+      "bevezeto": "Ünnepek előtt érdemes a gyógyszertárat felhívni, mert a nyitvatartás eltérhet.",
+      "cim": "Gyógyszertárak",
+      "helyek": [
+        {
+          "cim": "2000 Szentendre, Dobogókői út 7. (InterSpar)",
+          "ellenorizve": "2026-12-13",
+          "email": null,
+          "forras": "https://szentendre.hu/elet-a-varosban/egeszsegugy/gyogyszertarak",
+          "megjegyzes_forras": [],
+          "nev": "Ulcisia Gyógyszertár",
+          "nyitva": {
+            "csutortok": "8:00–20:00",
+            "hetfo": "8:00–20:00",
+            "kedd": "8:00–20:00",
+            "pentek": "8:00–20:00",
+            "szerda": "8:00–20:00",
+            "szombat": "8:00–19:00",
+            "vasarnap": "10:00–18:00"
+          },
+          "telefon": [
+            "+36 30 214 1091"
+          ]
+        },
+        {
+          "cim": "2000 Szentendre, Kanonok utca 4.",
+          "ellenorizve": "2026-12-13",
+          "email": null,
+          "forras": "https://szentendre.hu/elet-a-varosban/egeszsegugy/gyogyszertarak",
+          "megjegyzes_forras": [],
+          "nev": "Szent Endre Gyógyszertár",
+          "nyitva": {
+            "csutortok": "7:30–19:00",
+            "hetfo": "7:30–19:00",
+            "kedd": "7:30–19:00",
+            "pentek": "7:30–18:00",
+            "szerda": "7:30–19:00",
+            "szombat": "8:00–13:00"
+          },
+          "telefon": [
+            "+36 26 310 487",
+            "+36 26 310 868",
+            "+36 26 500 435"
+          ]
+        },
+        {
+          "cim": "2000 Szentendre, Ady Endre út 26.",
+          "ellenorizve": "2026-12-13",
+          "email": null,
+          "forras": "https://szentendre.hu/elet-a-varosban/egeszsegugy/gyogyszertarak",
+          "megjegyzes_forras": [],
+          "nev": "Pismány Patika",
+          "nyitva": {
+            "csutortok": "8:00–19:00",
+            "hetfo": "8:00–19:00",
+            "kedd": "8:00–19:00",
+            "pentek": "8:00–19:00",
+            "szerda": "8:00–19:00",
+            "szombat": "8:00–14:00"
+          },
+          "telefon": [
+            "+36 26 505 779",
+            "+36 26 505 780"
+          ]
+        },
+        {
+          "cim": "2000 Szentendre, Sas utca 10.",
+          "ellenorizve": "2026-12-13",
+          "email": null,
+          "forras": "https://szentendre.hu/elet-a-varosban/egeszsegugy/gyogyszertarak",
+          "megjegyzes_forras": [],
+          "nev": "Vasvári Patika",
+          "nyitva": {
+            "csutortok": "8:00–19:00",
+            "hetfo": "8:00–19:00",
+            "kedd": "8:00–19:00",
+            "pentek": "8:00–19:00",
+            "szerda": "8:00–19:00",
+            "szombat": "8:00–13:00"
+          },
+          "telefon": [
+            "+36 26 312 825",
+            "+36 26 303 825"
+          ]
+        },
+        {
+          "cim": "2000 Szentendre, Kálvária út 33.",
+          "ellenorizve": "2026-12-13",
+          "email": null,
+          "forras": "https://szentendre.hu/elet-a-varosban/egeszsegugy/gyogyszertarak",
+          "megjegyzes_forras": [],
+          "nev": "Kálvária Gyógyszertár",
+          "nyitva": {
+            "csutortok": "7:00–21:00",
+            "hetfo": "7:00–21:00",
+            "kedd": "7:00–21:00",
+            "pentek": "7:00–21:00",
+            "szerda": "7:00–21:00",
+            "szombat": "7:00–21:00",
+            "vasarnap": "7:00–21:00"
+          },
+          "telefon": [
+            "+36 20 314 1638"
+          ]
+        },
+        {
+          "cim": "2000 Szentendre, Dózsa György út 20.",
+          "ellenorizve": "2026-12-13",
+          "email": null,
+          "forras": "https://szentendre.hu/elet-a-varosban/egeszsegugy/gyogyszertarak",
+          "megjegyzes_forras": [],
+          "nev": "Napvirág-csepp Gyógyszertár",
+          "nyitva": {
+            "csutortok": "8:00–19:00",
+            "hetfo": "8:00–19:00",
+            "kedd": "8:00–19:00",
+            "pentek": "8:00–19:00",
+            "szerda": "8:00–19:00",
+            "szombat": "8:00–15:00"
+          },
+          "telefon": [
+            "+36 26 319 354"
+          ]
+        },
+        {
+          "cim": "2013 Pomáz, Huszár utca 25.",
+          "ellenorizve": "2026-12-13",
+          "email": null,
+          "forras": "https://szentendre.hu/elet-a-varosban/egeszsegugy/gyogyszertarak",
+          "megjegyzes_forras": [
+            "Legközelebbi 0-24 óráig nyitva tartó gyógyszertár"
+          ],
+          "nev": "Huszár Gyógyszertár (Pomáz)",
+          "nyitva": {
+            "csutortok": "0:00–24:00",
+            "hetfo": "0:00–24:00",
+            "kedd": "0:00–24:00",
+            "pentek": "0:00–24:00",
+            "szerda": "0:00–24:00",
+            "szombat": "0:00–24:00",
+            "vasarnap": "0:00–24:00"
+          },
+          "telefon": [
+            "+36 26 999 425"
+          ]
+        },
+        {
+          "cim": "1039 Budapest, Mátyás király út 2.",
+          "ellenorizve": "2026-12-13",
+          "email": null,
+          "forras": "https://szentendre.hu/elet-a-varosban/egeszsegugy/gyogyszertarak",
+          "megjegyzes_forras": [
+            "Legközelebbi 0-24 óráig nyitva tartó gyógyszertár"
+          ],
+          "nev": "Mátyás Király Patika (Csillaghegy)",
+          "nyitva": {
+            "csutortok": "0:00–24:00",
+            "hetfo": "0:00–24:00",
+            "kedd": "0:00–24:00",
+            "pentek": "0:00–24:00",
+            "szerda": "0:00–24:00",
+            "szombat": "0:00–24:00",
+            "vasarnap": "0:00–24:00"
+          },
+          "telefon": [
+            "+3612404320"
+          ]
+        }
+      ]
+    }
+  ],
+  "frissitve": "2026-12-13",
+  "kozlemenyek": [
+    {
+      "forras": "https://kormanyhivatalok.hu/kormanyhivatalok/pest/megye/kormanyablak/szentendre-2000",
+      "kiado": "Pest Vármegyei Kormányhivatal",
+      "szoveg": "2026. november 23. és december 21. között szünetel az akadálymentes ügyfélfogadás a szentendrei kormányablakban. Technikai okok miatt november 23. és december 21. között szünetel az akadálymentes ügyfélfogadás a Szentendre, Dózsa György út 8. szám alatti kormányablakban. Jelzett napon az alábbi közeli kormányablakokban biztosított az ügyintézés: Tahitótfalu, Szabadság tér 3. Pilisvörösvár, Fő utca 66. Telefonos elérhetőség: 1818. Megértésüket köszönjük!"
+    },
+    {
+      "datum": "2026-12-09",
+      "forras": "https://szentendre.hu/hirek/varoshaza/december-21-tol-ev-vegeig-szunetel-a-szemelyes-ugyfelfogadas-az-onkormanyzati-hivatalban",
+      "kiado": "Szentendre Város",
+      "szoveg": "December 21-től év végéig szünetel a személyes ügyfélfogadás az önkormányzati hivatalban"
+    },
+    {
+      "datum": "2026-12-07",
+      "forras": "https://szentendre.hu/hirek/varoshaza/december-9-en-13-oratol-szunetel-az-ugyfelfogadas",
+      "kiado": "Szentendre Város",
+      "szoveg": "December 9-én, szerdán 13 órától szünetel az ügyfélfogadás"
+    }
+  ],
+  "megjegyzes": "Éjjelente a hivatalos forrásokból (minden hely mellett a forrása). CC BY 4.0."
+}

@@ -2991,11 +2991,12 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/208-2014-Hatarozat-Eloterjesztes-az-AQUAPALACE-Kereskedelmi-es-Szolgaltato-Kft-ugyvezetoje-megbizasanak-meghosszabbitasarol.pdf"
   },
   {
-    "cim": "209/2014. Kt. határozat – Előterjesztés dr. Gyarmati Péter parkolási pótdíj kérelméről",
+    "cim": "209/2014. Kt. határozat – Előterjesztés magánszemély parkolási pótdíj kérelméről",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2014-es-hatarozatok",
     "id": "hatarozat-2014-209",
     "mellekletek": [],
+    "nev_eltakarva": true,
     "szam": "209/2014",
     "temak": [
       "parkolás"

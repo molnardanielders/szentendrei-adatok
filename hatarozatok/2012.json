@@ -2531,11 +2531,12 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/KKM8Y4ER6HE9n52/174-2012-Hatarozat-Eloterjesztes-a-fogorvosi-alapellatas-helyenek-megvaltozasaval-kapcsolatos-uj-szerzodesekrol.pdf"
   },
   {
-    "cim": "175/2012. Kt. határozat – Előterjesztés Vadász György kérelméről a 4424 hrsz-ú ingatlan adásvételével kapcsolatban",
+    "cim": "175/2012. Kt. határozat – Előterjesztés magánszemély kérelméről a 4424 hrsz-ú ingatlan adásvételével kapcsolatban",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2012-es-hatarozatok",
     "id": "hatarozat-2012-175",
     "mellekletek": [],
+    "nev_eltakarva": true,
     "szam": "175/2012",
     "temak": [
       "ingatlan"
@@ -4216,13 +4217,14 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/KKM8Y4ER6HE9n52/292-2012-Hatarozat-Eloterjesztes-temetesi-segely-ugyeben-hozott-hatarozat-ellen-benyujtott-fellebbezes-elbiralasa.pdf"
   },
   {
-    "cim": "293/2012. Kt. határozat – Előterjesztés Rózsavölgyiné Németh Edit állattartási ügyében benyújtott fellebbezés elbírálása",
+    "cim": "293/2012. Kt. határozat – Előterjesztés magánszemély állattartási ügyében benyújtott fellebbezés elbírálása",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2012-es-hatarozatok",
     "id": "hatarozat-2012-293",
     "mellekletek": [
       "https://ph.szentendre.hu/nextcloud/public.php/dav/files/KKM8Y4ER6HE9n52/293-2012-Melleklet-01-melleklet.pdf"
     ],
+    "nev_eltakarva": true,
     "szam": "293/2012",
     "temak": [],
     "tipus": "hatarozat",
@@ -4230,13 +4232,14 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/KKM8Y4ER6HE9n52/293-2012-Hatarozat-Eloterjesztes-Rozsavolgyine-Nemeth-Edit-allattartasi-ugyeben-benyujtott-fellebbezes-elbiralasa.pdf"
   },
   {
-    "cim": "294/2012. Kt. határozat – Előterjesztés dr. Tomkó Béláné közterület-használati ügyében fellebbezés tárgyában",
+    "cim": "294/2012. Kt. határozat – Előterjesztés magánszemély közterület-használati ügyében fellebbezés tárgyában",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2012-es-hatarozatok",
     "id": "hatarozat-2012-294",
     "mellekletek": [
       "https://ph.szentendre.hu/nextcloud/public.php/dav/files/KKM8Y4ER6HE9n52/294-2012-Melleklet-01-melleklet.pdf"
     ],
+    "nev_eltakarva": true,
     "szam": "294/2012",
     "temak": [],
     "tipus": "hatarozat",

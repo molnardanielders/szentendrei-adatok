@@ -316,6 +316,7 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/024-2020-Hatarozat-Bodor-udvar-ingy-haszn-vetel-2020-04-08.pdf"
   },
   {
+    "becsult_datum": "2020-04-08",
     "cim": "25/2020. polgármesteri döntés (veszélyhelyzet) – a közérdekű célból kiírt lakásbérleti pályázat eredményéről",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2020-as-veszelyhelyzettel-kapcsolatos-hatarozatok",
@@ -332,6 +333,7 @@
     "url": ""
   },
   {
+    "becsult_datum": "2020-04-08",
     "cim": "26/2020. polgármesteri döntés (veszélyhelyzet) – a Ferenczy Múzeumi Centrum múzeumigazgatói kinevezésről",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2020-as-veszelyhelyzettel-kapcsolatos-hatarozatok",
@@ -572,6 +574,7 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/042-2020-Hatarozat-Tegez-u-ing-ert-kijeloles-II-2020-05-13.pdf"
   },
   {
+    "becsult_datum": "2020-05-13",
     "cim": "43/2020. polgármesteri döntés (veszélyhelyzet) – Szentendre Város Pedagógiai díj adományozásáról",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2020-as-veszelyhelyzettel-kapcsolatos-hatarozatok",
@@ -1037,11 +1040,12 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/074-2020-Hatarozat-Szoc-berlakas-paly-Gellert-u-4-2020-06-10.pdf"
   },
   {
-    "cim": "75/2020. polgármesteri döntés (veszélyhelyzet) – Horváth József és Horváthné Deli Mária részletfizetési kérelméről",
+    "cim": "75/2020. polgármesteri döntés (veszélyhelyzet) – magánszemély és magánszemély részletfizetési kérelméről",
     "datum": "2020-06-10",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2020-as-veszelyhelyzettel-kapcsolatos-hatarozatok",
     "id": "hatarozat-2020-vh-075",
     "mellekletek": [],
+    "nev_eltakarva": true,
     "szam": "75/2020 vh",
     "temak": [],
     "tipus": "hatarozat",
@@ -1049,6 +1053,7 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/075-2020-Hatarozat-Reszletfiz-kerelem-Horvath-J-2020-06-10.pdf"
   },
   {
+    "becsult_datum": "2020-06-10",
     "cim": "76/2020. polgármesteri döntés (veszélyhelyzet) – Szentendre Város Semmelweis Díj adományozásáról",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2020-as-veszelyhelyzettel-kapcsolatos-hatarozatok",
@@ -1078,6 +1083,7 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/077-2020-Hatarozat-HBPMK-igazgatoi-uj-palyazat-kiiras-2020-06-10.pdf"
   },
   {
+    "becsult_datum": "2020-06-10",
     "cim": "78/2020. polgármesteri döntés (veszélyhelyzet) – Szentendre Város Díszpolgára Cím és PRO URBE Emlékérem adományozásáról",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2020-as-veszelyhelyzettel-kapcsolatos-hatarozatok",

@@ -403,11 +403,12 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/W2jswbFy6oo5amS/030-2008-Hatarozat-Eloterjesztes-szentendrei-ingatlanok-elovasarlasi-joganak-gyakorlasarol-illetve-lemondasarol.pdf"
   },
   {
-    "cim": "31/2008. Kt. határozat – Előterjesztés Perényi Roland méltányossági kérelmének elbírálásáról",
+    "cim": "31/2008. Kt. határozat – Előterjesztés magánszemély méltányossági kérelmének elbírálásáról",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2008-as-hatarozatok",
     "id": "hatarozat-2008-031",
     "mellekletek": [],
+    "nev_eltakarva": true,
     "szam": "31/2008",
     "temak": [],
     "tipus": "hatarozat",
@@ -941,11 +942,12 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/W2jswbFy6oo5amS/069-2008-Hatarozat-Eloterjesztes-szentendrei-ingatlanok-elovasarlasi-joganak-gyakorlasarol-illetve-lemondasarol.pdf"
   },
   {
-    "cim": "70/2008. Kt. határozat – Előterjesztés Perényi Roland méltányossági kérelmének elbírálásáról",
+    "cim": "70/2008. Kt. határozat – Előterjesztés magánszemély méltányossági kérelmének elbírálásáról",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2008-as-hatarozatok",
     "id": "hatarozat-2008-070",
     "mellekletek": [],
+    "nev_eltakarva": true,
     "szam": "70/2008",
     "temak": [],
     "tipus": "hatarozat",
@@ -953,11 +955,12 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/W2jswbFy6oo5amS/070-2008-Hatarozat-Eloterjesztes-Perenyi-Roland-meltanyossagi-kerelmenek-elbiralasarol.pdf"
   },
   {
-    "cim": "71/2008. Kt. határozat – Előterjesztés Szoboszlai István méltányossági kérelmének elbírálásáról",
+    "cim": "71/2008. Kt. határozat – Előterjesztés magánszemély méltányossági kérelmének elbírálásáról",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2008-as-hatarozatok",
     "id": "hatarozat-2008-071",
     "mellekletek": [],
+    "nev_eltakarva": true,
     "szam": "71/2008",
     "temak": [],
     "tipus": "hatarozat",
@@ -1466,11 +1469,12 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/W2jswbFy6oo5amS/106-2008-Hatarozat-Eloterjesztes-a-Szentendre-Domboldal-koz-10-szam-alatti-lakos-tulepitkezese-vonatkozasban-tulajdonosi-hozzajarulas-megadasarol.pdf"
   },
   {
-    "cim": "107/2008. Kt. határozat – Előterjesztés Szoboszlai István méltányossági kérelmének elbírálásáról",
+    "cim": "107/2008. Kt. határozat – Előterjesztés magánszemély méltányossági kérelmének elbírálásáról",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2008-as-hatarozatok",
     "id": "hatarozat-2008-107",
     "mellekletek": [],
+    "nev_eltakarva": true,
     "szam": "107/2008",
     "temak": [],
     "tipus": "hatarozat",
@@ -1546,11 +1550,12 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/W2jswbFy6oo5amS/112-2008-Hatarozat-Eloterjesztes-a-az-Onkormanyzat-2008-evi-ellenorzesi-terverol.pdf"
   },
   {
-    "cim": "113/2008. Kt. határozat – Előterjesztés Lukácsné Petőházi Zsuzsanna lakásfenntartási támogatás tárgyában benyújtott fellebbezésének elbírálásáról",
+    "cim": "113/2008. Kt. határozat – Előterjesztés magánszemély lakásfenntartási támogatás tárgyában benyújtott fellebbezésének elbírálásáról",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2008-as-hatarozatok",
     "id": "hatarozat-2008-113",
     "mellekletek": [],
+    "nev_eltakarva": true,
     "szam": "113/2008",
     "temak": [
       "ingatlan",
@@ -3143,13 +3148,15 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/W2jswbFy6oo5amS/226-2008-Hatarozat-Surgossegi-inditvany-Szentendre-Varos-Ovodai-Intezmenye-alapito-okiratanak-modositasara.pdf"
   },
   {
-    "cim": "227/2008. Kt. határozat – Sürgősségi indítvány Závodszky Zoltán által 2008. január 22-e és 2008. április 30-a között kötött jogügyletek jóváhagyásáról, a Szentendrei Közművelődési, Kulturális és Városmarketing Közhasznú Társaság alapító okiratának módosításáról és a Szentendre Művészetéért Alapítvány kérelméről",
+    "cim": "227/2008. Kt. határozat – Sürgősségi indítvány magánszemély által 2008. január 22-e és 2008. április 30-a között kötött jogügyletek jóváhagyásáról, a Szentendrei Közművelődési, Kulturális és Városmarketing Közhasznú Társaság alapító okiratának módosításáról és a Szentendre Művészetéért Alapítvány kérelméről",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2008-as-hatarozatok",
     "id": "hatarozat-2008-227",
     "mellekletek": [
       "https://ph.szentendre.hu/nextcloud/public.php/dav/files/W2jswbFy6oo5amS/227-2008-Melleklet-01-melleklet.pdf"
     ],
+    "nev_dontesre_var": true,
+    "nev_eltakarva": true,
     "szam": "227/2008",
     "temak": [
       "kultúra"
@@ -4091,11 +4098,12 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/W2jswbFy6oo5amS/294-2008-Hatarozat-Eloterjesztes-a-Kozponti-konyha-felujitasarol.pdf"
   },
   {
-    "cim": "295/2008. Kt. határozat – Előterjesztés Csiki Éva méltányossági kérelmének elbírálásáról",
+    "cim": "295/2008. Kt. határozat – Előterjesztés magánszemély méltányossági kérelmének elbírálásáról",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2008-as-hatarozatok",
     "id": "hatarozat-2008-295",
     "mellekletek": [],
+    "nev_eltakarva": true,
     "szam": "295/2008",
     "temak": [],
     "tipus": "hatarozat",

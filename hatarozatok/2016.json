@@ -3099,11 +3099,13 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/KwSbwCEPxba3JAr/211-2016-Hatarozat-Eloterjesztes-a-Feny-Mix-Bt-berloi-tartozasbol-eredo-egyezsegi-ajanlatarol.pdf"
   },
   {
-    "cim": "212/2016. Kt. határozat – Előterjesztés bérlői tartozásból eredő részletfizetési kérelemről – Német Vince és Német Nikoletta",
+    "becsult_datum": "2016-01-21",
+    "cim": "212/2016. Kt. határozat – Előterjesztés bérlői tartozásból eredő részletfizetési kérelemről – magánszemély és magánszemély",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2016-os-hatarozatok",
     "id": "hatarozat-2016-212",
     "mellekletek": [],
+    "nev_eltakarva": true,
     "nincs_kozzeteve_ota": "2026-12-11",
     "szam": "212/2016",
     "temak": [],
@@ -3528,11 +3530,12 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/KwSbwCEPxba3JAr/241-2016-Hatarozat-Eloterjesztes-Pest-Megyei-Konyvtar-PMK-es-a-megyei-hatokoru-varosi-muzeum-Ferenczy-Muzeumi-Centrum-feladatanak-ellatasat-szolgalo-egyes-allami-tulajdonu.pdf"
   },
   {
-    "cim": "242/2016. Kt. határozat – Előterjesztés bérlői tartozásból eredő részletfizetési kérelemről – Duschák Sarolta",
+    "cim": "242/2016. Kt. határozat – Előterjesztés bérlői tartozásból eredő részletfizetési kérelemről – magánszemély",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2016-os-hatarozatok",
     "id": "hatarozat-2016-242",
     "mellekletek": [],
+    "nev_eltakarva": true,
     "szam": "242/2016",
     "temak": [],
     "tipus": "hatarozat",

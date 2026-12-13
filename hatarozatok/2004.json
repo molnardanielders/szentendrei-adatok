@@ -816,11 +816,12 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/C3RZfPNgBC5AJqR/059-2004-Hatarozat-Beszamolo-a-Szentendrei-Rendorkapitanysag-eves-munkajarol.pdf"
   },
   {
-    "cim": "60/2004. Kt. határozat – Előterjesztés a Szentendrei Városi Bíróság előtt 6.P20.071/2003. számon folyamatban lévő, bérleti díj és kamatai megfizetésének ügyében Árpásy Miklós alperes által előterjesztett egyezségi ajánlat megtárgyalásáról",
+    "cim": "60/2004. Kt. határozat – Előterjesztés a Szentendrei Városi Bíróság előtt 6.P20.071/2003. számon folyamatban lévő, bérleti díj és kamatai megfizetésének ügyében magánszemély alperes által előterjesztett egyezségi ajánlat megtárgyalásáról",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2004-es-hatarozatok",
     "id": "hatarozat-2004-060",
     "mellekletek": [],
+    "nev_eltakarva": true,
     "szam": "60/2004",
     "temak": [],
     "tipus": "hatarozat",
@@ -1724,11 +1725,12 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/C3RZfPNgBC5AJqR/125-2004-Hatarozat-Eloterjesztes-a-Csaladsegito-es-Gyermekjoleti-Szolgalat-intezmenyvezeto-5-eves-megbizasarol.pdf"
   },
   {
-    "cim": "126/2004. Kt. határozat – Sürgősségi indítvány a Szentendrei Városi Bíróság előtt 6.P.20.071/2003. számon folyamatban lévő bérleti dí j és kamatai megfizetésének ügyében Árpásy Miklós alperes által előterjesztett egyezségi ellenajánlat megtárgyalásáról",
+    "cim": "126/2004. Kt. határozat – Sürgősségi indítvány a Szentendrei Városi Bíróság előtt 6.P.20.071/2003. számon folyamatban lévő bérleti dí j és kamatai megfizetésének ügyében magánszemély alperes által előterjesztett egyezségi ellenajánlat megtárgyalásáról",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2004-es-hatarozatok",
     "id": "hatarozat-2004-126",
     "mellekletek": [],
+    "nev_eltakarva": true,
     "szam": "126/2004",
     "temak": [],
     "tipus": "hatarozat",
@@ -4732,11 +4734,12 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/C3RZfPNgBC5AJqR/336-2004-Hatarozat-Eloterjesztes-jogeros-fizetesi-meghagyason-alapulo-berleti-dij-koveteles-reszletekben-torteno-megfizetesenek-engedelyezeserol.pdf"
   },
   {
-    "cim": "337/2004. Kt. határozat – Előterjesztés Dombay Rudolf kérelméről forgalomképes ingatlanok ingatlannyilvántartási bejegyzések alapjául szolgáló alapokiratokba történő betekintéséhez",
+    "cim": "337/2004. Kt. határozat – Előterjesztés magánszemély kérelméről forgalomképes ingatlanok ingatlannyilvántartási bejegyzések alapjául szolgáló alapokiratokba történő betekintéséhez",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2004-es-hatarozatok",
     "id": "hatarozat-2004-337",
     "mellekletek": [],
+    "nev_eltakarva": true,
     "szam": "337/2004",
     "temak": [
       "ingatlan"

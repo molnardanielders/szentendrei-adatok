@@ -479,6 +479,7 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/7y8tCxdn2x87Cp3/035-2003-Hatarozat-Szentendre-Varos-Onkormanyzatanak-2003-eves-rendeletalkotasi-programjarol.pdf"
   },
   {
+    "becsult_datum": "2003-01-26",
     "cim": "36/2003. Kt. határozat – ÜRES",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2003-as-hatarozatok",
@@ -631,11 +632,12 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/7y8tCxdn2x87Cp3/046-2003-Hatarozat-Eloterjesztes-a-berlakasigenylok-listajanak-jovahagyasarol.pdf"
   },
   {
-    "cim": "47/2003. Kt. határozat – Előterjesztés Kléh Zsuzsanna rendszeres szociális segélyének megszüntetése ügyében",
+    "cim": "47/2003. Kt. határozat – Előterjesztés magánszemély rendszeres szociális segélyének megszüntetése ügyében",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2003-as-hatarozatok",
     "id": "hatarozat-2003-047",
     "mellekletek": [],
+    "nev_eltakarva": true,
     "szam": "47/2003",
     "temak": [
       "szociális"
@@ -645,11 +647,12 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/7y8tCxdn2x87Cp3/047-2003-Hatarozat-Eloterjesztes-Kleh-Zsuzsanna-rendszeres-szocialis-segelyenek-megszuntetese-ugyeben.pdf"
   },
   {
-    "cim": "48/2003. Kt. határozat – Előterjesztés Németh Vince lakásfenntartási támogatás megszüntetése ügyében",
+    "cim": "48/2003. Kt. határozat – Előterjesztés magánszemély lakásfenntartási támogatás megszüntetése ügyében",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2003-as-hatarozatok",
     "id": "hatarozat-2003-048",
     "mellekletek": [],
+    "nev_eltakarva": true,
     "szam": "48/2003",
     "temak": [
       "ingatlan",
@@ -2528,6 +2531,7 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/7y8tCxdn2x87Cp3/184-2003-Hatarozat-Surgossegi-inditvany-oktatasi-epulet-bovitesere-felujitasara-illetve-informacios-rendszerek-es-eszkozok-beszerzesere-iranyulo-palyazatrol.pdf"
   },
   {
+    "becsult_datum": "2003-03-05",
     "cim": "185/2003. Kt. határozat – ÜRES",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2003-as-hatarozatok",

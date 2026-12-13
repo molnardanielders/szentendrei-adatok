@@ -2899,6 +2899,25 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/AAKKpq5BHkxSME2/2025/1.%20Janu%C3%A1r/PEB/PEB_lakoss%C3%A1gnak.zip"
   },
   {
+    "belso_ut": "",
+    "cim": "Bizottság (VVKB), 2025-12 – Meghivo VVKB ules 2025 dec 8 alairt",
+    "datum": "",
+    "fajl_id": "ules-bizottsagi-1c9a04ee216a",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi",
+    "gyujtemeny_nev": "Bizottsági ülések anyagai",
+    "id": "ules-bizottsagi-1c9a04ee216a",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (VVKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-12",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/AAKKpq5BHkxSME2/2025/12.%20December/VVKB/Meghivo_VVKB%20ules_2025%20dec%208_alairt.pdf"
+  },
+  {
     "belso_ut": "11_eloterjesztes_HBPMK_SzMSz modositas/1 melleklet_HBPMK_SzMSz_2025 nov.pdf",
     "cim": "Bizottság (KJK), 2025-10 – 1 melleklet HBPMK SzMSz 2025 nov",
     "datum": "",
@@ -5080,6 +5099,102 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/AAKKpq5BHkxSME2/2026/2.%20Febru%C3%A1r/VVKB/2026-02-11_PEB_KJKB_VVKB_MEGHIVO.pdf"
   },
   {
+    "belso_ut": "12_eloterj_Kornyved Alap_Kopjafas park_novenyesites/eloterj_kopjafas_park_novenyesítes.pdf",
+    "cim": "Bizottság (VVKB), 2025-11 – eloterj kopjafas park novenyesítes",
+    "datum": "",
+    "fajl_id": "ules-bizottsagi-2895cb58655a",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi",
+    "gyujtemeny_nev": "Bizottsági ülések anyagai",
+    "id": "ules-bizottsagi-2895cb58655a-3fa864e9",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (VVKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-11",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/AAKKpq5BHkxSME2/2025/11.%20November/VVKB/VVKB_lakossagnak.zip"
+  },
+  {
+    "belso_ut": "13_eloterj_Kornyved Alap_szilvafa beszerzes/eloterj_szilvafa_beszerzes.pdf",
+    "cim": "Bizottság (VVKB), 2025-11 – eloterj szilvafa beszerzes",
+    "datum": "",
+    "fajl_id": "ules-bizottsagi-2895cb58655a",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi",
+    "gyujtemeny_nev": "Bizottsági ülések anyagai",
+    "id": "ules-bizottsagi-2895cb58655a-716aea32",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (VVKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-11",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/AAKKpq5BHkxSME2/2025/11.%20November/VVKB/VVKB_lakossagnak.zip"
+  },
+  {
+    "belso_ut": "10_tajek_forgalomtechnika/1 melleklet_forgalomtechnika.pdf",
+    "cim": "Bizottság (VVKB), 2025-11 – 1 melleklet forgalomtechnika",
+    "datum": "",
+    "fajl_id": "ules-bizottsagi-2895cb58655a",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi",
+    "gyujtemeny_nev": "Bizottsági ülések anyagai",
+    "id": "ules-bizottsagi-2895cb58655a-85a02ef1",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (VVKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-11",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/AAKKpq5BHkxSME2/2025/11.%20November/VVKB/VVKB_lakossagnak.zip"
+  },
+  {
+    "belso_ut": "11_eloterj_Kornyved Alap_parkolo_novenyesites/eloterj_parkolo_fejlesztes_novenyesítes.pdf",
+    "cim": "Bizottság (VVKB), 2025-11 – eloterj parkolo fejlesztes novenyesítes",
+    "datum": "",
+    "fajl_id": "ules-bizottsagi-2895cb58655a",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi",
+    "gyujtemeny_nev": "Bizottsági ülések anyagai",
+    "id": "ules-bizottsagi-2895cb58655a-8d9b5291",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "parkolás",
+      "ülés"
+    ],
+    "testulet": "Bizottság (VVKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-11",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/AAKKpq5BHkxSME2/2025/11.%20November/VVKB/VVKB_lakossagnak.zip"
+  },
+  {
+    "belso_ut": "10_tajek_forgalomtechnika/tajekoztato_forgalomtechnika.pdf",
+    "cim": "Bizottság (VVKB), 2025-11 – tajekoztato forgalomtechnika",
+    "datum": "",
+    "fajl_id": "ules-bizottsagi-2895cb58655a",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi",
+    "gyujtemeny_nev": "Bizottsági ülések anyagai",
+    "id": "ules-bizottsagi-2895cb58655a-ec4486be",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (VVKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-11",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/AAKKpq5BHkxSME2/2025/11.%20November/VVKB/VVKB_lakossagnak.zip"
+  },
+  {
     "belso_ut": "",
     "cim": "Bizottság (VVKB), 2026-05 – Meghivo VVKB ules 2026 maj 18 alairt",
     "datum": "",
@@ -5097,6 +5212,25 @@
     "tipus": "ulesanyag",
     "ules_honap": "2026-05",
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/AAKKpq5BHkxSME2/2026/5.%20M%C3%A1jus/VVKB/Meghivo_VVKB%20ules_2026%20maj%2018_alairt.pdf"
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (PEB), 2025-11-19 – PEB meghivo",
+    "datum": "2025-11-19",
+    "fajl_id": "ules-bizottsagi-2b57498dbcaa",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi",
+    "gyujtemeny_nev": "Bizottsági ülések anyagai",
+    "id": "ules-bizottsagi-2b57498dbcaa",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (PEB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-11",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/AAKKpq5BHkxSME2/2025/11.%20November/PEB/2025-11-19_PEB_meghivo.pdf"
   },
   {
     "belso_ut": "15_Tajekoztató a parkolasi bevetelek III. negyedevi alakulasarol/15_3 melleklet_bevetel kiesesek_2025 III nev.pdf",
@@ -7106,6 +7240,217 @@
   },
   {
     "belso_ut": "",
+    "cim": "Bizottság (KJK), 2025-02-25 – KJK meghivo",
+    "datum": "2025-02-25",
+    "fajl_id": "ules-bizottsagi-455d7879b2c9",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi",
+    "gyujtemeny_nev": "Bizottsági ülések anyagai",
+    "id": "ules-bizottsagi-455d7879b2c9",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJK)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-02",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/AAKKpq5BHkxSME2/2025/2.%20Febru%C3%A1r/KJK/2025-02-25_KJK_meghivo.pdf"
+  },
+  {
+    "belso_ut": "11_Tajekoztato_TDM_varhato eves gazdalkodasi adatok/TDM_2025_Varhato eves gazdalkodasi adatok.pdf",
+    "cim": "Bizottság (PEB), 2025-12 – TDM 2025 Varhato eves gazdalkodasi adatok",
+    "datum": "",
+    "fajl_id": "ules-bizottsagi-48d38e1c85f3",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi",
+    "gyujtemeny_nev": "Bizottsági ülések anyagai",
+    "id": "ules-bizottsagi-48d38e1c85f3-208a618c",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (PEB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-12",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/AAKKpq5BHkxSME2/2025/12.%20December/PEB/PEB_lakossagnak.zip"
+  },
+  {
+    "belso_ut": "19_Tajekoztato_Szentendre Varos Onk._palyazatairol/tajekoztato_palyazatokrol.pdf",
+    "cim": "Bizottság (PEB), 2025-12 – tajekoztato palyazatokrol",
+    "datum": "",
+    "fajl_id": "ules-bizottsagi-48d38e1c85f3",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi",
+    "gyujtemeny_nev": "Bizottsági ülések anyagai",
+    "id": "ules-bizottsagi-48d38e1c85f3-3d6a610c",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (PEB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-12",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/AAKKpq5BHkxSME2/2025/12.%20December/PEB/PEB_lakossagnak.zip"
+  },
+  {
+    "belso_ut": "12_Tajekoztato_Kult_varhato eves gazdalkodasi adatok/Kult_2025_Varhato eves gazdalkodasi adatok.pdf",
+    "cim": "Bizottság (PEB), 2025-12 – Kult 2025 Varhato eves gazdalkodasi adatok",
+    "datum": "",
+    "fajl_id": "ules-bizottsagi-48d38e1c85f3",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi",
+    "gyujtemeny_nev": "Bizottsági ülések anyagai",
+    "id": "ules-bizottsagi-48d38e1c85f3-4b1c902c",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (PEB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-12",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/AAKKpq5BHkxSME2/2025/12.%20December/PEB/PEB_lakossagnak.zip"
+  },
+  {
+    "belso_ut": "12_Tajekoztato_Kult_varhato eves gazdalkodasi adatok/Kult_2025_1_10_ho_1_resz.pdf",
+    "cim": "Bizottság (PEB), 2025-12 – Kult 2025 1 10 ho 1 resz",
+    "datum": "",
+    "fajl_id": "ules-bizottsagi-48d38e1c85f3",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi",
+    "gyujtemeny_nev": "Bizottsági ülések anyagai",
+    "id": "ules-bizottsagi-48d38e1c85f3-4e7d7e60",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (PEB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-12",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/AAKKpq5BHkxSME2/2025/12.%20December/PEB/PEB_lakossagnak.zip"
+  },
+  {
+    "belso_ut": "12_Tajekoztato_Kult_varhato eves gazdalkodasi adatok/Kult_2025_1_10_ho_2_resz.pdf",
+    "cim": "Bizottság (PEB), 2025-12 – Kult 2025 1 10 ho 2 resz",
+    "datum": "",
+    "fajl_id": "ules-bizottsagi-48d38e1c85f3",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi",
+    "gyujtemeny_nev": "Bizottsági ülések anyagai",
+    "id": "ules-bizottsagi-48d38e1c85f3-50e95bd5",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (PEB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-12",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/AAKKpq5BHkxSME2/2025/12.%20December/PEB/PEB_lakossagnak.zip"
+  },
+  {
+    "belso_ut": "23_Tajekoztato_Sztaravodai patak gyalogos hid/tajekoztato_Sztaravodai patak gyalogos hid.pdf",
+    "cim": "Bizottság (PEB), 2025-12 – tajekoztato Sztaravodai patak gyalogos hid",
+    "datum": "",
+    "fajl_id": "ules-bizottsagi-48d38e1c85f3",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi",
+    "gyujtemeny_nev": "Bizottsági ülések anyagai",
+    "id": "ules-bizottsagi-48d38e1c85f3-d42b09c4",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (PEB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-12",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/AAKKpq5BHkxSME2/2025/12.%20December/PEB/PEB_lakossagnak.zip"
+  },
+  {
+    "belso_ut": "02_Tajekoztato_VSZN Zrt._varhato eves gazdalkodasi adatok/VSZN Zrt. _2025_Varhato eves gazdalkodasi adatok.pdf",
+    "cim": "Bizottság (PEB), 2025-12 – VSZN Zrt. 2025 Varhato eves gazdalkodasi adatok",
+    "datum": "",
+    "fajl_id": "ules-bizottsagi-48d38e1c85f3",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi",
+    "gyujtemeny_nev": "Bizottsági ülések anyagai",
+    "id": "ules-bizottsagi-48d38e1c85f3-e6fea2b1",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (PEB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-12",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/AAKKpq5BHkxSME2/2025/12.%20December/PEB/PEB_lakossagnak.zip"
+  },
+  {
+    "belso_ut": "19_Tajekoztato_Szentendre Varos Onk._palyazatairol/1_sz_melleklet_tablazat_palyazatokrol.pdf",
+    "cim": "Bizottság (PEB), 2025-12 – 1 sz melleklet tablazat palyazatokrol",
+    "datum": "",
+    "fajl_id": "ules-bizottsagi-48d38e1c85f3",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi",
+    "gyujtemeny_nev": "Bizottsági ülések anyagai",
+    "id": "ules-bizottsagi-48d38e1c85f3-ff8300e7",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (PEB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-12",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/AAKKpq5BHkxSME2/2025/12.%20December/PEB/PEB_lakossagnak.zip"
+  },
+  {
+    "belso_ut": "13_Tajekoztato_Aquapalace_varhato eves gazdalkodasi adatok/Aquapalace Kft._2025_Varhato eves gazdalkodasi adatok.pdf",
+    "cim": "Bizottság (PEB), 2025-12 – Aquapalace Kft. 2025 Varhato eves gazdalkodasi adatok",
+    "datum": "",
+    "fajl_id": "ules-bizottsagi-48d38e1c85f3",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi",
+    "gyujtemeny_nev": "Bizottsági ülések anyagai",
+    "id": "ules-bizottsagi-48d38e1c85f3-ff88c57b",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "cégek",
+      "sport",
+      "ülés"
+    ],
+    "testulet": "Bizottság (PEB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-12",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/AAKKpq5BHkxSME2/2025/12.%20December/PEB/PEB_lakossagnak.zip"
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (PEB), 2025-11 – 11 Tájékoztató FMC régészeti tevékenységhez kapcsolódó kötváll",
+    "datum": "",
+    "fajl_id": "ules-bizottsagi-4c2b7b15bb38",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi",
+    "gyujtemeny_nev": "Bizottsági ülések anyagai",
+    "id": "ules-bizottsagi-4c2b7b15bb38",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (PEB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-11",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/AAKKpq5BHkxSME2/2025/11.%20November/PEB/11_T%C3%A1j%C3%A9koztat%C3%B3_FMC%20r%C3%A9g%C3%A9szeti%20tev%C3%A9kenys%C3%A9ghez%20kapcsol%C3%B3d%C3%B3%20k%C3%B6tv%C3%A1ll.pdf"
+  },
+  {
+    "belso_ut": "",
     "cim": "Bizottság (PEB), 2026-07-28 – PEB rk 2026-07-28 MEGHIVO",
     "datum": "2026-07-28",
     "fajl_id": "ules-bizottsagi-5495a3d4830b",
@@ -8595,6 +8940,25 @@
   },
   {
     "belso_ut": "",
+    "cim": "Bizottság (VVKB), 2025-11 – Meghivo VVKB ules 2025 nov 17 alairt",
+    "datum": "",
+    "fajl_id": "ules-bizottsagi-7c2be308acdf",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi",
+    "gyujtemeny_nev": "Bizottsági ülések anyagai",
+    "id": "ules-bizottsagi-7c2be308acdf",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (VVKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-11",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/AAKKpq5BHkxSME2/2025/11.%20November/VVKB/Meghivo_VVKB%20ules_2025%20nov%2017_alairt.pdf"
+  },
+  {
+    "belso_ut": "",
     "cim": "Bizottság (VVKB), 2025-01 – Meghivo VVKB ules 2025 jan 27 alairt",
     "datum": "",
     "fajl_id": "ules-bizottsagi-7dcc79cd0fae",
@@ -8611,6 +8975,25 @@
     "tipus": "ulesanyag",
     "ules_honap": "2025-01",
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/AAKKpq5BHkxSME2/2025/1.%20Janu%C3%A1r/VVKB/Meghivo_VVKB%20ules_2025%20jan%2027_alairt.pdf"
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJK), 2025-12 – Meghivo KJKB ules 2025 dec 9 alairt",
+    "datum": "",
+    "fajl_id": "ules-bizottsagi-7ee8a32dff36",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi",
+    "gyujtemeny_nev": "Bizottsági ülések anyagai",
+    "id": "ules-bizottsagi-7ee8a32dff36",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJK)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-12",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/AAKKpq5BHkxSME2/2025/12.%20December/KJK/Meghivo_KJKB%20ules_2025%20dec%209_alairt.pdf"
   },
   {
     "belso_ut": "",
@@ -10548,6 +10931,216 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/AAKKpq5BHkxSME2/2026/12.%20December/KJKB/KJKB_lakossagnak.zip"
   },
   {
+    "belso_ut": "10_eloterj_ingyenes helyiseghaszn hosszabbitasa_Kovacs L u 38/2_melleklet_SZOTE_katasztrofavedelmi_egyuttmukodes_kivonva.pdf",
+    "cim": "Bizottság (KJK), 2025-12 – 2 melleklet SZOTE katasztrofavedelmi egyuttmukodes kivonva",
+    "datum": "",
+    "fajl_id": "ules-bizottsagi-b6ba213327ec",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi",
+    "gyujtemeny_nev": "Bizottsági ülések anyagai",
+    "id": "ules-bizottsagi-b6ba213327ec-2688c130",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJK)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-12",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/AAKKpq5BHkxSME2/2025/12.%20December/KJK/KJKB_lakossagnak.zip"
+  },
+  {
+    "belso_ut": "10_eloterj_ingyenes helyiseghaszn hosszabbitasa_Kovacs L u 38/eloterj_ingyenes helyiseghaszn hosszabbitasa_Kovacs L u 38.pdf",
+    "cim": "Bizottság (KJK), 2025-12 – eloterj ingyenes helyiseghaszn hosszabbitasa Kovacs L u 38",
+    "datum": "",
+    "fajl_id": "ules-bizottsagi-b6ba213327ec",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi",
+    "gyujtemeny_nev": "Bizottsági ülések anyagai",
+    "id": "ules-bizottsagi-b6ba213327ec-510e8d28",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJK)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-12",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/AAKKpq5BHkxSME2/2025/12.%20December/KJK/KJKB_lakossagnak.zip"
+  },
+  {
+    "belso_ut": "11_eloterj_KULT Kft 2026 evi munkaterve/eloterj_KULT Kft_munkaterv_2026.pdf",
+    "cim": "Bizottság (KJK), 2025-12 – eloterj KULT Kft munkaterv 2026",
+    "datum": "",
+    "fajl_id": "ules-bizottsagi-b6ba213327ec",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi",
+    "gyujtemeny_nev": "Bizottsági ülések anyagai",
+    "id": "ules-bizottsagi-b6ba213327ec-64eaa51c",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJK)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-12",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/AAKKpq5BHkxSME2/2025/12.%20December/KJK/KJKB_lakossagnak.zip"
+  },
+  {
+    "belso_ut": "12_eloterj_ujevi koncert_programterv/1 melleklet_ujevi koncert_programterv.pdf",
+    "cim": "Bizottság (KJK), 2025-12 – 1 melleklet ujevi koncert programterv",
+    "datum": "",
+    "fajl_id": "ules-bizottsagi-b6ba213327ec",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi",
+    "gyujtemeny_nev": "Bizottsági ülések anyagai",
+    "id": "ules-bizottsagi-b6ba213327ec-6a25bf13",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "pályázat",
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJK)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-12",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/AAKKpq5BHkxSME2/2025/12.%20December/KJK/KJKB_lakossagnak.zip"
+  },
+  {
+    "belso_ut": "10_eloterj_ingyenes helyiseghaszn hosszabbitasa_Kovacs L u 38/1_melleklet.pdf",
+    "cim": "Bizottság (KJK), 2025-12 – 1 melleklet",
+    "datum": "",
+    "fajl_id": "ules-bizottsagi-b6ba213327ec",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi",
+    "gyujtemeny_nev": "Bizottsági ülések anyagai",
+    "id": "ules-bizottsagi-b6ba213327ec-89bad4a8",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJK)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-12",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/AAKKpq5BHkxSME2/2025/12.%20December/KJK/KJKB_lakossagnak.zip"
+  },
+  {
+    "belso_ut": "10_eloterj_ingyenes helyiseghaszn hosszabbitasa_Kovacs L u 38/3_melleklet_PMKMSZ_katasztrofavedelmi_egyuttmukodes_kivonva.pdf",
+    "cim": "Bizottság (KJK), 2025-12 – 3 melleklet PMKMSZ katasztrofavedelmi egyuttmukodes kivonva",
+    "datum": "",
+    "fajl_id": "ules-bizottsagi-b6ba213327ec",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi",
+    "gyujtemeny_nev": "Bizottsági ülések anyagai",
+    "id": "ules-bizottsagi-b6ba213327ec-a034544d",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJK)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-12",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/AAKKpq5BHkxSME2/2025/12.%20December/KJK/KJKB_lakossagnak.zip"
+  },
+  {
+    "belso_ut": "13_eloterj_Magyar Kultura Napja_program/eloterj_Magyar Kultura Napja.pdf",
+    "cim": "Bizottság (KJK), 2025-12 – eloterj Magyar Kultura Napja",
+    "datum": "",
+    "fajl_id": "ules-bizottsagi-b6ba213327ec",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi",
+    "gyujtemeny_nev": "Bizottsági ülések anyagai",
+    "id": "ules-bizottsagi-b6ba213327ec-b89fbb1f",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJK)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-12",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/AAKKpq5BHkxSME2/2025/12.%20December/KJK/KJKB_lakossagnak.zip"
+  },
+  {
+    "belso_ut": "13_eloterj_Magyar Kultura Napja_program/1 melleklet_Magyar Kultura Napja.pdf",
+    "cim": "Bizottság (KJK), 2025-12 – 1 melleklet Magyar Kultura Napja",
+    "datum": "",
+    "fajl_id": "ules-bizottsagi-b6ba213327ec",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi",
+    "gyujtemeny_nev": "Bizottsági ülések anyagai",
+    "id": "ules-bizottsagi-b6ba213327ec-de320f6b",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJK)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-12",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/AAKKpq5BHkxSME2/2025/12.%20December/KJK/KJKB_lakossagnak.zip"
+  },
+  {
+    "belso_ut": "11_eloterj_KULT Kft 2026 evi munkaterve/1 melleklet_KULT Kft_munkaterv_2026.pdf",
+    "cim": "Bizottság (KJK), 2025-12 – 1 melleklet KULT Kft munkaterv 2026",
+    "datum": "",
+    "fajl_id": "ules-bizottsagi-b6ba213327ec",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi",
+    "gyujtemeny_nev": "Bizottsági ülések anyagai",
+    "id": "ules-bizottsagi-b6ba213327ec-e962b6d6",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJK)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-12",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/AAKKpq5BHkxSME2/2025/12.%20December/KJK/KJKB_lakossagnak.zip"
+  },
+  {
+    "belso_ut": "12_eloterj_ujevi koncert_programterv/eloterj_ujevi koncert_2026.pdf",
+    "cim": "Bizottság (KJK), 2025-12 – eloterj ujevi koncert 2026",
+    "datum": "",
+    "fajl_id": "ules-bizottsagi-b6ba213327ec",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi",
+    "gyujtemeny_nev": "Bizottsági ülések anyagai",
+    "id": "ules-bizottsagi-b6ba213327ec-fe6e4eea",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJK)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-12",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/AAKKpq5BHkxSME2/2025/12.%20December/KJK/KJKB_lakossagnak.zip"
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (PEB), 2025-11 – 11 Tájékoztató FMC 1. sz. melléklet",
+    "datum": "",
+    "fajl_id": "ules-bizottsagi-b721d5121f69",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi",
+    "gyujtemeny_nev": "Bizottsági ülések anyagai",
+    "id": "ules-bizottsagi-b721d5121f69",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (PEB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-11",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/AAKKpq5BHkxSME2/2025/11.%20November/PEB/11_T%C3%A1j%C3%A9koztat%C3%B3_FMC_1.%20sz.%20mell%C3%A9klet.pdf"
+  },
+  {
     "belso_ut": "9_beszam_Turisztikai Koncepcio Terv megvalosulasa/beszam_Turisztikai Koncepcio Terv megvalosulasi statusza.pdf",
     "cim": "Bizottság (KJKB), 2026-11 – beszam Turisztikai Koncepcio Terv megvalosulasi statusza",
     "datum": "",
@@ -11702,6 +12295,25 @@
   },
   {
     "belso_ut": "",
+    "cim": "Bizottság (KJKB_rk), 2025-11 – Meghivo KJKB rk ules 2025 nov 19 alairt",
+    "datum": "",
+    "fajl_id": "ules-bizottsagi-dd967ff4d70f",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi",
+    "gyujtemeny_nev": "Bizottsági ülések anyagai",
+    "id": "ules-bizottsagi-dd967ff4d70f",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB_rk)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-11",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/AAKKpq5BHkxSME2/2025/11.%20November/KJKB_rk/Meghivo_KJKB%20rk%20ules_2025%20nov%2019_alairt.pdf"
+  },
+  {
+    "belso_ut": "",
     "cim": "Bizottság (PEB), 2026-05-19 – PEB+KJKB 2026-05-19 MEGHIVO",
     "datum": "2026-05-19",
     "fajl_id": "ules-bizottsagi-de0d49fb00d6",
@@ -11718,6 +12330,25 @@
     "tipus": "ulesanyag",
     "ules_honap": "2026-05",
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/AAKKpq5BHkxSME2/2026/5.%20M%C3%A1jus/PEB/PEB%2BKJKB_2026-05-19_MEGHIVO.pdf"
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (PEB), 2025-12-10 – -PEB meghivo",
+    "datum": "2025-12-10",
+    "fajl_id": "ules-bizottsagi-e15d60e38aba",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi",
+    "gyujtemeny_nev": "Bizottsági ülések anyagai",
+    "id": "ules-bizottsagi-e15d60e38aba",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (PEB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-12",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/AAKKpq5BHkxSME2/2025/12.%20December/PEB/2025-12-10-PEB_meghivo.pdf"
   },
   {
     "belso_ut": "16_tajek_forgalomtechnika/1 melleklet.pdf",
@@ -12005,6 +12636,63 @@
     "tipus": "ulesanyag",
     "ules_honap": "2025-01",
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/AAKKpq5BHkxSME2/2025/1.%20Janu%C3%A1r/VVKB/VVKB_lakosoknak.zip"
+  },
+  {
+    "belso_ut": "15_tajek_forgalomtechnika/tajekoztato_forgalomtechnika.pdf",
+    "cim": "Bizottság (VVKB), 2025-12 – tajekoztato forgalomtechnika",
+    "datum": "",
+    "fajl_id": "ules-bizottsagi-ed23c9813426",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi",
+    "gyujtemeny_nev": "Bizottsági ülések anyagai",
+    "id": "ules-bizottsagi-ed23c9813426-a28c87fa",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (VVKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-12",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/AAKKpq5BHkxSME2/2025/12.%20December/VVKB/VVKB_lakossagnak.zip"
+  },
+  {
+    "belso_ut": "16_eloterj_Sztaravoda patak gyalogos hid/tajek_Sztaravodai patak gyalogos hid.pdf",
+    "cim": "Bizottság (VVKB), 2025-12 – tajek Sztaravodai patak gyalogos hid",
+    "datum": "",
+    "fajl_id": "ules-bizottsagi-ed23c9813426",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi",
+    "gyujtemeny_nev": "Bizottsági ülések anyagai",
+    "id": "ules-bizottsagi-ed23c9813426-d22f527b",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (VVKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-12",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/AAKKpq5BHkxSME2/2025/12.%20December/VVKB/VVKB_lakossagnak.zip"
+  },
+  {
+    "belso_ut": "15_tajek_forgalomtechnika/1 melleklet_forgalomtechnika.pdf",
+    "cim": "Bizottság (VVKB), 2025-12 – 1 melleklet forgalomtechnika",
+    "datum": "",
+    "fajl_id": "ules-bizottsagi-ed23c9813426",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi",
+    "gyujtemeny_nev": "Bizottsági ülések anyagai",
+    "id": "ules-bizottsagi-ed23c9813426-ff241b1a",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (VVKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-12",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/AAKKpq5BHkxSME2/2025/12.%20December/VVKB/VVKB_lakossagnak.zip"
   },
   {
     "belso_ut": "",

@@ -1266,11 +1266,12 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JCrdzYZsDBe65iH/090-2006-Hatarozat-Eloterjesztes-a-Nemzeti-Kulturalis-Orokseg-Miniszterium-Miniszterenek-7-2006-III-14-NKOM-rendelete-alapjan-art-mozi-halozat-fejlesztesenek-tamogatasarol-szolo.pdf"
   },
   {
-    "cim": "91/2006. Kt. határozat – Előterjesztés Juhász Tibor dömörkapui lakásbérlő beruházásainak megtérítéséről",
+    "cim": "91/2006. Kt. határozat – Előterjesztés magánszemély dömörkapui lakásbérlő beruházásainak megtérítéséről",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2006-os-hatarozatok",
     "id": "hatarozat-2006-091",
     "mellekletek": [],
+    "nev_eltakarva": true,
     "szam": "91/2006",
     "temak": [
       "ingatlan"
@@ -1755,11 +1756,12 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JCrdzYZsDBe65iH/125-2006-Hatarozat-Eloterjesztes-tartozas-atvallalasarol.pdf"
   },
   {
-    "cim": "126/2006. Kt. határozat – Előterjesztés Szentendre Város Önkormányzat tulajdonát képező, Szentendre, Ady Endre u. 88. sz. alatti bérlakás jogcím nélküli használója, Csanádi János kérelmének megtárgyalásáról",
+    "cim": "126/2006. Kt. határozat – Előterjesztés Szentendre Város Önkormányzat tulajdonát képező, Szentendre, Ady Endre u. 88. sz. alatti bérlakás jogcím nélküli használója, magánszemély kérelmének megtárgyalásáról",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2006-os-hatarozatok",
     "id": "hatarozat-2006-126",
     "mellekletek": [],
+    "nev_eltakarva": true,
     "szam": "126/2006",
     "temak": [
       "ingatlan"
@@ -2294,11 +2296,12 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JCrdzYZsDBe65iH/164-2006-Hatarozat-Eloterjesztes-az-Egres-ut-alatti-2-szamu-fejlesztesi-terulet-Szabalyozasi-Terve-tervezesi-program-elfogadasa-telepulesrendezesi-szerzodes-jovahagyasa.pdf"
   },
   {
-    "cim": "165/2006. Kt. határozat – Előterjesztés Juhász Tibor volt dömörkapui lakásbérlő beruházásainak megtérítéséről",
+    "cim": "165/2006. Kt. határozat – Előterjesztés magánszemély volt dömörkapui lakásbérlő beruházásainak megtérítéséről",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2006-os-hatarozatok",
     "id": "hatarozat-2006-165",
     "mellekletek": [],
+    "nev_eltakarva": true,
     "szam": "165/2006",
     "temak": [
       "ingatlan"
@@ -2666,11 +2669,12 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JCrdzYZsDBe65iH/191-2006-Hatarozat-Eloterjesztes-Pest-Megye-Diszpolgara-Cim-Pest-Megyeert-Emlekerem-es-egyeb-Pest-Megyei-dijak-adomanyozasanak-javaslattetelerol.pdf"
   },
   {
-    "cim": "192/2006. Kt. határozat – Előterjesztés Juhász Tibor volt Dömörkapui lakásbérlő beruházásainak megtérítéséről",
+    "cim": "192/2006. Kt. határozat – Előterjesztés magánszemély volt Dömörkapui lakásbérlő beruházásainak megtérítéséről",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2006-os-hatarozatok",
     "id": "hatarozat-2006-192",
     "mellekletek": [],
+    "nev_eltakarva": true,
     "szam": "192/2006",
     "temak": [
       "ingatlan"
@@ -3413,11 +3417,12 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JCrdzYZsDBe65iH/245-2006-Hatarozat-Eloterjesztes-az-onkormanyzati-berlakas-igenylok-2006-evi-sorrendet-megallapito-varakozo-listajara-tett-eszrevetelekrol.pdf"
   },
   {
-    "cim": "246/2006. Kt. határozat – Előterjesztés Kovács Miklósné közgyógyellátás tárgyában benyújtott fellebbezés elbírálásáról",
+    "cim": "246/2006. Kt. határozat – Előterjesztés magánszemély közgyógyellátás tárgyában benyújtott fellebbezés elbírálásáról",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2006-os-hatarozatok",
     "id": "hatarozat-2006-246",
     "mellekletek": [],
+    "nev_eltakarva": true,
     "szam": "246/2006",
     "temak": [],
     "tipus": "hatarozat",

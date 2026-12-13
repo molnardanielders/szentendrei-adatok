@@ -1196,11 +1196,12 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/H3S5BPdCxsNKfnA/085-2009-Hatarozat-Eloterjesztes-Szentendrei-ingatlanok-torzsvagyonbol-torteno-kivonasa.pdf"
   },
   {
-    "cim": "86/2009. Kt. határozat – Előterjesztés Babai Judit, Kálvária u. 24. III. ép. fszt. 2. sz. alatti szociális bérlakás lejárt lakáshasználati megállapodásának meghosszabbítás elutasításának témájában",
+    "cim": "86/2009. Kt. határozat – Előterjesztés magánszemély, Kálvária u. 24. III. ép. fszt. 2. sz. alatti szociális bérlakás lejárt lakáshasználati megállapodásának meghosszabbítás elutasításának témájában",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2009-es-hatarozatok",
     "id": "hatarozat-2009-086",
     "mellekletek": [],
+    "nev_eltakarva": true,
     "szam": "86/2009",
     "temak": [
       "ingatlan",
@@ -2556,6 +2557,7 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/H3S5BPdCxsNKfnA/183-2009-Hatarozat-Eloterjesztes-az-Egres-uti-2-szamu-lakoteruleti-fejlesztesi-terulet-szabalyozasarol.pdf"
   },
   {
+    "becsult_datum": "2009-01-28",
     "cim": "184/2009. Kt. határozat – ÜRES",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2009-es-hatarozatok",
@@ -2791,6 +2793,7 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/H3S5BPdCxsNKfnA/199-2009-Hatarozat-Eloterjesztes-Szentendre-Kalvaria-ut-24-III-ep-10-sz-alatti-szocialis-berlakasra-vonatkozo-lakashasznalati-megallapodas-meghosszabbitasanak-elutasitasarol.pdf"
   },
   {
+    "becsult_datum": "2009-01-28",
     "cim": "200/2009. Kt. határozat – ÜRES",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2009-es-hatarozatok",
@@ -3889,11 +3892,12 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/H3S5BPdCxsNKfnA/281-2009-Hatarozat-Surgossegi-inditvany-az-Egyhazi-Muemleki-Beruhazasi-Alap-felhasznalasara-kiirt-palyazatok-elbiralasarol.pdf"
   },
   {
-    "cim": "282/2009. Kt. határozat – Előterjesztés Tasnádi Magdolna közterület-használati díj ügyében benyújtott fellebbezésének elbírálásáról",
+    "cim": "282/2009. Kt. határozat – Előterjesztés magánszemély közterület-használati díj ügyében benyújtott fellebbezésének elbírálásáról",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2009-es-hatarozatok",
     "id": "hatarozat-2009-282",
     "mellekletek": [],
+    "nev_eltakarva": true,
     "szam": "282/2009",
     "temak": [],
     "tipus": "hatarozat",
@@ -3915,11 +3919,12 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/H3S5BPdCxsNKfnA/283-2009-Hatarozat-Eloterjesztes-a-Somogyi-es-Fiai-Kft-kozterulet-hasznalati-dij-ugyeben-benyujtott-fellebbezesenek-elbiralasarol.pdf"
   },
   {
-    "cim": "284/2009. Kt. határozat – Előterjesztés Laczkó Erzsébet közterület-használati díj ügyében benyújtott fellebbezés elbírálásáról",
+    "cim": "284/2009. Kt. határozat – Előterjesztés magánszemély közterület-használati díj ügyében benyújtott fellebbezés elbírálásáról",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2009-es-hatarozatok",
     "id": "hatarozat-2009-284",
     "mellekletek": [],
+    "nev_eltakarva": true,
     "szam": "284/2009",
     "temak": [],
     "tipus": "hatarozat",
@@ -3975,11 +3980,12 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/H3S5BPdCxsNKfnA/290-2009-Hatarozat-Beszamolo-a-Kepviselo-testulet-altal-a-Polgarmesterre-nevhasznalat-engedelyezese-targyaban-atruhazott-hataskorben-tett-intezkedesekrol.pdf"
   },
   {
-    "cim": "291/2009. Kt. határozat – Sürgősségi indítvány Bobákné Vezse Kinga részletfizetési kérelmének tárgyában",
+    "cim": "291/2009. Kt. határozat – Sürgősségi indítvány magánszemély részletfizetési kérelmének tárgyában",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2009-es-hatarozatok",
     "id": "hatarozat-2009-291",
     "mellekletek": [],
+    "nev_eltakarva": true,
     "szam": "291/2009",
     "temak": [],
     "tipus": "hatarozat",
@@ -4663,6 +4669,7 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/H3S5BPdCxsNKfnA/339-2009-Hatarozat-Eloterjesztes-a-Kulturalis-Kht-folyoszamlahitel-kerelmerol.pdf"
   },
   {
+    "becsult_datum": "2009-01-28",
     "cim": "340/2009. Kt. határozat – ÜRES",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2009-es-hatarozatok",
@@ -4971,11 +4978,12 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/H3S5BPdCxsNKfnA/362-2009-Hatarozat-Eloterjesztes-Az-ev-csaladja-Pest-megyeben-dij-adomanyozasanak-javaslattetelere.pdf"
   },
   {
-    "cim": "363/2009. Kt. határozat – Előterjesztés Kocsis József közterület-használati díj ügyében benyújtott fellebbezésének elbírálásáról",
+    "cim": "363/2009. Kt. határozat – Előterjesztés magánszemély közterület-használati díj ügyében benyújtott fellebbezésének elbírálásáról",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2009-es-hatarozatok",
     "id": "hatarozat-2009-363",
     "mellekletek": [],
+    "nev_eltakarva": true,
     "szam": "363/2009",
     "temak": [],
     "tipus": "hatarozat",
@@ -5573,11 +5581,12 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/H3S5BPdCxsNKfnA/405-2009-Hatarozat-Eloterjesztes-a-Kepviselo-testulet-2010-evi-munkatervenek-elfogadasarol.pdf"
   },
   {
-    "cim": "406/2009. Kt. határozat – Előterjesztés Kocsis József közterület-használati díj ügyében benyújtott fellebbezésének elbírálásáról",
+    "cim": "406/2009. Kt. határozat – Előterjesztés magánszemély közterület-használati díj ügyében benyújtott fellebbezésének elbírálásáról",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2009-es-hatarozatok",
     "id": "hatarozat-2009-406",
     "mellekletek": [],
+    "nev_eltakarva": true,
     "szam": "406/2009",
     "temak": [],
     "tipus": "hatarozat",
@@ -5902,6 +5911,7 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/H3S5BPdCxsNKfnA/428-2009-Hatarozat-Eloterjesztes-a-Pro-Szentendre-Kft-Tulajdonosi-Bizottsaga-hatarozatainak-jovahagyasarol.pdf"
   },
   {
+    "becsult_datum": "2009-01-28",
     "cim": "429/2009. Kt. határozat – ÜRES",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2009-es-hatarozatok",
@@ -6186,11 +6196,12 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/H3S5BPdCxsNKfnA/448-2009-Hatarozat-Eloterjesztes-a-Szentendrei-Uszoda-es-Szabadidokozpont-mukodesevel-kapcsolatban.pdf"
   },
   {
-    "cim": "449/2009. Kt. határozat – Előterjesztés a nehéz helyzetbe került, lakáshitellel rendelkező Vilmányi Krisztina kérelme ügyében",
+    "cim": "449/2009. Kt. határozat – Előterjesztés a nehéz helyzetbe került, lakáshitellel rendelkező magánszemély kérelme ügyében",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2009-es-hatarozatok",
     "id": "hatarozat-2009-449",
     "mellekletek": [],
+    "nev_eltakarva": true,
     "szam": "449/2009",
     "temak": [
       "ingatlan"

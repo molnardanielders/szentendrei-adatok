@@ -990,11 +990,12 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/3KRyzTKJqdTYBdP/069-2015-Hatarozat-Eloterjesztes-ingatlanok-ertekesitesre-torteno-kijeloleserol-II.pdf"
   },
   {
-    "cim": "70/2015. Kt. határozat – Előterjesztés Lázár Antónia szerződéshosszabbítási kérelme",
+    "cim": "70/2015. Kt. határozat – magánszemély szerződéshosszabbítási kérelme",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2015-os-hatarozatok",
     "id": "hatarozat-2015-070",
     "mellekletek": [],
+    "nev_eltakarva": true,
     "szam": "70/2015",
     "temak": [],
     "tipus": "hatarozat",
@@ -3734,11 +3735,12 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/3KRyzTKJqdTYBdP/261-2015-Hatarozat-Eloterjesztes-a-helyi-kozossegi-buszkozlekedes-helykozi-kozossegi-halozatba-torteno-integralasarol.pdf"
   },
   {
-    "cim": "262/2015. Kt. határozat – Előterjesztés Szűcs László és Palczel Gyuláné méltányossági kérelméről",
+    "cim": "262/2015. Kt. határozat – Előterjesztés magánszemély és magánszemély méltányossági kérelméről",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2015-os-hatarozatok",
     "id": "hatarozat-2015-262",
     "mellekletek": [],
+    "nev_eltakarva": true,
     "szam": "262/2015",
     "temak": [],
     "tipus": "hatarozat",
@@ -3896,11 +3898,12 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/3KRyzTKJqdTYBdP/273-2015-Hatarozat-Eloterjesztes-a-BKV-Zrt-es-Szentendre-Varos-Onkormanyzat-kozotti-telekcsererol.pdf"
   },
   {
-    "cim": "274/2015. Kt. határozat – Előterjesztés Bácsvány Györgyné helyiségbérleti díjkedvezmény kérelméről",
+    "cim": "274/2015. Kt. határozat – Előterjesztés magánszemély helyiségbérleti díjkedvezmény kérelméről",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2015-os-hatarozatok",
     "id": "hatarozat-2015-274",
     "mellekletek": [],
+    "nev_eltakarva": true,
     "szam": "274/2015",
     "temak": [],
     "tipus": "hatarozat",

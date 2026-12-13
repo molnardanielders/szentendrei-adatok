@@ -187,11 +187,12 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/013-2018-Hatarozat-Kisforras-u-tul-viszonyanak-rendezese-2018-01-18.pdf"
   },
   {
-    "cim": "14/2018. Kt. határozat – Előterjesztés Pozsonyi Zsuzsanna részletfizetési kérelméről",
+    "cim": "14/2018. Kt. határozat – Előterjesztés magánszemély részletfizetési kérelméről",
     "datum": "2018-01-18",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
     "id": "hatarozat-2018-014",
     "mellekletek": [],
+    "nev_eltakarva": true,
     "szam": "14/2018",
     "temak": [],
     "tipus": "hatarozat",
@@ -1243,11 +1244,12 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/085-2018-Hatarozat-Dunakorzo-3-Bogdanyi17-ing-ert-palyazat-kihirdetese-II-2018-04-19.pdf"
   },
   {
-    "cim": "86/2018. Kt. határozat – Előterjesztés Mendzsák László és ifj. Kálmán Zoltán egyezségi ajánlata elmaradt bérleti díj megfizetése tárgyában",
+    "cim": "86/2018. Kt. határozat – Előterjesztés magánszemély és magánszemély egyezségi ajánlata elmaradt bérleti díj megfizetése tárgyában",
     "datum": "2018-04-19",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
     "id": "hatarozat-2018-086",
     "mellekletek": [],
+    "nev_eltakarva": true,
     "szam": "86/2018",
     "temak": [],
     "tipus": "hatarozat",
@@ -2480,11 +2482,12 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/170-2018-Hatarozat-Kozterulet-elnev-7791-hrsz-2018-09-13.pdf"
   },
   {
-    "cim": "171/2018. Kt. határozat – Előterjesztés a Kováts Lajos hagyaték felhasználásával kapcsolatos döntések meghozataláról",
+    "cim": "171/2018. Kt. határozat – Előterjesztés a magánszemély hagyaték felhasználásával kapcsolatos döntések meghozataláról",
     "datum": "2018-09-13",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
     "id": "hatarozat-2018-171",
     "mellekletek": [],
+    "nev_eltakarva": true,
     "szam": "171/2018",
     "temak": [],
     "tipus": "hatarozat",

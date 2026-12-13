@@ -356,11 +356,12 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/gMLZEfzfjL25FcR/025-2010-Hatarozat-Eloterjesztes-Maros-Mark-es-tarsai-tulajdonaban-levo-felepitmeny-onallo-egysegkent-torteno-ingatlan-nyilvantartasi-feltunteteserol.pdf"
   },
   {
-    "cim": "26/2010. Kt. határozat – Előterjesztés ifj. Palik Béla és id. Palik Béla állattartási ügyében benyújtott fellebbezésének elbírálásáról",
+    "cim": "26/2010. Kt. határozat – Előterjesztés magánszemély és magánszemély állattartási ügyében benyújtott fellebbezésének elbírálásáról",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2010-es-hatarozatok",
     "id": "hatarozat-2010-026",
     "mellekletek": [],
+    "nev_eltakarva": true,
     "szam": "26/2010",
     "temak": [],
     "tipus": "hatarozat",
@@ -368,11 +369,12 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/gMLZEfzfjL25FcR/026-2010-Hatarozat-Eloterjesztes-ifj-Palik-Bela-es-id-Palik-Bela-allattartasi-ugyeben-benyujtott-fellebbezesenek-elbiralasarol.pdf"
   },
   {
-    "cim": "27/2010. Kt. határozat – Előterjesztés Rovács Bálint állattartási ügyében benyújtott fellebbezésének elbírálásáról",
+    "cim": "27/2010. Kt. határozat – Előterjesztés magánszemély állattartási ügyében benyújtott fellebbezésének elbírálásáról",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2010-es-hatarozatok",
     "id": "hatarozat-2010-027",
     "mellekletek": [],
+    "nev_eltakarva": true,
     "szam": "27/2010",
     "temak": [],
     "tipus": "hatarozat",
@@ -380,11 +382,13 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/gMLZEfzfjL25FcR/027-2010-Hatarozat-Eloterjesztes-Rovacs-Balint-allattartasi-ugyeben-benyujtott-fellebbezesenek-elbiralasarol.pdf"
   },
   {
-    "cim": "28/2010. Kt. határozat – Előterjesztés a Somogyi és Fiai Kft. és Laczkó Erzsébet Ibolya közterület-használati ügyeikben benyújtott fellebbezéseik elbírálásáról",
+    "cim": "28/2010. Kt. határozat – Előterjesztés a Somogyi és Fiai Kft. és magánszemély közterület-használati ügyeikben benyújtott fellebbezéseik elbírálásáról",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2010-es-hatarozatok",
     "id": "hatarozat-2010-028",
     "mellekletek": [],
+    "nev_dontesre_var": true,
+    "nev_eltakarva": true,
     "szam": "28/2010",
     "temak": [
       "cégek"
@@ -394,11 +398,13 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/gMLZEfzfjL25FcR/028-2010-Hatarozat-Eloterjesztes-a-Somogyi-es-Fiai-Kft-es-Laczko-Erzsebet-Ibolya-kozterulet-hasznalati-ugyeikben-benyujtott-fellebbezeseik-elbiralasarol.pdf"
   },
   {
-    "cim": "29/2010. Kt. határozat – Előterjesztés a Somogyi és Fiai Kft. és Laczkó Erzsébet Ibolya közterület-használati ügyeikben benyújtott fellebbezéseik elbírálásáról",
+    "cim": "29/2010. Kt. határozat – Előterjesztés a Somogyi és Fiai Kft. és magánszemély közterület-használati ügyeikben benyújtott fellebbezéseik elbírálásáról",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2010-es-hatarozatok",
     "id": "hatarozat-2010-029",
     "mellekletek": [],
+    "nev_dontesre_var": true,
+    "nev_eltakarva": true,
     "szam": "29/2010",
     "temak": [
       "cégek"
@@ -1948,11 +1954,12 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/gMLZEfzfjL25FcR/138-2010-Hatarozat-Eloterjesztes-szentendrei-0186-15-0188-81-hrsz-u-ingatlanokkal-kapcsolatos-telekalakitasrol.pdf"
   },
   {
-    "cim": "139/2010. Kt. határozat – Nagy József állattartási ügyében benyújtott fellebbezésének elbírálásáról",
+    "cim": "139/2010. Kt. határozat – magánszemély állattartási ügyében benyújtott fellebbezésének elbírálásáról",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2010-es-hatarozatok",
     "id": "hatarozat-2010-139",
     "mellekletek": [],
+    "nev_eltakarva": true,
     "szam": "139/2010",
     "temak": [],
     "tipus": "hatarozat",
@@ -3178,11 +3185,12 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/gMLZEfzfjL25FcR/226-2010-Hatarozat-Surgossegi-inditvany-vedekezesre-illetve-karok-helyreallitasi-kiadasaira-a-2010-evre-vonatkozo-vis-maior-tamogatas-igenylesere.pdf"
   },
   {
-    "cim": "227/2010. Kt. határozat – Előterjesztés Bácsvány Györgyné helyiségbérlő kártérítési igényéről",
+    "cim": "227/2010. Kt. határozat – Előterjesztés magánszemély helyiségbérlő kártérítési igényéről",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2010-es-hatarozatok",
     "id": "hatarozat-2010-227",
     "mellekletek": [],
+    "nev_eltakarva": true,
     "szam": "227/2010",
     "temak": [],
     "tipus": "hatarozat",
@@ -3485,11 +3493,12 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/gMLZEfzfjL25FcR/248-2010-Hatarozat-Eloterjesztes-allasfoglalas-kereserol-a-Kozep-Europai-Onkormanyzati-es-Teruletfejlesztesi-Szovetseghez-valo-csatlakozas-kerdeseben.pdf"
   },
   {
-    "cim": "249/2010. Kt. határozat – Előterjesztés Heintz Károly részletfizetés és szerződés kötése iránti kérelméről",
+    "cim": "249/2010. Kt. határozat – Előterjesztés magánszemély részletfizetés és szerződés kötése iránti kérelméről",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2010-es-hatarozatok",
     "id": "hatarozat-2010-249",
     "mellekletek": [],
+    "nev_eltakarva": true,
     "szam": "249/2010",
     "temak": [],
     "tipus": "hatarozat",
@@ -3521,11 +3530,12 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/gMLZEfzfjL25FcR/251-2010-Hatarozat-Eloterjesztes-a-Pest-Megye-Diszpolgara-Cim-Pest-Megyeert-Emlekerem-es-egyeb-Pest-Megyei-dijak-adomanyozasanak-javaslattetelerol.pdf"
   },
   {
-    "cim": "252/2010. Kt. határozat – Sürgősségi indítvány a nehéz helyzetbe került, lakáshitellel rendelkező Juhász Károly kérelméről",
+    "cim": "252/2010. Kt. határozat – Sürgősségi indítvány a nehéz helyzetbe került, lakáshitellel rendelkező magánszemély kérelméről",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2010-es-hatarozatok",
     "id": "hatarozat-2010-252",
     "mellekletek": [],
+    "nev_eltakarva": true,
     "szam": "252/2010",
     "temak": [
       "ingatlan"
@@ -4442,11 +4452,12 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/gMLZEfzfjL25FcR/315-2010-Hatarozat-Eloterjesztes-szentendrei-utcanevtablakkal-kapcsolatos-formatervezesi-palyazat-kiirasarol.pdf"
   },
   {
-    "cim": "316/2010. Kt. határozat – Előterjesztés Tolnai Sándor Mihályné részletfizetési kérelmének tárgyában",
+    "cim": "316/2010. Kt. határozat – Előterjesztés magánszemély részletfizetési kérelmének tárgyában",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2010-es-hatarozatok",
     "id": "hatarozat-2010-316",
     "mellekletek": [],
+    "nev_eltakarva": true,
     "szam": "316/2010",
     "temak": [],
     "tipus": "hatarozat",
@@ -4454,11 +4465,12 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/gMLZEfzfjL25FcR/316-2010-Hatarozat-Eloterjesztes-Tolnai-Sandor-Mihalyne-reszletfizetesi-kerelmenek-targyaban.pdf"
   },
   {
-    "cim": "317/2010. Kt. határozat – Előterjesztés Volszki Ágnes ápolási díj ügyében benyújtott fellebbezésének elbírálásáról",
+    "cim": "317/2010. Kt. határozat – Előterjesztés magánszemély ápolási díj ügyében benyújtott fellebbezésének elbírálásáról",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2010-es-hatarozatok",
     "id": "hatarozat-2010-317",
     "mellekletek": [],
+    "nev_eltakarva": true,
     "szam": "317/2010",
     "temak": [],
     "tipus": "hatarozat",
@@ -5189,11 +5201,12 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/gMLZEfzfjL25FcR/369-2010-Hatarozat-Surgossegi-inditvany-a-Szentendre-Bogdanyi-u-1-szam-alatti-berlemeny-palyazati-elbiralasarol.pdf"
   },
   {
-    "cim": "370/2010. Kt. határozat – Sürgősségi indítvány Braun Gusztáv részletfizetési kérelmének tárgyában",
+    "cim": "370/2010. Kt. határozat – Sürgősségi indítvány magánszemély részletfizetési kérelmének tárgyában",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2010-es-hatarozatok",
     "id": "hatarozat-2010-370",
     "mellekletek": [],
+    "nev_eltakarva": true,
     "szam": "370/2010",
     "temak": [],
     "tipus": "hatarozat",
