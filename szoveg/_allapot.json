@@ -943,6 +943,187 @@
     "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JiSmBRj4gDcDPaX/290-2017-Melleklet-01-Valtozasi-vazrajz.pdf": "a7a98b1abbd233c02e13fa10485eac3d4e0f72ffcfb68a9ff1eb3e19e5d384d9",
     "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JiSmBRj4gDcDPaX/291-2017-Melleklet-01-Ady-E-ut-88-szerzodes-modositas-tervezet.pdf": "159fc921e5583cdb1dd49721be9520e2b7dcf3ad96e2094073a06b2e6081ea0c",
     "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JiSmBRj4gDcDPaX/303-2017-Melleklet-01-2018-evi-munkaterv-tervezet.pdf": "520ecb581436d12b8a1235f892096f1beff7a2fc0286d7039a265ae43f641c68",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/006-2013-Melleklet-01-melleklet.pdf": "bae1fefb797b29cf7656a46eb54e68855d2c94fcff29975d95a97e0a66612f82",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/018-2013-Melleklet-01-1.pdf": "ee9c435129769b7a9b3797b09db5af071c2ec59fa124ec1cd3bb8b428208bd6b",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/019-2013-Melleklet-01-MELLEKLET.pdf": "6e8d0ba6818e281d4ddb019bce33635476ac5592eebe1fba0674ce6d627cb327",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/019-2013-Melleklet-02-2.pdf": "e39355fbdc400f418835782849f1f5ccbe72fd15180439993087992e7bfe2f35",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/020-2013-Melleklet-01-1.pdf": "9285f6f82ede7a4490ef4c7dce25f69dbe224941eb5a86cae0e6b74d67158cc1",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/020-2013-Melleklet-02-2.pdf": "bec3c4b6ffe5459dc929db0725ce6d40bc27e78dccd67d3ab6637a8e9155b100",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/020-2013-Melleklet-03-3.pdf": "74a39ad0db472152ccbbe5aff62a71280434d3dab2806503e90593d578eb5654",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/020-2013-Melleklet-04-4.pdf": "53302853b81fc3b993ca59c7b0272c59180cf07b92e9f50c211dad841fd2e348",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/037-2013-Melleklet-01-GVB.pdf": "0ced851703c2744c88a64577e79e2c78719c9854aec9555c2571a98fc9b845c7",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/037-2013-Melleklet-02-JPEB.pdf": "4442c2e0f7489d3477e26966561fdf77dc134603b2ab4c8a66f0ed2dbbe3fa1c",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/037-2013-Melleklet-03-Okt-Kult-Biz.pdf": "35f38b108a1bbd59ccdea6eaa5e768da19ceddf9575c9d71250364d1edacb76d",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/037-2013-Melleklet-04-Szoc-Ifj-Biz.pdf": "36ebb8b44f42669d3006ba03af0077a7333f9a2f58abe2b523aca43e237d4c6e",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/042-2013-Melleklet-01-melleklet.pdf": "28b838f8cd3f38daf7df1d07eac95776fa1dc64a6ef3de9d251b979b3b153a63",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/044-2013-Melleklet-01-2.pdf": "dae9f8350ea7b6b2b65bfef233567698d761e40968e3f97e4ab71a08412fbb74",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/045-2013-Melleklet-01-1.pdf": "88437675bfe98563441ab81a54f7766f3b788bac62ec41839b7d19b32c930dde",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/046-2013-Melleklet-01-1.pdf": "c8199e377112bc5473ff45edd7fa0f828b665255866e4e4d799196a9550145d6",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/046-2013-Melleklet-02-2.pdf": "695de9bbb56c63da49659b9892ae3ac46466102e8b42099b24c135bf3f39014c",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/047-2013-Melleklet-01-1.pdf": "d1af6f6b0d20aa336774ba93ba07c34a2aa4f11237a1e541c10b9e10fe6ab607",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/047-2013-Melleklet-02-2.pdf": "d748655a22948bfb7ee73c5b903e138f019a2adf3b4c166e0fbd0d32c993128b",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/048-2013-Melleklet-01-2.pdf": "ac2092949769eb054454693f187cf4d9f61bfec2ce3d568182a40876cf579a44",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/049-2013-Melleklet-01-2.pdf": "30bdc8c09e1ad04a048afc4e6376585733f1a57f57080110346999aafdf560c5",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/050-2013-Melleklet-01-1.pdf": "e4ec9a9b978108f796096d767efd7144dbbd0ec409a8e00fe812222a6a28f4b3",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/050-2013-Melleklet-02-2.pdf": "fc43d86a33732b538960a79d5ac105aee56b87423d15183190e5342e152fc991",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/051-2013-Melleklet-01-melleklet.pdf": "229357191516c91318816db4bd322618c09441f6262e39f775ec64ae14d6c60f",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/062-2013-Melleklet-01-1.pdf": "3ad1c706c1490339c0b3aa9d292ef1cc145d6c893ca43fa992fe0f4f7c695e39",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/062-2013-Melleklet-02-2.pdf": "0c1f0ccbc2879b899e7086627b763b87c6b1d3518696388aab7b5e5f2a68c979",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/062-2013-Melleklet-03-3.pdf": "4f56832a216cd275a19baf84c73d3cc72da1bfdd3eaca3a7d7cb80f203502a9c",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/062-2013-Melleklet-04-4.pdf": "3e7169eb73c5b76d3b07215311137d6c3a1141f10273b73e47c3d6964e27edff",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/065-2013-Melleklet-01-1.pdf": "7b7a6aa5e4bcf7413b4e6a9a493806cac0de2dde4fb2ec0477385e1542bf2eab",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/065-2013-Melleklet-02-2.pdf": "775444832c7359a5839d9a2eff2ecc7c41f00bfbc6619c5cb0c9b7355ea99f68",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/068-2013-Melleklet-01-1.pdf": "34129ba4adba08538c4e39424faeef288bd7ab0caaf247adc76f7865a05e5a37",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/074-2013-Melleklet-01-1.pdf": "9ae4ffca75d6df73d83f345cd288e5af63a9fadf00b3539e1f8d55537affb00f",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/074-2013-Melleklet-02-2.pdf": "33b1d2da56d710f1f4187a031adc42fdd522ac980ad57a6de50d358b5978c9c2",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/075-2013-Melleklet-01-melleklet.pdf": "35aa54e0755995b293a140930a374bfe47a23a69f4cf3f374151a7d185e3e82a",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/076-2013-Melleklet-01-2.pdf": "35aa54e0755995b293a140930a374bfe47a23a69f4cf3f374151a7d185e3e82a",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/079-2013-Melleklet-01-2.pdf": "dd1fd6a77bbbc10b7e09b7083bd59ee502291456fd1134b37e8d792b4e4aeac9",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/080-2013-Melleklet-01-1.pdf": "ad97e1e20b42625bb7ba927be72664228aec58ad71b3f9e848e3047526cd953c",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/080-2013-Melleklet-02-2.pdf": "9d3859dd782052f019c191a51cc09576579c48984d00b93ad9b9297d41fb0a13",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/083-2013-Melleklet-01-1.pdf": "9fa0ee99ddc4fb819a8705442c123906128a4b647494bce9e1c3f15df1b9d9e2",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/083-2013-Melleklet-02-2.pdf": "fbfc9853c63361ce6c3184156f5558e64e422ad3c1d8b97d10ca1e10ef332a81",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/084-2013-Melleklet-01-1.pdf": "9d0cbbd8693be75e183996e05a0face81e53cfb68f05e152cf44d78f5a259809",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/086-2013-Melleklet-01-1.pdf": "0ddccb3b977bb4b181a4e6ee16827985cab04ba2c0f0cdb03c128e3d31b05bb6",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/086-2013-Melleklet-02-2.pdf": "8d75786ae328a297941328b08a35d5a9ae33c7174e37ca9978cac594f62f9ae7",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/088-2013-Melleklet-01-1.pdf": "bfd08aa00b2c12fa18662a60bbc33ec85646ddf48cfaeda6bc9203f42913f02f",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/088-2013-Melleklet-02-2.pdf": "943c184258b4228a77949c28c6f95442d89400940b21406906f5570e23d38edc",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/089-2013-Melleklet-01-1.pdf": "c7e35b722cd5946bc5cffd11bcecb38a50f77138d23bad353ed9cec0acdc3d37",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/089-2013-Melleklet-02-2.pdf": "164674e02494033e55528cba1d48ebfb0028640213e9138660574c72ec54a8c1",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/090-2013-Melleklet-01-1.pdf": "17c4cb369fbb4fa3c78d6bb1c89038f38181e47812f4ecbba9e2d12f032345a1",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/094-2013-Melleklet-01-1.pdf": "66df69bdfc03609945cdffac2a23ec58ac4ff99ba344c5248f2a861761ed00b9",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/095-2013-Melleklet-01-2.pdf": "eeb9f1b02e4dda6650dfd35c821911fb4a41ea7fb3f50506c3abd75272da4a92",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/096-2013-Melleklet-01-1.pdf": "4bc7b496453dfea6504b1be784aee8c51299acf78ba2ee2eae18f7c3874246d7",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/096-2013-Melleklet-02-2.pdf": "0270f8d036bf1f673c2d3178b572d198f72f917002b817b7ff30c9d5275fdb9a",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/097-2013-Melleklet-01-melleklet.pdf": "a5dc2697da49b482540c0a46b786e15eca8ef386824088afc14f27af077969ab",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/098-2013-Melleklet-01-melleklet.pdf": "b8cc0b08b4a2dc906ad7698f31ac7f248a37d83ace9fb78c2f3c86870c927961",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/099-2013-Melleklet-01-1.pdf": "c1b51be984b4437404716107432fec17b20e5af5d218b3f6ce3ded5011bf1044",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/100-2013-Melleklet-01-1.pdf": "412f7b89ffb8a7a0dfa635d8e0e3d62ca870be98bf99cf464c31856f240d5da8",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/101-2013-Melleklet-01-melleklet.pdf": "7b1bbfc1b2e0fb59ffc17d34fdb4c8e35ce5fe587cc3998df7cd202b1634036a",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/102-2013-Melleklet-01-melleklet.pdf": "d392068ec6607741a83bd8fe6d3c5421670477a84e1684ec765be3139a9960cf",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/109-2013-Melleklet-01-1.pdf": "ec85bff8cd300b1fd49003a702b52c8c0cd8a08b92603a3600a4da527f55a369",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/110-2013-Melleklet-01-1-sz-melleklet.pdf": "77ad0352dfc86d667848b16527495f67934552ee5169ce124fd705b86db3dd73",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/110-2013-Melleklet-02-2-sz-melleklet.pdf": "0564c6c81fd8e63e67d2b067975d663a52dc2147d5e9fb7de1c20cf270fe1e44",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/110-2013-Melleklet-03-3-sz-melleklet.pdf": "7a3289089216d2c7dea5da93b76e6a7ea7312a161a415fe88e5c7d269185655b",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/110-2013-Melleklet-04-4-sz-melleklet.pdf": "cc2243036b0f56721ea796fa557f13c319f6d2c6d179e4a33b5126401fb2b754",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/110-2013-Melleklet-05-5-sz-melleklet.pdf": "d8ccb9e8f60c6d6293c711991b2ac9ad46879d4bb3656c1cc8a7c68305278c86",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/111-2013-Melleklet-01-melleklet.pdf": "621cb460dfe2ac5e82d84d44a6c5358c84f878a3f80408076e9b3e6d6aa59a92",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/117-2013-Melleklet-01-melleklet.pdf": "d9fbff843550c7ded079b84686d66a0e688b37f01613db6ad461a02e39880962",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/121-2013-Melleklet-01-4.pdf": "e3e6a64022de0751fe137c70b8d6d96ccc505b9576326bc6768029c3f090fd4e",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/123-2013-Melleklet-01-melleklet.pdf": "2d7527f12ccce24bfac89e2877a0c94f8b2209248c96c97b3c2da1621fb14f4c",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/128-2013-Melleklet-01-1.pdf": "ca359b359fb146dd539c8a0c07f9b47e2b2c25e4b58db3819f072ede63a2cb46",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/129-2013-Melleklet-01-1.pdf": "86bb051dcf245cee5a3e1e294a20c735d0e4b2830ef0f2b57f0eee3b700e877f",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/130-2013-Melleklet-01-1.pdf": "292b1d571818e5df0f9a0d34bedd984b7f6fb127e7bf1d8caaa5d88bc85c742b",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/130-2013-Melleklet-02-2.pdf": "6694be0664d27107284d4e389d7a2a65a574378951fb868100fb74f1fea624df",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/130-2013-Melleklet-03-3.pdf": "02c882cf29481a7bd215bca5d593d4f0e4c3fe596d38554739808645f0a2adc6",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/133-2013-Melleklet-01-melleklet.pdf": "0f9d7c5d884e573ea57006cb8aa6835de59cddd09a6c5082115ef86aae09404e",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/137-2013-Melleklet-01-melleklet.pdf": "347c3e67d06d3f6d54875d777dc4205bc481f703fc72fae8d39ff20079a0e3b4",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/140-2013-Melleklet-01-melleklet.pdf": "589e077e79ec83619fa0c5ed13f3edc7f3c004eec833d0b85beb4e8d16c10077",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/151-2013-Melleklet-01-4.pdf": "9dc418fb82af586cefb6e930b36f37277ea65274e68cf43d3c552b4f2af00583",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/152-2013-Melleklet-01-1.pdf": "94d990ec037f651bdada24863ed61b8f3931cb40090daf1636a84a0becc328ef",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/153-2013-Melleklet-01-3.pdf": "be389cf7002ddbdf0ab261713fa09a6093241bcf22f95a042b0650524d9318e7",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/155-2013-Melleklet-01-melleklet.pdf": "4936b022f2d7217aebc89d79d1d8253771f9d289ae8d74902c1d6178a5d64d35",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/156-2013-Melleklet-01-1.pdf": "6232c1aab89a20a6e863a66e90ce59eac73ceb36e3d963658d00874ff8f546d2",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/156-2013-Melleklet-02-2.pdf": "e5418ba3b069fb1d291ff3917fc9993fb01d3f6e43e5305bf8c6e3538ce1bfbb",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/157-2013-Melleklet-01-2.pdf": "9c4d73a25fa38b69ec88c9a83005c44902aa9e6c4c83c07521a6d8e2d1316dcf",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/163-2013-Melleklet-01-1.pdf": "5a28f563258154ba67522967efad2d1e7f47e602b28fa089d75345dbb5ed6497",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/168-2013-Melleklet-01-melleklet.pdf": "58e1ba27e6271008c353b46130f73c8221f05bfe451fbbda973f1f8dc1eebc23",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/177-2013-Melleklet-01-2.pdf": "4bbfb5f68bcc415df0b19cda198ee884162892465079b4f53fe5d858a6922860",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/178-2013-Melleklet-01-1.pdf": "286e2e69f61cbf0d657f3cb59e63994777fd8dc7c510b15f1253d70e388d208c",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/192-2013-Melleklet-01-melleklet.pdf": "1f8dfd2c00a4a461bf9758367d1045f5b89702a26950f19dcc6a16d0985d72f6",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/196-2013-Melleklet-01-1.pdf": "5562ebdc19e12a0fc80323d5bb50cff659d5516497eb5e0d9f92d0889be6bb2a",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/198-2013-Melleklet-01-Melleklet.pdf": "e308527c366f83a0b089a5e11ab2658593ef50531e0b07dcdd2d8fbb48c4cea9",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/199-2013-Melleklet-01-1.pdf": "0adcd99a614dd243b3db100ecc4baa3c943d4df6b2feaa43b92d60129bb0d4bf",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/201-2013-Melleklet-01-melleklet.pdf": "cfcc8b605afb09f2ab2f44b37dbc7dcdb6823a9e043b7f110e53d2f8fde76549",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/208-2013-Melleklet-01-melleklet.pdf": "e32072a2421775d482082c35a2367125ecdb4c5196923843fc55935af0c4aced",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/215-2013-Melleklet-01-Koz-szolg-Zoldterulet.pdf": "79bea7e2a950fb26a09f41be7130ad2f0f0f2792824e33341522b82c9c4592db",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/215-2013-Melleklet-02-Koz-szolg-keret-szer-Koz-es-gyermek-etk.pdf": "a3968cabff408a81a2b8ac3359e3d444a5ba483aa2314d074eb8893a9a461179",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/215-2013-Melleklet-03-Kozutak.pdf": "5db1fd636a1f39da8b7885db38c41cfaac686d7bbda31a7b435f808d854e206d",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/215-2013-Melleklet-04-Szolg-szer-Gondnoki.pdf": "10c0cde4a9ba1a65d51f8689fae966c4cf249066abea5bab46e4c7792e487d43",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/215-2013-Melleklet-05-Szolg-szer-karbantartasi-es-uzemeltetese.pdf": "0448af0a48a7ee741e5d0baa50b17407dc558dc0369f9186f0e0a8ed746a48e2",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/215-2013-Melleklet-06-Szolg-szerzodes-IT.pdf": "dae1c0456ee7993c90d51321aa92ffb197aaf60e62b478e432cb5cdfcab7fef4",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/215-2013-Melleklet-07-Vagyonkezelesi-szerzodes.pdf": "9b1d334d8bbf7998d69a85b231adce2d378e52f350caa33aedfd2cb841470fac",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/215-2013-Melleklet-08-Vizelvezetes.pdf": "af4bbcb878acedc4cca477ef81e8a168e14d456dc05fb3bc3df8245038cc33a5",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/215-2013-Melleklet-09-1.pdf": "30f7b9730e110dffaa8a7ca05709f3610bcef2e6377700c660c17cfc16f3ad07",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/217-2013-Melleklet-01-melleklet.pdf": "3eaaf3350b68ffb2beee57d2427e18810f52c57c70359556e410854f253c3f41",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/218-2013-Melleklet-01-melleklet.pdf": "591f2b4f6371995bc182def92de06d271567eb2bac5d88a193bc21be15974712",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/222-2013-Melleklet-01-melleklet.pdf": "986f31e0ac61547e70ff40043fe67306acdac258de3810fa1fa93246ce47a8d7",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/223-2013-Melleklet-01-Aqua-alapito-okirat-2013-junius-25.pdf": "2d9919f364b14198dd4c6383ddda4c269741755b974dc9319febc88c7e75e819",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/226-2013-Melleklet-01-melleklet.pdf": "ab37a92ce6b0ee0be2ba4a1691b2767f37a02330471df1676072d3d96f9d3966",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/237-2013-Melleklet-01-1.pdf": "aa9086a059672d1e388e81108fc24edc3bcc118591932038e3ef172e00f4b9f7",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/241-2013-Melleklet-01-1.pdf": "245421384550ecfdedbe8cbbb58343c5b8e4ca575bf92f4bedaa647a2563d13e",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/244-2013-Melleklet-01-melleklet.pdf": "8108e9df6a406bc2463e6977c6ab0efb8942c1a12a0959d0bde1b45c66eb8307",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/245-2013-Melleklet-01-1.pdf": "40e4acbb87d8ef8641b2322132eb5634907e0b3d16c0a280ffb881d316685c34",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/247-2013-Melleklet-01-melleklet.pdf": "2e2e8cf08c5456b9920e5794bc6e9fddf8a0f4df64d4d5daba64019621801831",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/250-2013-Melleklet-01-melleklet.pdf": "d06d2c0ab8af2e18c853eef64ef9c03fdd3fed474e0b4fef15911462ea8a1483",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/251-2013-Melleklet-01-melleklet.pdf": "a7144851f024442bfbf8e8a3100191acce17efbdb651027eeb44ed23b7a8ae63",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/254-2013-Melleklet-01-melleklet.pdf": "2816a49274c8c273e50660812ebbed07abb7d4f5e9a80e30b45db818eef413fd",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/256-2013-Melleklet-01-melleklet.pdf": "00af19413caca32787316e019a3f97395b7666eb6e61e63a45fabd23ecaecd23",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/257-2013-Melleklet-01-melleklet.pdf": "4e21a0579da53428546214b43b8eab4ae1570767a9271c51520b478f38452b7a",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/260-2013-Melleklet-01-melleklet.pdf": "d0689e177ad3131f22cd4c52e695cd3d61b9aa25327ce7f6e22d9955a1347460",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/265-2013-Melleklet-01-melleklet.pdf": "87c31d4f3a2b1bfd3588b4093212007a91388c8ee20fe6037f4644943acd30a5",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/267-2013-Melleklet-01-melleklet.pdf": "bd3634cb683b35e714662e85d4fa87dbfd9a210cab92fa04c6ce85fee9225bb8",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/268-2013-Melleklet-01-melleklet.pdf": "9d1c6f5bdeca91e469b03e5fdef4901ff13c08a2bc8f4193b66add58839b1588",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/275-2013-Melleklet-01-1.pdf": "4a65daaf234d9d36210a2c7050883cc0b9e8f93833267fe7d799fbfe60c32c5d",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/275-2013-Melleklet-02-2.pdf": "ab95cb40615b8c73291acb52b88280b847801a7287a9b03aa98937203bacef7e",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/276-2013-Melleklet-01-melleklet.pdf": "c23e316086348881140b2c30b7bc339afc5459c5709bc1cdbd4b4991efcf9889",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/277-2013-Melleklet-01-1-1.pdf": "59431eb2ea0d4f2d3c6b36bb6f42290ee632fda91af600f8887e14b88fb968ae",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/277-2013-Melleklet-02-2-1.pdf": "76515c67468f30844271bc9db7991e34eb3eae0f0e46ea26ba078f49479cbf7c",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/288-2013-Melleklet-01-melleklet.pdf": "e09980cb4ffae4873ac6cc195e304cacaa7ccd1d95f0df3ceab8cd25f2634f03",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/300-2013-Melleklet-01-melleklet.pdf": "de5c8eb314d2a927cc00be14830e151b50ddc7adaa528d3c828052bc1be31833",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/302-2013-Melleklet-01-1.pdf": "72829f6d05983febaadc9f03d110f3edc96d90bbf8dfa060c042dc4835487264",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/305-2013-Melleklet-01-melleklet.pdf": "2fdd1961c03cc26e47f0b865152ab14fbc917257fb128469af094c8a560a371b",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/312-2013-Melleklet-01-melleklet.pdf": "c856c57d5421cdd34371806cf7179f998482838aa5f033fc50b00f6eb6298ba0",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/315-2013-Melleklet-01-1.pdf": "7986fadaec85bad4408b7fb580d5894298c98bd00d85bf0e3cc9a83fd7551b24",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/315-2013-Melleklet-02-2.pdf": "b2b13012a68217879d615c40a21944ae2596f8374001f140879417d6b4e91a7a",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/317-2013-Melleklet-01-melleklet.pdf": "1cc9eee22cf2cf2cc562a24d4f6fe4b1ee2f0f217b06f81aa4bcaee865531900",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/318-2013-Melleklet-01-melleklet.pdf": "ef381828683c71e7468d4046847ea570ddadfaf5402b480d686bd8a59dd44473",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/330-2013-Melleklet-01-melleklet.pdf": "2d57845bfe669cda046225995fa3021fe2aa6376091e19fe47944086ad97476b",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/336-2013-Melleklet-01-melleklet.pdf": "8dd28e6be4c123e525d3df5c925849e777462b36d1f69327e65152cde554515f",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/337-2013-Melleklet-01-melleklet.pdf": "c9d6bdb44789b69e81c94f2f4397eedfde1ccc42db3a43f29b43a3efd1743c7d",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/341-2013-Melleklet-01-melleklet.pdf": "0d1bbb182f20e9963cd671072e382bf661360c3033ca5beeb133f1ccc05b8b5c",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/345-2013-Melleklet-01-1-1.pdf": "f6a910b965a957da9bb72fa564afdb3d5968c999cca4fe3d4a32317bf9dd7d05",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/345-2013-Melleklet-02-2.pdf": "6b7b20dee6fd7f6c864925d35c796eea0aa7cd2781ef8880ae6e450f9e840be5",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/347-2013-Melleklet-01-melleklet.pdf": "760026156e62f1af8bfc70e739bb18ed2ddb578e24f2f539f01c991521535c22",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/349-2013-Melleklet-01-melleklet.pdf": "38a356c25a227b0a4e1024d8d122899c73d0478d61aa9ada235dd2356bdc8cdf",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/352-2013-Melleklet-01-SZIGBOD-melleklet-1.pdf": "d183236765914d509aea731c4c65e9f5fc6ceac48dd00c979493539f1222459d",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/355-2013-Melleklet-01-melleklet.pdf": "9554a70a01b247d1a3f9408eb47d5a16f4366646204360a1ce19f1aaeeabeb6a",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/356-2013-Melleklet-01-melleklet.pdf": "b76c16a74635665de1d547d204924a644db566fffb7791598664375f2115c48a",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/357-2013-Melleklet-01-melleklet.pdf": "97428eb8999047709416862821ca91448795089e976fb81abbfb531ac16dba10",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/358-2013-Melleklet-01-1.pdf": "8c110a1a53b02c2ee99f723275bd3422f5676ca17591520f311d12f42d0536f4",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/358-2013-Melleklet-02-2.pdf": "59a968d994bb0a8904e69c8d228a118c025837c720d15694d5c7f216e35a7d64",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/358-2013-Melleklet-03-3.pdf": "9f9583ab62a48d92ac3bd757c9156d7800dd0695ccb5c08b3e94c6009b48f700",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/358-2013-Melleklet-04-4.pdf": "10c6e09da91985e0cedf2c1b83a8005dfbed15556130b01a1c315e96dfa92c81",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/358-2013-Melleklet-05-5.pdf": "a8e0d10823faafd2df3f968d8d99adaeacc8ee96a81d4be6167d51d9630406a5",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/359-2013-Melleklet-01-1.pdf": "ccc658b388adb350ebd94223cb422195edfe60c1ee1eb6f8da17450930dfddb2",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/359-2013-Melleklet-02-2.pdf": "c324b8c82e250f4f6a475e80692022195c9ed1b678a81b10909bc0a0000ff6e7",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/364-2013-Melleklet-01-1.pdf": "ce480860f7b22f687657ec95a0379f0debbd7a2b342eb98cd71087cd7afd5f0b",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/365-2013-Melleklet-01-1.pdf": "c96eb3a1abef3400108f8f1df9506a00f21633c8ff9d7dc7fe0a99e35cc09bed",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/365-2013-Melleklet-02-2.pdf": "431f5e24648681d0c79e67377f9d4e00f63570958c7d219565cfa1dd9e505935",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/366-2013-Melleklet-01-melleklet.pdf": "d85e1db33b8188e4927dbaa852c90e2ed987064ba00f28943da311c7e3d728d5",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/371-2013-Melleklet-01-melleklet.pdf": "efa953b6a4f9cc030a5cfb83cb82e1d1ba1778ae8b475a839177770a0dcc1fd6",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/374-2013-Melleklet-01-1.pdf": "19fd00f7d81c7c4292a49e8824c9a670cc1d6324507c8b6df287ff5408f779fe",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/374-2013-Melleklet-02-2.pdf": "091894f1a11b10a41e82a0915a9c85fe2bf44d5c9f62f6cc6b5de144a61620c2",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/375-2013-Melleklet-01-melleklet.pdf": "3064aa2f970b7648f11adf4a899a2781546711872812b40588263874487e34e1",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/377-2013-Melleklet-01-melleklet.pdf": "f548ccb10db47222dfc5d6e64479d7a28906580563f516fd7846e62b475c2e6c",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/379-2013-Melleklet-01-melleklet.pdf": "01e21401b0b56caa066b1f512f17ad72e849be26b5a8c462da796cb5a0c0ffc2",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/380-2013-Melleklet-01-melleklet.pdf": "c9a43292696df3eb44bae8bc61ec1878b174819d20a84866a1293ce907af6c24",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/381-2013-Melleklet-01-melleklet.pdf": "770f7411b08c5f4aa4c44942edc9bc810e10e652f7efde32042393dece71e1ba",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/382-2013-Melleklet-01-melleklet.pdf": "a9d4022b2ef369b6b9efc6d99f388ffd049a6ad49989d86fde4a4807fd31b051",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JtWKsDrg7yAcgKG/385-2013-Melleklet-01-melleklet.pdf": "a54c2df4ad729a2124b408e468133c9dad90edb9f21f42cbfb6f8ce5c265e33a",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/KKM8Y4ER6HE9n52/006-2012-Melleklet-01-1.pdf": "d569f77d9ae622b111979e8b8d9d20e3bed74c0ae62fee56a789d0829250d9e8",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/KKM8Y4ER6HE9n52/011-2012-Melleklet-01-melleklet.pdf": "4e746dc1ff119e9fab63655ff02663c20c6197bf88f9dc8e2d28270c53857099",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/KKM8Y4ER6HE9n52/012-2012-Melleklet-01-melleklet.pdf": "6e41673a00186aec5986dc9057c5a2e739c180ad95e772c6dc08a36b15dec372",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/KKM8Y4ER6HE9n52/016-2012-Melleklet-01-1.pdf": "c450147c9793d6911dd4f661cacaf63167ad715eed706c717cd68a39d3bd8796",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/KKM8Y4ER6HE9n52/022-2012-Melleklet-01-melleklet.pdf": "f16ca18ee754614562e185223e374b59ccd2e5cdc771af0beb2e4b93a2a5767d",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/KKM8Y4ER6HE9n52/023-2012-Melleklet-01-melleklet.pdf": "758e0c2ee1f030503502bc5918de0d63be122583b076705a008d81d90b18c984",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/KKM8Y4ER6HE9n52/025-2012-Melleklet-01-melleklet.pdf": "7f0279254b16a549e31f7b4327f2a77cb23375b654771d02536c9ea601bc9f63",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/KKM8Y4ER6HE9n52/027-2012-Melleklet-01-melleklet.pdf": "e80025787a6ccc87f03cf5e97d4acf5071538ab91cfb5bf3cfed6a97485388a2",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/KKM8Y4ER6HE9n52/029-2012-Melleklet-01-melleklet.pdf": "cb25374a4dbfa0b30bdfa4733ea30582a233f98902e403a2b44bd1037d2df04a",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/KKM8Y4ER6HE9n52/032-2012-Melleklet-01-1.pdf": "b9f161b8ce6003dd94beba84811fc5402c4a36928ec53bf56389ee64dbdf1708",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/KKM8Y4ER6HE9n52/032-2012-Melleklet-02-2.pdf": "0df6c9830108e391fd5ee8aeff7ad27371e72dcb62a68b52a2ec6007bd80be96",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/KKM8Y4ER6HE9n52/033-2012-Melleklet-01-melleklet.pdf": "11339a5d1cd78faf019eea1184faa8c6b3d71510f541770884ea07a2dcda7bb7",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/KKM8Y4ER6HE9n52/055-2012-Melleklet-01-melleklet.pdf": "847e78968377816ae4e6caea3eb03347d0086a1e7015e27984639a7d8ee853f5",
     "https://ph.szentendre.hu/nextcloud/public.php/dav/files/KwSbwCEPxba3JAr/003-2016-Melleklet-01-2016-melleklet.pdf": "66b5ef89014da943072256f04d161e875232ec139717dcb242d80f9392c70c90",
     "https://ph.szentendre.hu/nextcloud/public.php/dav/files/KwSbwCEPxba3JAr/005-2016-Melleklet-01-Femuz-letszamrac.pdf": "8f6ee8c417bb5ebda3132704ec4971f1b7bc6e7eb4ad9c85c0871289bdf63101",
     "https://ph.szentendre.hu/nextcloud/public.php/dav/files/KwSbwCEPxba3JAr/006-2016-Melleklet-01-1-1.pdf": "a69bbefe1e17b6a3ad2fde9766c2b2f4ccd82dc548a0f997136d7859f21bb9b9",
@@ -1727,6 +1908,125 @@
     "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/015-2014-Melleklet-02-2.pdf": "f255dad044803dddade2d8b326d7ca12b824139f71dd4301c2d83630bb857e11",
     "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/015-2014-Melleklet-03-3.pdf": "275ac629b6c446db37a5be76afaf3fbb16510357a8327061461d27c236c515ff",
     "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/016-2014-Melleklet-01-Cigany-Onk.pdf": "2ae6a50a7de8e48e277b6ddff896f614dcea7e59376754a55a3ac774a0d712b4",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/016-2014-Melleklet-02-Gorog-Onk.pdf": "4c7daabce084289be3ce0afd461dbe1e5c99d8134eb4f527f38696c241a01759",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/016-2014-Melleklet-03-Horvat-Onk.pdf": "ed8dedb71daffa11301be1fb728488ce421b952a390a07f565125806c8156e2e",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/016-2014-Melleklet-04-Roman-Onk.pdf": "740180efa9ed4b836ac98ef2ee38d771b89fe32aefa669a4b7515c32cc61a9a8",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/016-2014-Melleklet-05-Szerb-Onk.pdf": "6f686ce70e867b837f74c00666d3d37704c14dbc1c664d42dfeef03941fb405e",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/017-2014-Melleklet-01-melleklet.pdf": "c7b948b0e8a92aab4510c85bdfb69820295693dd029916be6eba2d7aead59841",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/028-2014-Melleklet-01-1.pdf": "79589702410074cc125263c10ff0903c751a373811383b1aafbf047ed5b5b6f8",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/029-2014-Melleklet-01-melleklet.pdf": "5a3bf531558c20b3bd9c363e7d378661770f808f365f1d50242c48f5330c63b2",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/030-2014-Melleklet-01-melleklet.pdf": "d873340c69c428d27521261e81f297aea63f57c27d30ed622a3f1f5c07e518cf",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/031-2014-Melleklet-01-1.pdf": "ab11560e13c122c4967cc33c5affa9fff2b54e2c1c49863ecb61c02fe15ff0b3",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/032-2014-Melleklet-01-1.pdf": "51a69cb89fb11f158f9ef875555734264fad0f21b0678fdb24b820901d28ef57",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/032-2014-Melleklet-02-2.pdf": "e093f22156014c976f4f5a1cb4172b8bc9c1dcbfb3f2c5b99e4ab067c66ab56b",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/033-2014-Melleklet-01-1.pdf": "7e16cad989aa0d654ab4ec5f6080b43eae35ca8c87d3d1280ac361af3656bb80",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/036-2014-Melleklet-01-Csaladved-munkacsop.pdf": "47d5dfa7e0a355b14c4780c310ece71f93db16f9069f0e0b7fd498087fb2fd7e",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/036-2014-Melleklet-02-GVB.pdf": "1d511c16523a4e5261c9715c6a9902426cc62b4ae12b176ef562751cb33fa7fb",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/036-2014-Melleklet-03-JPEG.pdf": "5b9e622a8db90f5b0c36010b1a3063f399db40d1a962a0cae49157da506cba96",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/036-2014-Melleklet-04-Okt-es-Kult-Biz.pdf": "715ed05370aa3804e3b8246a5e6a5e570e35529938c04164e4c649cc903a78db",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/036-2014-Melleklet-05-SZISB.pdf": "e4fcee7bed8ce4027ed209cb1f93d2a97e24acf35b13d6ad2af7f2149dbd5b81",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/040-2014-Melleklet-01-melleklet.pdf": "eb805be546a172c67cdbe46eb2a5d31f9d4a45da116d9de409f94f91d303746b",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/042-2014-Melleklet-01-melleklet.pdf": "f993475d4cc7d214d19c80ea6b9535de31ff421ca5c77277e9f18a7a429197db",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/044-2014-Melleklet-01-1.pdf": "a2d209a85cb88747eed101f26cbe989f217c7ad7171c24c0a173ce9f6da75703",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/045-2014-Melleklet-01-melleklet.pdf": "e92e3897c4bec5feb3488f8bab49ee3c46c93998176df5772c06543eb8f3b982",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/046-2014-Melleklet-01-melleklet.pdf": "38dd9e5e4fd494db4969ac129ef0fd790f0401727dd2a2d9e7b72217e4b4cd18",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/047-2014-Melleklet-01-melleklet.pdf": "c71950ae5d12a26b8008c103759111a9fcae2eff02d9bd19fe7a71bef49a25a8",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/049-2014-Melleklet-01-1.pdf": "a9eaf0181180bc2b7d238a38e8f384c3f6f4b954f1b6998538622339150645b5",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/050-2014-Melleklet-01-melleklet.pdf": "cf7497a84cc036676c4506b9adbc95839f36f885a6dc88303b5f4535e162e31a",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/052-2014-Melleklet-01-melleklet.pdf": "2adfb74b3500d752efa1301be293de7b1dfaa5d47e7371b9a13fe19ac76922f9",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/054-2014-Melleklet-01-1.pdf": "635f28712960d6472d3f3eb5b18341357a75cbc49b71f7d5f62ea6731fcd8464",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/064-2014-Melleklet-01-melleklet.pdf": "46610bfbcb6399439576a656814401a700d323d55e6365706824211c4e71a945",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/066-2014-Melleklet-01-melleklet.pdf": "7e0fa7a7bd3d2981b741bb8e418fa6f1d8e4399d4d4827459cbc7ee6c6b683be",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/068-2014-Melleklet-01-2.pdf": "fc497517667d3f3a515269373824b9cd5f2e4d41e913fd5b549c98d604bbe6c0",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/069-2014-Melleklet-01-1.pdf": "f74e4fa579300932da61d9c8d898c0c00613ca4446c2561874b1136ba74b0d5f",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/069-2014-Melleklet-02-2-1.pdf": "5e80d7b61ad16a37cde7e1faf41b56b2a751337406b7f452243b0537a0c9bd36",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/071-2014-Melleklet-01-1.pdf": "284ffd6e5071d2f8cd079bfca434c3098ccfec97717c31f4c8a61f453b1de807",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/072-2014-Melleklet-01-melleklet.pdf": "a7935318076884cd1f624630734e2337455a31eaa6cab14de9f69d77ad39bba7",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/076-2014-Melleklet-01-1.pdf": "2ed348db26abe4febc423f88680fff6f8b84068ce3cfc078f6171b7a47abacc2",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/077-2014-Melleklet-01-1.pdf": "b9fb4c68d29ae89299f6b3a44fb400307133b0258afbbe03cc5ae0a395f9d141",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/079-2014-Melleklet-01-1.pdf": "a1cf816b60d6809b0d44a4f308043e67e38ef3916e0322c490f7fdc077cab80b",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/081-2014-Melleklet-01-1.pdf": "1fc833046f480de2afa3f8efdc8a2103a4f15f38bc40a3a6d7b3d54ff5a7f7bc",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/082-2014-Melleklet-01-1.pdf": "93f154a15af708ae44188ad1da5ddd8e945c2cf6fdf984f9caf191fbaa8c16b4",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/082-2014-Melleklet-02-2.pdf": "a5a0449d2ab5229970204df47a3290e7c95c10c0cec9d128d2f77649c802e806",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/085-2014-Melleklet-01-1.pdf": "c39d9789f57036be5e58dab48ca9e415730381c5527603b5e4eae9c2590b10f0",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/085-2014-Melleklet-02-2.pdf": "d1ceb6ffdbeab7f69193d673e4c1a20dfc2f4efd2e02cff0f89ac1c0e5833eb9",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/086-2014-Melleklet-01-1.pdf": "1165252726bb1c59027d1e2645dbee4f4bd4d1a99ab2d7772362482a2003c34c",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/086-2014-Melleklet-02-2.pdf": "4e5b14e1d0e33ba15e7c805cf24ec280806fd80f4e682409ec66eebed67ef438",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/086-2014-Melleklet-03-3.pdf": "6608c54027d1f2939d994258dbe9c4466ab990fbccaf72f4bf87c2e4d69441ba",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/086-2014-Melleklet-04-4.pdf": "dc09b8111d0b5e14d4c1100927968a8a18d9884f0c48bbd952e7ac76e744882d",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/086-2014-Melleklet-05-5.pdf": "976a72b66ec508b93aa7e48c79ac63925005d654e2fb66adfe7708dc840eebb4",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/086-2014-Melleklet-06-6.pdf": "ef0e5336b289e66d30a624ea4bb049c4fd6209cd5b8a914235d2ec5ab5671213",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/087-2014-Melleklet-01-1.pdf": "abdc08fc24e5358fb6db922695d56ac4d857328ccb2a4441a1c0274c5c0fea79",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/087-2014-Melleklet-02-2.pdf": "acabbc788301021ed5bf1e40985c348850327f5622138f66f0da7dccc067af71",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/091-2014-Melleklet-01-1.pdf": "0450c1d0c45400911c3f8c7e34a4e035fcf2ba560469f6fcb70c602e4aa07ace",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/093-2014-Melleklet-01-melleklet.pdf": "15189f2b555fec60f08affc5cddd5aca173c840e2b5cef734c7de7505cdb5ece",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/095-2014-Melleklet-01-1.pdf": "7c9b908c14e6db9f140312624b944b371f1ec4cfa8b871b4b7edbf33c977f673",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/096-2014-Melleklet-01-1.pdf": "523292e29acbd2ce11f465baeef94cdde68358a6f3cdd7b66bbb529e7c0c7044",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/100-2014-Melleklet-01-melleklet.pdf": "ff0ee99251d18953497136c5645f559d606218548065d3826786e41687a22ec5",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/104-2014-Melleklet-01-1.pdf": "51f5b26e0af56628ba510f01f46e696569b007b98e5edb64eada497eb4624027",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/104-2014-Melleklet-02-2.pdf": "9c53e2aeeffe1863df855241655be521f411a3acf72fcaa85347bf08a6f41110",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/105-2014-Melleklet-01-melleklet.pdf": "eac7ef046ef3125fa16b08664325303447c80877a6bddad3460a752c0dabdf30",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/107-2014-Melleklet-01-melleklet.pdf": "8a9435ade9477691627881b247ef0f1f8dbe02ed8b6bfda74d7691e87ef6b579",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/109-2014-Melleklet-01-melleklet.pdf": "e8ec485495fcbac5581e0add5bfb5c3764971a3debbae35556579d6d41513369",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/112-2014-Melleklet-01-melleklet.pdf": "ef9d5df7cd4d750de44fc36825ef3b6866ee597d3397e1a482ac6c45c9fca0e1",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/115-2014-Melleklet-01-melleklet.pdf": "011538b4eba458568ea77394b77beb060a57e096c1be90eaf218b98282cd50cd",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/116-2014-Melleklet-01-melleklet.pdf": "c7534b1f0f8d06a09597bd91ce8d0ff10e802558f8019c50253974a4923b5941",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/127-2014-Melleklet-01-melleklet.pdf": "d83b4587685d128e63a0f197830965cdc6442bc37f4553644ed76ee436b5569f",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/128-2014-Melleklet-01-melleklet.pdf": "64ab74084a169c58a207f9625b42b179f6b80ea400ff4c61bd258ea79d2c2433",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/129-2014-Melleklet-01-melleklet.pdf": "653acb20c05418a89e71f6acb11e522f5d6fac4db4429c259eba2e99c049064c",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/130-2014-Melleklet-01-mellelklet.pdf": "b3e7e3383f54372be36d1804d2edf81ab009d174b2d3a9fb53be7c8283401fd2",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/133-2014-Melleklet-01-melleklet.pdf": "69144f37cc8bc336fbb498ea65c8e158d9c9d7e8c90c54e216da47ddb9570a2c",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/134-2014-Melleklet-01-1.pdf": "951f30d2130458201199dcc9b68d9623a0b2819b51ccd93242c456057a21d9dd",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/134-2014-Melleklet-02-2.pdf": "cb33f78ba9ad84a61b9aaf8b6d83c2dfff41ca4958a91dc3a7e4da1ed528fa46",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/138-2014-Melleklet-01-1.pdf": "1546da681f7e66030b898bf7cb62dd1b5a15c4adb5645f70c00d5310145b1446",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/146-2014-Melleklet-01-melleklet.pdf": "170374b67d8cdb61f8e503fd05d09b9aa879863c9b8b2cbe21a1248263dd9b40",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/147-2014-Melleklet-01-1.pdf": "8049d7aa25eee2d8ed10e034731a5d070d44a8ef66316321551d383cddbf9060",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/151-2014-Melleklet-01-3.pdf": "b0901faaea6a79b71cb46255ca71491054607c295063ba3a3a2a9348d3be8bab",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/152-2014-Melleklet-01-melleklet.pdf": "83f375d743b479e26edbf13b8b9a7fa14bf7251a003e5d2ab4650e2ede1bdc56",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/153-2014-Melleklet-01-melleklet.pdf": "4b78743d0824f11f77d8bdaf4184d07b1d3c7b6bb09a5854deacef4a3d6670cd",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/154-2014-Melleklet-01-4.pdf": "6c0af97e971f590702a2e156a3225b58c50f13af1a89737475abed4ad206db18",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/155-2014-Melleklet-01-melleklet.pdf": "5f50b30da714dad07282e6d1582e752583adad701f21122841ff534ead90b937",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/157-2014-Melleklet-01-1.pdf": "ad0d1cad1e4dffb5c94d6c7f7805e9ecbeac51d0a822d0853be40076153b1192",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/163-2014-Melleklet-01-melleklet.pdf": "62e30328ed49125ebd389ac70a294a68367c47087943b92b883eeb8c372b339a",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/166-2014-Melleklet-01-2.pdf": "d7dacb2db49bb85d92133f4577a823eeee071cd486b393300abd0a26f8c3d55e",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/169-2014-Melleklet-01-melleklet.pdf": "c193cbad5560586b41931a1e6fe02092893dd31e085617cafaacb76256692610",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/170-2014-Melleklet-01-1.pdf": "2b34426873599d46dc831369bc9ce6442148375ba3f9e00fff587ddd8cb6168a",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/173-2014-Melleklet-01-melleklet.pdf": "bb129ab71a722d52d650b42245bc9d4d67648d8437856ec1040efbbd7ed14889",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/175-2014-Melleklet-01-melleklet.pdf": "e06d48bd630f3f9ab0abc140e8173a03f108c3049f3f2ecb2de4b28b19a7d6a9",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/176-2014-Melleklet-01-2.pdf": "e2de7d5488c00177b7b92ef56c42b5be5539995ca1c1e0458faf5899dee00944",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/185-2014-Melleklet-01-melleklet.pdf": "ee2d454a16f9e9ecafccbe5e7b642d5ce611add34840e3c276244b822b0399c8",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/188-2014-Melleklet-01-1.pdf": "f2e505e627e0ddeabf9f943880db7769d85c857e8d20f4c58613e448b0c94ed9",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/188-2014-Melleklet-02-2014-melleklet2.pdf": "b48b5c0986d7cac59f4dfd593ec22188cf4b7860b4e944039f733a2ad293214a",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/190-2014-Melleklet-01-melleklet.pdf": "4aa47e78e35c25e87668d90352ecd70a4e544a406620d632cf98f2ab22ad2f85",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/193-2014-Melleklet-01-melleklet.pdf": "e16d9a56875804ebe0c785a5e132ed69e488bb17ca597381969aa3a7d052a068",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/198-2014-Melleklet-01-melleklet.pdf": "a52d1113d3c788ab8ef1d4b8ad1aa85d93d67f68a64f5a0b02edd68fcbc421c7",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/199-2014-Melleklet-01-melleklet.pdf": "8922d0cdcbcd48f0294666eb51c04f08b9a1ee341d8bcf5ad4020a0e8725c99d",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/201-2014-Melleklet-01-1.pdf": "9ddd135c67f361afe4a07a1a8b01544d10338a2380a63ee2b90e23e4cb0c8e91",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/201-2014-Melleklet-02-2.pdf": "43357847dc628576935550a4c6f38a7d06c684931fcd3ee3ee117293370500fa",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/202-2014-Melleklet-01-melleklet.pdf": "c8653654968d48f445fb4595991ca0a251ec12c1ea44dc8bca5f8928d61355a9",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/212-2014-Melleklet-01-melleklet.pdf": "1fc7ffb3f2aaaded61f882c87c6ec4bdd69ee4939909f145983ecd6dfb66a306",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/224-2014-Melleklet-01-1.pdf": "919a4c8e82e3a1686799557716d1c13c505aa3266431dc9a5107b621dae9d2b8",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/225-2014-Melleklet-01-1.pdf": "aababa803ee0e8f921190a5e5acaa7cec700cfbe1942fc6606e14c44ccb9e46c",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/225-2014-Melleklet-02-2.pdf": "d275c7e83586c7e5efa97e5e3b0594d924f776b1adc3b6f0fbbe935485cd826d",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/234-2014-Melleklet-01-melleklet.pdf": "f83207ba6b0a7ca333ecac9ae647764409a0c764c1a76f5d889265b587a2cf03",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/238-2014-Melleklet-01-1.pdf": "2f3e6c3b250b9b69e0141246a7e4143bd412b06ac3e99683f84b1550663a5ee2",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/239-2014-Melleklet-01-1-1.pdf": "fef34629b68680e9c5b1d0a74f510ea04fa6865c238320ec0b21ba385da9b312",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/239-2014-Melleklet-02-2-1.pdf": "9a53548db41bc9adaeea96d0584bf52caad33aa76ebfd038362cfa0224fb3a93",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/243-2014-Melleklet-01-1.pdf": "57bb488a34a54473e38ab4ba3b7ef72726365bdbb2032daf5a85119a7c07c0e9",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/245-2014-Melleklet-01-melleklet.pdf": "2ff63147e7728e134a7fa3de64e54eff8ce33a35c1201a11277ba3bcea738530",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/252-2014-Melleklet-01-melleklet.pdf": "49cf4246e65742d7635203045e31460ac4819754a7796f49d74986ce03bf498c",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/253-2014-Melleklet-01-melleklet.pdf": "b0903ddfef87f70779486152546d9002dde994b1b5e027ed78043918e5427c22",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/261-2014-Melleklet-01-melleklet.pdf": "4157faa2e807e64083630686fdd09cc91d9e856d03df079fc62af3c24f1d174a",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/263-2014-Melleklet-01-melleklet.pdf": "3eef78431cf0b0356ba8e1947bead4e16ba19c2f47bd654d0310075b2e4fd9bf",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/264-2014-Melleklet-01-1.pdf": "cafb2f999c26c425db43ec19c4f747c41b9ac10e1921c6461547aba12f963eb9",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/264-2014-Melleklet-02-2.pdf": "8cfea52d9de9ec58b2c873534c68e06c223ff9ce7e6488e034bf77f6478091dc",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/264-2014-Melleklet-03-3.pdf": "70a8e47cfaf33cc67ab14446c4d657ca633a562692ef776d17f8c95742498d53",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/265-2014-Melleklet-01-melleklet.pdf": "2a0e704a258a1934d5f3d548cd92ad76c8d13b4ab0e13da17cac9f4faabb4c49",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/266-2014-Melleklet-01-Gorog.pdf": "f33238387fb7898a956b01d46dd2aad74ff978b27be54373603eed150c7cbf6f",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/266-2014-Melleklet-02-Lengyel.pdf": "9d7939a07603daf967f2f76717fc3e1da0a1026c151fd0ca871f03c44a55844f",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/266-2014-Melleklet-03-Szlovak.pdf": "86ab8438897a8307797b23766fedcc61b7a15e28972a2d4ca4376b6bbd822fe1",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/269-2014-Melleklet-01-melleklet.pdf": "368c3648f4892792364e4421f4ef73bf253f1d24e0fcdae0e33cb84277d246d9",
+    "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zFbrf3tTwYwR7k9/271-2014-Melleklet-01-melleklet.pdf": "6bf0088821e77302523cb1d967b6f4238a2430f12e5afc6326b7e3fddb400f41",
     "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zTMzyCkxxWaMSAw/004-2021-Melleklet-01-Ellenorzesi-terv-2021.pdf": "1dd7385da79cac9baddf172667147c3d60b488cc797f028e245e5b2a57b4010c",
     "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zTMzyCkxxWaMSAw/007-2021-Melleklet-01-1-sz-szervezeti-abra.pdf": "19c0691f9dafcf597b8f827ce7a0333f54643c560629e27a0de1e6f87e737efd",
     "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zTMzyCkxxWaMSAw/007-2021-Melleklet-02-FMC-SZMSZ-fedlap.pdf": "927398afb168519ecf75509c753586dbe6f645dbbebc6fc0c570f0dbbb0a1d85",
@@ -1870,6 +2170,1094 @@
   "hatalyos-egyeb-eN4BpRqGEPZMFp6": {
     "karakter": 840,
     "sha256": "3628db547f92ebd580ec224e2c22e2500fb819b85fbbd36c93cf6bf47262e2b2"
+  },
+  "hatarozat-2018-001": {
+    "karakter": 6999,
+    "sha256": "8d692e95c53a339f36aefad4e01d8b87568aa92ebb50aabfae67370c480edb2f"
+  },
+  "hatarozat-2018-002": {
+    "karakter": 1034,
+    "sha256": "699d4a69bb1f098672d5b6572ff318598488074e42a2f42378560215399c59e5"
+  },
+  "hatarozat-2018-003": {
+    "karakter": 1996,
+    "sha256": "09ce6c1d57773b033d3da1034d766441950205ecbbf2db053447ba7d679f6990"
+  },
+  "hatarozat-2018-004": {
+    "karakter": 2401,
+    "sha256": "3581627bc26872f2feca88674297413ed14218266068f390e1fbde5b6373579e"
+  },
+  "hatarozat-2018-005": {
+    "karakter": 1469,
+    "sha256": "0f069d203424926714e14e3ad900ab81577f96cb492764f05b8e8f12a50fc2f6"
+  },
+  "hatarozat-2018-006": {
+    "karakter": 2104,
+    "sha256": "1b42937b8ac901fef74368bf6774a0e607a59f3d08b24fc96a70b3f9af4c4cc6"
+  },
+  "hatarozat-2018-007": {
+    "karakter": 1178,
+    "sha256": "983d1be4709ebbddf3b23bde67a93cfe690bc74ab40463f455dd8369ec6d45a7"
+  },
+  "hatarozat-2018-008": {
+    "karakter": 1404,
+    "sha256": "19a9efcc3331e35c5d681bad86ed0113d250b9b4bacb6d249ff0cb1d890f1fc5"
+  },
+  "hatarozat-2018-009": {
+    "karakter": 1538,
+    "sha256": "c314d6c62ffc8b383fd780c7c0fa4f1eb1628f181a8c02225c5765e5cad23d69"
+  },
+  "hatarozat-2018-010": {
+    "karakter": 1605,
+    "sha256": "3c0834f6bcc4d61483c2a93feea24fd7f063885c328c813aaae8eeb3dcabf2bd"
+  },
+  "hatarozat-2018-011": {
+    "karakter": 2689,
+    "sha256": "c8320a98f81e40dabec73507aede254f24c7280fb1f05048be1a5971da21e39a"
+  },
+  "hatarozat-2018-012": {
+    "karakter": 2994,
+    "sha256": "5af792ff8095679a37acc79712546fc4088749495abe3d9bb5cbbbfa32c0b6af"
+  },
+  "hatarozat-2018-013": {
+    "karakter": 2467,
+    "sha256": "9e486fa5e2072a00f2e0b4aeb134be3cb573b49047d81e65a6276d7a75ae39d6"
+  },
+  "hatarozat-2018-014": {
+    "karakter": 2054,
+    "sha256": "2a313fccb37e969821c8927de0766575669c7646eaf361202034b6cc760a1589"
+  },
+  "hatarozat-2018-015": {
+    "karakter": 1545,
+    "sha256": "1d96caa03ebcc7bf885d4d907555ff80f50836a9c64c063068b1417de38aa1ca"
+  },
+  "hatarozat-2018-016": {
+    "karakter": 1357,
+    "sha256": "44802eb36a291b7b1f7ea564911b24027c21e4ee12e8abe08ecd56ca84752ebc"
+  },
+  "hatarozat-2018-017": {
+    "karakter": 2238,
+    "sha256": "84e9f927cbc8d1f25dd603dd15c084a8b9dbb5e8efbc1364f3989ee0846a2e52"
+  },
+  "hatarozat-2018-018": {
+    "karakter": 1290,
+    "sha256": "b0e427e43970f47fedf18bd1520fa680a15b1525a73050993e87f735a07e5180"
+  },
+  "hatarozat-2018-019": {
+    "karakter": 876,
+    "sha256": "a032d9e31828fcaeb94fe41b248ec67266f8d1e970b7a197e0a25bcb86207203"
+  },
+  "hatarozat-2018-020": {
+    "karakter": 1141,
+    "sha256": "f3ff0ee6dde9179da1abcddfe14341713f1a9658c893d4ababf022a59a01ddcf"
+  },
+  "hatarozat-2018-021": {
+    "karakter": 1471,
+    "sha256": "cf0f88c5b21d1c6cbe9f6de23562b44cbfe828a33231e45dcea5e39d2a1a1690"
+  },
+  "hatarozat-2018-022": {
+    "karakter": 1941,
+    "sha256": "5a505db188cf797eaddf696336afdc7bc0426cc8e5d88733699a943120d1f62d"
+  },
+  "hatarozat-2018-023": {
+    "karakter": 2088,
+    "sha256": "b417b3b4a9958af139d742e7f6a3f57020f7eb3aab36939e199a978f2c8e1d57"
+  },
+  "hatarozat-2018-024": {
+    "karakter": 2874,
+    "sha256": "d3cc5401a08def56beb8a51617ecd852fc5caa33751828803b41053ce7df7481"
+  },
+  "hatarozat-2018-025": {
+    "karakter": 1180,
+    "sha256": "42d842984d8c54c1c77c7b23c83f14cdbe6b0131d7ff50d1412fee93301d4320"
+  },
+  "hatarozat-2018-026": {
+    "karakter": 940,
+    "sha256": "bf76b3ac775a516c866d9effe5e7d72ef113bb0cc5fa517eb9d5f508bda8ea65"
+  },
+  "hatarozat-2018-027": {
+    "karakter": 1449,
+    "sha256": "48d563edb3e569426d8df5da3d6f47e31ca8968eb457415a0e321381c67cde56"
+  },
+  "hatarozat-2018-028": {
+    "karakter": 5997,
+    "sha256": "200df42c18b5d820cd713e4513467109307f01051a39f255869c6614aa3ba443"
+  },
+  "hatarozat-2018-029": {
+    "karakter": 1597,
+    "sha256": "739f6e7aa49174f9fc4b8a5d71e4d558958e27ba7c0c51fde589f750bf29220f"
+  },
+  "hatarozat-2018-030": {
+    "karakter": 1322,
+    "sha256": "220d30368417d5cc282783190c2630f4e4e7b6c115ec667c44472c2c5f9debc7"
+  },
+  "hatarozat-2018-031": {
+    "karakter": 1207,
+    "sha256": "086c16dcd29ed03b3ae2271e176f5f36dc3ecbee8835cff1feedcb69d3f156a8"
+  },
+  "hatarozat-2018-032": {
+    "karakter": 1303,
+    "sha256": "8e0e32e27e88ed24d4bd7502efeb317676b8807c4f6b841134e923a36b0188db"
+  },
+  "hatarozat-2018-033": {
+    "karakter": 1456,
+    "sha256": "60a23df2d7cae5cf9a06b06ce7831c49444d9d809befb4e681b916f0e5ae68f3"
+  },
+  "hatarozat-2018-034": {
+    "karakter": 1496,
+    "sha256": "b413d873c3e1cfbb42250b529d98d8b188fe22c6700dbe9486e2da51cc982973"
+  },
+  "hatarozat-2018-035": {
+    "karakter": 2262,
+    "sha256": "a579f853f33bb68a392ab88c98048d8d5c471ed1257fedae10b6a36139d38d52"
+  },
+  "hatarozat-2018-036": {
+    "karakter": 1325,
+    "sha256": "2e48667c8750576dafb5801b818024b19696a7fd4b9fa9775e4ff6d461f9c873"
+  },
+  "hatarozat-2018-037": {
+    "karakter": 1868,
+    "sha256": "238b0ee2ae9c0a3e7acfc6c8683d1c030a61e445a4592d7c1f164ad6f37b8a8d"
+  },
+  "hatarozat-2018-038": {
+    "karakter": 1860,
+    "sha256": "751a79fa5e677ec60466db33d5a07b1c5e5c2bc433a10d24eb9b00020c2f3ecb"
+  },
+  "hatarozat-2018-039": {
+    "karakter": 2002,
+    "sha256": "85237f0fc4510c3f5b22a6984a86bd5f242f96814408d60f8aa97848ef273fc4"
+  },
+  "hatarozat-2018-040": {
+    "karakter": 1875,
+    "sha256": "999a2742ddba67e95f1e532c5e962908abc4f5727c4425ccc8d79864eea0ca25"
+  },
+  "hatarozat-2018-041": {
+    "karakter": 2612,
+    "sha256": "4418d864b3022e260331452293c4537f5e87e0eb7a38d4e4dcf4b505db2d0304"
+  },
+  "hatarozat-2018-042": {
+    "karakter": 1512,
+    "sha256": "18af36ca6f35b9ec8eefe795ae20d475dc9ca69fc156bc57b8dcb8d3260c1017"
+  },
+  "hatarozat-2018-043": {
+    "karakter": 1194,
+    "sha256": "3d92d76600c177c12534cfa63bc257ac604b25f0216fc09b474f71bc2165e9bc"
+  },
+  "hatarozat-2018-044": {
+    "karakter": 1894,
+    "sha256": "0e38037584f5b53699c8fe6acd926951c544c92b255f9a372549aa84538c8be5"
+  },
+  "hatarozat-2018-045": {
+    "karakter": 1159,
+    "sha256": "c278424abced03d9fce048f1aed6e6e4ffbf879fe7a6e3575cfa0521b0177d74"
+  },
+  "hatarozat-2018-046": {
+    "karakter": 1650,
+    "sha256": "3281fe0124e1aeaa20b131ef6aa1e26aacb32f64a34d3ceca02d8562f1d68bcd"
+  },
+  "hatarozat-2018-047": {
+    "karakter": 2206,
+    "sha256": "6e68689c0ec36b599608bb947222f746ba7d239ed1f0c7161bf12f4a40d99e34"
+  },
+  "hatarozat-2018-048": {
+    "karakter": 1069,
+    "sha256": "1ac5e1e9a63cb66c6735b510c7cff6c2d9b3f578e8dcc7e6eac5adf203708b10"
+  },
+  "hatarozat-2018-049": {
+    "karakter": 1304,
+    "sha256": "86b61156e5e4489ef69b416c0f903967ae8311e540ce5b2b061e54ed7cba3c36"
+  },
+  "hatarozat-2018-050": {
+    "karakter": 1749,
+    "sha256": "e33bc79a8e6ac855009172980b88d43cf966adcc68d2080f895ca095e44dc811"
+  },
+  "hatarozat-2018-051": {
+    "karakter": 1825,
+    "sha256": "8d461901fdeb8e16c32ac0a90f7b4d5feaf29ddac4efce6afe8a1ffb982f2eac"
+  },
+  "hatarozat-2018-052": {
+    "karakter": 1636,
+    "sha256": "25baa6d4788847bc78a614ab10fa08629d1e449aa5e97e2b622f9586c43c37ec"
+  },
+  "hatarozat-2018-053": {
+    "karakter": 1230,
+    "sha256": "5fc9562bf2241473eb9070e0337026c848204c359ac0a5d9c8bab6d98ff4a9f0"
+  },
+  "hatarozat-2018-054": {
+    "karakter": 3002,
+    "sha256": "13f20ca334a2c40c57954a31137acff79bd7b1ce5d29c2d99e9484c2beadb532"
+  },
+  "hatarozat-2018-055": {
+    "karakter": 2276,
+    "sha256": "c05e90051c5934e15085eafa8b9b34162a4f4a3fa8df73d8dff270b590c2dc6b"
+  },
+  "hatarozat-2018-056": {
+    "karakter": 1541,
+    "sha256": "58b106bff30dd19ce7cfd18747fb6ea1e4f1093edd0dab1e034c36c46d479327"
+  },
+  "hatarozat-2018-057": {
+    "karakter": 1227,
+    "sha256": "9c5c86f58ef911e0eb53e8eda54c9ddd92ed89671dc48bd8217ceb74824d86a0"
+  },
+  "hatarozat-2018-058": {
+    "karakter": 2164,
+    "sha256": "aa488a7cb7e6794c901f0bf09fe6bcaf28e1f883525f4fdbfcae17d573545b3d"
+  },
+  "hatarozat-2018-059": {
+    "karakter": 1916,
+    "sha256": "e517e5a382ac8d56502d04785f78bef81b3f0a133ef260349f919124796571af"
+  },
+  "hatarozat-2018-060": {
+    "karakter": 1145,
+    "sha256": "05e9c87958e7420215ac4433b0706e61577813468bff42b408486b342f9bbca9"
+  },
+  "hatarozat-2018-061": {
+    "karakter": 1324,
+    "sha256": "71a4769308b1ef84e0aaff289a02a8a4ae5f08b9a466c208982b462f72cf688d"
+  },
+  "hatarozat-2018-062": {
+    "karakter": 1320,
+    "sha256": "92381f3c14fb4713524da408b5af76d4fde9d2766e83a50e49f3444e2def222e"
+  },
+  "hatarozat-2018-063": {
+    "karakter": 1353,
+    "sha256": "ceb412b1a10e6f40ceff6e2618273e6149d76983a355cb28f451f1a02f6fb898"
+  },
+  "hatarozat-2018-064": {
+    "karakter": 1862,
+    "sha256": "f414362a286c2b43a1ebc558d8e7ff540b6e9c0a8752180b5a6b63460cabe135"
+  },
+  "hatarozat-2018-065": {
+    "karakter": 1803,
+    "sha256": "5c4d0e4006a4cdad78eb2e96bbb1d7d71c84896be934b9491aa2b49cf06fb30b"
+  },
+  "hatarozat-2018-066": {
+    "karakter": 1423,
+    "sha256": "e8587a7e4f25556e70a4a9f09a3c5a65ef432ac8858bd02d4d4b2f8ec14ea2a6"
+  },
+  "hatarozat-2018-067": {
+    "karakter": 1542,
+    "sha256": "ed1ad37ef826e6079e85ef0e0bba0b3a2a74e4136510e909b6ec152da296ce97"
+  },
+  "hatarozat-2018-068": {
+    "karakter": 1567,
+    "sha256": "d56237db9b34edf4260a7860e0462eabe9be589c3f37a88b8047665a791b276d"
+  },
+  "hatarozat-2019-001": {
+    "karakter": 8381,
+    "sha256": "4e64bc06a7acfd95e105ac7a8a7aafe9a63a4a0f96424e57fed16ab9613aa201"
+  },
+  "hatarozat-2019-002": {
+    "karakter": 1294,
+    "sha256": "2cb67e339f206b6626ceb654a796044d856deea7e1ba4649115e2ae6ca5798b0"
+  },
+  "hatarozat-2019-003": {
+    "karakter": 1408,
+    "sha256": "adf2ccacaf193c2f0431f114d4151202c26ec7b8092fef509ac40607b2e21548"
+  },
+  "hatarozat-2019-004": {
+    "karakter": 1179,
+    "sha256": "adb1f213c7f76be8f66d88299714d55065ba889214ef2e76941f1a64e56298f3"
+  },
+  "hatarozat-2019-005": {
+    "karakter": 2135,
+    "sha256": "c0e6c99bb5758e467a4ad69d549acbc77432e4bec5bd1df710667898b508a5ec"
+  },
+  "hatarozat-2019-006": {
+    "karakter": 2983,
+    "sha256": "6528a0833b947a6ef41dac2bcf42fb1eff906eab15583874b1340702672e1e8d"
+  },
+  "hatarozat-2019-007": {
+    "karakter": 3671,
+    "sha256": "7928dd87bc8de2cfe892b09b67885abe3b7467a131851555c030351bc6094431"
+  },
+  "hatarozat-2019-008": {
+    "karakter": 1709,
+    "sha256": "39189d2d8258eccd6d6abc2053f8453119cd2761e7b2647063c00bccaa8d7024"
+  },
+  "hatarozat-2019-009": {
+    "karakter": 2335,
+    "sha256": "9ef0ea3ea4b009037399665815cf3c0455ebe41501735e38b8eb42bf07548f2f"
+  },
+  "hatarozat-2019-010": {
+    "karakter": 1701,
+    "sha256": "0795cbc3937220020802c87841581c258479d18ada252d4eb0a5113aa5bd5edb"
+  },
+  "hatarozat-2019-011": {
+    "karakter": 1701,
+    "sha256": "6a326d29145462be0ea9d8c52a5ce5f3dd3ca3deb447be2633650058bcbaf149"
+  },
+  "hatarozat-2019-012": {
+    "karakter": 1698,
+    "sha256": "55047b8553e4ea59a3db512136cc61900324e71027358cd3b24d173ae7a1b4a1"
+  },
+  "hatarozat-2019-013": {
+    "karakter": 1757,
+    "sha256": "388b7bc6443a53b6e5427cb18fc810f8cbe4981cbffcada3cdce5cfe90c2651c"
+  },
+  "hatarozat-2019-014": {
+    "karakter": 1181,
+    "sha256": "594ed3d7800fbce5a2f38f55c1f595d4077f83589014f49156a24581c0784911"
+  },
+  "hatarozat-2019-015": {
+    "karakter": 1461,
+    "sha256": "8fb96c89d4c9c3b21621fbb9199a2aa0f649e1dfe2c6714988585b6a2a72109f"
+  },
+  "hatarozat-2019-016": {
+    "karakter": 872,
+    "sha256": "7d831a3aed6251d7a0e58e9b9137c4e2995e255ad7963a8538f2502b9a3a8f36"
+  },
+  "hatarozat-2019-017": {
+    "karakter": 2798,
+    "sha256": "d9f2d6ac6687356f96f4178ca3ced8bbfc3c4f1c341e9518304bbd2968f87d80"
+  },
+  "hatarozat-2019-018": {
+    "karakter": 1172,
+    "sha256": "295831f5c10afd77792527f74406fae3b23a40b00aa8211e123fc4641f320d7b"
+  },
+  "hatarozat-2019-019": {
+    "karakter": 938,
+    "sha256": "83fd97f8a7b88a0909bcff0fbf220cee65f4691485c15f663a4354ff12790636"
+  },
+  "hatarozat-2019-020": {
+    "karakter": 1337,
+    "sha256": "144597b9521a7f52a0c4aab5b0174bdb48eb7d20627f44a429586cee53b3e774"
+  },
+  "hatarozat-2019-021": {
+    "karakter": 1315,
+    "sha256": "ff78d827ce98b4507be0213ec46076d5a4384ee2e45d0e6ecd952964ba193cd6"
+  },
+  "hatarozat-2019-022": {
+    "karakter": 1203,
+    "sha256": "47ac01f3620272ba36e11a28fc9ef980896e49d558070b6d751d8c5e3c27b231"
+  },
+  "hatarozat-2019-023": {
+    "karakter": 1310,
+    "sha256": "9abbf342f22c07af0c2bc40d667b4ff72fd55d77d2ec6db1f9a95b2ad0d5a59b"
+  },
+  "hatarozat-2019-024": {
+    "karakter": 3819,
+    "sha256": "a4ecdbb99b48008bf44a5da53f7ef4a93c465f994a20e4046dbd23f1f8bea44f"
+  },
+  "hatarozat-2019-025": {
+    "karakter": 1811,
+    "sha256": "ee45d3286822e02d837fb5436912a43d70ab88953bcb362757e200ebcb00ff44"
+  },
+  "hatarozat-2019-026": {
+    "karakter": 1485,
+    "sha256": "e3689fa37d0137cc4fcfc8c79f7f90e32c259804df8ed85880c8e37c5c9b839f"
+  },
+  "hatarozat-2019-027": {
+    "karakter": 1940,
+    "sha256": "9b573e6565616f5399f2818b4950d5afcdc461ab6b9724def88f1dff029238d6"
+  },
+  "hatarozat-2019-028": {
+    "karakter": 2056,
+    "sha256": "80903dcc794199431a5b6b95c784bc1322a908bb2da668110ede1287d37b6d86"
+  },
+  "hatarozat-2019-029": {
+    "karakter": 1497,
+    "sha256": "2e56464e89a384a6151338645aec86ecdc29404d927dda135d90e177cebce189"
+  },
+  "hatarozat-2019-030": {
+    "karakter": 1471,
+    "sha256": "c193d2fc14e9a919d7dbc256fc4ca799f9f7105a91b295bb56085c7d54adf2c8"
+  },
+  "hatarozat-2019-031": {
+    "karakter": 1747,
+    "sha256": "f0a3c98a8867176c1bee99c66d616d604b9f285637bd69b152b9ce2c6c209808"
+  },
+  "hatarozat-2019-032": {
+    "karakter": 1695,
+    "sha256": "5bedfa4eb79b49bd274fd39a394cdf10bb252e5e264cb78c5492e5af876eec46"
+  },
+  "hatarozat-2019-033": {
+    "karakter": 1609,
+    "sha256": "4adf2822d2800452145f4d2ba74d286cc4f4af4ea96e77a659d994a47c61f607"
+  },
+  "hatarozat-2019-034": {
+    "karakter": 1112,
+    "sha256": "b56d0a0111c73d014be4f411f4e4c2e23e8729e86b2e0ea433e20c11c3725dcc"
+  },
+  "hatarozat-2019-035": {
+    "karakter": 1254,
+    "sha256": "c143e2f25abeafd1561d092e5313c59b44af9520a3cb64698014262504b4d291"
+  },
+  "hatarozat-2019-036": {
+    "karakter": 2440,
+    "sha256": "182cafea104542e065ecf534f8c108dd2ad3765f24c69537531732bb7a32e074"
+  },
+  "hatarozat-2019-037": {
+    "karakter": 1061,
+    "sha256": "2d2920ef93f51fe42a37a51853f5f0b316b39ca9e5b20fa289a11f37995df0d4"
+  },
+  "hatarozat-2019-038": {
+    "karakter": 1501,
+    "sha256": "5c51dae8a7aede0bc0dbb555eeddc7a3e8da080c40f79d5006a57a2fcaf22601"
+  },
+  "hatarozat-2019-039": {
+    "karakter": 1674,
+    "sha256": "6707b5042ef5242ad56923a93cf31a1e3092119987b63f02cc5fdd3afc58f4ae"
+  },
+  "hatarozat-2019-040": {
+    "karakter": 1387,
+    "sha256": "fc97b7a536442d1c96ccfc67e8f49494b015509d318e3005ce80a5307046789b"
+  },
+  "hatarozat-2019-041": {
+    "karakter": 1394,
+    "sha256": "02098b3020b87bcc2735154e5d58803698e63a9a35f60f0cf0ee3e26be5899fc"
+  },
+  "hatarozat-2019-042": {
+    "karakter": 1521,
+    "sha256": "3c5577cdf6fc59750af19a5b564644bae3b94b439cc4c4e61852e64ca9d3a2d1"
+  },
+  "hatarozat-2019-043": {
+    "karakter": 1974,
+    "sha256": "a995d85932f22b080eb3a615643265bcd7cc5c2957dcf0700bb0e8948fd377ca"
+  },
+  "hatarozat-2019-044": {
+    "karakter": 1461,
+    "sha256": "1fef9f56ff05d255dcf2290c1300307b1d3fe95e4e97a0bec81cfd62fbab20a6"
+  },
+  "hatarozat-2019-045": {
+    "karakter": 1273,
+    "sha256": "8cb7d0028be449906c42e46207de5cb9579ce01ace370486cdd78da5149752f6"
+  },
+  "hatarozat-2019-046": {
+    "karakter": 1543,
+    "sha256": "bf0329f165a609a70109445590e88f128bdf784ef679e49759c4b9b139dff340"
+  },
+  "hatarozat-2019-047": {
+    "karakter": 2690,
+    "sha256": "7f38caf81776b6fe9f6322a4fa002c18d040429df6930c4700fec60b45f23bd8"
+  },
+  "hatarozat-2019-048": {
+    "karakter": 1562,
+    "sha256": "52c27fe96208e710163d92641073bdadd6fd76e35db09ade1d382b6cb415d890"
+  },
+  "hatarozat-2019-049": {
+    "karakter": 2349,
+    "sha256": "1afeb3cd715db52f8a9a20d8b9c454ed2507c3fadfb7f791f5532b8341a8886d"
+  },
+  "hatarozat-2019-050": {
+    "karakter": 3776,
+    "sha256": "7cab9140eed04bdc4dbe94db330bedf7377b506938c7c66214c1d9e027a86d1f"
+  },
+  "hatarozat-2019-051": {
+    "karakter": 1170,
+    "sha256": "088ff344b8702d55003c0c62273f93276bc9fe901c9b047537ae53950c1a095b"
+  },
+  "hatarozat-2019-052": {
+    "karakter": 1765,
+    "sha256": "dd90e17f43cb8cfc9413ee8bd0078fe704f28fa14a4510406bb1e9430e73ef2c"
+  },
+  "hatarozat-2019-053": {
+    "karakter": 1786,
+    "sha256": "134590bcd14015123dda73464ef9e93eddf8f9801840c27dc24d0d2955f7a8ac"
+  },
+  "hatarozat-2019-054": {
+    "karakter": 1580,
+    "sha256": "6f471475bf228eb96bc48cf2d3eb8f1f6380836a2768c2efad48995abca3ca27"
+  },
+  "hatarozat-2019-055": {
+    "karakter": 1404,
+    "sha256": "066475b0886d17aca599d2db2a18c5c1dd14cce5a9e2e93f93e6711d3ad9292e"
+  },
+  "hatarozat-2019-056": {
+    "karakter": 2209,
+    "sha256": "9450f9cac49b673f05861124ace2eb3b41d4b90de20f9cbc4009e3fae5c9499e"
+  },
+  "hatarozat-2019-057": {
+    "karakter": 2127,
+    "sha256": "98467d0268e6db0d7305b62264ec65d8336e01d8e92a8f46bf8d682a86976fb1"
+  },
+  "hatarozat-2019-058": {
+    "karakter": 1368,
+    "sha256": "dc239322407f5c958efde8f1dfbcf538cc69486989d659f25a5cbf6ed91e0c57"
+  },
+  "hatarozat-2019-059": {
+    "karakter": 1358,
+    "sha256": "4e44d7c7d905a916f8e21dd12bead4087045a12440c159fa057aa0c9ac6d34f6"
+  },
+  "hatarozat-2019-060": {
+    "karakter": 1349,
+    "sha256": "b1b3b6303dd7c73c79ad876c82462696c8e03e0d950502c81fa89a35dfa85e1c"
+  },
+  "hatarozat-2019-061": {
+    "karakter": 1326,
+    "sha256": "2cd1edb58feb7d05075c5d2a453037fd4bda30a22c32f934046f055a5afe92bf"
+  },
+  "hatarozat-2019-062": {
+    "karakter": 2456,
+    "sha256": "35b135d7be3c7c13474c5962c9944270a7e8cff4f2f2610e76b6c7067a87be77"
+  },
+  "hatarozat-2019-063": {
+    "karakter": 2340,
+    "sha256": "eea7426205df2d561df320b0393b1d25b923f406552a2d7fe54628c11ae2f62b"
+  },
+  "hatarozat-2019-064": {
+    "karakter": 1086,
+    "sha256": "5e9881b293616c8130be7865c324f75a9e771d1b53a05a6535ffa18e56eeccc3"
+  },
+  "hatarozat-2019-065": {
+    "karakter": 1179,
+    "sha256": "a04c7df18f49e7475470ef8e9ff528a532cbd08648a3b8a4273641043cca93fe"
+  },
+  "hatarozat-2019-066": {
+    "karakter": 1732,
+    "sha256": "4906aac340a73312d0dd4e2c6448b60d88bc6b03ee56aa1d814dcf65bf9a484c"
+  },
+  "hatarozat-2019-067": {
+    "karakter": 1520,
+    "sha256": "fc1db559a704459f2b56824b0f6e2ffecf5848ee00970953da9878238b99fc18"
+  },
+  "hatarozat-2019-068": {
+    "karakter": 1466,
+    "sha256": "113d341c2f9645e3412656bbee79be62af84e4d3437b2803852544202deb252a"
+  },
+  "hatarozat-2019-069": {
+    "karakter": 2673,
+    "sha256": "521b2a48d67204667f3632df84dfd19d6ac51da098dd254ff3cc419701161ac0"
+  },
+  "hatarozat-2019-070": {
+    "karakter": 938,
+    "sha256": "6a00e9c6c913c4462d2a88217b835c80bff2c38bc51537ec61caa6be5e371b76"
+  },
+  "hatarozat-2019-071": {
+    "karakter": 1432,
+    "sha256": "e1595fd1410cddaa22e20420d09ed115cca1f78fb09aeae62215c024e454bf7e"
+  },
+  "hatarozat-2019-072": {
+    "karakter": 1541,
+    "sha256": "09d04c0140016b94bdad335af0e6adff54cc601e2889413009cd4e7a0fd80525"
+  },
+  "hatarozat-2019-073": {
+    "karakter": 1377,
+    "sha256": "ebcfbd7bb69428cae64b861404a8eeb4df55fba4a8c10f967534c6d0be4a09a6"
+  },
+  "hatarozat-2019-074": {
+    "karakter": 1515,
+    "sha256": "1e67da3abd83508c9193ee3ff940992786b9beda1f2ddbf8a5c9f2dcbd7693c1"
+  },
+  "hatarozat-2019-075": {
+    "karakter": 1408,
+    "sha256": "13210710d85426d36d00061c0e2cc5f4517906bac3ffe4b006b6035adfb0b881"
+  },
+  "hatarozat-2019-076": {
+    "karakter": 1863,
+    "sha256": "3737c9bf7609b4e721a5237819ce1d2244127e7b2ed62749f291e1ac9184dc3d"
+  },
+  "hatarozat-2019-077": {
+    "karakter": 2329,
+    "sha256": "6bce2754ec3e8957f01a837bee364b96ba7fe41e816cafc26f6b87c17b7f3b74"
+  },
+  "hatarozat-2019-078": {
+    "karakter": 1905,
+    "sha256": "1dd11dbc9412b6f5bd62acb1eedccde5cb51be204e8868ecaabb4b58d2618713"
+  },
+  "hatarozat-2019-079": {
+    "karakter": 3608,
+    "sha256": "59349f4571e88761c40e26d4b6e6f2a02647e74104cb016932dffd033c71ffaa"
+  },
+  "hatarozat-2019-080": {
+    "karakter": 1111,
+    "sha256": "27e2a12b6583d807c2e0c61244045a65f5cc4c3d1dbca232401583f6df6f07ef"
+  },
+  "hatarozat-2019-081": {
+    "karakter": 1548,
+    "sha256": "6973bf642f675fd6eeca703da1363b1535d39af2b4675a6b6133920ef01d4c02"
+  },
+  "hatarozat-2019-082": {
+    "karakter": 1751,
+    "sha256": "843d9a2a9a0d851312d1e5c58be4cc87751d6779d0a9c1a930a301478333d356"
+  },
+  "hatarozat-2019-083": {
+    "karakter": 1006,
+    "sha256": "f6a37e3b6825fa5529a008e90ebda7d5bd66cbc9c92b056d7cd96c35fd6e0fda"
+  },
+  "hatarozat-2019-084": {
+    "karakter": 1363,
+    "sha256": "1b6c5fcd3c73009dfac41db5798c9ec90bad5c31805af50742dfdf5609dc22ae"
+  },
+  "hatarozat-2019-085": {
+    "karakter": 1903,
+    "sha256": "28f9eae4d3257b566b58a7a3f131daec648e674c6edfcbab297dd41c0361b344"
+  },
+  "hatarozat-2019-086": {
+    "karakter": 1778,
+    "sha256": "1bf7c84d178d4c8864e7ac2b5cd321c12c8a0b19f654d85e1efec4eec733b57c"
+  },
+  "hatarozat-2019-087": {
+    "karakter": 1827,
+    "sha256": "4c0bdf88216ad776bb9d06ccd8e614076ff72caa6085fa6381616a66a25d7679"
+  },
+  "hatarozat-2019-088": {
+    "karakter": 3169,
+    "sha256": "7981d2b403347743a01249b7f6095f82e761cb6b6c114e5c4447314b1460ddc3"
+  },
+  "hatarozat-2019-089": {
+    "karakter": 2099,
+    "sha256": "98dae3e92e627f2af042fa0501bd49807763d50bf2f1cdedbef3b27b17eb2428"
+  },
+  "hatarozat-2019-090": {
+    "karakter": 1288,
+    "sha256": "03091dccf5bd73affe5ee72ce3cdfa7154a855337b8ff3a3bb1d8ef087c57af3"
+  },
+  "hatarozat-2019-091": {
+    "karakter": 2877,
+    "sha256": "efdae76fac4fd0ac6bdbe8656e794f124107cdc453e8518b3b889027ad4cc8da"
+  },
+  "hatarozat-2019-092": {
+    "karakter": 1172,
+    "sha256": "c8692c70eab2670e806899216da24fa4547954c40d037e9acce501fb402ab6d3"
+  },
+  "hatarozat-2019-093": {
+    "karakter": 1368,
+    "sha256": "8b8cabe41fd056a07809528105806497958722e9199a16554c1be5ac7d5e3d01"
+  },
+  "hatarozat-2019-094": {
+    "karakter": 2362,
+    "sha256": "2d5d278ce3a88a4359c7a009bafc5505af182ff1db4eee287e52e822c519bbae"
+  },
+  "hatarozat-2019-095": {
+    "karakter": 3066,
+    "sha256": "489605740d4c4acd969233e0ea04402be0a54450fed8616a9ada4a0b8e2c5b41"
+  },
+  "hatarozat-2019-096": {
+    "karakter": 2950,
+    "sha256": "d0d62a7ada496c4d32d8005fffadacceb051b46fba2afc6927396fc93bd8f372"
+  },
+  "hatarozat-2019-097": {
+    "karakter": 1426,
+    "sha256": "fae2990ad512e40100050921fcc35955658ae3e41211a7d17ea7748ed97c019d"
+  },
+  "hatarozat-2019-098": {
+    "karakter": 3020,
+    "sha256": "9f65b4abec44d11c775197f9203586e69ae5b1942516aed0fef55d50403e8f4b"
+  },
+  "hatarozat-2019-099": {
+    "karakter": 1648,
+    "sha256": "bfe37a124a5e799c1f8f185864ab613a44af169b1f6ae07eb06b9c62c4deaf0a"
+  },
+  "hatarozat-2019-100": {
+    "karakter": 1084,
+    "sha256": "1cb8121bf22309d49c05e3c3a8b8f6a51d5755b09f17c12cff4c718cc1234d3f"
+  },
+  "hatarozat-2019-101": {
+    "karakter": 1127,
+    "sha256": "2304ac514d626d5a1919bb711fb7fe5c5dd66545d04c0f10d1ad73c84ddb4102"
+  },
+  "hatarozat-2019-102": {
+    "karakter": 2566,
+    "sha256": "7f7237a9b60b92b0c4b8ab9af97e1a05c28382cef3fb9059cb0585f66c9e02e8"
+  },
+  "hatarozat-2019-103": {
+    "karakter": 1843,
+    "sha256": "205ffd2654d1ed744f9f2e966de14b151c9fae20d27dc558433866daf5e51cc3"
+  },
+  "hatarozat-2019-104": {
+    "karakter": 1993,
+    "sha256": "d14c4b5b5cf91d4a8d0fc441327337bd62d4fd6be9c3d566c5c756cf9c3532ec"
+  },
+  "hatarozat-2019-105": {
+    "karakter": 1600,
+    "sha256": "cfa92dc85ef2485d95f8627c0a7d55a1f64d4e320a45ef712bf15adecc9eb9b2"
+  },
+  "hatarozat-2019-106": {
+    "karakter": 1981,
+    "sha256": "e593b2dddc3ad1eb9673d4e376572a1f9493611855a75aae0b63d270a822ca72"
+  },
+  "hatarozat-2019-107": {
+    "karakter": 2327,
+    "sha256": "9e55c4292e368c5a70fbe3a6169b214b7fa4a4bfe41b497963f8d7ccc5d38851"
+  },
+  "hatarozat-2019-108": {
+    "karakter": 1143,
+    "sha256": "246e9e4a3a5d61269aff539177cdd16540114e5ff28b245a8d2944b45ecfc2d8"
+  },
+  "hatarozat-2019-109": {
+    "karakter": 1566,
+    "sha256": "5e435cca21fd750461e0847c2bab709efb9d680b392860083ac7a556fe4f9b05"
+  },
+  "hatarozat-2019-110": {
+    "karakter": 1563,
+    "sha256": "057da953d7ff146a705398df7961c70c71e945422e3ec67315215e490b8b3b52"
+  },
+  "hatarozat-2019-111": {
+    "karakter": 1555,
+    "sha256": "fdbf54ed5a7af3d1f217bbfe7566ea4a0fe4e33374a709104d22619edd379150"
+  },
+  "hatarozat-2019-112": {
+    "karakter": 1766,
+    "sha256": "0882a1c0f253781a1a87ddddb4e1a16c7e4db975af55782e739a81ed21416725"
+  },
+  "hatarozat-2019-113": {
+    "karakter": 1191,
+    "sha256": "dc1fb579524be78d078054e50e3cb3a02ce444e6066a5dc9b977e60c80cbb875"
+  },
+  "hatarozat-2019-114": {
+    "karakter": 2110,
+    "sha256": "a09d128faaa2164cd846f57d3a2f98f03046d9a76ba582a63531a3981d87a86b"
+  },
+  "hatarozat-2019-115": {
+    "karakter": 2020,
+    "sha256": "0011992de0f1cc375deed2363cd5c9a143c7ff1bad5e464f8b4dd549100d2b67"
+  },
+  "hatarozat-2019-116": {
+    "karakter": 1402,
+    "sha256": "0c00d8de0b0e9e7c92a8905752a30ac48e69b167ff77ddddcc08b16a0cc9051c"
+  },
+  "hatarozat-2019-117": {
+    "karakter": 1662,
+    "sha256": "e11d29d7f6f4a0883d769d6b882e3f9b7b969de7cdf9111000504a1e3b03473e"
+  },
+  "hatarozat-2019-118": {
+    "karakter": 5437,
+    "sha256": "1bffe5d946f0c4388ecd5b6aa2115e4a6deb977c5ea7b0c70caaa08239004784"
+  },
+  "hatarozat-2019-119": {
+    "karakter": 1861,
+    "sha256": "6c47e5fa72d03b11c519df0877b4b9d180385f44ffdb3f80032187c55b3f3d30"
+  },
+  "hatarozat-2019-120": {
+    "karakter": 1343,
+    "sha256": "75159a761288da83992ffd04fe1429adbd6688ba6704cd62ed671fb11ebd236d"
+  },
+  "hatarozat-2019-121": {
+    "karakter": 1292,
+    "sha256": "21e9390fe1af672cb5f75a36f2131befbdfb69cdef61f93d80b294cf5a7dcca5"
+  },
+  "hatarozat-2019-122": {
+    "karakter": 2680,
+    "sha256": "c4246ef977af2ffdf8f1e3c607117761d32d9cf33cee597ee023fd2e56ae261c"
+  },
+  "hatarozat-2019-123": {
+    "karakter": 1094,
+    "sha256": "b03f87d7f140daaa09ef17707a32cefaea019bb075c1fd3f7c60c4d8ee2d7a20"
+  },
+  "hatarozat-2019-124": {
+    "karakter": 1410,
+    "sha256": "60442736c6f5c283701d54a94563c859dcfb1f3bc37956f22a40c1a2d3039ecf"
+  },
+  "hatarozat-2019-125": {
+    "karakter": 2013,
+    "sha256": "645dea3d61508bec383440859f38a732de968f5f9ab61a0b5803e352eaad130e"
+  },
+  "hatarozat-2019-126": {
+    "karakter": 1145,
+    "sha256": "f34d59a058406e1b90f5bb5ba56c83b7acc2343380356645a6bc0eb436f0ad34"
+  },
+  "hatarozat-2019-127": {
+    "karakter": 1812,
+    "sha256": "8d84b84b32acd23532a5e7750076ee97573020773a9db507da5abb6d8ee77161"
+  },
+  "hatarozat-2019-128": {
+    "karakter": 2277,
+    "sha256": "d51cb4b6ba1decf3fdba9c31702d10864a9752d2e40a108fd1cc73a5b37d5aaf"
+  },
+  "hatarozat-2019-129": {
+    "karakter": 1886,
+    "sha256": "4bb4900bb9ea05af8d6c13e6d8153097755cf10897cdcd04630c774331167b09"
+  },
+  "hatarozat-2019-130": {
+    "karakter": 1741,
+    "sha256": "7751ff00e5afaeeb985630848415676d1df1247183bb2c80de2f283ce6017294"
+  },
+  "hatarozat-2019-131": {
+    "karakter": 2428,
+    "sha256": "68d00c7513a4223e4b310bf0ed5ed40e4806ffafbdf1be354fa1c114994d738d"
+  },
+  "hatarozat-2019-132": {
+    "karakter": 2016,
+    "sha256": "487c7fd9021ce9c1923125cad7d74303101924a7b8f49a7f4979e5a31f7fa492"
+  },
+  "hatarozat-2019-133": {
+    "karakter": 1446,
+    "sha256": "f37228dbf882c07aa055294d0ce53153d235d19ba25b215fa6fc2cb7bff0d922"
+  },
+  "hatarozat-2019-134": {
+    "karakter": 1399,
+    "sha256": "6511c548b0491ec6d029c3adc8800ce29f9edbac66020208f36ce05a64edb7d7"
+  },
+  "hatarozat-2019-135": {
+    "karakter": 2081,
+    "sha256": "193d4d937116cf89f3b02e132c7bc94585eb8b5294fc080c10f1ba0dedf5295c"
+  },
+  "hatarozat-2019-136": {
+    "karakter": 1544,
+    "sha256": "7b8ea20a16345602798559955b026946a47e7b1dcc0bdc100feb05eb0471a41b"
+  },
+  "hatarozat-2019-137": {
+    "karakter": 2182,
+    "sha256": "589ec0061a4d231ac3ffdc02d6dd0fa4835d52209c86503e41bd85d55057f8e0"
+  },
+  "hatarozat-2019-138": {
+    "karakter": 1718,
+    "sha256": "227d8a5a70aeeefe9a6d0bbd53f6b5ec9a654cd0f80dc4691984345ef3c14059"
+  },
+  "hatarozat-2019-139": {
+    "karakter": 1983,
+    "sha256": "0c7aa1036d7d026dd5dc5e2483e51e3f185ade95a8a25cbbb940981853b1a6c3"
+  },
+  "hatarozat-2019-140": {
+    "karakter": 1257,
+    "sha256": "f686fe46fe248027297bb386fe532c7c20a34fbb65088e59f728c0e975a1031c"
+  },
+  "hatarozat-2019-141": {
+    "karakter": 1283,
+    "sha256": "ddbe8138585739f0b3b4cb8a7031e7dcccb4ae4c3aff918423a567a78b5bfeac"
+  },
+  "hatarozat-2019-142": {
+    "karakter": 1325,
+    "sha256": "9abdac05b6a154147ae34bca730a63483277be27a918cc6cef14a18a9b534c77"
+  },
+  "hatarozat-2019-143": {
+    "karakter": 1875,
+    "sha256": "def8ee007716c8e3c76a5be529c30919c87d1f371a4869d1ae6e8f06231a6383"
+  },
+  "hatarozat-2019-144": {
+    "karakter": 1319,
+    "sha256": "d6c2eaa3ecf0c8af4231ae2042f1f9322ff301024367585197c8913fee072983"
+  },
+  "hatarozat-2019-145": {
+    "karakter": 2444,
+    "sha256": "7113dadde54c5fc4404248b0ae289b0c4010c1f44832d0261f42e2ce96ae0bb1"
+  },
+  "hatarozat-2019-146": {
+    "karakter": 1872,
+    "sha256": "4c729633d8ea4e5e25664cc4f87878bb9be1aa1513c5b49663eed3de69b50e59"
+  },
+  "hatarozat-2019-147": {
+    "karakter": 1651,
+    "sha256": "24bddc42fc97342c027bd7efeb6cc96ecdf2097865290ec15daa67c7146c0af1"
+  },
+  "hatarozat-2019-148": {
+    "karakter": 1564,
+    "sha256": "983ed560ce1390d53a96ae748383425465d2eb7ac7f5ca17258839b549e37e51"
+  },
+  "hatarozat-2019-149": {
+    "karakter": 3633,
+    "sha256": "025f2c46a0eef3faf4e222ccbc4d695044f1f1b1f0c948b356abf3697039cb82"
+  },
+  "hatarozat-2019-150": {
+    "karakter": 2421,
+    "sha256": "38c71a1b53b5473d801dd27ee660b8b6789206fcc69e1d6c5ed1c6538806f8b2"
+  },
+  "hatarozat-2019-151": {
+    "karakter": 1571,
+    "sha256": "532661878dcbf446efecd295890bccaafeb311d6695a9eb8428394af429ece45"
+  },
+  "hatarozat-2019-152": {
+    "karakter": 1524,
+    "sha256": "f12a525a48c0580618f8abe5535d7fb81dd2031f4cfc1fa47e4dd314e1f9aff4"
+  },
+  "hatarozat-2019-153": {
+    "karakter": 1894,
+    "sha256": "ee062fb698cbda7262a2845df0fcebfaf7516b053927db4512ffcd972ce27d2c"
+  },
+  "hatarozat-2019-154": {
+    "karakter": 1666,
+    "sha256": "9d7a0e3259abc64a76a2be0878757339067db7d43271281162c9a1215c927ed3"
+  },
+  "hatarozat-2019-155": {
+    "karakter": 1433,
+    "sha256": "d9a7f477a090913c2101757fd3b3b52256f699b1000594c75a2cfc4f77899dbc"
+  },
+  "hatarozat-2019-156": {
+    "karakter": 1870,
+    "sha256": "78a5811db537f390c33122ca8f373da9df25e18b2fc06b5b47fc8a75cb2f8bef"
+  },
+  "hatarozat-2019-157": {
+    "karakter": 1897,
+    "sha256": "9f2408a0286a47fc8e024d1e666d119a00d6d0434124e0e7b888b728cdf8afa8"
+  },
+  "hatarozat-2019-158": {
+    "karakter": 1180,
+    "sha256": "acfd5d8511a041a3a2a33e07ea98367b99470f39c71b5c401fd4ed04f9ea78f7"
+  },
+  "hatarozat-2019-159": {
+    "karakter": 1344,
+    "sha256": "4622d176eb8b5965437b39bf8fa022f908199b3f5cc4cf330ba7fe688a580bc9"
+  },
+  "hatarozat-2019-160": {
+    "karakter": 1285,
+    "sha256": "262e101178c8bb67d2fd8edcc91f9330028ab1f5db1e8e3b86492368a9382de0"
+  },
+  "hatarozat-2019-161": {
+    "karakter": 1122,
+    "sha256": "40a2aa61211a9ca41e2ef04726f5b3f0899280953bd59bd9167a5bf344370ed6"
+  },
+  "hatarozat-2019-162": {
+    "karakter": 982,
+    "sha256": "2673fa55f3a00c70101f4885ebcf189c8eefbb1313957655cf3db87f2f799895"
+  },
+  "hatarozat-2019-163": {
+    "karakter": 1637,
+    "sha256": "258808e49d7d3e77da04786bce444bdd986c206f7a374672178cfe8c86c152dd"
+  },
+  "hatarozat-2019-164": {
+    "karakter": 2375,
+    "sha256": "adf614c65f1f9fcda41b14c7c61ca3f1b6f6a98d249894dd2f1495a4a2336467"
+  },
+  "hatarozat-2019-165": {
+    "karakter": 2168,
+    "sha256": "fb9e4144753ab37a09bd210b2980f248ae6ae9da39067ac165a87f7ef695dda1"
+  },
+  "hatarozat-2019-166": {
+    "karakter": 1529,
+    "sha256": "f9df47067e3fae2e3c6fbcd879b9fed06ca8930dbe79430ca96add2ebff6a85c"
+  },
+  "hatarozat-2019-167": {
+    "karakter": 1504,
+    "sha256": "e2673b68e509bea4f24e065573d70f35d1cda63a27aeb08c987ff06f743a57a2"
+  },
+  "hatarozat-2019-168": {
+    "karakter": 1486,
+    "sha256": "1357a13ef5a3a3c95bee190de1d37dccc8683816217b06425f57f6bc9b0370e1"
+  },
+  "hatarozat-2019-169": {
+    "karakter": 1899,
+    "sha256": "bf624c911854b6eceb8a217e95356e73e1694425755491684f09b2ed763a6bb8"
+  },
+  "hatarozat-2019-170": {
+    "karakter": 1796,
+    "sha256": "c4ab3939a049f8afe5c8699a67ab2d200bcfc72217cd2e24f87f65675408131e"
+  },
+  "hatarozat-2019-171": {
+    "karakter": 1334,
+    "sha256": "80feb183c01b7ae7e0620490cc3830972958821ceded3333eb9e6db8e779f2de"
+  },
+  "hatarozat-2019-172": {
+    "karakter": 1395,
+    "sha256": "bba95bbe497069e6e2e163503717c4878a42ab06a133ef7b4245edab36785848"
+  },
+  "hatarozat-2019-173": {
+    "karakter": 5013,
+    "sha256": "fcff0b818ba34afeb43bb810fb543b84a760c5c5c6aa798c8d2ac878d875eb50"
+  },
+  "hatarozat-2019-174": {
+    "karakter": 2801,
+    "sha256": "287171b267c33697460cacee27fb1a2e40dcc0ef77d32b7e2a1059ac371c217c"
+  },
+  "hatarozat-2019-175": {
+    "karakter": 1296,
+    "sha256": "d1ed42611ce183412693c2efdb1b3c2d13b1aab40764ddbf533f0d627be92a4e"
+  },
+  "hatarozat-2019-176": {
+    "karakter": 2050,
+    "sha256": "b92d9f999a32773656ff9e59d03e2a396ab028e6b3310aa7a6b38489117ac741"
+  },
+  "hatarozat-2019-177": {
+    "karakter": 1994,
+    "sha256": "0c8783977c31448298ae07406efed936d7d160f07a529b93fde8e7529a199707"
+  },
+  "hatarozat-2019-178": {
+    "karakter": 1899,
+    "sha256": "cbf5294094f53412e3a195aee3ac31f0c7928b9ca961ba43667cbacc74620968"
+  },
+  "hatarozat-2019-179": {
+    "karakter": 4394,
+    "sha256": "ad857b181c841f582e2dd1058670069fee3dd0158ccbff78e9f4ad40cdbb2a48"
+  },
+  "hatarozat-2019-180": {
+    "karakter": 2242,
+    "sha256": "8f1370950167c56531adb276ab7f8c0c5568aac17f3122e215597705938cc78a"
+  },
+  "hatarozat-2019-181": {
+    "karakter": 1624,
+    "sha256": "ab515045ce3b8c9c9ee2578013751cb0ed61aec43ccfc58de831083459ed0d3f"
+  },
+  "hatarozat-2019-182": {
+    "karakter": 1238,
+    "sha256": "8d100bdfb1c5b64183553d4e916e610c8673e1aa04716ed9b6017c3a71a839c9"
+  },
+  "hatarozat-2019-183": {
+    "karakter": 1620,
+    "sha256": "e5f2e0601c5ca9e56aaa73212cd86bd85ca4d185b1a1df5cc39797ccb38cdff3"
+  },
+  "hatarozat-2019-184": {
+    "karakter": 1400,
+    "sha256": "bca3cf2c54424bcd6645e8fbb041a406b1a65ae8dab8420a387d6c7d2b838ff3"
+  },
+  "hatarozat-2019-185": {
+    "karakter": 2044,
+    "sha256": "ad97d0bd9983e27ec1c1e78e1e69f8568a41b5baa1b6b9ce2c228851ed7c8032"
+  },
+  "hatarozat-2019-186": {
+    "karakter": 6136,
+    "sha256": "89b3423ad2723132761b065eaac364b9101d26981aee2ae41c449c7abfc8f491"
+  },
+  "hatarozat-2019-187": {
+    "karakter": 2743,
+    "sha256": "621f79119b2559248920a1c16c501d85920b504d6917d55d4ae7b16803f73935"
+  },
+  "hatarozat-2019-188": {
+    "karakter": 1917,
+    "sha256": "57be6c1c4ab696e3fb358cb16390f2f49d5b52f0887273dc21b9308fd169aed3"
+  },
+  "hatarozat-2019-189": {
+    "karakter": 1532,
+    "sha256": "c2e562f406eef6bdefbe4f4f63f4b692235d87d48f3fe181cb54e3c19c144ed3"
+  },
+  "hatarozat-2019-190": {
+    "karakter": 2346,
+    "sha256": "ccabbbe14942a4c90e8e019d2ab3105ea2226a5d7c002da0aa43d8d431b36c5d"
+  },
+  "hatarozat-2019-191": {
+    "karakter": 2333,
+    "sha256": "7195406ea7a53449463e3228ab2314ca15d57606259aa8dd334b721f44600372"
+  },
+  "hatarozat-2019-192": {
+    "karakter": 2345,
+    "sha256": "b65ac3242ca9c51061f31e998ecbea8ef60eddefa367f5906b05846d0111a16b"
+  },
+  "hatarozat-2019-193": {
+    "karakter": 2346,
+    "sha256": "d2090a148ec7decce500fc81d49a21269ba631b64367c9dc1d050e6afa15ae59"
+  },
+  "hatarozat-2019-194": {
+    "karakter": 2346,
+    "sha256": "67af253533ff1c094c8546cd195bdc57d1562b4646fe699519e0db9e3951fe90"
+  },
+  "hatarozat-2019-195": {
+    "karakter": 1413,
+    "sha256": "d7540829fbb6ed9220244f64f8c9bc342ac2948f532029167d6a13db2a5e9b10"
+  },
+  "hatarozat-2019-196": {
+    "karakter": 1106,
+    "sha256": "326257517b3d288e25381bd08ff63772990b297864e3408b072846baa307608e"
+  },
+  "hatarozat-2019-197": {
+    "karakter": 1569,
+    "sha256": "9d0883135bb7888e05dd19d07b41904b1c0aa563f309d431e45f75dbcede6e45"
+  },
+  "hatarozat-2019-198": {
+    "karakter": 1860,
+    "sha256": "0b0c4636d55f216692900a6effc87fef3dc55d57008bd16ab1b29e99e9eccae3"
+  },
+  "hatarozat-2019-199": {
+    "karakter": 1718,
+    "sha256": "8fcd3fced776edd30f62777f7be469ea967aef4fd2ae542bd63582a9347be3a9"
+  },
+  "hatarozat-2019-200": {
+    "karakter": 2398,
+    "sha256": "504cf93328c10371e0bf163b018c2c648a79918a8070daad1cee9ebee6bc9488"
+  },
+  "hatarozat-2019-201": {
+    "karakter": 1724,
+    "sha256": "1f2ff248da257daebe63754e2c932773009d2fed57b7d57510d605d741a45d69"
+  },
+  "hatarozat-2019-202": {
+    "karakter": 1451,
+    "sha256": "e75a8d50beeb6122bdb89e79ba29f0f2d8070033e575486b36efef9fbf6daca4"
+  },
+  "hatarozat-2019-203": {
+    "karakter": 1353,
+    "sha256": "73a14d909d6dde2f00a5f9bd66a5e194ab125850690c3094986bf928b7e3acd9"
+  },
+  "hatarozat-2019-204": {
+    "karakter": 2000,
+    "sha256": "15f97282d17d6bbec7cd56d1e1fa227ce82332f170ca6e170acc3015bc857360"
   },
   "hatarozat-2020-001": {
     "karakter": 1503,
@@ -2458,6 +3846,518 @@
   "hatarozat-2020-vh-012": {
     "karakter": 2465,
     "sha256": "025926d9ffde5c34d89469ce7eeff29859798fdbbd1d74abd56c84f6a5b2315d"
+  },
+  "hatarozat-2020-vh-013": {
+    "karakter": 1217,
+    "sha256": "ba7fca6fd69a763fd91595325f3f279c61a9ad0389484e977c29c841f0bbbf0a"
+  },
+  "hatarozat-2020-vh-014": {
+    "karakter": 1909,
+    "sha256": "53ceaf93dc1672951251d3fb9d8e7e4115a13b65be481586e3758ea83deff190"
+  },
+  "hatarozat-2020-vh-015": {
+    "karakter": 1921,
+    "sha256": "94e69777cd1599faf3a6098e289a88ade261f7ad6302c2862b6f4a357a6b02f5"
+  },
+  "hatarozat-2020-vh-016": {
+    "karakter": 1198,
+    "sha256": "c0f6d4292d0caa0d68b5436b978aef135e0ce42faf049d2dd6cb3ace5b6cbf46"
+  },
+  "hatarozat-2020-vh-017": {
+    "karakter": 1627,
+    "sha256": "ef073d3e27b699a0233cfa5de359203594181476d65b35d5758d4a27363b26e5"
+  },
+  "hatarozat-2020-vh-018": {
+    "karakter": 2089,
+    "sha256": "1b97cf63e688eee3e8b0fbd4a708e600e605285c46224321276f6da77849da0d"
+  },
+  "hatarozat-2020-vh-019": {
+    "karakter": 2210,
+    "sha256": "40217b692afcf258dff277cfbf5ba2d73c6132f01ecce769464f93747bcd3ea8"
+  },
+  "hatarozat-2020-vh-020": {
+    "karakter": 2196,
+    "sha256": "73f894cc8120a2bce987c14c4a29b6ae7cf2813b62b2d7a99d06ff8b534c7fcb"
+  },
+  "hatarozat-2020-vh-021": {
+    "karakter": 1407,
+    "sha256": "28de417de130273549f8dced076c293d2a4709643202188ad6beeeb6b3ea9949"
+  },
+  "hatarozat-2020-vh-022": {
+    "karakter": 1450,
+    "sha256": "9528c951e13b725798db7779e4b54dd79ce6b74867840e1f308706986adc499d"
+  },
+  "hatarozat-2020-vh-023": {
+    "karakter": 2247,
+    "sha256": "e9307fa41064c0dafedbdbd5ec16e425893359aecd31b9d92d65b695e168f17f"
+  },
+  "hatarozat-2020-vh-024": {
+    "karakter": 3119,
+    "sha256": "c3cf4dee00e7f5256d1bd6b0ba297bf14ced6e33317332b1c71ee8326b4683d6"
+  },
+  "hatarozat-2020-vh-027": {
+    "karakter": 1187,
+    "sha256": "332f530816160e2a78a5293c23822916bf6f787c717091572ac5d78b302f782a"
+  },
+  "hatarozat-2020-vh-028": {
+    "karakter": 1182,
+    "sha256": "abe14204c156665ddb790d64e8f797f4fef3a63b1391786d0c5ecf823a342b3b"
+  },
+  "hatarozat-2020-vh-029": {
+    "karakter": 2566,
+    "sha256": "bc204a31c0f8d6fdc25c761f56c2e252b9c1392d58cd99efc65fb82543056e04"
+  },
+  "hatarozat-2020-vh-030": {
+    "karakter": 898,
+    "sha256": "4cda7f8e5d6d49d65b110f0ad6703aa5a8cc26c8ace7ec09a337beb03ef8e499"
+  },
+  "hatarozat-2020-vh-031": {
+    "karakter": 999,
+    "sha256": "11dc6efc0fe3df81f31523c5e66e77bddcd756182a521e993412dd49cd6512af"
+  },
+  "hatarozat-2020-vh-032": {
+    "karakter": 1009,
+    "sha256": "c9534ce96e934d0c4cea2600ce2093425e481d40361691c9c317d164149f0ebd"
+  },
+  "hatarozat-2020-vh-033": {
+    "karakter": 1708,
+    "sha256": "7f24066edd724f95c41526f562232050927695236d66e233a339daa207e654eb"
+  },
+  "hatarozat-2020-vh-034": {
+    "karakter": 1254,
+    "sha256": "b9e21b948b81978066111fbc1868dacf072ac01f1245a8e6f525430e698c15bf"
+  },
+  "hatarozat-2020-vh-035": {
+    "karakter": 1322,
+    "sha256": "765f947ffef4b01b1bf839314b00a24f58a49469b3d3966d6516ac1d71d79846"
+  },
+  "hatarozat-2020-vh-036": {
+    "karakter": 3411,
+    "sha256": "00bff464078115fbe86344c0b981509c9a68a92ddde3db797d48d07cf224fae9"
+  },
+  "hatarozat-2020-vh-037": {
+    "karakter": 1613,
+    "sha256": "2ca870b525af260d366dab3bb9a62ff551c5f1df9fd21db462a117714580ec90"
+  },
+  "hatarozat-2020-vh-038": {
+    "karakter": 2860,
+    "sha256": "5ec6e1b4539870d283c86922f002ae80866c4bf264bfd9f93c92703c5ef9c3bf"
+  },
+  "hatarozat-2020-vh-039": {
+    "karakter": 1671,
+    "sha256": "6a06833bd6bf65e21a17b37036726e6300cd637f9a25956ec77be5a57e35f553"
+  },
+  "hatarozat-2020-vh-040": {
+    "karakter": 2710,
+    "sha256": "d2629697dedd610ef40133b58c5934396946e9557a644eb26c6015ae0ffdefd8"
+  },
+  "hatarozat-2020-vh-041": {
+    "karakter": 2010,
+    "sha256": "bae1554a3ba4641f69d17fc7889a2f059795da56433e1b76d6b03c059bc2e4ba"
+  },
+  "hatarozat-2020-vh-042": {
+    "karakter": 1668,
+    "sha256": "da9c9273c993bd23cf036b3f8da65b6897571902779c1cab03282d44029da344"
+  },
+  "hatarozat-2020-vh-044": {
+    "karakter": 1588,
+    "sha256": "86ee3f2a222a13e1a69ee404ce7350458bc1749394e9d0ef4a32b877c734263c"
+  },
+  "hatarozat-2020-vh-045": {
+    "karakter": 1218,
+    "sha256": "04d37140b5ed209a4af1424ccb7ff719ba7def567cf9e2b294136f103b37f187"
+  },
+  "hatarozat-2020-vh-046": {
+    "karakter": 1363,
+    "sha256": "98a714b06fb5c113f8e282de6ed702eb6e81ee6a42e414c6fb3603b749440edb"
+  },
+  "hatarozat-2020-vh-047": {
+    "karakter": 1611,
+    "sha256": "c73411dc39af590adb3a5a6dee7d1f431c923fb47e4db2d7e69d9a31ec30e32f"
+  },
+  "hatarozat-2020-vh-048": {
+    "karakter": 1310,
+    "sha256": "2e5838452517d1bf14ac4cf0c658106340970f2cd6340c7f891fe5997eb6c18a"
+  },
+  "hatarozat-2020-vh-049": {
+    "karakter": 1413,
+    "sha256": "fa96dbbc85b6072b3b3a8bcf36e692185bc635cd24d259c41c7cf5516fa71a53"
+  },
+  "hatarozat-2020-vh-050": {
+    "karakter": 2009,
+    "sha256": "eb491aa0abc09c776cfc50bd16111f4289ea7ea35f98e3583f04883439ee20b4"
+  },
+  "hatarozat-2020-vh-051": {
+    "karakter": 1703,
+    "sha256": "02bac2bab3f1cd3ab53ced63fe67b4d6ebb95c113ed733855d3bc66db03870fc"
+  },
+  "hatarozat-2020-vh-052": {
+    "karakter": 1801,
+    "sha256": "c94423f3f1960d114262cd3041a021d622697566313d114696ab0904eab8a3d3"
+  },
+  "hatarozat-2020-vh-053": {
+    "karakter": 1793,
+    "sha256": "d864b5f63ee422fb36dc899d32b76b5d091b58c2f1149715b4c127cd73920461"
+  },
+  "hatarozat-2020-vh-054": {
+    "karakter": 1795,
+    "sha256": "2ac9199c966db5a4ea89a75e948894d559c0fab40d32934a92bc9f2e32932d22"
+  },
+  "hatarozat-2020-vh-055": {
+    "karakter": 1799,
+    "sha256": "f4018dbb0c353bae06f0ef2ea57a43c1b05ee30c98814a94b09084e00c9c4b3a"
+  },
+  "hatarozat-2020-vh-056": {
+    "karakter": 1794,
+    "sha256": "1c6d6cc83699b9803ba2a14fa5325b0e7997fac5bfc0036aeabc938da685539d"
+  },
+  "hatarozat-2020-vh-057": {
+    "karakter": 1821,
+    "sha256": "37e3a9952ffdc63d3f3777c5aa128fe201eba7268536e32cdde4cfb7aac95142"
+  },
+  "hatarozat-2020-vh-058": {
+    "karakter": 1677,
+    "sha256": "3177c81bf35d53356229fd974050f097a5da263d93d22996268278116e1fa2c7"
+  },
+  "hatarozat-2020-vh-059": {
+    "karakter": 1654,
+    "sha256": "a3302572ff20bc47f6f5d95a8159ae332d5aca58ea301d293f9cb76b7a013a4f"
+  },
+  "hatarozat-2020-vh-060": {
+    "karakter": 1839,
+    "sha256": "9f68af7cdf7707035712fe73faece1ed7a45335398633d16744dcd0b4f83b377"
+  },
+  "hatarozat-2020-vh-061": {
+    "karakter": 1641,
+    "sha256": "c4a063efe795d423936819f1c804e71916495f6d10c68180c7e2df2f7a146fdb"
+  },
+  "hatarozat-2020-vh-062": {
+    "karakter": 1638,
+    "sha256": "b83903ee50a48b77badd9297077c22c9c8673885eb235028a0cae499055cbfdd"
+  },
+  "hatarozat-2020-vh-063": {
+    "karakter": 1481,
+    "sha256": "995b7267e09705c574d50a996a2fce868f4f9dfe1e6157cfdba4f0b7f33ea7c4"
+  },
+  "hatarozat-2020-vh-064": {
+    "karakter": 1505,
+    "sha256": "c86a73e41376c1bbe0d6b82e55e94deb97684546f8e5197cf33a82301dbce3b0"
+  },
+  "hatarozat-2020-vh-065": {
+    "karakter": 1359,
+    "sha256": "90e7a09dfcc3f5f93d51b8bdb31e6a6d512867e2c5802bdb09853c0f4c52011c"
+  },
+  "hatarozat-2020-vh-066": {
+    "karakter": 1701,
+    "sha256": "e0a7b54c9eb5eb79042a8444af2fbe006a04c6ab452af1657756cb48fbb35119"
+  },
+  "hatarozat-2020-vh-067": {
+    "karakter": 1720,
+    "sha256": "94a22526d8140763b373268d1a220713e2296d62b0a46d33db21eb6e2f4751e9"
+  },
+  "hatarozat-2020-vh-068": {
+    "karakter": 1316,
+    "sha256": "6eb20d9af36f1a5b165e7ff048ea2c07708beca6376458f01d33e9563a277a1c"
+  },
+  "hatarozat-2020-vh-069": {
+    "karakter": 1581,
+    "sha256": "ae11765d78050e71d41a0bdcd8710ab9a341d434b43af1f83ff4665fb3079a70"
+  },
+  "hatarozat-2020-vh-070": {
+    "karakter": 1375,
+    "sha256": "3f2208e651992b769f5f995763beb3765f54ebab6d98e99539f3e95d6306f2b0"
+  },
+  "hatarozat-2020-vh-071": {
+    "karakter": 1312,
+    "sha256": "cf38a2ae8ed50d9f02b4d2287800beb3de4b9a7002220471d90180185b673cdf"
+  },
+  "hatarozat-2020-vh-072": {
+    "karakter": 1322,
+    "sha256": "da9ff35d7b11d35995e8475081f13ea7df52439c6bbf7863a0081ccf51210076"
+  },
+  "hatarozat-2020-vh-073": {
+    "karakter": 1354,
+    "sha256": "a0fbb8d873a6670df571844ff4183cdc3e8577be9416658555f0c91017c25815"
+  },
+  "hatarozat-2020-vh-074": {
+    "karakter": 1668,
+    "sha256": "1c071bfad5f43f1ec573f221148670ddd876b73594bdf99a9fee7eb1185aa0e2"
+  },
+  "hatarozat-2020-vh-075": {
+    "karakter": 2113,
+    "sha256": "9853870fc37704ea583888e9e88029af257997c0d303f9e8f69168ce4207e322"
+  },
+  "hatarozat-2020-vh-077": {
+    "karakter": 2243,
+    "sha256": "d0c14d8096bf652cc99524ae7d1d5a6e1f702d05b9c4bce048e0b3845c26f567"
+  },
+  "hatarozat-2020-vh-079": {
+    "karakter": 1292,
+    "sha256": "2b32873a07444f89ab08ec38c27490bac2c8f11c4f72a8a6d0c0109be820c423"
+  },
+  "hatarozat-2020-vh-080": {
+    "karakter": 1351,
+    "sha256": "4722255000288b55dd2ed08817675f9fefc711489e036f2a387cc58fcd9a2095"
+  },
+  "hatarozat-2020-vh-136": {
+    "karakter": 2297,
+    "sha256": "b13d3e24412c60dc5c5cd3b8f63d70b274d0c5b6dae04a10afde5faf4ee34d98"
+  },
+  "hatarozat-2020-vh-137": {
+    "karakter": 2861,
+    "sha256": "f295d487006976be991dfd1306649f0353ace5305be1caff86addc37a460c7ee"
+  },
+  "hatarozat-2020-vh-138": {
+    "karakter": 1916,
+    "sha256": "3b77a28f59b9dc76f78abd7c245fd482b3518260d7da94040f06431589e8c556"
+  },
+  "hatarozat-2020-vh-139": {
+    "karakter": 2375,
+    "sha256": "109b2a604d60d01c0a9b12d42027af39352bd8c83cbf522943782360d0da59a8"
+  },
+  "hatarozat-2020-vh-140": {
+    "karakter": 1878,
+    "sha256": "3d4f5dac0dba56f759f4dc891e678b768d498a9166bf15fea637976ee812868f"
+  },
+  "hatarozat-2020-vh-141": {
+    "karakter": 1522,
+    "sha256": "5bdfd97776ea91b6623be61a833a4436b680865b199ec3172d4ae6bdd2c96d33"
+  },
+  "hatarozat-2020-vh-142": {
+    "karakter": 2084,
+    "sha256": "50bed6ad134a37cdc9937ac9456d46cf8dba212454c7bdc6c2af89ea42a41954"
+  },
+  "hatarozat-2020-vh-143": {
+    "karakter": 1728,
+    "sha256": "f83849cccad3ba9ea26c3de3f69641a4291baea1d9e3017638ea70df4b5d7ce4"
+  },
+  "hatarozat-2020-vh-144": {
+    "karakter": 3028,
+    "sha256": "887a1ea159cb473732c8b26633d3d94ff209c4aefdcc5aa539d0b0b525a1ad89"
+  },
+  "hatarozat-2020-vh-145": {
+    "karakter": 1592,
+    "sha256": "66743787d7014f28c65e618727203e8381848f1372cc07848d49d421c56481f4"
+  },
+  "hatarozat-2020-vh-146": {
+    "karakter": 1834,
+    "sha256": "d3e6c771d95c2fd473ae0658bede75beabafb0fae19626d8a076c33975678481"
+  },
+  "hatarozat-2020-vh-147": {
+    "karakter": 1520,
+    "sha256": "a5934541604d2cf1e529481337b7b3ecade52afa2de1cd3caed9dae7645159f1"
+  },
+  "hatarozat-2020-vh-148": {
+    "karakter": 1495,
+    "sha256": "d98ce8d4d4f7e36f59a0c9d007a3bde032064c47c785e7b048ca2a5294cc26fc"
+  },
+  "hatarozat-2020-vh-149": {
+    "karakter": 1990,
+    "sha256": "a85c070c0f4d2b4cc41b978dd758fb746baecf14822a7ffab873c12521b54155"
+  },
+  "hatarozat-2020-vh-150": {
+    "karakter": 1550,
+    "sha256": "60727d5d9a8dda1f81af553a4ef7f8f7a9765377bc7b154626d59b966d436df9"
+  },
+  "hatarozat-2020-vh-151": {
+    "karakter": 1303,
+    "sha256": "b8c16c17ac656fdc50eae6fc9f13ec3faaf06f151a1ec746b7d37de5f62c0595"
+  },
+  "hatarozat-2020-vh-152": {
+    "karakter": 2145,
+    "sha256": "d56efcf295a983c330eb4a577b57dc3ee26f0ae144e94ce5d6082ed3cb50fe9e"
+  },
+  "hatarozat-2020-vh-153": {
+    "karakter": 1569,
+    "sha256": "1eb80276a4539660a49f7a5662ec1d4cbb4e2de2b285a98e37250c2f52c18f5b"
+  },
+  "hatarozat-2020-vh-154": {
+    "karakter": 1281,
+    "sha256": "3fc33203504f6f9621325430b263b8579cf1e98f9fa3ec5e3db3b52f717e6a91"
+  },
+  "hatarozat-2020-vh-155": {
+    "karakter": 1343,
+    "sha256": "8dcf71d00085beb8b019d6eec45356934cfd5a16d75f3568aa33f89c2f5dae35"
+  },
+  "hatarozat-2020-vh-156": {
+    "karakter": 2244,
+    "sha256": "30b338e43ffd9f04e1ee5af0332094a1576941ec7d2a17626b57002f4848d326"
+  },
+  "hatarozat-2020-vh-157": {
+    "karakter": 1333,
+    "sha256": "d4ee86680965745102788a9ddab00ab8d71b9f17b3bb0e2db59e3f986c548232"
+  },
+  "hatarozat-2020-vh-158": {
+    "karakter": 1426,
+    "sha256": "64e3e4bd5ff87628fcdd5f60df12382b07308eb3f0183de66315b38822c67d57"
+  },
+  "hatarozat-2020-vh-159": {
+    "karakter": 1264,
+    "sha256": "9ca3a3d095c44c0102b41182bb434af88f18cd9b73d257af04df6416e846b7da"
+  },
+  "hatarozat-2020-vh-160": {
+    "karakter": 3518,
+    "sha256": "3c97948d2bf4b18c67478662ae4ddfd79c3d01d526cbaf5dc21a78605ded8090"
+  },
+  "hatarozat-2020-vh-161": {
+    "karakter": 1726,
+    "sha256": "3fcdfe2a419c9592ce2526ba49620fae05fd04b59ff944f6648d4f238499252d"
+  },
+  "hatarozat-2020-vh-162": {
+    "karakter": 3528,
+    "sha256": "65693735dbc8f7f853de122e0f46f75bacd8c9a8f6dedaad9b8f96ad2b962a1b"
+  },
+  "hatarozat-2020-vh-163": {
+    "karakter": 962,
+    "sha256": "0ab42167e8cab986a1e52d9606dd696763e7d4342a516bd03ebf647e3722c9da"
+  },
+  "hatarozat-2020-vh-164": {
+    "karakter": 1025,
+    "sha256": "b8ce462e12cf5cef3865bcec9df81473c6b26ffc747821bb1567b3c2e58b76cc"
+  },
+  "hatarozat-2020-vh-165": {
+    "karakter": 1448,
+    "sha256": "626df2f9d7d38bf8e727ce3e232f0d965328c96a960ef8371d592c97ce765073"
+  },
+  "hatarozat-2020-vh-166": {
+    "karakter": 1457,
+    "sha256": "0f6fd0ee26b290f8bebba24f6b12da7164f4a5aeaf597b5dc909c54792e88ddc"
+  },
+  "hatarozat-2020-vh-167": {
+    "karakter": 1442,
+    "sha256": "5de96fbcae679bb4881b83b3c85ffad0d36da380a0b107a29d8b4522c814c966"
+  },
+  "hatarozat-2020-vh-168": {
+    "karakter": 1450,
+    "sha256": "8aae5385674e3ddb9c4a2dbb391c80b788d14da209d79d1fe7d57a4d36a3a1b7"
+  },
+  "hatarozat-2020-vh-169": {
+    "karakter": 1522,
+    "sha256": "ee737afbc15177f8163c622b7533625fd62f988c43de98f072d3f78ba8763824"
+  },
+  "hatarozat-2020-vh-170": {
+    "karakter": 1151,
+    "sha256": "95849159e3cb4937a9e5a3ef048147223ca18724e7690ba6cb11ffe5699d5bec"
+  },
+  "hatarozat-2020-vh-171": {
+    "karakter": 1951,
+    "sha256": "d371ea5a0613dae818a7157d776da40c2e446906a14ea311db2bbd224ce3117e"
+  },
+  "hatarozat-2020-vh-172": {
+    "karakter": 2066,
+    "sha256": "fede55dadc035d67b1d09fd1c762a55a699428d4a8de75ba80dd34187e4bd04f"
+  },
+  "hatarozat-2020-vh-173": {
+    "karakter": 1652,
+    "sha256": "6d0a4cd6aba5058a809a0fa5d9b0ce7549ac431b880d58e0e8045f4cdd9b6ea4"
+  },
+  "hatarozat-2020-vh-174": {
+    "karakter": 3709,
+    "sha256": "323b6775d74556beb2e661bc55d47fc0ca6795ed0567f069f43cda6f55d8fcc9"
+  },
+  "hatarozat-2020-vh-175": {
+    "karakter": 2762,
+    "sha256": "8bc7fce5ce455e5d3e94a5f41ea4d654590d139ab4831ed3046667033ae7e1ef"
+  },
+  "hatarozat-2020-vh-176": {
+    "karakter": 6270,
+    "sha256": "78e9cf07e363528ea42ab4397efcd6bb04d2b18f13605cea6ada1b5529ff2424"
+  },
+  "hatarozat-2020-vh-177": {
+    "karakter": 2043,
+    "sha256": "0d5aaec2a2a4cfd1456bccce43f27297475191e9b7f6899113c2efdcbb7f4e61"
+  },
+  "hatarozat-2020-vh-178": {
+    "karakter": 1892,
+    "sha256": "9c8730bc2e00352044c47c5d4e6d4b4be9c5965db08dd5f7af244e870acb972c"
+  },
+  "hatarozat-2020-vh-179": {
+    "karakter": 1614,
+    "sha256": "cbd5a9cbd7fdc814cae0fb46722168b542679f3fbbc9a996d748cf2e14d81ae2"
+  },
+  "hatarozat-2020-vh-180": {
+    "karakter": 1613,
+    "sha256": "72ee62aa8741b6a0e512cebf59106930da2e8b48e66f18322c73f65ce4619069"
+  },
+  "hatarozat-2020-vh-181": {
+    "karakter": 2025,
+    "sha256": "5ac71215dc279894471d532c9ab7e03d2ea68f7073241ea20563a82334386efc"
+  },
+  "hatarozat-2020-vh-182": {
+    "karakter": 1246,
+    "sha256": "e038700613b16dec253f602922f2bfe44dca208590e33bb4742c2b46721c7e8b"
+  },
+  "hatarozat-2020-vh-183": {
+    "karakter": 1986,
+    "sha256": "63b6fcabf147592ef8e3a87eaafc78e518ec4d025f69e8c3273df158127aa4c1"
+  },
+  "hatarozat-2020-vh-184": {
+    "karakter": 2220,
+    "sha256": "ec3de890d57bc9015e62213d9f2348e51675e43389875164712418cc467cfebc"
+  },
+  "hatarozat-2020-vh-185": {
+    "karakter": 1181,
+    "sha256": "7a46e6190668c45474fa9b6bd35d382d2395ec63c49d1c4d295a04a81783db45"
+  },
+  "hatarozat-2020-vh-186": {
+    "karakter": 1185,
+    "sha256": "4b8e63e38e1c85e2d1690b1f779ebb398a92777eeb5e16f1a6893dbfc388ef14"
+  },
+  "hatarozat-2020-vh-187": {
+    "karakter": 1888,
+    "sha256": "4caf5d497016b6e82c7c718022602da8f04b3774e7100f2365afa8402893a221"
+  },
+  "hatarozat-2020-vh-188": {
+    "karakter": 1667,
+    "sha256": "4bdb7ed9e017ce99a4b4d25079c7b7646f54c1523453b853bb409a5f565a4586"
+  },
+  "hatarozat-2020-vh-189": {
+    "karakter": 1660,
+    "sha256": "6839800dadc778a0f70e213853d6412e8d012ee8020595fa1e02fc3e5b010a57"
+  },
+  "hatarozat-2020-vh-190": {
+    "karakter": 1666,
+    "sha256": "b0bbf6caad644e9e76683124b87f91c27468aab0617c87a7b96153756dac54e7"
+  },
+  "hatarozat-2020-vh-191": {
+    "karakter": 1224,
+    "sha256": "0d58bfceb8186395cca356382461b31ad0cea0af798df2f2670d6fd0b060a35f"
+  },
+  "hatarozat-2020-vh-192": {
+    "karakter": 1303,
+    "sha256": "d8156f67f7f592c27a7b2f44efa4dd706ee7d61c6bf1bbb061f600501796eb45"
+  },
+  "hatarozat-2020-vh-193": {
+    "karakter": 1304,
+    "sha256": "b2d2e9276a542e77e13d072360fb458be84390a11ff1fdc1113c64b3e23ef289"
+  },
+  "hatarozat-2020-vh-194": {
+    "karakter": 1288,
+    "sha256": "c9cf5208ebf9d2350c1158f068eeafd5a5f402792431e3bf931c157ae1a60857"
+  },
+  "hatarozat-2020-vh-195": {
+    "karakter": 1385,
+    "sha256": "5fca6b54ffc00c7aab5af7132e16302c2dc781a2cc98664de78c2372186654cf"
+  },
+  "hatarozat-2020-vh-196": {
+    "karakter": 1277,
+    "sha256": "dc8fb8612a16c3ff7e108612ec3330f92f73f22ee0de9a8d309e8fd8dcf3ea03"
+  },
+  "hatarozat-2020-vh-197": {
+    "karakter": 1817,
+    "sha256": "e02ec73a3be66f7e223b5b87e0f4f020bfbc837517e6e407a6fd6113df66093b"
+  },
+  "hatarozat-2020-vh-198": {
+    "karakter": 3191,
+    "sha256": "47de693263c2ba21af0adea73fc168af44f60e72b2e5b442014e8bf92711b78e"
+  },
+  "hatarozat-2020-vh-199": {
+    "karakter": 1387,
+    "sha256": "fc91f39ad13ef09cbe9aa44d2e0f72ae8a35840b3d7959af310853a15b31d97c"
+  },
+  "hatarozat-2020-vh-200": {
+    "karakter": 1785,
+    "sha256": "8a4828ea19784f4b48f9576d31370810622194935280c0340dd73864b8d03926"
   },
   "hatarozat-2021-152": {
     "karakter": 1085,

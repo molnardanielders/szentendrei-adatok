@@ -1,0 +1,3314 @@
+{
+  "leiras": "Közterületnevek a forrásokban, amelyek nem pontosan egyeznek egy létező szentendrei közterület nevével: a javított név, a javítás módja és oka. A biztos javításokat alkalmazzuk (a forrás szövegét nem írjuk át, az eredeti név mindig látszik); a többit ember dönti el, ehhez a /javitas oldalon a látogatók segítségét kérjük (pipeline/nevfeloldas.py).",
+  "tetelek": [
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Bükkös-patak part",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 44/2008. (XII.17.) Önk. sz. rendelete a város köztisztaságáról",
+          "url": "/dokumentum/rendelet-2008-44"
+        },
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 26/2017. (VII.31.) önkormányzati rendelete Szentendre Építési Szabályzatáról",
+          "url": "/dokumentum/rendelet-2017-26"
+        }
+      ],
+      "id": "nev-bukkos-patak-part",
+      "indok": "rövid és hosszú alak, de nem csak keresztnévben tér el; ember döntsön",
+      "jeloltek": [
+        "Bükkös part"
+      ],
+      "kozep": null,
+      "mod": "alak",
+      "nev": "Bükkös part"
+    },
+    {
+      "biztos": false,
+      "eredeti": "Fürj Galamb utca",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, K1/K3 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-furj-galamb-utca",
+      "indok": "rövid és hosszú alak, de nem csak keresztnévben tér el; ember döntsön",
+      "jeloltek": [
+        "Fürj utca"
+      ],
+      "kozep": [
+        47.66572,
+        19.06774
+      ],
+      "mod": "alak",
+      "nev": "Fürj utca"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "György Aladár utca",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 75/2025. Kt. határozat – Sürgősségi indítvány Szentendre új településtervének elkészítésére vonatkozó beszerzési eljárás lezárásáról",
+          "url": "/dokumentum/hatarozat-2025-075"
+        }
+      ],
+      "id": "nev-gyorgy-aladar-utca",
+      "indok": "rövid és hosszú alak, de nem csak keresztnévben tér el; ember döntsön",
+      "jeloltek": [
+        "György utca"
+      ],
+      "kozep": null,
+      "mod": "alak",
+      "nev": "György utca"
+    },
+    {
+      "biztos": false,
+      "eredeti": "Réti utca/ sétány",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, kommunális, Kedd",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-reti-utca-setany",
+      "indok": "rövid és hosszú alak, de nem csak keresztnévben tér el; ember döntsön",
+      "jeloltek": [
+        "Réti sétány"
+      ],
+      "kozep": null,
+      "mod": "alak",
+      "nev": "Réti sétány"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Tegez-Táltos utca",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 106/2020. Kt. határozat – Előterjesztés a Tegez-Táltos utca közti ingatlanok értékesítésére kiírt pályázat eredményének kihirdetéséről",
+          "url": "/dokumentum/hatarozat-2020-106"
+        },
+        {
+          "forras": "városi dokumentum: 107/2020. Kt. határozat – Előterjesztés a Tegez-Táltos utca közti ingatlanok értékesítésére kiírt pályázat eredményének kihirdetéséről",
+          "url": "/dokumentum/hatarozat-2020-107"
+        },
+        {
+          "forras": "városi dokumentum: 108/2020. Kt. határozat – Előterjesztés a Tegez-Táltos utca közti ingatlanok értékesítésére kiírt pályázat eredményének kihirdetéséről",
+          "url": "/dokumentum/hatarozat-2020-108"
+        }
+      ],
+      "id": "nev-tegez-taltos-utca",
+      "indok": "rövid és hosszú alak, de nem csak keresztnévben tér el; ember döntsön",
+      "jeloltek": [
+        "Tegez utca"
+      ],
+      "kozep": null,
+      "mod": "alak",
+      "nev": "Tegez utca"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Toldi F. köz",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 1/2018. (I.22.) önkormányzati rendelete a településkép védelméről",
+          "url": "/dokumentum/hatalyos-2018-01"
+        },
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 1/2018. (I.22.) önkormányzati rendelete a településkép védelméről",
+          "url": "/dokumentum/rendelet-2018-01"
+        },
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 23/2019. (VI.14.) önkormányzati rendelete a településkép védelméről szóló 1/2018. (I.22.) önkormányzati rendelet módosításáról",
+          "url": "/dokumentum/rendelet-2019-23"
+        }
+      ],
+      "id": "nev-toldi-f-koz",
+      "indok": "a rövidített szó nélkül illik; ember döntsön",
+      "jeloltek": [
+        "Toldi köz"
+      ],
+      "kozep": null,
+      "mod": "alak",
+      "nev": "Toldi köz"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Andor utca",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 148/2025. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. Kaszálási feladatok ellátása tárgyú közbeszerzéséről",
+          "url": "/dokumentum/hatarozat-2025-148"
+        },
+        {
+          "forras": "városi dokumentum: 59/2026. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. Faápolási feladatok ellátása tárgyú közbeszerzéséről",
+          "url": "/dokumentum/hatarozat-2026-059"
+        }
+      ],
+      "id": "nev-andor-utca",
+      "indok": "elütés (1 betű eltérés); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Vándor utca",
+        "Vadőr utca"
+      ],
+      "kozep": null,
+      "mod": "elires",
+      "nev": "Vándor utca"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Derecske utca",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 187/2024. Kt. határozat – Előterjesztés a Dunán 2024. szeptemberében levonuló árhullám miatti árvízi helyreállítási munkáira vonatkozó Vis maior pályázat benyújtása tárgyában",
+          "url": "/dokumentum/hatarozat-2024-187"
+        }
+      ],
+      "id": "nev-derecske-utca",
+      "indok": "elütés (1 betű eltérés); dokumentumban csak javaslat",
+      "jeloltek": [
+        "Derecskei utca"
+      ],
+      "kozep": null,
+      "mod": "elires",
+      "nev": "Derecskei utca"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Dunavirág utca",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 255/2022. Kt. határozat – Előterjesztés a nem közművel összegyűjtött háztartási szennyvízzel kapcsolatos közszolgáltatásról szóló 4/2021. (II. 15.) önkormányzati rendelet és a MI. MI. Team Kft-vel kötött közszolgáltatási szerződés módosításáról",
+          "url": "/dokumentum/hatarozat-2022-255"
+        }
+      ],
+      "id": "nev-dunavirag-utca",
+      "indok": "elütés (2 betű eltérés); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Búzavirág utca"
+      ],
+      "kozep": null,
+      "mod": "elires",
+      "nev": "Búzavirág utca"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Dózsa Görgy út",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 20/2016. (VI.20.) önkormányzat rendelete a közterület-, és településrész-nevek megállapításáról, valamint a házszámozás rendjéről",
+          "url": "/dokumentum/hatalyos-2016-20"
+        }
+      ],
+      "id": "nev-dozsa-gorgy-ut",
+      "indok": "elütés (1 betű eltérés); dokumentumban csak javaslat",
+      "jeloltek": [
+        "Dózsa György út"
+      ],
+      "kozep": null,
+      "mod": "elires",
+      "nev": "Dózsa György út"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Igantovity Jakov utca",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzata Képviselő-testületének 31/2026. (XI. 30.) önkormányzati rendelete a járművel történő behajtás és várakozás rendjéről",
+          "url": "/dokumentum/rendelet-2026-31"
+        }
+      ],
+      "id": "nev-igantovity-jakov-utca",
+      "indok": "elütés (1 betű eltérés); dokumentumban csak javaslat",
+      "jeloltek": [
+        "Ignatovity Jakov utca"
+      ],
+      "kozep": null,
+      "mod": "elires",
+      "nev": "Ignatovity Jakov utca"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Kapcs utca",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 173/2019. Kt. határozat – Előterjesztés az általános iskolák felvételi körzethatárai kijelölésének véleményezéséről",
+          "url": "/dokumentum/hatarozat-2019-173"
+        }
+      ],
+      "id": "nev-kapcs-utca",
+      "indok": "elütés (1 betű eltérés); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Kapocs utca",
+        "Kavics utca",
+        "Lapos utca"
+      ],
+      "kozep": null,
+      "mod": "elires",
+      "nev": "Kapocs utca"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Kornis utca",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 25/2025. (XI.25.) önkormányzati rendelete a közterületek használatáról",
+          "url": "/dokumentum/hatalyos-2025-25"
+        },
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzata Képviselő-testületének 25/2025. (XI. 25.) önkormányzati rendelete a közterületek használatáról",
+          "url": "/dokumentum/rendelet-2025-25"
+        }
+      ],
+      "id": "nev-kornis-utca",
+      "indok": "elütés (1 betű eltérés); dokumentumban csak javaslat",
+      "jeloltek": [
+        "Kőris utca"
+      ],
+      "kozep": null,
+      "mod": "elires",
+      "nev": "Kőris utca"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Károlyi utca",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 75/2025. Kt. határozat – Sürgősségi indítvány Szentendre új településtervének elkészítésére vonatkozó beszerzési eljárás lezárásáról",
+          "url": "/dokumentum/hatarozat-2025-075"
+        }
+      ],
+      "id": "nev-karolyi-utca",
+      "indok": "elütés (1 betű eltérés); dokumentumban csak javaslat",
+      "jeloltek": [
+        "Károly utca"
+      ],
+      "kozep": null,
+      "mod": "elires",
+      "nev": "Károly utca"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Növény utca",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 59/2026. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. Faápolási feladatok ellátása tárgyú közbeszerzéséről",
+          "url": "/dokumentum/hatarozat-2026-059"
+        }
+      ],
+      "id": "nev-noveny-utca",
+      "indok": "elütés (1 betű eltérés); dokumentumban csak javaslat",
+      "jeloltek": [
+        "Sövény utca",
+        "Bölény utca",
+        "Kökény utca"
+      ],
+      "kozep": null,
+      "mod": "elires",
+      "nev": "Sövény utca"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Pismányi utca",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 38/2003. (VI.18.) Önk. sz. rendelete az önkormányzat és a lakosság együttműködésében megvalósuló ivóvíz, szennyvíz és csapadékvíz elvezetését szolgáló közműépítésekről és a kapcsolódó hozzájárulásokról",
+          "url": "/dokumentum/hatalyos-2003-38"
+        },
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 14/2021. (IV. 19.) önkormányzati rendelete az önkormányzat és a lakosság együttműködésében megvalósuló, ivóvíz, szennyvíz, és csapadékvíz elvezetést szolgáló közmű építésekről, és a kapcsolódó hozzájárulásokról szóló 38/2003. (VI.18.) önkormányzati rendelet módosításáról",
+          "url": "/dokumentum/rendelet-2021-14"
+        }
+      ],
+      "id": "nev-pismanyi-utca",
+      "indok": "elütés (1 betű eltérés); dokumentumban csak javaslat",
+      "jeloltek": [
+        "Pismány utca"
+      ],
+      "kozep": null,
+      "mod": "elires",
+      "nev": "Pismány utca"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Róna utca",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 115/2021. polgármesteri döntés (veszélyhelyzet) – Előterjesztés közterület-használati tilalom alóli felmentésről a VR Films Kft. filmforgatási ügyében",
+          "url": "/dokumentum/hatarozat-2021-vh-115"
+        }
+      ],
+      "id": "nev-rona-utca",
+      "indok": "elütés (1 betű eltérés); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Róka utca",
+        "Anna utca",
+        "Korona utca"
+      ],
+      "kozep": null,
+      "mod": "elires",
+      "nev": "Róka utca"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Szentlászálói út",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 37/2003. (VI.18.) Önk sz. rendelete az egyes vállalkozási formák gyakorlásának területi korlátozásáról",
+          "url": "/dokumentum/hatalyos-2003-37"
+        }
+      ],
+      "id": "nev-szentlaszaloi-ut",
+      "indok": "elütés (1 betű eltérés); dokumentumban csak javaslat",
+      "jeloltek": [
+        "Szentlászlói út"
+      ],
+      "kozep": null,
+      "mod": "elires",
+      "nev": "Szentlászlói út"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Szmolnyica sétány",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 26/2017. (VII.31.) önkormányzati rendelete Szentendre Építési Szabályzatáról",
+          "url": "/dokumentum/hatalyos-2017-26"
+        },
+        {
+          "forras": "városi dokumentum: 179/2019. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt, a Szentendrei Kulturális Központ Nonprofit Kft, az AQUAPALACE Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság, valamint a Szentendre és Térsége TDM Nonprofit Kft., új felügyelő bizottsági tagjainak megválasztásáról és a Városi Szolgáltató Nonprofit Zrt. alapszabályának további módosításáról",
+          "url": "/dokumentum/hatarozat-2019-179"
+        },
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 3/2014 (II.4.) önkormányzati rendelete a hulladékgazdálkodási közszolgáltatásról",
+          "url": "/dokumentum/rendelet-2014-03"
+        }
+      ],
+      "id": "nev-szmolnyica-setany",
+      "indok": "elütés (1 betű eltérés); dokumentumban csak javaslat",
+      "jeloltek": [
+        "Szmolnica sétány"
+      ],
+      "kozep": null,
+      "mod": "elires",
+      "nev": "Szmolnica sétány"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Tavirózsa utca",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 55/2020. polgármesteri döntés (veszélyhelyzet) – a 7353 hrsz-ú névtelen közterület, a 017/17, a 05/19 hrsz-ú névtelen utak, valamint a 016/9 és a 07/18 hrsz-ú névtelen közutak elnevezéséről",
+          "url": "/dokumentum/hatarozat-2020-vh-055"
+        },
+        {
+          "forras": "városi dokumentum: 198/2023. Kt. határozat – Előterjesztés az általános iskolák felvételi körzethatárai kijelölésének véleményezéséről",
+          "url": "/dokumentum/hatarozat-2023-198"
+        }
+      ],
+      "id": "nev-tavirozsa-utca",
+      "indok": "elütés (2 betű eltérés); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Kövirózsa utca"
+      ],
+      "kozep": null,
+      "mod": "elires",
+      "nev": "Kövirózsa utca"
+    },
+    {
+      "biztos": false,
+      "eredeti": "Vadzsa utca",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, H1/H3 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, H1/H3 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-vadzsa-utca",
+      "indok": "elütés (2 betű eltérés); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Vadrózsa utca",
+        "Vadász utca"
+      ],
+      "kozep": [
+        47.6863,
+        19.06224
+      ],
+      "mod": "elires",
+      "nev": "Vadrózsa utca"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Vastag György utca",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 128/2020. Kt. határozat – Előterjesztés az általános iskolák felvételi körzethatárai kijelölésének véleményezéséről",
+          "url": "/dokumentum/hatarozat-2020-128"
+        }
+      ],
+      "id": "nev-vastag-gyorgy-utca",
+      "indok": "elütés (1 betű eltérés); dokumentumban csak javaslat",
+      "jeloltek": [
+        "Vastagh György utca"
+      ],
+      "kozep": null,
+      "mod": "elires",
+      "nev": "Vastagh György utca"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Vár utca",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 3/2014 (II.4.) önkormányzati rendelete a hulladékgazdálkodási közszolgáltatásról",
+          "url": "/dokumentum/rendelet-2014-03"
+        },
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 41/2017. (XII.11.) önkormányzati rendelete a hulladékgazdálkodási közszolgáltatásról 2018. január 1. napján lép hatályba!",
+          "url": "/dokumentum/rendelet-2017-41"
+        }
+      ],
+      "id": "nev-var-utca",
+      "indok": "elütés (1 betű eltérés); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Avar utca",
+        "Bor utca",
+        "Daru utca"
+      ],
+      "kozep": null,
+      "mod": "elires",
+      "nev": "Avar utca"
+    },
+    {
+      "biztos": false,
+      "eredeti": "Annavölgy",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, SZ1/SZ3 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, SZ1/SZ3 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-annavolgy",
+      "indok": "nincs hasonló név a listákban (legfeljebb 2 betű eltéréssel)",
+      "jeloltek": [],
+      "kozep": [
+        47.68324,
+        19.06086
+      ],
+      "mod": "ismeretlen",
+      "nev": null
+    },
+    {
+      "biztos": false,
+      "eredeti": "Füzespark lakótelep",
+      "forrasok": [
+        {
+          "forras": "2027. évi hulladéknaptár, kommunális, Hétfő",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-fuzespark-lakotelep",
+      "indok": "nincs hasonló név a listákban (legfeljebb 2 betű eltéréssel)",
+      "jeloltek": [],
+      "kozep": null,
+      "mod": "ismeretlen",
+      "nev": null
+    },
+    {
+      "biztos": false,
+      "eredeti": "Kadacsúcs",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, H2/H4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, H2/H4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-kadacsucs",
+      "indok": "nincs hasonló név a listákban (legfeljebb 2 betű eltéréssel)",
+      "jeloltek": [],
+      "kozep": [
+        47.6882,
+        19.07644
+      ],
+      "mod": "ismeretlen",
+      "nev": null
+    },
+    {
+      "biztos": false,
+      "eredeti": "Külterület (Kőhegy)",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, SZ2/SZ4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, SZ2/SZ4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-kulterulet-kohegy",
+      "indok": "nincs hasonló név a listákban (legfeljebb 2 betű eltéréssel)",
+      "jeloltek": [],
+      "kozep": [
+        47.69372,
+        19.0606
+      ],
+      "mod": "ismeretlen",
+      "nev": null
+    },
+    {
+      "biztos": false,
+      "eredeti": "Marx Károly tér",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, K2/K4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, K2/K4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-marx-karoly-ter",
+      "indok": "nincs hasonló név a listákban (legfeljebb 2 betű eltéréssel)",
+      "jeloltek": [],
+      "kozep": [
+        47.67653,
+        19.07644
+      ],
+      "mod": "ismeretlen",
+      "nev": null
+    },
+    {
+      "biztos": false,
+      "eredeti": "Papsziget",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, H2/H4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, H2/H4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-papsziget",
+      "indok": "nincs hasonló név a listákban (legfeljebb 2 betű eltéréssel)",
+      "jeloltek": [],
+      "kozep": [
+        47.6882,
+        19.07644
+      ],
+      "mod": "ismeretlen",
+      "nev": null
+    },
+    {
+      "biztos": false,
+      "eredeti": "Püspöksor utca",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, kommunális, Kedd",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, kommunális, Kedd",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-puspoksor-utca",
+      "indok": "nincs hasonló név a listákban (legfeljebb 2 betű eltéréssel)",
+      "jeloltek": [],
+      "kozep": null,
+      "mod": "ismeretlen",
+      "nev": null
+    },
+    {
+      "biztos": false,
+      "eredeti": "Acél",
+      "forrasok": [
+        {
+          "forras": "2027. évi hulladéknaptár, H1/H3 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-acel",
+      "indok": "hiányzó jelleg; nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Acél utca"
+      ],
+      "kozep": [
+        47.68632,
+        19.06228
+      ],
+      "mod": "jelleg",
+      "nev": "Acél utca"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Ady Endre utca",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 1/2018. (I.22.) önkormányzati rendelete a településkép védelméről",
+          "url": "/dokumentum/hatalyos-2018-01"
+        },
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 23/2019. (VI.14.) önkormányzati rendelete a településkép védelméről szóló 1/2018. (I.22.) önkormányzati rendelet módosításáról",
+          "url": "/dokumentum/rendelet-2019-23"
+        },
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 37/2021. (X. 22.) önkormányzati rendelete a településkép védelméről szóló 1/2018. (I.22.) önkormányzati rendelet módosításáról",
+          "url": "/dokumentum/rendelet-2021-37"
+        }
+      ],
+      "id": "nev-ady-endre-utca",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Ady Endre út"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Ady Endre út"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Ady utca",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 25/2025. (XI.25.) önkormányzati rendelete a közterületek használatáról",
+          "url": "/dokumentum/hatalyos-2025-25"
+        },
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzata Képviselő-testületének 25/2025. (XI. 25.) önkormányzati rendelete a közterületek használatáról",
+          "url": "/dokumentum/rendelet-2025-25"
+        }
+      ],
+      "id": "nev-ady-utca",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Ady Endre út"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Ady Endre út"
+    },
+    {
+      "biztos": false,
+      "eredeti": "Annavölgyi lovastanya",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, SZ1/SZ3 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, SZ1/SZ3 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-annavolgyi-lovastanya",
+      "indok": "hiányzó jelleg; nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Annavölgyi út"
+      ],
+      "kozep": [
+        47.68324,
+        19.06086
+      ],
+      "mod": "jelleg",
+      "nev": "Annavölgyi út"
+    },
+    {
+      "biztos": false,
+      "eredeti": "Attila",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, H1/H3 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, H1/H3 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-attila",
+      "indok": "hiányzó jelleg; nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Attila utca"
+      ],
+      "kozep": [
+        47.6863,
+        19.06224
+      ],
+      "mod": "jelleg",
+      "nev": "Attila utca"
+    },
+    {
+      "biztos": false,
+      "eredeti": "Berkenye utca teteje",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, kommunális, Szerda",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, kommunális, Szerda",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-berkenye-utca-teteje",
+      "indok": "hiányzó jelleg; nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Berkenye köz",
+        "Berkenye utca"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Berkenye köz"
+    },
+    {
+      "biztos": false,
+      "eredeti": "Bükkös patak",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, kommunális, Kedd",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, kommunális, Kedd",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-bukkos-patak",
+      "indok": "hiányzó jelleg; nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Bükkös köz",
+        "Bükkös part",
+        "Bükkös patak köz"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Bükkös köz"
+    },
+    {
+      "biztos": false,
+      "eredeti": "Cinke köz",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, kommunális, Csütörtök",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, kommunális, Csütörtök",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-cinke-koz",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Cinke utca"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Cinke utca"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Cseresznyés utca",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 26/2017. (VII.31.) önkormányzati rendelete Szentendre Építési Szabályzatáról",
+          "url": "/dokumentum/rendelet-2017-26"
+        }
+      ],
+      "id": "nev-cseresznyes-utca",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Cseresznyés út"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Cseresznyés út"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Csiperke köz",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 3/2014 (II.4.) önkormányzati rendelete a hulladékgazdálkodási közszolgáltatásról",
+          "url": "/dokumentum/rendelet-2014-03"
+        },
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 41/2017. (XII.11.) önkormányzati rendelete a hulladékgazdálkodási közszolgáltatásról 2018. január 1. napján lép hatályba!",
+          "url": "/dokumentum/rendelet-2017-41"
+        }
+      ],
+      "id": "nev-csiperke-koz",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Csiperke utca"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Csiperke utca"
+    },
+    {
+      "biztos": false,
+      "eredeti": "Daru piac",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, K2/K4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, K2/K4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-daru-piac",
+      "indok": "hiányzó jelleg; nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Daru-piac tér",
+        "Daru utca"
+      ],
+      "kozep": [
+        47.67653,
+        19.07644
+      ],
+      "mod": "jelleg",
+      "nev": "Daru-piac tér"
+    },
+    {
+      "biztos": false,
+      "eredeti": "Dr. Nagy Lajos sétány",
+      "forrasok": [
+        {
+          "forras": "2027. évi hulladéknaptár, kommunális, Hétfő",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-dr-nagy-lajos-setany",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Dr. Nagy Lajos utca",
+        "Nagy Lajos utca"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Dr. Nagy Lajos utca"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Duna part",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 11/2015. (III.17.) önkormányzati rendelete a közterület-használat rendjének szabályozásáról szóló 13/2005. (IV.15.) Önk. sz. rendelet, valamint az Önkormányzat, az egyházat, a helyi társadalmi és civil szervezetek, valamint alapítványok kapcsolatrendszerének egyes kérdéseiről, és az egységes pályázati támogatási rendszerről szóló 34/2009. (X.26.) Önk. sz. rendelet módosításáról",
+          "url": "/dokumentum/rendelet-2015-11"
+        },
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 26/2017. (VII.31.) önkormányzati rendelete Szentendre Építési Szabályzatáról",
+          "url": "/dokumentum/rendelet-2017-26"
+        },
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzata Képviselő-testületének 22/2023. (VI. 12.) önkormányzati rendelete Szentendre Építési Szabályzatáról szóló 26/2017. (VII. 31.) önkormányzati rendelet módosításáról",
+          "url": "/dokumentum/rendelet-2023-22"
+        }
+      ],
+      "id": "nev-duna-part",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Duna korzó",
+        "Duna parti sétány"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Duna korzó"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Duna utca",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 133/2022. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. „Hulladékszállítás” tárgyú közbeszerzési eljárásának lezárásáról",
+          "url": "/dokumentum/hatarozat-2022-133"
+        }
+      ],
+      "id": "nev-duna-utca",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Duna korzó",
+        "Duna parti sétány"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Duna korzó"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Duna-korzó utca",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 12/2010. (IV. 15.) Önk. sz. rendelete az állattartásról",
+          "url": "/dokumentum/rendelet-2010-12"
+        }
+      ],
+      "id": "nev-duna-korzo-utca",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Duna korzó"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Duna korzó"
+    },
+    {
+      "biztos": false,
+      "eredeti": "Dömörkapu",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, kommunális, Szerda",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, kommunális, Szerda",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-domorkapu",
+      "indok": "hiányzó jelleg; nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Dömörkapu út"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Dömörkapu út"
+    },
+    {
+      "biztos": false,
+      "eredeti": "Egres utca",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, kommunális, Hétfő",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2026. évi hulladéknaptár, kommunális, Csütörtök",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, kommunális, Hétfő",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, kommunális, Csütörtök",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "városi dokumentum: 159/2021. Kt. határozat – Előterjesztés a 11. sz. főút felújításával kapcsolatban az Egres utcai és Rózsa utcai csomópontok fejlesztése érdekében a Településszerkezeti Terv (TSZT) és a Szabályozási Terv (SZT) módosításáról és a beruházás kiemelt fejlesztési területté nyilvánításáról",
+          "url": "/dokumentum/hatarozat-2021-159"
+        },
+        {
+          "forras": "városi dokumentum: 131/2019. Kt. határozat – Előterjesztés a magántulajdonban lévő szentendrei Egres utca 3701 hrsz-ú és az önkormányzati tulajdonú 9167 hrsz-ú (Cseresznyés út 185.) ingatlanok cseréjéről",
+          "url": "/dokumentum/hatarozat-2019-131"
+        },
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 38/2003. (VI.18.) Önk. sz. rendelete az önkormányzat és a lakosság együttműködésében megvalósuló ivóvíz, szennyvíz és csapadékvíz elvezetését szolgáló közműépítésekről és a kapcsolódó hozzájárulásokról",
+          "url": "/dokumentum/hatalyos-2003-38"
+        }
+      ],
+      "id": "nev-egres-utca",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Egres köz",
+        "Egres út"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Egres köz"
+    },
+    {
+      "biztos": false,
+      "eredeti": "Egres utca (belváros)",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, kommunális, Kedd",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, kommunális, Kedd",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-egres-utca-belvaros",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Egres köz",
+        "Egres út"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Egres köz"
+    },
+    {
+      "biztos": false,
+      "eredeti": "Egres utca (belvárosi szakasz)",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, K2/K4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, K2/K4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-egres-utca-belvarosi-szakasz",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Egres köz",
+        "Egres út"
+      ],
+      "kozep": [
+        47.67653,
+        19.07644
+      ],
+      "mod": "jelleg",
+      "nev": "Egres köz"
+    },
+    {
+      "biztos": false,
+      "eredeti": "Egres utca (pismányi szakasz)",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, SZ2/SZ4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, SZ2/SZ4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-egres-utca-pismanyi-szakasz",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Egres köz",
+        "Egres út"
+      ],
+      "kozep": [
+        47.69372,
+        19.0606
+      ],
+      "mod": "jelleg",
+      "nev": "Egres köz"
+    },
+    {
+      "biztos": false,
+      "eredeti": "Felhő köz",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, kommunális, Hétfő",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, kommunális, Hétfő",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-felho-koz",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Felhő utca"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Felhő utca"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Forgách-Szentlászlói út",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 98/2022. Kt. határozat – Előterjesztés az Izbégi csapadékvíz-elvezetés építés kivitelezés tárgyú közbeszerzési eljárás lezárásáról",
+          "url": "/dokumentum/hatarozat-2022-098"
+        }
+      ],
+      "id": "nev-forgach-szentlaszloi-ut",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Forgách utca"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Forgách utca"
+    },
+    {
+      "biztos": false,
+      "eredeti": "Fácán köz",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, H2/H4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, H2/H4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-facan-koz",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Fácán utca"
+      ],
+      "kozep": [
+        47.6882,
+        19.07644
+      ],
+      "mod": "jelleg",
+      "nev": "Fácán utca"
+    },
+    {
+      "biztos": false,
+      "eredeti": "Hamvas Béla Lakótelep",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, kommunális, Hétfő",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-hamvas-bela-lakotelep",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Hamvas Béla utca"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Hamvas Béla utca"
+    },
+    {
+      "biztos": false,
+      "eredeti": "Hamvas Béla lakótelep(előfizetés szerint)",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, kommunális, Péntek",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-hamvas-bela-lakotelep-elofizetes-szerint",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Hamvas Béla utca"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Hamvas Béla utca"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Hunyadi János út",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 79/2019. Kt. határozat – Előterjesztés a V8 wellness részleg és galériakonzol felújítás tárgyú közbeszerzési eljárás lezárásáról",
+          "url": "/dokumentum/hatarozat-2019-079"
+        }
+      ],
+      "id": "nev-hunyadi-janos-ut",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Hunyadi köz",
+        "Hunyadi utca"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Hunyadi köz"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Kopár köz",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 8/2004. (III.1.) Önk. sz. rendelete a települési szilárd hulladékkal kapcsolatos hulladékkezelési helyi közszolgáltatásról",
+          "url": "/dokumentum/rendelet-2004-08"
+        },
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 3/2014 (II.4.) önkormányzati rendelete a hulladékgazdálkodási közszolgáltatásról",
+          "url": "/dokumentum/rendelet-2014-03"
+        },
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 41/2017. (XII.11.) önkormányzati rendelete a hulladékgazdálkodási közszolgáltatásról 2018. január 1. napján lép hatályba!",
+          "url": "/dokumentum/rendelet-2017-41"
+        }
+      ],
+      "id": "nev-kopar-koz",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Kopár utca"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Kopár utca"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Kossuth Lajos út",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 140/2025. Kt. határozat – Előterjesztés Fürj utca és Vasvári Pál utca útépítés, közvilágítás kiépítés és vízelvezetés tárgyú közbeszerzési eljárás lezárásáról",
+          "url": "/dokumentum/hatarozat-2025-140"
+        },
+        {
+          "forras": "városi dokumentum: 16/2023. Kt. határozat – Sürgősségi indítvány a városi intézmények-HÉV kerékpáros összekötése I. ütem tárgyú közbeszerzési eljárás lezárásáról",
+          "url": "/dokumentum/hatarozat-2023-016"
+        }
+      ],
+      "id": "nev-kossuth-lajos-ut",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Kossuth Lajos utca"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Kossuth Lajos utca"
+    },
+    {
+      "biztos": false,
+      "eredeti": "Kálvária utca",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, SZ2/SZ4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, SZ2/SZ4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "városi dokumentum: 149/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés ………….. részletfizetési kérelméről",
+          "url": "/dokumentum/hatarozat-2020-vh-149"
+        },
+        {
+          "forras": "városi dokumentum: 187/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés részletfizetési kérelemről",
+          "url": "/dokumentum/hatarozat-2020-vh-187"
+        }
+      ],
+      "id": "nev-kalvaria-utca",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Kálvária tér",
+        "Kálvária út"
+      ],
+      "kozep": [
+        47.69372,
+        19.0606
+      ],
+      "mod": "jelleg",
+      "nev": "Kálvária tér"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Kánya köz",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 173/2019. Kt. határozat – Előterjesztés az általános iskolák felvételi körzethatárai kijelölésének véleményezéséről",
+          "url": "/dokumentum/hatarozat-2019-173"
+        }
+      ],
+      "id": "nev-kanya-koz",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Kánya utca"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Kánya utca"
+    },
+    {
+      "biztos": false,
+      "eredeti": "Kéki dűlő",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, SZ1/SZ3 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, SZ1/SZ3 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-keki-dulo",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Kéki utca"
+      ],
+      "kozep": [
+        47.68324,
+        19.06086
+      ],
+      "mod": "jelleg",
+      "nev": "Kéki utca"
+    },
+    {
+      "biztos": false,
+      "eredeti": "Kölcsey Ferenc",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, K2/K4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, K2/K4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-kolcsey-ferenc",
+      "indok": "hiányzó jelleg; nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Kölcsey utca"
+      ],
+      "kozep": [
+        47.67653,
+        19.07644
+      ],
+      "mod": "jelleg",
+      "nev": "Kölcsey utca"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Köves köz",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 3/2014 (II.4.) önkormányzati rendelete a hulladékgazdálkodási közszolgáltatásról",
+          "url": "/dokumentum/rendelet-2014-03"
+        },
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 41/2017. (XII.11.) önkormányzati rendelete a hulladékgazdálkodási közszolgáltatásról 2018. január 1. napján lép hatályba!",
+          "url": "/dokumentum/rendelet-2017-41"
+        }
+      ],
+      "id": "nev-koves-koz",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Köves lépcső",
+        "Köves utca"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Köves lépcső"
+    },
+    {
+      "biztos": false,
+      "eredeti": "Kőhegy utca",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, SZ2/SZ4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, SZ2/SZ4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "városi dokumentum: 173/2019. Kt. határozat – Előterjesztés az általános iskolák felvételi körzethatárai kijelölésének véleményezéséről",
+          "url": "/dokumentum/hatarozat-2019-173"
+        }
+      ],
+      "id": "nev-kohegy-utca",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Kőhegy",
+        "Kőhegy lejtő"
+      ],
+      "kozep": [
+        47.69372,
+        19.0606
+      ],
+      "mod": "jelleg",
+      "nev": "Kőhegy"
+    },
+    {
+      "biztos": false,
+      "eredeti": "Kőris köz",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, kommunális, Hétfő",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, H2/H4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, kommunális, Hétfő",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 8/2004. (III.1.) Önk. sz. rendelete a települési szilárd hulladékkal kapcsolatos hulladékkezelési helyi közszolgáltatásról",
+          "url": "/dokumentum/rendelet-2004-08"
+        },
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 3/2014 (II.4.) önkormányzati rendelete a hulladékgazdálkodási közszolgáltatásról",
+          "url": "/dokumentum/rendelet-2014-03"
+        },
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 41/2017. (XII.11.) önkormányzati rendelete a hulladékgazdálkodási közszolgáltatásról 2018. január 1. napján lép hatályba!",
+          "url": "/dokumentum/rendelet-2017-41"
+        }
+      ],
+      "id": "nev-koris-koz",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Kőris utca"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Kőris utca"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Martinovics út",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 15/2006. (IV.28.) Önk. rendelete a belváros parkolási rendjéről és a parkolási díjakról, valamint a védett övezetekbe történő behajtás rendjéről",
+          "url": "/dokumentum/rendelet-2006-15"
+        },
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 23/2007. (IV.13.) Önk. rendelete a város forgalmi és parkolási rendjéről és a parkolási díjakról, a védett és korlátozott övezetekbe történő behajtás rendjéről, valamint a parkoló építés pénzbeli megváltásáról",
+          "url": "/dokumentum/rendelet-2007-23"
+        },
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 30/2007. (VI.15.) Önk. sz. rendelete a belváros parkolási rendjéről és a parkolási díjakról, valamint a védett övezetekbe történő behajtás rendjéről szóló 15/2006. (IV.28.) Önk. sz. rendelet módosításáról",
+          "url": "/dokumentum/rendelet-2007-30"
+        }
+      ],
+      "id": "nev-martinovics-ut",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Martinovics utca"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Martinovics utca"
+    },
+    {
+      "biztos": false,
+      "eredeti": "Meggy utca",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, H2/H4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, H2/H4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-meggy-utca",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Meggy köz"
+      ],
+      "kozep": [
+        47.6882,
+        19.07644
+      ],
+      "mod": "jelleg",
+      "nev": "Meggy köz"
+    },
+    {
+      "biztos": false,
+      "eredeti": "Moha köz",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, H2/H4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, H2/H4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 3/2014 (II.4.) önkormányzati rendelete a hulladékgazdálkodási közszolgáltatásról",
+          "url": "/dokumentum/rendelet-2014-03"
+        },
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 41/2017. (XII.11.) önkormányzati rendelete a hulladékgazdálkodási közszolgáltatásról 2018. január 1. napján lép hatályba!",
+          "url": "/dokumentum/rendelet-2017-41"
+        }
+      ],
+      "id": "nev-moha-koz",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Moha utca"
+      ],
+      "kozep": [
+        47.6882,
+        19.07644
+      ],
+      "mod": "jelleg",
+      "nev": "Moha utca"
+    },
+    {
+      "biztos": false,
+      "eredeti": "Mária",
+      "forrasok": [
+        {
+          "forras": "2027. évi hulladéknaptár, SZ1/SZ3 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-maria",
+      "indok": "hiányzó jelleg; nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Mária utca"
+      ],
+      "kozep": [
+        47.6831,
+        19.06111
+      ],
+      "mod": "jelleg",
+      "nev": "Mária utca"
+    },
+    {
+      "biztos": false,
+      "eredeti": "Napraforgó köz",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, H2/H4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, H2/H4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 8/2004. (III.1.) Önk. sz. rendelete a települési szilárd hulladékkal kapcsolatos hulladékkezelési helyi közszolgáltatásról",
+          "url": "/dokumentum/rendelet-2004-08"
+        },
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 3/2014 (II.4.) önkormányzati rendelete a hulladékgazdálkodási közszolgáltatásról",
+          "url": "/dokumentum/rendelet-2014-03"
+        },
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 41/2017. (XII.11.) önkormányzati rendelete a hulladékgazdálkodási közszolgáltatásról 2018. január 1. napján lép hatályba!",
+          "url": "/dokumentum/rendelet-2017-41"
+        }
+      ],
+      "id": "nev-napraforgo-koz",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Napraforgó utca"
+      ],
+      "kozep": [
+        47.6882,
+        19.07644
+      ],
+      "mod": "jelleg",
+      "nev": "Napraforgó utca"
+    },
+    {
+      "biztos": false,
+      "eredeti": "Otello köz",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, H1/H3 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, H1/H3 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-otello-koz",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Otelló utca"
+      ],
+      "kozep": [
+        47.6863,
+        19.06224
+      ],
+      "mod": "jelleg",
+      "nev": "Otelló utca"
+    },
+    {
+      "biztos": false,
+      "eredeti": "Otelló köz",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, kommunális, Hétfő",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, kommunális, Hétfő",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-otello-koz",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Otelló utca"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Otelló utca"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Papszigeti köz",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 2/2021. (II.01.) önkormányzati rendelete a Szentendre védett és korlátozott forgalmú övezeteibe történő behajtás rendjéről szóló 2/2019. (I.22.) önkormányzati rendelet módosításáról",
+          "url": "/dokumentum/rendelet-2021-02"
+        },
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 2/2019. (I.22.) önkormányzati rendelete Szentendre védett és korlátozott forgalmú övezeteibe történő behajtás rendjéről",
+          "url": "/dokumentum/hatalyos-2019-02"
+        },
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 45/2020. (XI.13.) önkormányzati rendelete a Szentendre védett és korlátozott forgalmú övezeteibe történő behajtás rendjéről szóló 2/2019. (I.22.) önkormányzati rendelet módosításáról",
+          "url": "/dokumentum/rendelet-2020-45"
+        }
+      ],
+      "id": "nev-papszigeti-koz",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Papszigeti út"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Papszigeti út"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Patak sor",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 2/2021. (II.01.) önkormányzati rendelete a Szentendre védett és korlátozott forgalmú övezeteibe történő behajtás rendjéről szóló 2/2019. (I.22.) önkormányzati rendelet módosításáról",
+          "url": "/dokumentum/rendelet-2021-02"
+        },
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 2/2019. (I.22.) önkormányzati rendelete Szentendre védett és korlátozott forgalmú övezeteibe történő behajtás rendjéről",
+          "url": "/dokumentum/hatalyos-2019-02"
+        },
+        {
+          "forras": "városi dokumentum: 173/2019. Kt. határozat – Előterjesztés az általános iskolák felvételi körzethatárai kijelölésének véleményezéséről",
+          "url": "/dokumentum/hatarozat-2019-173"
+        }
+      ],
+      "id": "nev-patak-sor",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Patak köz",
+        "Patak sor utca",
+        "Patak utca"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Patak köz"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Perc utca",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 173/2019. Kt. határozat – Előterjesztés az általános iskolák felvételi körzethatárai kijelölésének véleményezéséről",
+          "url": "/dokumentum/hatarozat-2019-173"
+        }
+      ],
+      "id": "nev-perc-utca",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Perc köz"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Perc köz"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Pomázi utca",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 38/2003. (VI.18.) Önk. sz. rendelete az önkormányzat és a lakosság együttműködésében megvalósuló ivóvíz, szennyvíz és csapadékvíz elvezetését szolgáló közműépítésekről és a kapcsolódó hozzájárulásokról",
+          "url": "/dokumentum/hatalyos-2003-38"
+        },
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 14/2021. (IV. 19.) önkormányzati rendelete az önkormányzat és a lakosság együttműködésében megvalósuló, ivóvíz, szennyvíz, és csapadékvíz elvezetést szolgáló közmű építésekről, és a kapcsolódó hozzájárulásokról szóló 38/2003. (VI.18.) önkormányzati rendelet módosításáról",
+          "url": "/dokumentum/rendelet-2021-14"
+        }
+      ],
+      "id": "nev-pomazi-utca",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Pomázi köz",
+        "Pomázi út"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Pomázi köz"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Radnóti lakótelep",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 34/2005.(X.18.) számú rendelete Szentendre Város zöldfelületeinek használatáról és védelméről",
+          "url": "/dokumentum/rendelet-2005-34"
+        }
+      ],
+      "id": "nev-radnoti-lakotelep",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Radnóti Miklós utca",
+        "Radnóti sétány"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Radnóti Miklós utca"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Radnóti út",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 12/2010. (IV. 15.) Önk. sz. rendelete az állattartásról",
+          "url": "/dokumentum/rendelet-2010-12"
+        }
+      ],
+      "id": "nev-radnoti-ut",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Radnóti Miklós utca",
+        "Radnóti sétány"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Radnóti Miklós utca"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Rákóczi Ferenc út",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 137/2022. Kt. határozat – Sürgősségi indítvány a Városi Szolgáltató Nonprofit Zrt. „Faápolási feladatok ellátása Szentendrén” tárgyú közbeszerzési eljárásának lezárásáról",
+          "url": "/dokumentum/hatarozat-2022-137"
+        },
+        {
+          "forras": "városi dokumentum: 59/2026. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. Faápolási feladatok ellátása tárgyú közbeszerzéséről",
+          "url": "/dokumentum/hatarozat-2026-059"
+        }
+      ],
+      "id": "nev-rakoczi-ferenc-ut",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Rákóczi Ferenc utca"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Rákóczi Ferenc utca"
+    },
+    {
+      "biztos": false,
+      "eredeti": "Réti u./sétány",
+      "forrasok": [
+        {
+          "forras": "2027. évi hulladéknaptár, kommunális, Kedd",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-reti-u-setany",
+      "indok": "hiányzó jelleg; nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Réti sétány",
+        "Réti utca"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Réti sétány"
+    },
+    {
+      "biztos": false,
+      "eredeti": "Római Sánc út",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, H1/H3 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, H1/H3 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 12/2010. (IV. 15.) Önk. sz. rendelete az állattartásról",
+          "url": "/dokumentum/rendelet-2010-12"
+        }
+      ],
+      "id": "nev-romai-sanc-ut",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Római sánc köz",
+        "Római sánc utca"
+      ],
+      "kozep": [
+        47.6863,
+        19.06224
+      ],
+      "mod": "jelleg",
+      "nev": "Római sánc köz"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Római sánc",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 1/2018. (I.22.) önkormányzati rendelete a településkép védelméről",
+          "url": "/dokumentum/hatalyos-2018-01"
+        },
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 29/2018. (XII.17.) önkormányzati rendelete a járművel történő várakozás rendjéről és a várakozási díjakról",
+          "url": "/dokumentum/hatalyos-2018-29"
+        },
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 20/2007. (IV.03.) Önk. sz. rendelete a Castrum és a HÉV területére történő változtatási tilalom elrendeléséről",
+          "url": "/dokumentum/rendelet-2007-20"
+        }
+      ],
+      "id": "nev-romai-sanc",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Római sánc köz",
+        "Római sánc utca",
+        "Római tábor köz"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Római sánc köz"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Rózsa út",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 26/2017. (VII.31.) önkormányzati rendelete Szentendre Építési Szabályzatáról",
+          "url": "/dokumentum/hatalyos-2017-26"
+        },
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 26/2017. (VII.31.) önkormányzati rendelete Szentendre Építési Szabályzatáról",
+          "url": "/dokumentum/rendelet-2017-26"
+        }
+      ],
+      "id": "nev-rozsa-ut",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Rózsa kert",
+        "Rózsa köz",
+        "Rózsa utca"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Rózsa kert"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Rózsakert lakótelep",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 15/2006. (IV.28.) Önk. rendelete a belváros parkolási rendjéről és a parkolási díjakról, valamint a védett övezetekbe történő behajtás rendjéről",
+          "url": "/dokumentum/rendelet-2006-15"
+        }
+      ],
+      "id": "nev-rozsakert-lakotelep",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Rózsakert"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Rózsakert"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Szabadkai út",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 17/2023. (V.3.) önkormányzati rendelete a pénzbeli és természetbeni szociális és gyermekvédelmi ellátásokról",
+          "url": "/dokumentum/hatalyos-2023-17"
+        },
+        {
+          "forras": "városi dokumentum: 1/2020. polgármesteri döntés (veszélyhelyzet) – hulladékudvar bezárása",
+          "url": "/dokumentum/hatarozat-2020-vh-001"
+        },
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzata Képviselő-testületének 17/2023. (IV. 28.) önkormányzati rendelete a pénzbeli és természetbeni szociális és gyermekvédelmi ellátásokról",
+          "url": "/dokumentum/rendelet-2023-17"
+        }
+      ],
+      "id": "nev-szabadkai-ut",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Szabadkai utca"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Szabadkai utca"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Szilfa út",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 8/2004. (III.1.) Önk. sz. rendelete a települési szilárd hulladékkal kapcsolatos hulladékkezelési helyi közszolgáltatásról",
+          "url": "/dokumentum/rendelet-2004-08"
+        },
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 3/2014 (II.4.) önkormányzati rendelete a hulladékgazdálkodási közszolgáltatásról",
+          "url": "/dokumentum/rendelet-2014-03"
+        },
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 41/2017. (XII.11.) önkormányzati rendelete a hulladékgazdálkodási közszolgáltatásról 2018. január 1. napján lép hatályba!",
+          "url": "/dokumentum/rendelet-2017-41"
+        }
+      ],
+      "id": "nev-szilfa-ut",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Szilfa utca"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Szilfa utca"
+    },
+    {
+      "biztos": false,
+      "eredeti": "Szilva fasor",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, SZ2/SZ4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, SZ2/SZ4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 8/2004. (III.1.) Önk. sz. rendelete a települési szilárd hulladékkal kapcsolatos hulladékkezelési helyi közszolgáltatásról",
+          "url": "/dokumentum/rendelet-2004-08"
+        },
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 3/2014 (II.4.) önkormányzati rendelete a hulladékgazdálkodási közszolgáltatásról",
+          "url": "/dokumentum/rendelet-2014-03"
+        },
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 41/2017. (XII.11.) önkormányzati rendelete a hulladékgazdálkodási közszolgáltatásról 2018. január 1. napján lép hatályba!",
+          "url": "/dokumentum/rendelet-2017-41"
+        }
+      ],
+      "id": "nev-szilva-fasor",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Szilva köz"
+      ],
+      "kozep": [
+        47.69372,
+        19.0606
+      ],
+      "mod": "jelleg",
+      "nev": "Szilva köz"
+    },
+    {
+      "biztos": false,
+      "eredeti": "Szilvafa so r",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, kommunális, Szerda",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-szilvafa-so-r",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Szilvafa utca"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Szilvafa utca"
+    },
+    {
+      "biztos": false,
+      "eredeti": "Szilvafa sor",
+      "forrasok": [
+        {
+          "forras": "2027. évi hulladéknaptár, kommunális, Szerda",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-szilvafa-sor",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Szilvafa utca"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Szilvafa utca"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Sztaravoda út",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 26/2017. (VII.31.) önkormányzati rendelete Szentendre Építési Szabályzatáról",
+          "url": "/dokumentum/hatalyos-2017-26"
+        },
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 26/2017. (VII.31.) önkormányzati rendelete Szentendre Építési Szabályzatáról",
+          "url": "/dokumentum/rendelet-2017-26"
+        }
+      ],
+      "id": "nev-sztaravoda-ut",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Sztaravoda"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Sztaravoda"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Tegez út",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 81/2022. Kt. határozat – Előterjesztés az önkormányzat tulajdonában álló, Tegez útnál lévő ingatlanrészek cseréje telek-kiegészítés címén, Szentendre Építési Szabályzata alapján",
+          "url": "/dokumentum/hatarozat-2022-081"
+        }
+      ],
+      "id": "nev-tegez-ut",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Tegez utca"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Tegez utca"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Teátrum tér",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 34/2005.(X.18.) számú rendelete Szentendre Város zöldfelületeinek használatáról és védelméről",
+          "url": "/dokumentum/rendelet-2005-34"
+        }
+      ],
+      "id": "nev-teatrum-ter",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Teátrum utca"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Teátrum utca"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Táltos út",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 82/2020. Kt. határozat – Előterjesztés az Önkormányzat tulajdonában álló, Táltos útnál lévő ingatlanrészek cseréje telek-kiegészítés címén, Szentendre Építési Szabályzata alapján",
+          "url": "/dokumentum/hatarozat-2020-082"
+        }
+      ],
+      "id": "nev-taltos-ut",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Táltos utca"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Táltos utca"
+    },
+    {
+      "biztos": false,
+      "eredeti": "Törökvölgyi utca",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, H2/H4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, H2/H4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-torokvolgyi-utca",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Törökvölgyi köz",
+        "Törökvölgyi út"
+      ],
+      "kozep": [
+        47.6882,
+        19.07644
+      ],
+      "mod": "jelleg",
+      "nev": "Törökvölgyi köz"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Tűzvirág köz",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 173/2019. Kt. határozat – Előterjesztés az általános iskolák felvételi körzethatárai kijelölésének véleményezéséről",
+          "url": "/dokumentum/hatarozat-2019-173"
+        }
+      ],
+      "id": "nev-tuzvirag-koz",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Tűzvirág utca"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Tűzvirág utca"
+    },
+    {
+      "biztos": false,
+      "eredeti": "Vak Bottyán köz",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, K2/K4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, K2/K4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-vak-bottyan-koz",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Vak Bottyán utca"
+      ],
+      "kozep": [
+        47.67653,
+        19.07644
+      ],
+      "mod": "jelleg",
+      "nev": "Vak Bottyán utca"
+    },
+    {
+      "biztos": false,
+      "eredeti": "Varjú utca",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, K2/K4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, K2/K4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-varju-utca",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Varjú köz"
+      ],
+      "kozep": [
+        47.67653,
+        19.07644
+      ],
+      "mod": "jelleg",
+      "nev": "Varjú köz"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Vasvári Pál út",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 117/2020. Kt. határozat – Sürgősségi indítvány a „Szentendre, Vasvári Pál úti tagóvoda tetőcsere” tárgyú beruházás tárgyában",
+          "url": "/dokumentum/hatarozat-2020-117"
+        },
+        {
+          "forras": "városi dokumentum: 137/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés a „Szentendre, Vasvári Pál úti tagóvoda tetőcsere” tárgyú beruházás tárgyában",
+          "url": "/dokumentum/hatarozat-2020-vh-137"
+        },
+        {
+          "forras": "városi dokumentum: 158/2021. Kt. határozat – Előterjesztés a „Szentendre, Vasvári Pál úti tagóvoda tetőcsere” tárgyú beruházás tárgyában",
+          "url": "/dokumentum/hatarozat-2021-158"
+        }
+      ],
+      "id": "nev-vasvari-pal-ut",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Vasvári Pál köz",
+        "Vasvári Pál utca"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Vasvári Pál köz"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Vasvári lakótelep",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 26/2017. (VII.31.) önkormányzati rendelete Szentendre Építési Szabályzatáról",
+          "url": "/dokumentum/rendelet-2017-26"
+        },
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 25/2025. (XI.25.) önkormányzati rendelete a közterületek használatáról",
+          "url": "/dokumentum/hatalyos-2025-25"
+        },
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 34/2005.(X.18.) számú rendelete Szentendre Város zöldfelületeinek használatáról és védelméről",
+          "url": "/dokumentum/rendelet-2005-34"
+        }
+      ],
+      "id": "nev-vasvari-lakotelep",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Vasvári Pál köz",
+        "Vasvári Pál utca"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Vasvári Pál köz"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Vasvári út",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 117/2020. Kt. határozat – Sürgősségi indítvány a „Szentendre, Vasvári Pál úti tagóvoda tetőcsere” tárgyú beruházás tárgyában",
+          "url": "/dokumentum/hatarozat-2020-117"
+        },
+        {
+          "forras": "városi dokumentum: 137/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés a „Szentendre, Vasvári Pál úti tagóvoda tetőcsere” tárgyú beruházás tárgyában",
+          "url": "/dokumentum/hatarozat-2020-vh-137"
+        },
+        {
+          "forras": "városi dokumentum: 158/2021. Kt. határozat – Előterjesztés a „Szentendre, Vasvári Pál úti tagóvoda tetőcsere” tárgyú beruházás tárgyában",
+          "url": "/dokumentum/hatarozat-2021-158"
+        }
+      ],
+      "id": "nev-vasvari-ut",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Vasvári Pál köz",
+        "Vasvári Pál utca"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Vasvári Pál köz"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Vasúti Villasor-Kőzúzó utca",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 127/2023. Kt. határozat – Előterjesztés forgalomszabályozási, közúti fejlesztési kérdésekre vonatkozó javaslatok tárgyában",
+          "url": "/dokumentum/hatarozat-2023-127"
+        }
+      ],
+      "id": "nev-vasuti-villasor-kozuzo-utca",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Vasúti villasor"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Vasúti villasor"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Vezér utca",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 14/2004. (III.12.) Önk. sz. rendelete a változtatási tilalom elrendeléséről szóló, többször módosított 43/2003. (VII.23.) Önk. sz. rendeletének módosításáról",
+          "url": "/dokumentum/rendelet-2004-14"
+        }
+      ],
+      "id": "nev-vezer-utca",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Vezér köz"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Vezér köz"
+    },
+    {
+      "biztos": false,
+      "eredeti": "Áfonya köz",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, K2/K4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, K2/K4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-afonya-koz",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Áfonya utca"
+      ],
+      "kozep": [
+        47.67653,
+        19.07644
+      ],
+      "mod": "jelleg",
+      "nev": "Áfonya utca"
+    },
+    {
+      "biztos": true,
+      "eredeti": "Bem József utca",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, K2/K4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, K2/K4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-bem-jozsef-utca",
+      "indok": "rövid és hosszú alak",
+      "jeloltek": [],
+      "kozep": [
+        47.67653,
+        19.07644
+      ],
+      "mod": "alak",
+      "nev": "Bem utca"
+    },
+    {
+      "biztos": true,
+      "eredeti": "Bessenyei György utca",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, SZ1/SZ3 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, SZ1/SZ3 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-bessenyei-gyorgy-utca",
+      "indok": "rövid és hosszú alak",
+      "jeloltek": [],
+      "kozep": [
+        47.68324,
+        19.06086
+      ],
+      "mod": "alak",
+      "nev": "Bessenyei utca"
+    },
+    {
+      "biztos": true,
+      "eredeti": "Cséby Antal utca",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, kommunális, Csütörtök",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, kommunális, Csütörtök",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-cseby-antal-utca",
+      "indok": "rövid és hosszú alak",
+      "jeloltek": [],
+      "kozep": null,
+      "mod": "alak",
+      "nev": "Dr. Cséby Antal utca"
+    },
+    {
+      "biztos": true,
+      "eredeti": "Hunyadi János utca",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, K2/K4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, K2/K4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-hunyadi-janos-utca",
+      "indok": "rövid és hosszú alak",
+      "jeloltek": [],
+      "kozep": [
+        47.67653,
+        19.07644
+      ],
+      "mod": "alak",
+      "nev": "Hunyadi utca"
+    },
+    {
+      "biztos": true,
+      "eredeti": "Ilosvai Varga I. utca",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, K2/K4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, K2/K4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-ilosvai-varga-i-utca",
+      "indok": "rövidítés kiírva",
+      "jeloltek": [],
+      "kozep": [
+        47.67653,
+        19.07644
+      ],
+      "mod": "alak",
+      "nev": "Ilosvai Varga István utca"
+    },
+    {
+      "biztos": true,
+      "eredeti": "Klapka György utca",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, SZ2/SZ4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, SZ2/SZ4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-klapka-gyorgy-utca",
+      "indok": "rövid és hosszú alak",
+      "jeloltek": [],
+      "kozep": [
+        47.69372,
+        19.0606
+      ],
+      "mod": "alak",
+      "nev": "Klapka utca"
+    },
+    {
+      "biztos": true,
+      "eredeti": "Kölcsey Ferenc utca",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, kommunális, Kedd",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, kommunális, Kedd",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-kolcsey-ferenc-utca",
+      "indok": "rövid és hosszú alak",
+      "jeloltek": [],
+      "kozep": null,
+      "mod": "alak",
+      "nev": "Kölcsey utca"
+    },
+    {
+      "biztos": true,
+      "eredeti": "Ljubojevics utca",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, K1/K3 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, K1/K3 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-ljubojevics-utca",
+      "indok": "rövid és hosszú alak",
+      "jeloltek": [],
+      "kozep": [
+        47.66572,
+        19.06774
+      ],
+      "mod": "alak",
+      "nev": "Ljubojevics Demeter utca"
+    },
+    {
+      "biztos": true,
+      "eredeti": "Martinovics Ignác utca",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, K2/K4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, K2/K4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-martinovics-ignac-utca",
+      "indok": "rövid és hosszú alak",
+      "jeloltek": [],
+      "kozep": [
+        47.67653,
+        19.07644
+      ],
+      "mod": "alak",
+      "nev": "Martinovics utca"
+    },
+    {
+      "biztos": true,
+      "eredeti": "Radnóti Miklós sétány",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, SZ2/SZ4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, SZ2/SZ4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-radnoti-miklos-setany",
+      "indok": "rövid és hosszú alak",
+      "jeloltek": [],
+      "kozep": [
+        47.69372,
+        19.0606
+      ],
+      "mod": "alak",
+      "nev": "Radnóti sétány"
+    },
+    {
+      "biztos": true,
+      "eredeti": "Toldi Miklós utca",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, K2/K4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, K2/K4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-toldi-miklos-utca",
+      "indok": "rövid és hosszú alak",
+      "jeloltek": [],
+      "kozep": [
+        47.67653,
+        19.07644
+      ],
+      "mod": "alak",
+      "nev": "Toldi utca"
+    },
+    {
+      "biztos": true,
+      "eredeti": "Barackis köz",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, K2/K4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, K2/K4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-barackis-koz",
+      "indok": "elütés (1 betű eltérés)",
+      "jeloltek": [
+        "Barackos köz"
+      ],
+      "kozep": [
+        47.67653,
+        19.07644
+      ],
+      "mod": "elires",
+      "nev": "Barackos köz"
+    },
+    {
+      "biztos": true,
+      "eredeti": "Batthyányi utca",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, kommunális, Kedd",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, kommunális, Kedd",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-batthyanyi-utca",
+      "indok": "elütés (1 betű eltérés)",
+      "jeloltek": [
+        "Batthyány utca"
+      ],
+      "kozep": null,
+      "mod": "elires",
+      "nev": "Batthyány utca"
+    },
+    {
+      "biztos": true,
+      "eredeti": "Bokréte utca",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, H1/H3 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, H1/H3 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-bokrete-utca",
+      "indok": "elütés (1 betű eltérés)",
+      "jeloltek": [
+        "Bokréta utca"
+      ],
+      "kozep": [
+        47.6863,
+        19.06224
+      ],
+      "mod": "elires",
+      "nev": "Bokréta utca"
+    },
+    {
+      "biztos": true,
+      "eredeti": "Debreczeni utca",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, H1/H3 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, H1/H3 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-debreczeni-utca",
+      "indok": "elütés (1 betű eltérés)",
+      "jeloltek": [
+        "Debreceni utca"
+      ],
+      "kozep": [
+        47.6863,
+        19.06224
+      ],
+      "mod": "elires",
+      "nev": "Debreceni utca"
+    },
+    {
+      "biztos": true,
+      "eredeti": "Forgács utca",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, SZ1/SZ3 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, SZ1/SZ3 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-forgacs-utca",
+      "indok": "elütés (1 betű eltérés)",
+      "jeloltek": [
+        "Forgách utca",
+        "Forrás utca"
+      ],
+      "kozep": [
+        47.68324,
+        19.06086
+      ],
+      "mod": "elires",
+      "nev": "Forgách utca"
+    },
+    {
+      "biztos": true,
+      "eredeti": "Margeréta utca",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, H2/H4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, H2/H4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-margereta-utca",
+      "indok": "elütés (1 betű eltérés)",
+      "jeloltek": [
+        "Margaréta utca"
+      ],
+      "kozep": [
+        47.6882,
+        19.07644
+      ],
+      "mod": "elires",
+      "nev": "Margaréta utca"
+    },
+    {
+      "biztos": true,
+      "eredeti": "Mukotály utca",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, H1/H3 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, H1/H3 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-mukotaly-utca",
+      "indok": "elütés (1 betű eltérés)",
+      "jeloltek": [
+        "Muskotály utca"
+      ],
+      "kozep": [
+        47.6863,
+        19.06224
+      ],
+      "mod": "elires",
+      "nev": "Muskotály utca"
+    },
+    {
+      "biztos": true,
+      "eredeti": "Móricz Zsigmnd utca",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, K1/K3 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, K1/K3 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-moricz-zsigmnd-utca",
+      "indok": "elütés (1 betű eltérés)",
+      "jeloltek": [
+        "Móricz Zsigmond utca"
+      ],
+      "kozep": [
+        47.66572,
+        19.06774
+      ],
+      "mod": "elires",
+      "nev": "Móricz Zsigmond utca"
+    },
+    {
+      "biztos": true,
+      "eredeti": "Percel Mór utca",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, K1/K3 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, K1/K3 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-percel-mor-utca",
+      "indok": "elütés (1 betű eltérés)",
+      "jeloltek": [
+        "Perczel Mór utca"
+      ],
+      "kozep": [
+        47.66572,
+        19.06774
+      ],
+      "mod": "elires",
+      "nev": "Perczel Mór utca"
+    },
+    {
+      "biztos": true,
+      "eredeti": "Piapcs utca",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, H1/H3 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, H1/H3 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-piapcs-utca",
+      "indok": "elütés (1 betű eltérés)",
+      "jeloltek": [
+        "Pipacs utca"
+      ],
+      "kozep": [
+        47.6863,
+        19.06224
+      ],
+      "mod": "elires",
+      "nev": "Pipacs utca"
+    },
+    {
+      "biztos": true,
+      "eredeti": "Rálóczi Ferenc utca",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, K2/K4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, K2/K4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-raloczi-ferenc-utca",
+      "indok": "elütés (1 betű eltérés)",
+      "jeloltek": [
+        "Rákóczi Ferenc utca"
+      ],
+      "kozep": [
+        47.67653,
+        19.07644
+      ],
+      "mod": "elires",
+      "nev": "Rákóczi Ferenc utca"
+    },
+    {
+      "biztos": true,
+      "eredeti": "Szavas utca",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, kommunális, Szerda",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, kommunális, Szerda",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-szavas-utca",
+      "indok": "elütés (1 betű eltérés)",
+      "jeloltek": [
+        "Szarvas utca",
+        "Szénás utca"
+      ],
+      "kozep": null,
+      "mod": "elires",
+      "nev": "Szarvas utca"
+    },
+    {
+      "biztos": true,
+      "eredeti": "Sztravodai út",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, SZ1/SZ3 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, SZ1/SZ3 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "városi dokumentum: 85/2025. Kt. határozat – Sürgősségi indítvány Dr. Marosvölgyi Ildikó földi hamvainak díszsírhelyben történő elhelyezése",
+          "url": "/dokumentum/hatarozat-2025-085"
+        }
+      ],
+      "id": "nev-sztravodai-ut",
+      "indok": "elütés (1 betű eltérés)",
+      "jeloltek": [
+        "Sztaravodai út"
+      ],
+      "kozep": [
+        47.68324,
+        19.06086
+      ],
+      "mod": "elires",
+      "nev": "Sztaravodai út"
+    },
+    {
+      "biztos": true,
+      "eredeti": "Ungvár utca",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, K1/K3 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, K1/K3 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-ungvar-utca",
+      "indok": "elütés (1 betű eltérés)",
+      "jeloltek": [
+        "Ungvári utca"
+      ],
+      "kozep": [
+        47.66572,
+        19.06774
+      ],
+      "mod": "elires",
+      "nev": "Ungvári utca"
+    },
+    {
+      "biztos": true,
+      "eredeti": "Ábrány Emil utca",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, K2/K4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, K2/K4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-abrany-emil-utca",
+      "indok": "elütés (1 betű eltérés)",
+      "jeloltek": [
+        "Ábrányi Emil utca"
+      ],
+      "kozep": [
+        47.67653,
+        19.07644
+      ],
+      "mod": "elires",
+      "nev": "Ábrányi Emil utca"
+    },
+    {
+      "biztos": true,
+      "eredeti": "Östökös utca",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, SZ1/SZ3 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, SZ1/SZ3 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-ostokos-utca",
+      "indok": "elütés (1 betű eltérés)",
+      "jeloltek": [
+        "Üstökös utca"
+      ],
+      "kozep": [
+        47.68324,
+        19.06086
+      ],
+      "mod": "elires",
+      "nev": "Üstökös utca"
+    },
+    {
+      "biztos": true,
+      "eredeti": "Balázs Árpád út",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, H2/H4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, H2/H4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-balazs-arpad-ut",
+      "indok": "más jelleg (utca, út, köz…)",
+      "jeloltek": [
+        "Balázs Árpád utca"
+      ],
+      "kozep": [
+        47.6882,
+        19.07644
+      ],
+      "mod": "jelleg",
+      "nev": "Balázs Árpád utca"
+    },
+    {
+      "biztos": true,
+      "eredeti": "Dombtető utca",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, SZ2/SZ4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2026. évi hulladéknaptár, kommunális, Szerda",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, SZ2/SZ4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, kommunális, Szerda",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "városi dokumentum: 122/2019. Kt. határozat – Előterjesztés a téli útüzemeltetésről",
+          "url": "/dokumentum/hatarozat-2019-122"
+        }
+      ],
+      "id": "nev-dombteto-utca",
+      "indok": "más jelleg (utca, út, köz…)",
+      "jeloltek": [
+        "Dombtető út"
+      ],
+      "kozep": [
+        47.69372,
+        19.0606
+      ],
+      "mod": "jelleg",
+      "nev": "Dombtető út"
+    },
+    {
+      "biztos": true,
+      "eredeti": "Dózsa György utca",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, K1/K3 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, K1/K3 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-dozsa-gyorgy-utca",
+      "indok": "más jelleg (utca, út, köz…)",
+      "jeloltek": [
+        "Dózsa György út"
+      ],
+      "kozep": [
+        47.66572,
+        19.06774
+      ],
+      "mod": "jelleg",
+      "nev": "Dózsa György út"
+    },
+    {
+      "biztos": true,
+      "eredeti": "Panoráma utca",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, H1/H3 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, H1/H3 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "városi dokumentum: 128/2019. Kt. határozat – Előterjesztés a szentendrei Pálma köz és Panoráma utca telekalakításáról",
+          "url": "/dokumentum/hatarozat-2019-128"
+        },
+        {
+          "forras": "városi dokumentum: 200/2023. Kt. határozat – Előterjesztés telekalakítási eljárásról a Vándor utca 9168-9170, 9172-9174, 9176-9178 helyrajzi számú, Barackos út 6954- 6953/3 helyrajzi számú, Szilfa utca 5890 helyrajzi számú, Panoráma utca 7192, 7196 helyrajzi számú ingatlanok vonatkozásában",
+          "url": "/dokumentum/hatarozat-2023-200"
+        },
+        {
+          "forras": "városi dokumentum: 156/2025. Kt. határozat – Előterjesztés Panoráma utca vízvezeték szolgalmi jog bejegyzésről, 7134 és 7191/3 hrsz",
+          "url": "/dokumentum/hatarozat-2025-156"
+        }
+      ],
+      "id": "nev-panorama-utca",
+      "indok": "más jelleg (utca, út, köz…)",
+      "jeloltek": [
+        "Panoráma út"
+      ],
+      "kozep": [
+        47.6863,
+        19.06224
+      ],
+      "mod": "jelleg",
+      "nev": "Panoráma út"
+    },
+    {
+      "biztos": true,
+      "eredeti": "Páfrány út",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, H1/H3 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, H1/H3 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-pafrany-ut",
+      "indok": "más jelleg (utca, út, köz…)",
+      "jeloltek": [
+        "Páfrány utca"
+      ],
+      "kozep": [
+        47.6863,
+        19.06224
+      ],
+      "mod": "jelleg",
+      "nev": "Páfrány utca"
+    },
+    {
+      "biztos": true,
+      "eredeti": "Toboz út",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, H2/H4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, H2/H4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-toboz-ut",
+      "indok": "más jelleg (utca, út, köz…)",
+      "jeloltek": [
+        "Toboz utca"
+      ],
+      "kozep": [
+        47.6882,
+        19.07644
+      ],
+      "mod": "jelleg",
+      "nev": "Toboz utca"
+    },
+    {
+      "biztos": true,
+      "eredeti": "Apáti Abrakovics utca",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, SZ2/SZ4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, SZ2/SZ4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-apati-abrakovics-utca",
+      "indok": "elírás (Molnár Dániel Ders döntése)",
+      "jeloltek": [],
+      "kozep": [
+        47.69372,
+        19.0606
+      ],
+      "mod": "kezi",
+      "nev": "Apáti Abkarovics Béla utca"
+    },
+    {
+      "biztos": true,
+      "eredeti": "Fürk köz",
+      "forrasok": [
+        {
+          "forras": "2027. évi hulladéknaptár, K1/K3 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-furk-koz",
+      "indok": "elírás (Molnár Dániel Ders döntése)",
+      "jeloltek": [],
+      "kozep": [
+        47.66523,
+        19.06758
+      ],
+      "mod": "kezi",
+      "nev": "Fürj köz"
+    },
+    {
+      "biztos": true,
+      "eredeti": "Füves köz",
+      "forrasok": [
+        {
+          "forras": "2027. évi hulladéknaptár, SZ2/SZ4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "id": "nev-fuves-koz",
+      "indok": "elírás (Molnár Dániel Ders döntése)",
+      "jeloltek": [],
+      "kozep": [
+        47.69363,
+        19.06036
+      ],
+      "mod": "kezi",
+      "nev": "Füzes köz"
+    }
+  ]
+}

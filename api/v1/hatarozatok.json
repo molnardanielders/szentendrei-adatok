@@ -31394,15 +31394,13 @@
     "van_szoveg": false
   },
   {
-    "cim": "227/2008. Kt. határozat – Sürgősségi indítvány magánszemély által 2008. január 22-e és 2008. április 30-a között kötött jogügyletek jóváhagyásáról, a Szentendrei Közművelődési, Kulturális és Városmarketing Közhasznú Társaság alapító okiratának módosításáról és a Szentendre Művészetéért Alapítvány kérelméről",
+    "cim": "227/2008. Kt. határozat – Sürgősségi indítvány Závodszky Zoltán által 2008. január 22-e és 2008. április 30-a között kötött jogügyletek jóváhagyásáról, a Szentendrei Közművelődési, Kulturális és Városmarketing Közhasznú Társaság alapító okiratának módosításáról és a Szentendre Művészetéért Alapítvány kérelméről",
     "datum": "",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2008-as-hatarozatok",
     "id": "hatarozat-2008-227",
     "mellekletek": [
       "https://ph.szentendre.hu/nextcloud/public.php/dav/files/W2jswbFy6oo5amS/227-2008-Melleklet-01-melleklet.pdf"
     ],
-    "nev_dontesre_var": true,
-    "nev_eltakarva": true,
     "szam": "227/2008",
     "temak": [
       "kultúra"
@@ -49057,7 +49055,6 @@
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2010-es-hatarozatok",
     "id": "hatarozat-2010-028",
     "mellekletek": [],
-    "nev_dontesre_var": true,
     "nev_eltakarva": true,
     "szam": "28/2010",
     "temak": [
@@ -49074,7 +49071,6 @@
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2010-es-hatarozatok",
     "id": "hatarozat-2010-029",
     "mellekletek": [],
-    "nev_dontesre_var": true,
     "nev_eltakarva": true,
     "szam": "29/2010",
     "temak": [
@@ -95086,7 +95082,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/001-2018-Hatarozat-Lejart-hat-onkorm-hatarozatok-vegrehajt-2018-01-18.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "2/2018. Kt. határozat – Előterjesztés Településképi arculati kézikönyv és településképi önkormányzati rendelet elfogadásáról",
@@ -95101,7 +95097,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/002-2018-Hatarozat-Telepuleskepi-arculati-kezikonyv-elfogadasa-2018-01-18.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "3/2018. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. folyószámlahitel szerződésének meghosszabbításáról",
@@ -95119,7 +95115,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/003-2018-Hatarozat-VSz-NZrt-folyoszla-hitel-szerz-meghosszabbitas-2018-01-18.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "4/2018. Kt. határozat – Előterjesztés Szentendre Város Egészségügyi Intézményei és a Ferenczy Múzeum Centrum gazdasági szervezeti feladatok ellátásával kapcsolatos munkamegosztás és felelősségvállalás rendjét tartalmazó megállapodásról",
@@ -95137,7 +95133,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/004-2018-Hatarozat-F-M-C-SZEI-gazd-munkamegosztas-megallapodas-2018-01-18.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "5/2018. Kt. határozat – Előterjesztés Szentendre Város Egészségügyi Intézményeinek az Egészséges Budapest Program (továbbiakban EBP) keretében benyújtott pályázata tárgyában",
@@ -95153,7 +95149,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/005-2018-Hatarozat-SZEI-EBP-palyazata-2018-01-18.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "6/2018. Kt. határozat – Előterjesztés Bravos Aréna fejlesztéssel kapcsolatos Telepítési Tanulmánytervről, a településrendezési szerződésről, valamint a kiemelt fejlesztési területté nyilvánításról",
@@ -95172,7 +95168,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/006-2018-Hatarozat-Bravos-Arena-telepitesi-t-tervtel-rend-szerz-kiemelt-fejl-terulette-nyilv-2018-01-18.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "7/2018. Kt. határozat – Előterjesztés az Eurovelo6 kerékpáros útvonal és a VOLÁNBUSZ pályaudvar ideiglenes fejlesztésével kapcsolatos TSZT és SZÉSZ módosítási eljárás partnerségi egyeztetés lezárásának döntés átruházásáról",
@@ -95185,7 +95181,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/007-2018-Hatarozat-Eurovelo6-utvonal-es-a-Volanbusz-pu-partners-egyezt-lez-dontes-atruh-2018-01-18.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "8/2018. Kt. határozat – Előterjesztés Vízisport célú fejlesztés megvalósításáról a Pap-szigeten",
@@ -95202,7 +95198,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/008-2018-Hatarozat-Vizisport-celu-fejlesztes-a-Pap-szigeten-2018-01-18.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "9/2018. Kt. határozat – Előterjesztés az Önkormányzatot megillető elővásárlási joggal történő rendelkezésről a Szentendre 3427/2/A hrsz.-ú ingatlan (természetben a Sztaravodai út elején lévő buszmegállónál található üzlet) vonatkozásában",
@@ -95217,7 +95213,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/009-2018-Hatarozat-Elovas-joggal-torteno-rendelk-3427-2-hrsz-ing-2018-01-18.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "10/2018. Kt. határozat – Előterjesztés a DMRV ZRT-vel kötendő, a Szentendre Kölcsey Ferenc utcát (hrsz.: 2918) és Rákóczi Ferenc utcát (hrsz. 2734/3) érintő közüzemi ivóvízvezeték vonatkozásában, vízvezetési szolgalmi jog létesítése céljából, vezetékjog alapítására vonatkozó megállapodásról",
@@ -95234,7 +95230,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/010-2018-Hatarozat-DMRV-Zrt-vel-ivovizvezetek-megallapodas-2018-01-18.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "11/2018. Kt. határozat – Előterjesztés a Pest Megyei Kormányhivatallal kötött Megállapodás módosításáról a Szentendrei Járási Hivatalnak biztosított helyiségekkel kapcsolatban",
@@ -95247,7 +95243,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/011-2018-Hatarozat-Pest-M-Korm-hivatallal-kotott-megallap-mod-helyisegekkel-kapcs-I-2018-01-18.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "12/2018. Kt. határozat – Előterjesztés a Pest Megyei Kormányhivatallal kötött Megállapodás módosításáról a Szentendrei Járási Hivatalnak biztosított helyiségekkel kapcsolatban",
@@ -95260,7 +95256,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/012-2018-Hatarozat-Pest-M-Korm-hivatallal-kotott-megallap-mod-helyisegekkel-kapcs-II-2018-01-18.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "13/2018. Kt. határozat – Előterjesztés a Kisforrás utca tulajdonviszonyának rendezéséről",
@@ -95273,7 +95269,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/013-2018-Hatarozat-Kisforras-u-tul-viszonyanak-rendezese-2018-01-18.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "14/2018. Kt. határozat – Előterjesztés magánszemély részletfizetési kérelméről",
@@ -95287,7 +95283,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/014-2018-Hatarozat-Pozsonyi-Zs-reszletfizetesi-kerelem-2018-01-18.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "15/2018. Kt. határozat – Előterjesztés a Bercsényi u. 2-4. sz. alatti ingatlanokra kötött építési koncessziós szerződésről",
@@ -95304,7 +95300,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/015-2018-Hatarozat-Bercsenyi-u-2-4-ing-epitesi-koncesszos-szerz-2018-01-18.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "16/2018. Kt. határozat – Előterjesztés a Dunakanyar-Pilis Helyi Termék Szociális Szövetkezetbe történő belépésről",
@@ -95319,7 +95315,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/016-2018-Hatarozat-Dunakanyar-Pilis-Helyi-Termek-Szoc-Szov-belepes-2018-01-18.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "17/2018. Kt. határozat – Előterjesztés a Nemzetiségi Önkormányzatokkal kötött együttműködési megállapodások felülvizsgálatáról",
@@ -95332,7 +95328,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/017-2018-Hatarozat-Nemzetisegi-onkorm-egyuttmuk-megall-felulvizsg-2018-01-18.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "18/2018. Kt. határozat – Előterjesztés az általános iskolák felvételi körzethatárai kijelölésének véleményezéséről",
@@ -95347,7 +95343,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/018-2018-Hatarozat-Alt-isk-felv-korzethatarai-kijelolese-2018-01-18.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "19/2018. Kt. határozat – Előterjesztés az önkormányzati adóhatóság 2018. évi ellenőrzési tervéről",
@@ -95362,7 +95358,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/019-2018-Hatarozat-Onkorm-adohatosagi-ellenorzesi-terve-2018-01-18.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "20/2018. Kt. határozat – Előterjesztés a szentendrei 11-es úton lévő gyalogátkelőhelyek megfelelő megvilágításáról",
@@ -95375,7 +95371,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/020-2018-Hatarozat-Gyalogatkelok-megvilagitasa-11-es-fout-2018-01-18.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "21/2018. Kt. határozat – Előterjesztés a közfinanszírozott formában működő iskola-fogorvosi ellátás egészségügyi szolgáltatójának személyében történt változás miatt módosított és egységes szerkezetbe foglalt feladat-ellátási szerződés tervezetéről",
@@ -95391,7 +95387,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/021-2018-Hatarozat-Iskola-fogorvosi-szerz-mod-Ildenti-Kft-2018-01-18.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "22/2018. Kt. határozat – Előterjesztés Országgyűlési Egyéni Választókerületi Választási Bizottság tagjainak és póttagjainak megválasztásáról",
@@ -95406,7 +95402,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/022-2018-Hatarozat-Orszaggy-Egyeni-Vker-Valasztasi-Biz-megvalasztasa-2018-01-18.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "23/2018. Kt. határozat – Előterjesztés fakár okozta személyi sérülés károsultjával kötendő peren kívüli egyezségről",
@@ -95421,7 +95417,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/023-2018-Hatarozat-Fakar-okozta-szem-ser-karosultjaval-kotendo-peren-kivuli-egyezseg-2018-01-18.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "24/2018. Kt. határozat – Jelentés a lejárt határidejű önkormányzati határozatok végrehajtásáról",
@@ -95434,7 +95430,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/024-2018-Hatarozat-Lejart-hat-onk-hatarozatok-vegrehajt-2018-02-22.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "25/2018. Kt. határozat – Beszámoló a Képviselő-testület mellett működő bizottságok, munkacsoportok 2017. évben végzett munkájáról",
@@ -95454,7 +95450,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/025-2018-Hatarozat-Bizottsagok-munkacsoportok-2017-evi-munkajarol-2018-02-22.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "26/2018. Kt. határozat – Beszámoló az adóbevételek és adóhátralékok 2017. évi alakulásáról",
@@ -95471,7 +95467,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/026-2018-Hatarozat-Adobevet-adohatr-2017-evi-alakulasa-2018-02-22.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "27/2018. Kt. határozat – Sürgősségi indítvány vízisport célú fejlesztés megvalósításáról a Pap-szigeten",
@@ -95486,7 +95482,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/027-2018-Hatarozat-Vizisport-fejl-Pap-sziget-2018-02-22.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "28/2018. Kt. határozat – Sürgősségi indítvány a választások során működő szavazatszámláló bizottságok tagjainak megválasztásáról",
@@ -95501,7 +95497,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/028-2018-Hatarozat-Szavazatszamlalo-Bizottsag-tagjai-2018-02-22.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "29/2018. Kt. határozat – Előterjesztés a gazdasági társaságok 2018. évi üzleti tervének elfogadásáról",
@@ -95516,7 +95512,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/029-2018-Hatarozat-Kult-NKft-uzleti-terve-I-2018-02-22.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "30/2018. Kt. határozat – Előterjesztés a gazdasági társaságok 2018. évi üzleti tervének elfogadásáról",
@@ -95531,7 +95527,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/030-2018-Hatarozat-TDM-NKft-uzleti-terve-II-2018-02-22.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "31/2018. Kt. határozat – Előterjesztés a gazdasági társaságok 2018. évi üzleti tervének elfogadásáról",
@@ -95546,7 +95542,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/031-2018-Hatarozat-Aquapalace-Kft-uzleti-terve-III-2018-02-22.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "32/2018. Kt. határozat – Előterjesztés a gazdasági társaságok 2018. évi üzleti tervének elfogadásáról",
@@ -95561,7 +95557,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/032-2018-Hatarozat-VSZ-NZrt-uzleti-terve-IV-2018-02-22.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "33/2018. Kt. határozat – Előterjesztés Szentendre Város Önkormányzat és a Városi Szolgáltató Nonprofit Zrt. között létrejött vagyonkezelési szerződés elszámolásáról",
@@ -95582,7 +95578,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/033-2018-Hatarozat-VSZ-NZrt-vagyonkez-szerz-elszamolasa-2018-02-22.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "34/2018. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. közszolgáltatási tevékenységének 2017. év II. félévi beszámolójáról",
@@ -95598,7 +95594,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/034-2018-Hatarozat-VSZ-NZrt-Kozszolg-tev-2017-II-felevi-beszamolo-2018-02-22.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "35/2018. Kt. határozat – Előterjesztés a Fővárosi Közterület-fenntartó Zártkörűen Működő Nonprofit Részvénytársaság és a Városi Szolgáltató Nonprofit Zrt. között Pomáz Város hulladékgazdálkodási közszolgáltatásának ellátására kötendő alvállalkozói szerződés jóváhagyásáról",
@@ -95629,7 +95625,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/035-2018-Hatarozat-FKF-Zrt-VSZ-NZrt-Pomaz-hulladek-alvallalk-szerzodes-2018-02-22.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "36/2018. Kt. határozat – Előterjesztés az Önkormányzatot megillető elővásárlási joggal történő rendelkezésről a szentendrei 11173 hrsz.-ú ingatlan (Szentlászlói út 166.) vonatkozásában",
@@ -95644,7 +95640,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/036-2018-Hatarozat-Elov-jog-11173-hrsz-ing-2018-02-22.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "37/2018. Kt. határozat – Előterjesztés a kőhegyi 0184/34 hrsz-ú ingatlan útként használt területének megvásárlásáról",
@@ -95661,7 +95657,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/037-2018-Hatarozat-Kohegyi-0184-34-hrsz-ing-utkent-h-ter-megvasarlasa-2018-02-22.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "38/2018. Kt. határozat – Előterjesztés kivett közút besorolású ingatlan telek-kiegészítésként történő értékesítéséről (11221/1 hrsz. – Kisforrás utca környéke)",
@@ -95676,7 +95672,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/038-2018-Hatarozat-Kivett-kozut-besor-ing-telekkieg-ert-11221-1-hrsz-2018-02-22.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "39/2018. Kt. határozat – Előterjesztés az Alkony utca (7483 hrsz.) SZÉSZ szerinti közterületének rendezéséről",
@@ -95693,7 +95689,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/039-2018-Hatarozat-Alkony-u-SZESZ-kozter-rendezes-7483-hrsz-2018-02-22.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "40/2018. Kt. határozat – Előterjesztés önkormányzati ingatlanok értékesítésre történő kijelöléséről 1. Szentendre 1832 hrsz-ú Péter Pál u. 5/b. sz. alatti ingatlan 2. Szentendre 1866 hrsz-ú és 1867 hrsz-ú Bercsényi u. 2/a. és 4. sz. alatti ingatlanok",
@@ -95708,7 +95704,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/040-2018-Hatarozat-Ing-ert-I-Peter-Pal-u-5-b-1832-hrsz-2018-02-22.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "41/2018. Kt. határozat – Előterjesztés önkormányzati ingatlanok értékesítésre történő kijelöléséről 1. Szentendre 1832 hrsz-ú Péter Pál u. 5/b. sz. alatti ingatlan 2. Szentendre 1866 hrsz-ú és 1867 hrsz-ú Bercsényi u. 2/a. és 4. sz. alatti ingatlanok",
@@ -95723,7 +95719,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/041-2018-Hatarozat-Ing-ert-II-Bercsenyi-u-2-a-es-4-1866-1867-hrsz-2018-02-22.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "42/2018. Kt. határozat – Előterjesztés Szentendre Város Polgármestere szabadságának jóváhagyásáról",
@@ -95736,7 +95732,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/042-2018-Hatarozat-Polgarmester-szabadsaga-2018-02-22.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "43/2018. Kt. határozat – Előterjesztés a Jóléti Munkacsoport tagjainak megbízási díjáról",
@@ -95749,7 +95745,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/043-2018-Hatarozat-Joleti-Munkacsoport-tagjainak-megbizasi-dija-2018-02-22.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "44/2018. Kt. határozat – Előterjesztés a Szentendrei Keresztelő Szent János Plébániával kötendő közfeladat-ellátási megállapodásról",
@@ -95764,7 +95760,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/044-2018-Hatarozat-K-Szt-Janos-Plebania-kozfeladat-ellatasi-megallapodas-2018-02-22.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "45/2018. Kt. határozat – Előterjesztés Szentendre Város Önkormányzata és a Szentendrei Közös Önkormányzati Hivatal közbeszerzési és beszerzési szabályzatáról",
@@ -95781,7 +95777,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/045-2018-Hatarozat-Kozbesz-es-beszerzesi-szabalyzat-2018-02-22.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "46/2018. Kt. határozat – Előterjesztés vízisport célú fejlesztés megvalósításáról a Pap-szigeten",
@@ -95798,7 +95794,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/046-2018-Hatarozat-Vizisport-fejl-Pap-szigeten-2018-03-08.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "47/2018. Kt. határozat – Jelentés a lejárt határidejű önkormányzati határozatok végrehajtásáról",
@@ -95811,7 +95807,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/047-2018-Hatarozat-Lejart-hat-hatarozatok-vegrehajtasa-2018-03-22.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "48/2018. Kt. határozat – Beszámoló a képviselők vagyonnyilatkozat-tételi kötelezettségének ellenőrzéséről",
@@ -95826,7 +95822,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/048-2018-Hatarozat-Kepv-vagyonny-teteli-kot-teljesitese-2018-03-22.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "49/2018. Kt. határozat – Sürgősségi indítvány a Gondozási Központ Szentendre alapító okiratának módosításáról",
@@ -95842,7 +95838,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/049-2018-Hatarozat-Gondozasi-Kp-alap-okirat-mod-2018-03-22.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "50/2018. Kt. határozat – Előterjesztés hulladékgyűjtő jármű beszerzésével kapcsolatos közbeszerzési eljárás indításának engedélyezéséről",
@@ -95857,7 +95853,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/050-2018-Hatarozat-Hull-gyujto-jarmu-kozbesz-inditas-eng-2018-03-22.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "51/2018. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. és a Magyar Távhőszolgáltatók Szakmai Szövetségének közös földgáz beszerzéséről",
@@ -95874,7 +95870,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/051-2018-Hatarozat-VSZ-NZrt-kozos-foldgaz-beszerz-2018-03-22.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "52/2018. Kt. határozat – Előterjesztés a Fővárosi Közterület-fenntartó Zártkörűen Működő Nonprofit Részvénytársaság és a Városi Szolgáltató Nonprofit Zrt. között létrejött alvállalkozói szerződések módosításáról",
@@ -95889,7 +95885,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/052-2018-Hatarozat-FKF-Zrt-es-VSz-NZrt-alvall-szerz-modositas-2017-03-22.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "53/2018. Kt. határozat – Előterjesztés a Szentendre És Térsége TDM Nonprofit Kft. közszolgáltatási tevékenységének 2017. év IV. negyedévi elszámolásáról",
@@ -95907,7 +95903,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/053-2018-Hatarozat-TDM-NKft-kozszolg-tev-2017-IV-n-evi-elszam-2018-03-22.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "54/2018. Kt. határozat – Előterjesztés a TSZT és SZÉSZ módosítás elfogadása az EuroVelo 6 kerékpáros útvonal déli szakasza és az intermodális csomópont területén a VOLÁNBUSZ pályaudvar ideiglenes fejlesztése kapcsán",
@@ -95922,7 +95918,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/054-2018-Hatarozat-TSZT-SZESZ-mod-EV6-kerekpar-ut-es-a-buszpu-ideigl-fejl-2018-03-22.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "55/2018. Kt. határozat – Előterjesztés a Nemzeti Kulturális Alap Örökségvédelem Kollégiuma 207135/82 altéma alatt kiírt „Műemlék és Régészet” című pályázati felhíváson történő indulásról",
@@ -95938,7 +95934,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/055-2018-Hatarozat-NKA-palyazat-Bogdanyi-u-41-2018-03-22.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "56/2018. Kt. határozat – Előterjesztés az 1+1 programról",
@@ -95953,7 +95949,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/056-2018-Hatarozat-11program-paly-felhivas-2018-03-22.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "57/2018. Kt. határozat – Előterjesztés Szentendre, 386/2 hrsz-ú (volt Pirk Park) ingatlan hasznosításának felhagyásáról",
@@ -95968,7 +95964,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/057-2018-Hatarozat-Pirk-Park-ing-haszn-felhagyasa-2018-03-22.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "58/2018. Kt. határozat – Előterjesztés a Szentendre 7280 hrsz-ú (Barackos út) magántulajdonban lévő és a 7100/7 hrsz-ú (Őzláb utca) önkormányzati tulajdonú ingatlanok cseréjéről",
@@ -95983,7 +95979,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/058-2018-Hatarozat-Barackos-ut-Ozlab-u-ing-csereje-2018-03-22.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "59/2018. Kt. határozat – Előterjesztés kivett árok besorolású ingatlan egy részének értékesítéséről (0142 hrsz. – Kőhegy)",
@@ -95998,7 +95994,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/059-2018-Hatarozat-Ing-resz-ertekesites-Kohegy-2018-03-22.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "60/2018. Kt. határozat – Előterjesztés szabályozással terhelt ingatlanrészek térítésmentes önkormányzati tulajdonba vételéről",
@@ -96015,7 +96011,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/060-2018-Hatarozat-Szab-t-ing-reszek-onk-t-vetele-I-2018-03-22.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "61/2018. Kt. határozat – Előterjesztés szabályozással terhelt ingatlanrészek térítésmentes önkormányzati tulajdonba vételéről",
@@ -96030,7 +96026,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/061-2018-Hatarozat-Szab-t-ing-reszek-onk-t-vetele-II-2018-03-22.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "62/2018. Kt. határozat – Előterjesztés szabályozással terhelt ingatlanrészek térítésmentes önkormányzati tulajdonba vételéről",
@@ -96045,7 +96041,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/062-2018-Hatarozat-Szab-t-ing-reszek-onk-t-vetele-III-2018-03-22.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "63/2018. Kt. határozat – Előterjesztés szabályozással terhelt ingatlanrészek térítésmentes önkormányzati tulajdonba vételéről",
@@ -96060,7 +96056,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/063-2018-Hatarozat-Szab-t-ing-reszek-onk-t-vetele-IV-2018-03-22.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "64/2018. Kt. határozat – Előterjesztés a Dömörkapui ingatlanok földhaszonbérletbe adásáról",
@@ -96075,7 +96071,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/064-2018-Hatarozat-Domorkapui-ing-foldhaszonberlet-2018-03-22.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "65/2018. Kt. határozat – Előterjesztés a Péter Pál utca 6/a sz. alatti 44 m2 alapterületű lakás lakásállományból való törléséről, és a Dunaparti Művelődési Házhoz történő csatolásáról",
@@ -96090,7 +96086,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/065-2018-Hatarozat-Peter-P-u-lakas-DMH-hoz-csatolasa-2018-03-22.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "66/2018. Kt. határozat – Előterjesztés az osztatlan közös tulajdonban álló szentendrei 11173 hrsz.-ú ingatlan (Szentlászlói út 166.) használatának megosztásáról szóló szerződés jóváhagyásáról",
@@ -96105,7 +96101,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/066-2018-Hatarozat-Szentlaszloi-ut-166-ing-haszn-megoszt-szerzodes-2018-03-22.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "67/2018. Kt. határozat – Előterjesztés a 402/23 hrsz-ú közforgalom elől el nem zárt magánút elnevezéséről",
@@ -96120,11 +96116,11 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/067-2018-Hatarozat-Villasor-koz-elnevezes-402-23-hrsz-2018-03-22.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "68/2018. Kt. határozat – Előterjesztés Budapest Főváros III. Kerület, Óbuda-Békásmegyer Önkormányzata és Szentendre Város Önkormányzat között Gyermekek Átmeneti Otthonában nyújtott ellátás biztosítására 2009. április 30. napján kötött megállapodás módosításáról",
-    "datum": "",
+    "datum": "2018-03-22",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2018-as-hatarozatok",
     "id": "hatarozat-2018-068",
     "mellekletek": [
@@ -96135,7 +96131,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Y48pXfNAoTTcQ7x/068-2018-Hatarozat-Gyermekek-Atmeneti-Otthona-megallap-mod-2018-03-22-1.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "69/2018. Kt. határozat – Előterjesztés a Vujicsics Tihamér Alapfokú Művészeti Iskola intézményi átszervezésének véleményezéséről",
@@ -98711,7 +98707,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/001-2019-Hatarozat-Lejart-h-onkorm-hat-vegrehajt-2019-01-17.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "2/2019. Kt. határozat – Sürgősségi indítvány az általános iskolák felvételi körzethatárai kijelölésének véleményezéséről",
@@ -98726,7 +98722,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/002-2019-Hatarozat-Alt-isk-felveteli-korzethatarai-2019-01-17.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "3/2019. Kt. határozat – Előterjesztés egyes önkormányzati rendeletek módosításáról",
@@ -98739,7 +98735,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/003-2019-Hatarozat-SZMSZ-mod-2019-01-17.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "4/2019. Kt. határozat – Előterjesztés településképi és településrendezési eszközök korrekciós eljárásainak megindításáról",
@@ -98754,7 +98750,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/004-2019-Hatarozat-T-kepi-t-rend-eszk-korr-elj-megind-I-2019-01-17.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "5/2019. Kt. határozat – Előterjesztés településképi és településrendezési eszközök korrekciós eljárásainak megindításáról",
@@ -98769,7 +98765,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/005-2019-Hatarozat-T-kepi-t-rend-eszk-korr-elj-megind-II-2019-01-17.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "6/2019. Kt. határozat – Előterjesztés a Szentendre, Izbég-Csicserkó városrészben lévő 0188/73 és 0188/30 hrsz-ú ingatlanok belterületi besorolásához szükséges feltételek meghatározásáról",
@@ -98786,7 +98782,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/006-2019-Hatarozat-Izbeg-Csicserko-ingatlanok-belter-feltetelek-meghat-2019-01-17.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "7/2019. Kt. határozat – Előterjesztés a „Települések felszíni csapadékvíz-elvezető létesítményeinek fejlesztése, a települési vízgazdálkodás korszerűsítésének támogatása Pest megye területén (PM_CSAPVIZGAZD_2018)” című pályázat tárgyában",
@@ -98801,7 +98797,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/007-2019-Hatarozat-Csapadekvizelv-palyazat-2019-01-17.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "8/2019. Kt. határozat – Előterjesztés a 2018-ban megindított közbeszerzési eljárások eredményeképpen megkötendő szerződésekről",
@@ -98816,7 +98812,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/008-2019-Hatarozat-Kozbesz-elj-eredm-kotendo-szerzodesek-2019-01-17.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "9/2019. Kt. határozat – Előterjesztés a közérdekű célból kiírt lakásbérleti pályázatok eredményéről",
@@ -98824,6 +98820,7 @@
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2019-es-hatarozatok",
     "id": "hatarozat-2019-009",
     "mellekletek": [],
+    "nev_eltakarva": true,
     "szam": "9/2019",
     "temak": [
       "ingatlan",
@@ -98832,7 +98829,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/009-2019-Hatarozat-Kozerd-lakasberl-palyazatok-eredm-I-2019-01-19.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "10/2019. Kt. határozat – Előterjesztés a közérdekű célból kiírt lakásbérleti pályázatok eredményéről",
@@ -98848,7 +98845,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/010-2019-Hatarozat-Kozerd-lakasberl-palyazatok-eredm-II-2319-hrsz-2019-01-19.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "11/2019. Kt. határozat – Előterjesztés a közérdekű célból kiírt lakásbérleti pályázatok eredményéről",
@@ -98864,7 +98861,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/011-2019-Hatarozat-Kozerd-lakasberl-palyazatok-eredm-III-8634-3-A-70-hrsz-2019-01-19.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "12/2019. Kt. határozat – Előterjesztés a közérdekű célból kiírt lakásbérleti pályázatok eredményéről",
@@ -98880,7 +98877,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/012-2019-Hatarozat-Kozerd-lakasberl-palyazatok-eredm-IV-2346-hrsz-2019-01-19.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "13/2019. Kt. határozat – Előterjesztés tulajdonosi hozzájárulás megadásáról Wi-Fi hálózat kialakítása érdekében (Templomdombi Általános Iskola, Szentendrei II. Rákóczi F. Általános Iskola és Gimnázium)",
@@ -98897,7 +98894,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/013-2019-Hatarozat-WiFi-halozat-kialakitas-2019-01-18.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "14/2019. Kt. határozat – Előterjesztés Szentendre Város Vízkorlátozási Intézkedési Tervének jóváhagyásáról",
@@ -98912,7 +98909,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/014-2019-Hatarozat-Vizkorlatozasi-Int-Terv-2019-01-17.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "15/2019. Kt. határozat – Előterjesztés a Nemzetiségi Önkormányzatokkal kötött együttműködési megállapodások felülvizsgálatáról",
@@ -98925,7 +98922,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/015-2019-Hatarozat-Nemzetisegi-onk-egyuttmuk-megall-felulvizsg-2019-01-17.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "16/2019. Kt. határozat – Előterjesztés az önkormányzati adóhatóság 2019. évi ellenőrzési tervéről",
@@ -98940,7 +98937,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/016-2019-Hatarozat-Onkorm-adohatosag-ell-terv-2019-01-17.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "17/2019. Kt. határozat – Jelentés a lejárt határidejű önkormányzati határozatok végrehajtásáról",
@@ -98953,7 +98950,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/017-2019-Hatarozat-Lejart-h-onkorm-hatarozatok-vegrehajt-2019-02-21.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "18/2019. Kt. határozat – Beszámoló a Képviselő-testület mellett működő bizottságok, munkacsoportok 2018. évben végzett munkájáról",
@@ -98972,7 +98969,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/018-2019-Hatarozat-Bizottsagok-2018-evi-munkaja-2019-02-21.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "19/2019. Kt. határozat – Beszámoló az adóbevételek és adóhátralékok 2018. évi alakulásáról",
@@ -98989,7 +98986,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/019-2019-Hatarozat-Adobev-es-adohatr-2018-evi-alakulasa-2019-02-21.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "20/2019. Kt. határozat – Előterjesztés a gazdasági társaságok 2019. évi üzleti tervének elfogadásáról",
@@ -99004,7 +99001,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/020-2019-Hatarozat-Gazd-tarsasagok-2019-evi-uzleti-terve-I-2019-02-21.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "21/2019. Kt. határozat – Előterjesztés a gazdasági társaságok 2019. évi üzleti tervének elfogadásáról",
@@ -99019,7 +99016,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/021-2019-Hatarozat-Gazd-tarsasagok-2019-evi-uzleti-terve-II-2019-02-21.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "22/2019. Kt. határozat – Előterjesztés a gazdasági társaságok 2019. évi üzleti tervének elfogadásáról",
@@ -99034,7 +99031,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/022-2019-Hatarozat-Gazd-tarsasagok-2019-evi-uzleti-terv-III-2019-02-21.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "23/2019. Kt. határozat – Előterjesztés a gazdasági társaságok 2019. évi üzleti tervének elfogadásáról",
@@ -99049,7 +99046,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/023-2019-Hatarozat-Gazd-tarsasagok-2019-evi-uzleti-terve-IV-2019-02-21.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "24/2019. Kt. határozat – Előterjesztés TSZT és SZÉSZ módosítás elfogadása a hullámtéri településközponti vegyes besorolású Duna korzó (Dózsa György út) 25/2 hrsz-ú ingatlan és környezetének fejlesztése kapcsán",
@@ -99066,7 +99063,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/024-2019-Hatarozat-TSZT-SZESZ-mod-Duna-korzo-25-2-hrsz-ing-2019-02-21.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "25/2019. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. közszolgáltatási tevékenységének 2018. év I-II. félévi beszámolójáról",
@@ -99082,7 +99079,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/025-2019-Hatarozat-VSZ-NZrt-kozszolg-tev-2018-evi-elszamolas-2019-02-21.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "26/2019. Kt. határozat – Előterjesztés Szentendre Város Önkormányzat és a Városi Szolgáltató Nonprofit Zrt. között létrejött vagyonkezelési szerződések 2018. évi elszámolásáról",
@@ -99104,7 +99101,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/026-2019-Hatarozat-VSZ-NZrt-vagyonkez-szerz-2018-evi-elszamolas-2019-02-21.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "27/2019. Kt. határozat – Előterjesztés önkormányzati tulajdonú ingatlanok telek-kiegészítésként történő értékesítéséről",
@@ -99119,7 +99116,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/027-2019-Hatarozat-Ing-telekkieg-ert-I-9360-12-hrsz-2019-02-21.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "28/2019. Kt. határozat – Előterjesztés önkormányzati tulajdonú ingatlanok telek-kiegészítésként történő értékesítéséről",
@@ -99136,7 +99133,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/028-2019-Hatarozat-Ing-telekkieg-ert-II-10113-hrsz-2019-02-21.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "29/2019. Kt. határozat – Előterjesztés a Görög utca 6. szám alatt lévő emeleti helyiség hasznosítása, kulturális céllal történő pályáztatása",
@@ -99151,7 +99148,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/029-2019-Hatarozat-Gorog-u-6-palyaztatas-2019-02-21.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "30/2019. Kt. határozat – Előterjesztés a 10/6 hrsz-ú ingatlan esetében az EuroVelo 6 Budapest-Szentendre közötti kerékpárút megvalósításához szükséges rálépési engedély megadásáról",
@@ -99168,7 +99165,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/030-2019-Hatarozat-EuroVelo6-ralepesi-eng-10-6hrsz-2019-02-21.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "31/2019. Kt. határozat – Előterjesztés a Kerékpárutak létesítésének, felújításának, korszerűsítésének támogatása Pest megye területén PM_KEREKPARUT_2018 kódú pályázati felhívásról",
@@ -99183,7 +99180,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/031-2019-Hatarozat-PM-Kerekparut-palyazat-2019-02-21.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "32/2019. Kt. határozat – Előterjesztés az 1+1 programról",
@@ -99202,7 +99199,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/032-2019-Hatarozat-11-program-2019-02-21.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "33/2019. Kt. határozat – Előterjesztés a 2019. éves összesített Közbeszerzési Terv elfogadásáról",
@@ -99219,7 +99216,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/033-2019-Hatarozat-Ossz-kozbesz-terv-2019-02-21.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "34/2019. Kt. határozat – Előterjesztés a Gondozási Központ Szentendre intézményvezetője illetményének emeléséről",
@@ -99234,7 +99231,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/034-2019-Hatarozat-Gond-kp-vezeto-illetmenyemeles-2019-02-21.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "35/2019. Kt. határozat – Előterjesztés Szentendre Város Polgármestere szabadságának jóváhagyásáról",
@@ -99247,7 +99244,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/035-2019-Hatarozat-Polgarmester-szabadsaga-2019-02-21.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "36/2019. Kt. határozat – Jelentés a lejárt határidejű önkormányzati határozatok végrehajtásáról",
@@ -99260,7 +99257,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/036-2019-Hatarozat-Lejart-h-hatarozatok-vegrehajt-2019-03-14.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "37/2019. Kt. határozat – Beszámoló a képviselők vagyonnyilatkozat-tételi kötelezettségének ellenőrzéséről",
@@ -99275,7 +99272,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/037-2019-Hatarozat-Kepv-vagyonny-teteli-kot-telj-2019-03-14.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "38/2019. Kt. határozat – Előterjesztés a szentendrei 2413 hrsz-ú, kivett lakóház és udvar megjelölésű, természetben a Bajcsy-Zsilinszky utca 6. szám alatt fekvő, osztatlan közös tulajdon 14/200 hányadára vonatkozó elővásárlási joggal történő rendelkezésről",
@@ -99290,7 +99287,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/038-2019-Hatarozat-Bajcsy-u-6-elovas-joggal-rendelk-2019-03-14.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "39/2019. Kt. határozat – Előterjesztés a 6757/1 hrsz-ú ingatlan értékesítésére kiírt pályázat eredményének kihirdetéséről",
@@ -99306,7 +99303,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/039-2019-Hatarozat-6757-1-hrsz-ing-paly-eredm-2019-03-14.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "40/2019. Kt. határozat – Előterjesztés a 2019. éves összesített Közbeszerzési Tervekről",
@@ -99321,7 +99318,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/040-2019-Hatarozat-Postas-strand-kozbesz-I-2019-03-14.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "41/2019. Kt. határozat – Előterjesztés a 2019. éves összesített Közbeszerzési Tervekről",
@@ -99336,7 +99333,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/041-2019-Hatarozat-SZEI-eszkozfejl-kozbesz-II-2019-03-14.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "42/2019. Kt. határozat – Előterjesztés a 2019. éves összesített Közbeszerzési Tervekről",
@@ -99353,7 +99350,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/042-2019-Hatarozat-VSz-NZrt-Kozbesz-Terv-III-2019-03-14.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "43/2019. Kt. határozat – Előterjesztés a Szentendrei Rendészeti Igazgatóság elhelyezéséről, valamint az Alapító Okiratának módosításáról",
@@ -99366,7 +99363,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/043-2019-Hatarozat-SZERI-elhelyezese-I-2019-03-14.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "44/2019. Kt. határozat – Előterjesztés a Szentendrei Rendészeti Igazgatóság elhelyezéséről, valamint az Alapító Okiratának módosításáról",
@@ -99382,7 +99379,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/044-2019-Hatarozat-SZERI-II-Alapito-Okirat-mod-2019-03-14.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "45/2019. Kt. határozat – Előterjesztés Szentendre Város Helyi Esélyegyenlőségi Programjának lezárásáról",
@@ -99397,7 +99394,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/045-2019-Hatarozat-Helyi-Eselyegyenlosegi-Program-2019-03-14.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "46/2019. Kt. határozat – Előterjesztés a Szentendrei II. Rákóczi Ferenc Általános Iskola és Gimnázium és a Vujicsics Tihamér Alapfokú Művészeti Iskola intézményi átszervezésének véleményezéséről",
@@ -99413,11 +99410,11 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/046-2019-Hatarozat-II-Rakoczi-Alt-Isk-es-Gimn-int-atszerv-vel-I-2019-03-14.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "47/2019. Kt. határozat – Előterjesztés a Szentendrei II. Rákóczi Ferenc Általános Iskola és Gimnázium és a Vujicsics Tihamér Alapfokú Művészeti Iskola intézményi átszervezésének véleményezéséről",
-    "datum": "",
+    "datum": "2019-03-14",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2019-es-hatarozatok",
     "id": "hatarozat-2019-047",
     "mellekletek": [],
@@ -99429,7 +99426,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/047-2019-Hatarozat-V-T-Zeneiskola-int-atszerv-vel-II-2019-03-14-2.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "48/2019. Kt. határozat – Előterjesztés Szentendre Város Önkormányzat Képviselő-testületének a háziorvosi körzetek meghatározásáról szóló 18/2002. (VI. 30.) Önk. sz. rendelet 2. sz. melléklete szerinti I. körzet gyermek háziorvosi feladat-ellátás változtatásáról",
@@ -99444,7 +99441,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/048-2019-Hatarozat-I-korzet-gyermek-haziorvosi-ellatas-valtoztatasa-2019-03-14.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "49/2019. Kt. határozat – Előterjesztés a környezettudatos és takarékos lakossági hulladékgyűjtés ösztönzéséről",
@@ -99457,7 +99454,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/049-2019-Hatarozat-Korny-tudatos-tak-lak-hulladekgy-2019-03-28.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "50/2019. Kt. határozat – Jelentés a lejárt határidejű önkormányzati határozatok végrehajtásáról",
@@ -99470,7 +99467,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/050-2019-Hatarozat-Lejart-hat-onkorm-h-vegreh-2019-04-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "51/2019. Kt. határozat – Előterjesztés a Szentendre és Térsége TDM Nonprofit Kft. közszolgáltatási tevékenységének 2018. évi elszámolásáról",
@@ -99488,7 +99485,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/051-2019-Hatarozat-TDM-kozszolg-elszamolas-2019-04-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "52/2019. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. és a Magyar Távhőszolgáltatók Szakmai Szövetségének közös földgáz beszerzéséről",
@@ -99505,7 +99502,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/052-2019-Hatarozat-VSz-NZrt-Mataszsz-foldgaz-beszerz-2019-04-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "53/2019. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. üzemanyag beszerzéséről",
@@ -99521,7 +99518,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/053-2019-Hatarozat-VSz-NZrt-uzemanyag-beszerzes-2019-04-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "54/2019. Kt. határozat – Előterjesztés a Szentendrei Kulturális Központ Nonprofit Kft-vel kötött közművelődési megállapodás módosításáról",
@@ -99537,7 +99534,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/054-2019-Hatarozat-Kult-NKft-kozmuv-megall-mod-2019-04-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "55/2019. Kt. határozat – Előterjesztés a szentendrei 4819 hrsz-ú és 4820 hrsz-ú természetben az Ady Endre úton és a Tulipán utcában található szomszédos ingatlanok elővásárlási joggal történő rendelkezésről",
@@ -99552,7 +99549,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/055-2019-Hatarozat-Ady-ut-Tulipan-u-ing-elov-j-rendelk-2019-04-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "56/2019. Kt. határozat – Előterjesztés önkormányzati tulajdonú ingatlanrész értékesítéséről",
@@ -99567,7 +99564,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/056-2019-Hatarozat-Onkorm-ing-resz-ertekesites-9342-15-hrsz-2019-04-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "57/2019. Kt. határozat – Előterjesztés a szentendrei 87 hrsz-ú ingatlan egy részének telek-kiegészítésként történő értékesítéséről",
@@ -99582,7 +99579,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/057-2019-Hatarozat-Ing-telekkieg-ertekesites-87-hrsz-2019-04-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "58/2019. Kt. határozat – Előterjesztés használatra alkalmatlan bérlakások lakásállományból történő kivonásáról",
@@ -99597,7 +99594,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/058-2019-Hatarozat-Alkotmany-u-1-lakasall-kivon-I-2284-hrsz-2019-04-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "59/2019. Kt. határozat – Előterjesztés használatra alkalmatlan bérlakások lakásállományból történő kivonásáról",
@@ -99612,7 +99609,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/059-2019-Hatarozat-Alkotmany-u-6-lakasall-kivon-II-2300-hrsz-2019-04-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "60/2019. Kt. határozat – Előterjesztés használatra alkalmatlan bérlakások lakásállományból történő kivonásáról",
@@ -99627,7 +99624,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/060-2019-Hatarozat-Kossuth-u-4-lakasall-kivon-III-987-hrsz-2019-04-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "61/2019. Kt. határozat – Előterjesztés használatra alkalmatlan bérlakások lakásállományból történő kivonásáról",
@@ -99642,7 +99639,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/061-2019-Hatarozat-Dumtsa-u-20-lakasall-kivon-IV-1808-hrsz-2019-04-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "62/2019. Kt. határozat – Előterjesztés a Szentendre, Kőzúzó utcai Sporttelep fejlesztései tárgyában",
@@ -99657,7 +99654,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/062-2019-Hatarozat-Kozuzo-u-sporttelep-fejlesztes-2019-04-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "63/2019. Kt. határozat – Előterjesztés FMC részére tulajdonosi hozzájárulás az Ámos Imre – Anna Margit Múzeum homlokzati felújításához, NKA pályázathoz tárgyában",
@@ -99673,7 +99670,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/063-2019-Hatarozat-FMC-nek-tul-hozzajar-NKA-palyazat-Amos-Anna-Muzem-2019-04-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "64/2019. Kt. határozat – Előterjesztés a szentendrei Postás szabadstrand-fejlesztés tárgyú közbeszerzési eljárást lezáró döntés átruházásáról",
@@ -99688,7 +99685,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/064-2019-Hatarozat-Postas-stand-kozbesz-dontes-atruh-I-2019-04-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "65/2019. Kt. határozat – Előterjesztés a Duna korzó, Templomdomb tervezés tárgyú közbeszerzési eljárást lezáró döntés átruházásáról",
@@ -99703,7 +99700,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/065-2019-Hatarozat-Dunakorzo-Templomdomb-kozbesz-dontes-atruh-II-2019-04-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "66/2019. Kt. határozat – Előterjesztés Országos Görpark Programon történő indulásról",
@@ -99718,7 +99715,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/066-2019-Hatarozat-Orszagos-Gorpark-Program-ind-2019-04-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "67/2019. Kt. határozat – Előterjesztés a Szentendrei Járásbíróságra bírósági ülnökök megválasztásáról",
@@ -99731,7 +99728,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/067-2019-Hatarozat-Sz-Jarasbirosagra-ulnokok-valasztasa-2019-04-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "68/2019. Kt. határozat – Előterjesztés Szentendre Város Pedagógiai díj adományozásáról",
@@ -99744,7 +99741,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/068-2019-Hatarozat-Szentendre-Varos-Pedagogiai-Dij-2019-04-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "69/2019. Kt. határozat – Jelentés a lejárt határidejű önkormányzati határozatok végrehajtásáról",
@@ -99757,7 +99754,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/069-2019-Hatarozat-Lejart-h-onkorm-hat-vegrehajtasa-2019-05-16.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "70/2019. Kt. határozat – Beszámoló a belső ellenőrzés 2018. évi tapasztalatairól",
@@ -99777,7 +99774,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/070-2019-Hatarozat-Belso-ell-2018-evi-tapasztalatai-2019-05-16.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "71/2019. Kt. határozat – Előterjesztés a személyes gondoskodás körébe tartozó szociális és gyermekjóléti ellátásokról, valamint a fizetendő térítési díjakról szóló 10/2018. (IV.23.) önkormányzati rendeletben foglalt térítési díjak felülvizsgálatáról",
@@ -99792,7 +99789,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/071-2019-Hatarozat-Szoc-gy-joleti-teritesi-dijak-felulvizsg-2019-05-16.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "72/2019. Kt. határozat – Előterjesztés a gazdasági társaságok 2018. évre szóló számviteli törvény szerinti mérleg- és eredménybeszámolójáról",
@@ -99805,7 +99802,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/072-2019-Hatarozat-Kult-NKft-2018-evi-szamv-beszam-I-2019-05-16.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "73/2019. Kt. határozat – Előterjesztés a gazdasági társaságok 2018. évre szóló számviteli törvény szerinti mérleg- és eredménybeszámolójáról",
@@ -99818,7 +99815,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/073-2019-Hatarozat-TDM-NKft-2018-evi-szamv-beszam-II-2019-05-16.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "74/2019. Kt. határozat – Előterjesztés a gazdasági társaságok 2018. évre szóló számviteli törvény szerinti mérleg- és eredménybeszámolójáról",
@@ -99831,7 +99828,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/074-2019-Hatarozat-VSz-NZrt-2018-evi-szamv-beszam-III-2019-05-16.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "75/2019. Kt. határozat – Előterjesztés a gazdasági társaságok 2018. évre szóló számviteli törvény szerinti mérleg- és eredménybeszámolójáról",
@@ -99844,7 +99841,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/075-2019-Hatarozat-Aquapalace-Kft-2018-evi-szamv-beszam-IV-2019-05-16.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "76/2019. Kt. határozat – Előterjesztés a gazdasági társaságok 2018. évre szóló számviteli törvény szerinti mérleg- és eredménybeszámolójáról",
@@ -99859,7 +99856,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/076-2019-Hatarozat-Pirk-NKft-2018-evi-szamv-beszam-V-2019-05-16.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "77/2019. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt., az AQUAPALACE Kereskedelmi és Szolgáltató Kft., a Szentendrei Kulturális Központ Nonprofit Kft. és a Szentendre és Térsége TDM Nonprofit Kft. könyvvizsgálójának megválasztásáról",
@@ -99878,7 +99875,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/077-2019-Hatarozat-Gazd-tarsasagok-konyvvizsgalojanak-megvalasztasa-2019-05-16.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "78/2019. Kt. határozat – Előterjesztés Szentendre Város Önkormányzat és a Szentendre és Térsége TDM Nonprofit Kft. között létrejött közszolgáltatási szerződés módosításáról",
@@ -99894,7 +99891,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/078-2019-Hatarozat-TDM-NKft-kozszolg-szerz-mod-m-wc-2019-05-16.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "79/2019. Kt. határozat – Előterjesztés a V8 wellness részleg és galériakonzol felújítás tárgyú közbeszerzési eljárás lezárásáról",
@@ -99909,7 +99906,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/079-2019-Hatarozat-V8-wellnes-galeriakonzol-kozbesz-lezaras-2019-05-16.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "80/2019. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. közbeszerzéseiben döntés átruházásáról",
@@ -99925,7 +99922,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/080-2019-Hatarozat-VSz-NZrt-kozbesz-dontes-atruh-2019-05-16.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "81/2019. Kt. határozat – Előterjesztés az „Önkormányzati feladatellátást szolgáló fejlesztések támogatása” című pályázat tárgyában",
@@ -99940,7 +99937,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/081-2019-Hatarozat-Onkorm-f-ellatast-szolg-fejl-tam-palyazat-2019-05-16.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "82/2019. Kt. határozat – Előterjesztés az „Ovi-sport Program” című pályázat tárgyában",
@@ -99956,7 +99953,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/082-2019-Hatarozat-Ovi-sport-Program-palyazat-2019-05-16.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "83/2019. Kt. határozat – Előterjesztés a stratégiai zajtérképpel kapcsolatos intézkedési terv jóváhagyásáról",
@@ -99971,7 +99968,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/083-2019-Hatarozat-Strat-zajterkep-intezk-terv-2019-05-16.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "84/2019. Kt. határozat – Előterjesztés az Önkormányzatot megillető elővásárlási joggal történő rendelkezésről a Szentendre, Duna korzó 9. sz. alatti ingatlanok vonatkozásában",
@@ -99986,7 +99983,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/084-2019-Hatarozat-Duna-korzo-9-ing-elovas-jog-2019-05-16.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "85/2019. Kt. határozat – Előterjesztés az alábbi ingatlanok értékesítésre történő kijelöléséről: Déli városkapunál kialakuló 2/7 hrsz.-ú ingatlan Paprikabíró utca 18. sz. alatti 1075/1 hrsz.-ú régészeti lelőhelyen álló ingatlan",
@@ -100003,7 +100000,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/085-2019-Hatarozat-Ing-ert-I-Deli-varoskapu2-7-hrsz-2019-05-16.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "86/2019. Kt. határozat – Előterjesztés az alábbi ingatlanok értékesítésre történő kijelöléséről: Déli városkapunál kialakuló 2/7 hrsz.-ú ingatlan Paprikabíró utca 18. sz. alatti 1075/1 hrsz.-ú régészeti lelőhelyen álló ingatlan",
@@ -100018,7 +100015,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/086-2019-Hatarozat-Ing-ert-II-Paprikabiro-18-1075-1-hrsz-2019-05-16.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "87/2019. Kt. határozat – Előterjesztés az alábbi ingatlanok értékesítésre történő kijelöléséről: Déli városkapunál kialakuló 2/7 hrsz.-ú ingatlan Paprikabíró utca 18. sz. alatti 1075/1 hrsz.-ú régészeti lelőhelyen álló ingatlan",
@@ -100033,7 +100030,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/087-2019-Hatarozat-Ing-ert-III-Paprikabiro-18-vizvez-szolg-jog-2019-05-16.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "88/2019. Kt. határozat – Előterjesztés a Szentendre, Izbégi Sporttelep fejlesztése tárgyában",
@@ -100048,7 +100045,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/088-2019-Hatarozat-Izbegi-Sporttelep-fejlesztes-2019-05-16.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "89/2019. Kt. határozat – Előterjesztés a Szentendre 1866 és 1867 hrsz.-ú (Bercsényi utcai) ingatlanok egyben történő értékesítésére kiírt pályázat eredményének kihirdetéséről",
@@ -100064,7 +100061,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/089-2019-Hatarozat-Bercsenyi-u-ing-ert-palyazat-eredm-2019-05-16.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "90/2019. Kt. határozat – Előterjesztés a Szentendréért Közalapítvány alapító okiratának módosításáról",
@@ -100079,7 +100076,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/090-2019-Hatarozat-Szentendreert-Kozalap-a-ok-mod-2019-05-16.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "91/2019. Kt. határozat – Jelentés a lejárt határidejű önkormányzati határozatok végrehajtásáról",
@@ -100092,7 +100089,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/091-2019-Hatarozat-Lejart-h-hatarozatok-2019-06-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "92/2019. Kt. határozat – Előterjesztés Szentendre Város Semmelweis díj adományozásáról",
@@ -100105,7 +100102,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/092-2019-Hatarozat-Semmelweis-dij-2019-06-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "93/2019. Kt. határozat – Előterjesztés Szentendre Város Díszpolgára Cím és PRO URBE Emlékérem adományozásáról",
@@ -100118,7 +100115,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/093-2019-Hatarozat-Diszpolgar-Pro-Urbe-2019-06-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "94/2019. Kt. határozat – Sürgősségi indítvány a központi háziorvosi ügyeleti szolgálat díjazásáról",
@@ -100133,7 +100130,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/094-2019-Hatarozat-Kozp-haziorvosi-ugyelet-dijazasa-2019-06-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "95/2019. Kt. határozat – Előterjesztés a Szentendre, kialakuló 0272/35 hrsz.-ú ingatlan értékesítésre történő kijelöléséről",
@@ -100150,7 +100147,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/095-2019-Hatarozat-Ing-kijel-0272-35-hrsz-2019-06-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "96/2019. Kt. határozat – Előterjesztés a HÉV állomásnál lévő parkoló terület céljára történő kisajátításról",
@@ -100165,7 +100162,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/096-2019-Hatarozat-HEV-Parkolo-kisajatitas-2019-06-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "97/2019. Kt. határozat – Előterjesztés a Szentendre 25/4 és 25/5 hrsz-ú ingatlanok törzsvagyonba vonásáról",
@@ -100183,7 +100180,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/097-2019-Hatarozat-24-4-es-25-5-hrsz-ing-torzsv-vonas-2019-06-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "98/2019. Kt. határozat – Előterjesztés Szentendrei Kosárlabda Sport Egyesülettel kötendő közfeladat-ellátási megállapodásról",
@@ -100200,7 +100197,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/098-2019-Hatarozat-Kosarlabda-SE-kozf-ell-megall-2019-06-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "99/2019. Kt. határozat – Előterjesztés Szentendre Város Egészségügyi Intézményei intézményvezetői pályázat kiírásáról",
@@ -100218,7 +100215,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/099-2019-Hatarozat-Eu-intezm-vez-paly-kiiras-2019-06-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "100/2019. Kt. határozat – Előterjesztés településképi és településrendezési eszközök korrekciós eljárásaival összefüggésben a Településképi arculati kézikönyv és Településképi önkormányzati rendelet módosításának elfogadásáról",
@@ -100233,7 +100230,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/100-2019-Hatarozat-TAK-korrekcio-terkep-2019-06-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "101/2019. Kt. határozat – Előterjesztés településképi és településrendezési eszközök korrekciós eljárásaival összefüggésben a SZÉSZ korrekciós módosításának elfogadásáról",
@@ -100250,7 +100247,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/101-2019-Hatarozat-SZESZ-korrekcios-modositas-2019-06-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "102/2019. Kt. határozat – Előterjesztés az Aquapalace Kft. saját tőke helyzetének rendezéséről",
@@ -100266,7 +100263,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/102-2019-Hatarozat-Aquapalace-Kft-sajat-toke-rendezes-2019-06-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "103/2019. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt-vel kötött parkolási üzemeltetési szerződés módosításáról",
@@ -100284,7 +100281,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/103-2019-Hatarozat-VSz-NZrt-parkolasi-szerz-mod-2019-06-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "104/2019. Kt. határozat – Előterjesztés Szentendre Város Önkormányzat és a Városi Szolgáltató Nonprofit Zrt. közötti közétkeztetési szolgáltatási szerződés továbbá gondnoksági közszolgáltatási szerződés módosításáról",
@@ -100303,7 +100300,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/104-2019-Hatarozat-VSz-NZrt-Kozetk-es-Gondnoksagi-szerz-mod-2019-06-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "105/2019. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. élelmezési nyersanyagellátásáról",
@@ -100318,7 +100315,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/105-2019-Hatarozat-VSz-NZrt-elelm-nyersanyagellatas-2019-06-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "106/2019. Kt. határozat – Előterjesztés önkormányzati tulajdonú ingatlanrész telekkiegészítésként történő értékesítéséről",
@@ -100333,7 +100330,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/106-2019-Hatarozat-Onk-ing-resz-telekkieg-ertekesites-2019-06-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "107/2019. Kt. határozat – Előterjesztés a Szentendre 7305 hrsz-ú ingatlan telekhatár rendezéséről",
@@ -100348,7 +100345,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/107-2019-Hatarozat-Ing-telekhatar-rend-7305-hrsz-2019-06-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "108/2019. Kt. határozat – Előterjesztés Szentendre Város Helyi Esélyegyenlőségi Program elfogadásáról",
@@ -100365,7 +100362,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/108-2019-Hatarozat-Helyi-Eselyegyenlosegi-Program-2019-06-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "109/2019. Kt. határozat – Előterjesztés a 1794/4, a 11230 hrsz-ú közterületek valamint a 0187 hrsz-ú közút elnevezéséről",
@@ -100380,7 +100377,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/109-2019-Hatarozat-Kozter-elnev-I-Ligeti-E-ter-1794-4-hrsz-2019-06-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "110/2019. Kt. határozat – Előterjesztés a 1794/4, a 11230 hrsz-ú közterületek valamint a 0187 hrsz-ú közút elnevezéséről",
@@ -100395,7 +100392,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/110-2019-Hatarozat-Kozter-elnev-II-Erdoszel-utca-11230-hrsz-2019-06-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "111/2019. Kt. határozat – Előterjesztés a 1794/4, a 11230 hrsz-ú közterületek valamint a 0187 hrsz-ú közút elnevezéséről",
@@ -100410,7 +100407,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/111-2019-Hatarozat-Kozter-elnev-III-Szanto-utca-0187-hrsz-2019-06-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "112/2019. Kt. határozat – Előterjesztés a Szentendrei Rendészeti Igazgatóság által használandó két darab gépjármű beszerzésről",
@@ -100425,7 +100422,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/112-2019-Hatarozat-SZERI-2-db-gepjarmu-beszerzes-2019-06-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "113/2019. Kt. határozat – Előterjesztés Szentlászlói út – Mária utca fejlesztés közbeszerzési döntés átruházásáról",
@@ -100440,7 +100437,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/113-2019-Hatarozat-Szentlaszloi-ut-Maria-utca-kozbesz-dontes-atruh-2019-06-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "114/2019. Kt. határozat – Előterjesztés egészségügyi szolgáltatók és személyes közreműködésben kötelezettek személyében történt változás miatt szerződésekről",
@@ -100458,7 +100455,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/114-2019-Hatarozat-Eu-szolg-valt-miatti-szerzodesek-I-2019-06-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "115/2019. Kt. határozat – Előterjesztés egészségügyi szolgáltatók és személyes közreműködésben kötelezettek személyében történt változás miatt szerződésekről",
@@ -100476,7 +100473,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/115-2019-Hatarozat-Eu-szolg-valt-miatti-szerzodesek-II-2019-06-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "116/2019. Kt. határozat – Előterjesztés az „Önkormányzati feladatellátást szolgáló fejlesztések támogatása”című pályázat tárgyában",
@@ -100491,11 +100488,11 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/116-2019-Hatarozat-Onkor-f-ellatast-szolg-fejl-tam-palyazat-2019-08-06.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "117/2019. Kt. határozat – Előterjesztés a Helyi Választási Bizottság tagjainak és póttagjainak megválasztásáról",
-    "datum": "",
+    "datum": "2019-08-06",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2019-es-hatarozatok",
     "id": "hatarozat-2019-117",
     "mellekletek": [],
@@ -100506,7 +100503,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/117-2019-Hatarozat-HVB-megvalasztas-2019-08-06-1.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "118/2019. Kt. határozat – Előterjesztés a lejárt határidejű önkormányzati határozatok végrehajtásáról",
@@ -100519,7 +100516,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/118-2019-Hatarozat-Lejart-h-onk-hat-vegrehajtasa-2019-09-12.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "119/2019. Kt. határozat – Sürgősségi indítvány Szentendre Város Önkormányzat és a Városi Szolgáltató Nonprofit Zrt. közötti közétkeztetési szolgáltatási szerződés módosításáról",
@@ -100536,7 +100533,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/119-2019-Hatarozat-Surg-ind-VSZ-kozetkezt-szerz-mod-2019-09-12.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "120/2019. Kt. határozat – Sürgősségi indítvány a Szentendrei Járásbíróságra bírósági ülnökök soron kívüli megválasztásáról",
@@ -100549,7 +100546,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/120-2019-Hatarozat-Surg-ind-Szentendre-Jarasbirosag-ulnokok-2019-09-12.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "121/2019. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. közszolgáltatási tevékenységének 2019. év I. félévi beszámolójáról",
@@ -100565,7 +100562,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/121-2019-Hatarozat-VSzNZrt-I-felevi-kozszolg-beszamolo-2019-09-12.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "122/2019. Kt. határozat – Előterjesztés a téli útüzemeltetésről",
@@ -100580,7 +100577,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/122-2019-Hatarozat-Teli-utuzem-I-2019-09-12.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "123/2019. Kt. határozat – Előterjesztés a téli útüzemeltetésről",
@@ -100593,7 +100590,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/123-2019-Hatarozat-Teli-utuzem-II-2019-09-12.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "124/2019. Kt. határozat – Előterjesztés a Dunakanyari Család- és Gyermekjóléti Intézményfenntartó Társulással kötött vagyonkezelési szerződés módosításáról",
@@ -100611,7 +100608,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/124-2019-Hatarozat-Csalad-es-Gyerm-Int-Tars-vagyonkez-szerz-mod-2019-09-12.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "125/2019. Kt. határozat – Előterjesztés Szentendre Város Önkormányzat és a Váci Tankerületi Központ vagyonkezelési szerződésének módosításáról",
@@ -100630,7 +100627,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/125-2019-Hatarozat-Vaci-Tanker-K-vagyonkez-szerz-mod-Rakoczi-tanuszoda-2019-09-12.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "126/2019. Kt. határozat – Előterjesztés a Szentendrei Barcsay Jenő Általános Iskola tornatermének felújításáról",
@@ -100648,7 +100645,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/126-2019-Hatarozat-Barcsay-Alt-isk-tornaterem-felujitas-2019-09-12.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "127/2019. Kt. határozat – Előterjesztés közérdekű célból történő lakásbérleti pályázat eredményéről",
@@ -100664,7 +100661,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/127-2019-Hatarozat-Kozerd-lakasberl-palyazat-eredm-2019-09-12.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "128/2019. Kt. határozat – Előterjesztés a szentendrei Pálma köz és Panoráma utca telekalakításáról",
@@ -100677,7 +100674,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/128-2019-Hatarozat-Palma-koz-Panorama-u-telekalakitas-2019-09-12.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "129/2019. Kt. határozat – Előterjesztés a Rózsa utcai Településrendezési szerződés módosításáról",
@@ -100692,7 +100689,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/129-2019-Hatarozat-Rozsa-u-telepulesrend-szerz-mod-2019-09-12.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "130/2019. Kt. határozat – Előterjesztés a 6756/1 hrsz-ú ingatlan értékesítésére kiírt pályázat eredményének kihirdetéséről",
@@ -100708,7 +100705,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/130-2019-Hatarozat-6756-1-hrsz-ing-ert-palyazat-eredm-2019-09-12.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "131/2019. Kt. határozat – Előterjesztés a magántulajdonban lévő szentendrei Egres utca 3701 hrsz-ú és az önkormányzati tulajdonú 9167 hrsz-ú (Cseresznyés út 185.) ingatlanok cseréjéről",
@@ -100723,7 +100720,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/131-2019-Hatarozat-Egres-u-Cseresznyes-ut-onk-ing-csere-2019-09-12.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "132/2019. Kt. határozat – Előterjesztés a Szentendre belterület 12/11 és 12/12 helyrajzi számú ingatlanok ingyenes önkormányzati tulajdonba vételéről",
@@ -100738,7 +100735,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/132-2019-Hatarozat-Ing-ingyenes-onkorm-tulajd-vetel-12-11-12-12-hrsz-2019-09-12.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "133/2019. Kt. határozat – Előterjesztés a BURSA HUNGARICA Ösztöndíjpályázat 2020. évi fordulójáról",
@@ -100756,7 +100753,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/133-2019-Hatarozat-Bursa-Hungarica-2020-fordulo-2019-09-12.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "134/2019. Kt. határozat – Előterjesztés a „Szentendre városi csónakház felújítása” tárgyú közbeszerzési eljárás tárgyában",
@@ -100771,7 +100768,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/134-2019-Hatarozat-Csonakhaz-felujitas-kozbesz-I-2019-09-12.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "135/2019. Kt. határozat – Előterjesztés a „Szentendre városi csónakház felújítása” tárgyú közbeszerzési eljárás tárgyában",
@@ -100786,7 +100783,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/135-2019-Hatarozat-Csonakhaz-felujitas-kozbesz-II-2019-09-12.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "136/2019. Kt. határozat – Előterjesztés a 7967 hrsz-ú névtelen közterület elnevezéséről",
@@ -100801,7 +100798,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/136-2019-Hatarozat-Kozter-elnev-Ilona-koz-2019-09-12.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "137/2019. Kt. határozat – Előterjesztés a Paprikabíró Kft tulajdonában álló ingatlan árveréséről",
@@ -100816,7 +100813,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/137-2019-Hatarozat-Paprikabiro-Kft-ing-arveres-2019-09-12.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "138/2019. Kt. határozat – Előterjesztés a városi kitüntető díjak adományozásáról",
@@ -100829,7 +100826,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/138-2019-Hatarozat-Varosi-kitunteto-dijak-2019-09-12.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "139/2019. Kt. határozat – Előterjesztés Pest Megyei Kitüntető Díjak adományozásának javaslattételéről",
@@ -100842,7 +100839,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/139-2019-Hatarozat-Pest-megyei-kitunteto-dijak-2019-09-12.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "140/2019. Kt. határozat – Előterjesztés a polgármester illetményének és költségtérítésének megállapításáról",
@@ -100857,7 +100854,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/140-2019-Hatarozat-Polgarmester-illetmenye-2019-10-30.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "141/2019. Kt. határozat – Előterjesztés az alpolgármester megválasztásáról, illetményének és költségtérítésének megállapításáról",
@@ -100872,7 +100869,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/141-2019-Hatarozat-Alpolgarmester-megvalasztasa-I-2019-10-30.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "142/2019. Kt. határozat – Előterjesztés az alpolgármester megválasztásáról, illetményének és költségtérítésének megállapításáról",
@@ -100887,11 +100884,11 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/142-2019-Hatarozat-Alpolgarmester-tiszteletdija-II-2019-10-30.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "143/2019. Kt. határozat – Előterjesztés Szentendre Város Önkormányzat Képviselő-testülete Szervezeti és Működési Szabályzatáról szóló 22/2017. (IX.13.) önkormányzati rendeletének módosításáról",
-    "datum": "",
+    "datum": "2019-10-30",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2019-es-hatarozatok",
     "id": "hatarozat-2019-143",
     "mellekletek": [],
@@ -100902,7 +100899,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/143-2019-Hatarozat-SZMSZ-mod-I-kepv-ulesrend-2019-10-30-1.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "144/2019. Kt. határozat – Előterjesztés Szentendre Város Önkormányzat Képviselő-testülete Szervezeti és Működési Szabályzatáról szóló 22/2017. (IX.13.) önkormányzati rendeletének módosításáról",
@@ -100917,11 +100914,11 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/144-2019-Hatarozat-SZMSZ-mod-II-TU-idopont-2019-10-30.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "145/2019. Kt. határozat – Előterjesztés Szentendrei Kulturális Központ Nonprofit Kft. általános ügyvezetői megbízás megszüntetéséről és új általános ügyvezető megbízásáról",
-    "datum": "",
+    "datum": "2019-10-31",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2019-es-hatarozatok",
     "id": "hatarozat-2019-145",
     "mellekletek": [],
@@ -100933,7 +100930,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/145-2019-Hatarozat-Kult-Kft-alt-ugyvez-2019-10-31-1.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "146/2019. Kt. határozat – Előterjesztés Szentendre Város Önkormányzat Szervezeti és Működési Szabályzatáról szóló 22/2016. (IX.13.) önkormányzati rendelet módosításáról",
@@ -100948,7 +100945,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/146-2019-Hatarozat-Bizottsagok-szemelyi-osszetetele-I-2019-11-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "147/2019. Kt. határozat – Előterjesztés Szentendre Város Önkormányzat Szervezeti és Működési Szabályzatáról szóló 22/2016. (IX.13.) önkormányzati rendelet módosításáról",
@@ -100963,7 +100960,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/147-2019-Hatarozat-Csaladvedelmi-Munkacsoport-szemelyi-osszetetele-2019-11-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "148/2019. Kt. határozat – Előterjesztés Szentendre Város Önkormányzat Szervezeti és Működési Szabályzatáról szóló 22/2016. (IX.13.) önkormányzati rendelet módosításáról",
@@ -100978,7 +100975,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/148-2019-Hatarozat-Kepviselo-testuleti-ulesrend-III-2019-11-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "149/2019. Kt. határozat – Jelentés a lejárt határidejű önkormányzati határozatok végrehajtásáról",
@@ -100991,7 +100988,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/149-2019-Hatarozat-Lejart-hat-onk-hat-vegreh-2019-11-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "150/2019. Kt. határozat – Előterjesztés az építményadó adónemben befolyt bevételek tervezhető részletezéséről a városrészi költségvetési tervezési modell megalapozása céljából",
@@ -101006,7 +101003,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/150-2019-Hatarozat-Varosreszi-koltsegv-tervezesi-modell-2019-11-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "151/2019. Kt. határozat – Előterjesztés a „közösségi tervezés” módszerének általános szentendrei bevezetéséről",
@@ -101019,7 +101016,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/151-2019-Hatarozat-Kozossegi-tervezes-bevezetese-2019-11-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "152/2019. Kt. határozat – Előterjesztés Szentendrén átvezető 11. sz. főút átvezetési szakasza és környezetének, valamint a város belterületi úthálózatának informatikai eszközökkel történő modellezése tárgyában",
@@ -101032,7 +101029,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/152-2019-Hatarozat-11-es-fout-modellezese-2019-11-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "153/2019. Kt. határozat – Előterjesztés Szentendrét és környékét együttesen érintő közlekedési és egyéb problémák megoldásának elősegítése érdekében tehető együttes erőfeszítésekről",
@@ -101045,7 +101042,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/153-2019-Hatarozat-Sztendre-es-kornyeke-problemai-egyuttes-megoldasa-2019-11-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "154/2019. Kt. határozat – Előterjesztés Szentendre településrendezési eszközeinek, benne a Szentendrei Építési Szabályzatnak (SZÉSZ) átfogó felülvizsgálatát célzó előkészítő folyamat elindításáról",
@@ -101060,7 +101057,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/154-2019-Hatarozat-SZESZ-felulvizsgalat-elokeszites-2019-11-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "155/2019. Kt. határozat – Előterjesztés Szentendre Város Egészségügyi Intézményei intézményvezetői kinevezésről",
@@ -101075,7 +101072,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/155-2019-Hatarozat-SZEI-vezeto-kinevezes-2019-11-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "156/2019. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. folyószámlahitel szerződésének módosításáról",
@@ -101090,7 +101087,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/156-2019-Hatarozat-VSZ-NZrt-fszla-hitel-szerz-mod-2019-11-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "157/2019. Kt. határozat – Előterjesztés a környezettudatos és takarékos lakossági hulladékgyűjtés ösztönzéséről szóló 49/2019 (III. 28.) Kt. sz. határozat módosításáról",
@@ -101103,7 +101100,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/157-2019-Hatarozat-Hull-gyujto-49-2019-Kt-hat-mod-2019-11-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "158/2019. Kt. határozat – Előterjesztés Szentendre Szabadtéri Néprajzi Múzeum Közalapítvány alapító okiratának módosításáról",
@@ -101120,7 +101117,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/158-2019-Hatarozat-Szabadteri-Neprajzi-M-K-aok-mod-2019-11-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "159/2019. Kt. határozat – Előterjesztés a Szentendréért Közalapítvány alapító okiratának módosításáról",
@@ -101135,7 +101132,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/159-2019-Hatarozat-Szentendreert-Kozalapitv-aok-mod-2019-11-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "160/2019. Kt. határozat – Előterjesztés a Dunakanyari Család- és Gyermekjóléti Intézményfenntartó Társulás társulási megállapodásának módosításáról",
@@ -101152,7 +101149,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/160-2019-Hatarozat-DCSGYT-megall-modositas-2019-11-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "161/2019. Kt. határozat – Előterjesztés Szentendre Város Önkormányzata és a Szentendrei Közös Önkormányzati Hivatal közbeszerzési és beszerzési szabályzatáról",
@@ -101169,7 +101166,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/161-2019-Hatarozat-Kozbeszerzesi-es-beszerzesi-szabalyzat-2019-11-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "162/2019. Kt. határozat – Előterjesztés „Villamos energia 2020-ra Szentendre” tárgyú közbeszerzési eljárást lezáró döntés átruházásáról",
@@ -101184,7 +101181,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/162-2019-Hatarozat-Vill-energia-kozbesz-lezaro-dontes-atruh-2019-11-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "163/2019. Kt. határozat – Előterjesztés az Izbégi Általános Iskolában megvalósítandó tanteremfejlesztésről",
@@ -101199,7 +101196,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/163-2019-Hatarozat-Izbegi-Alt-Isk-tanterem-fejl-2019-11-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "164/2019. Kt. határozat – Előterjesztés Szentendre 6368/9 hrsz-ú ingatlan telekhatár-rendezéséről",
@@ -101214,7 +101211,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/164-2019-Hatarozat-Ing-telekhatar-rend-6368-9-hrsz-2019-11-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "165/2019. Kt. határozat – Előterjesztés a Szentendre 7459/3 hrsz-ú, a 7458 hrsz-ú és a 5492/1 hrsz-ú ingatlanok telekhatár-rendezéséről",
@@ -101229,7 +101226,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/165-2019-Hatarozat-Ing-telekhatar-rend-7459-3-7458-5492-1-hrsz-2019-11-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "166/2019. Kt. határozat – Előterjesztés a Szentendre, 402/31 hrsz.-ú kivett útmegjelölésű ingatlanra vonatkozó elővásárlási joggal történő rendelkezésről",
@@ -101244,7 +101241,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/166-2019-Hatarozat-Ing-elovas-jog-402-31-hrsz-2019-11-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "167/2019. Kt. határozat – Előterjesztés a Szentendre, 7558 hrsz-ú kivett üdülőépület, udvar és a Szentendre, 7227/1 hrsz.-ú kivett beépítetlen területmegjelölésű ingatlanokra vonatkozó elővásárlási joggal történő rendelkezésről",
@@ -101259,7 +101256,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/167-2019-Hatarozat-Ing-elovas-jog-I-7558-hrsz-2019-11-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "168/2019. Kt. határozat – Előterjesztés a Szentendre, 7558 hrsz-ú kivett üdülőépület, udvar és a Szentendre, 7227/1 hrsz.-ú kivett beépítetlen területmegjelölésű ingatlanokra vonatkozó elővásárlási joggal történő rendelkezésről",
@@ -101274,7 +101271,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/168-2019-Hatarozat-Ing-elovas-jog-II-7227-1-hrsz-2019-11-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "169/2019. Kt. határozat – Előterjesztés Szentendre, Bajcsy-Zsilinszky u. 3., 2427 hrsz-ú (Bodor udvar) ingatlan ingyenes használatba vételéről közfeladat ellátás céljára",
@@ -101289,7 +101286,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/169-2019-Hatarozat-Bajcsy-Zs-u-3-ingy-haszn-vetel-kozfeladatra-2019-11-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "170/2019. Kt. határozat – Előterjesztés Szentendre Péter Pál u. 6/b., 1838 hrsz ingatlan térítésmentes tulajdonba vételi kérelme közfeladat ellátás céljára",
@@ -101304,7 +101301,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/170-2019-Hatarozat-Peter-Pal-u-6-b-ingy-haszn-vetel-kozfeldatra-2019-11-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "171/2019. Kt. határozat – Előterjesztés az 1+1 programról",
@@ -101319,7 +101316,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/171-2019-Hatarozat-11-program-32-2019-Kt-hat-mod-2019-11-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "172/2019. Kt. határozat – Előterjesztés a „Szentendre helyi piacának turisztikai szemléletű átalakítása és felújítása” egyedi kérelemről",
@@ -101334,7 +101331,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/172-2019-Hatarozat-Helyi-piaccal-kapcs-egyedi-kerelem-2019-11-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "173/2019. Kt. határozat – Előterjesztés az általános iskolák felvételi körzethatárai kijelölésének véleményezéséről",
@@ -101347,7 +101344,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/173-2019-Hatarozat-Alt-iskolak-felv-korzethatarai-2019-11-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "174/2019. Kt. határozat – Jelentés a lejárt határidejű önkormányzati határozatok végrehajtásáról",
@@ -101360,7 +101357,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/174-2019-Hatarozat-Lejart-hat-vegrehajt-2019-12-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "175/2019. Kt. határozat – Előterjesztés Szentendre Város Önkormányzat Szervezeti és Működési Szabályzatáról szóló 22/2016. (IX.13.) önkormányzati rendelet módosításáról",
@@ -101375,7 +101372,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/175-2019-Hatarozat-SZMSZ-mod-Joleti-Bizottsag-2019-12-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "176/2019. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. tulajdonában álló fűtőmű energiahatékonysági korszerűsítéséről",
@@ -101390,7 +101387,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/176-2019-Hatarozat-VSz-NZrt-futomu-korszerusites-2019-12-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "177/2019. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. folyószámlahitel szerződéséről",
@@ -101408,7 +101405,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/177-2019-Hatarozat-VSz-NZrt-folyoszla-szerzodes-2019-12-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "178/2019. Kt. határozat – Előterjesztés Önkormányzati tulajdonban álló gazdasági társaságok gazdasági tevékenységéről",
@@ -101426,7 +101423,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/178-2019-Hatarozat-Onkorm-gazd-tarsasagok-tevekenys-2019-12-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "179/2019. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt, a Szentendrei Kulturális Központ Nonprofit Kft, az AQUAPALACE Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság, valamint a Szentendre és Térsége TDM Nonprofit Kft., új felügyelő bizottsági tagjainak megválasztásáról és a Városi Szolgáltató Nonprofit Zrt. alapszabályának további módosításáról",
@@ -101444,7 +101441,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/179-2019-Hatarozat-Felugyelo-biz-tagok-I-2019-12-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "180/2019. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt, a Szentendrei Kulturális Központ Nonprofit Kft, az AQUAPALACE Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság, valamint a Szentendre és Térsége TDM Nonprofit Kft., új felügyelő bizottsági tagjainak megválasztásáról és a Városi Szolgáltató Nonprofit Zrt. alapszabályának további módosításáról",
@@ -101462,7 +101459,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/180-2019-Hatarozat-VSz-NZrt-Alapszabaly-mod-II-2019-12-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "181/2019. Kt. határozat – Előterjesztés Szentendre És Térsége TDM Nonprofit Kft. tagi kölcsön szerződésének módosításáról",
@@ -101479,7 +101476,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/181-2019-Hatarozat-TDM-NKft-tagi-kolcson-szerz-mod-2019-12-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "182/2019. Kt. határozat – Előterjesztés a Ferenczy Múzeumi Centrum 500.000 Ft egyedi értéket meghaladó behajthatatlan követeléseinek az intézmény nyilvántartásaiból való kivezetéséhez történő hozzájárulásról",
@@ -101494,7 +101491,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/182-2019-Hatarozat-Ferenczy-M-C-behajthatatlan-kov-kiv-2019-12-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "183/2019. Kt. határozat – Előterjesztés Szentendre Város Önkormányzatának kizárólagos tulajdonában álló gazdasági társaságok ügyvezetésének szóló, a rendkívüli munkaidő elrendelésével kapcsolatos utasításról",
@@ -101507,7 +101504,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/183-2019-Hatarozat-Gazd-tarsasagok-rendk-munkaido-elrend-utasitas-2019-12-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "184/2019. Kt. határozat – Előterjesztés bankszámla szerződés és bankszámla hitel szerződés kötéséről",
@@ -101520,7 +101517,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/184-2019-Hatarozat-Bankszamla-szerzodes-I-2019-12-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "185/2019. Kt. határozat – Előterjesztés bankszámla szerződés és bankszámla hitel szerződés kötéséről",
@@ -101533,7 +101530,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/185-2019-Hatarozat-Bankszamla-hitel-szerzodes-II-2019-12-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "186/2019. Kt. határozat – Előterjesztés a térítésmentesen tulajdonba kapott ingatlanokkal kapcsolatos, az MNV Zrt.-hez benyújtandó nyilatkozatról",
@@ -101548,7 +101545,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/186-2019-Hatarozat-Ter-ment-tul-k-ing-MNV-Zrt-benyujt-nyilatk-2019-12-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "187/2019. Kt. határozat – Előterjesztés Szentendre Város vállalkozásfejlesztési programjáról",
@@ -101565,7 +101562,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/187-2019-Hatarozat-Vallalkozasfejl-program-2019-12-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "188/2019. Kt. határozat – Előterjesztés a közösségi buszközlekedés szerződéseinek módosításáról",
@@ -101582,7 +101579,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/188-2019-Hatarozat-Kozossegi-buszkozl-szerz-mod-2019-12-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "189/2019. Kt. határozat – Előterjesztés Szentendre Város Egészségügyi Intézményei Mentálhigiénés Központja működéséhez a Városi Szolgáltató Nonprofit Zrt-vel megkötött bérleti szerződés meghosszabbításáról",
@@ -101598,7 +101595,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/189-2019-Hatarozat-Mentalhig-Kp-berleti-szerz-meghossz-2019-12-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "190/2019. Kt. határozat – Előterjesztés Szentendre, Déli városkapu városrészben külterületi ingatlanok besorolásának Szentendre Építési Szabályzatának megfelelő rendezéséről, belterületbe vonásáról",
@@ -101616,7 +101613,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/190-2019-Hatarozat-Ing-belter-vonasa-I-023-56-hrsz-2019-12-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "191/2019. Kt. határozat – Előterjesztés Szentendre, Déli városkapu városrészben külterületi ingatlanok besorolásának Szentendre Építési Szabályzatának megfelelő rendezéséről, belterületbe vonásáról",
@@ -101634,7 +101631,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/191-2019-Hatarozat-Ing-belter-vonasa-II-023-53-hrsz-2019-12-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "192/2019. Kt. határozat – Előterjesztés Szentendre, Déli városkapu városrészben külterületi ingatlanok besorolásának Szentendre Építési Szabályzatának megfelelő rendezéséről, belterületbe vonásáról",
@@ -101652,7 +101649,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/192-2019-Hatarozat-Ing-belter-vonasa-III-023-54-hrsz-2019-12-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "193/2019. Kt. határozat – Előterjesztés Szentendre, Déli városkapu városrészben külterületi ingatlanok besorolásának Szentendre Építési Szabályzatának megfelelő rendezéséről, belterületbe vonásáról",
@@ -101670,7 +101667,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/193-2019-Hatarozat-Ing-belter-vonasa-IV-039-11-hrsz-2019-12-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "194/2019. Kt. határozat – Előterjesztés Szentendre, Déli városkapu városrészben külterületi ingatlanok besorolásának Szentendre Építési Szabályzatának megfelelő rendezéséről, belterületbe vonásáról",
@@ -101688,7 +101685,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/194-2019-Hatarozat-Ing-belter-vonasa-V-023-29-hrsz-2019-12-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "195/2019. Kt. határozat – Előterjesztés a Szentendrei Rendészeti Igazgatóság Alapító Okiratának módosításáról",
@@ -101704,7 +101701,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/195-2019-Hatarozat-Rendeszeti-Ig-AOK-mod-2019-12-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "196/2019. Kt. határozat – Előterjesztés Perjéssy Barnabás az Önkormányzat saját halottjává nyilvánításáról",
@@ -101717,7 +101714,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/196-2019-Hatarozat-Perjessy-Barnabas-2019-12-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "197/2019. Kt. határozat – Előterjesztés a Nemzetiségi Önkormányzatokkal kötött együttműködési megállapodásokról",
@@ -101732,7 +101729,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/197-2019-Hatarozat-Nemzetisegi-onk-egyuttm-megall-felulvizsg-2019-12-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "198/2019. Kt. határozat – Előterjesztés a Képviselő-testület 2020. évi munkatervének elfogadásáról",
@@ -101745,7 +101742,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/198-2019-Hatarozat-Kepv-testulet-2020-munkaterv-2019-12-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "199/2019. Kt. határozat – Előterjesztés Egészségügyi szolgáltató és személyes közreműködésben kötelezett személyében történt változás miatti szerződésről",
@@ -101760,11 +101757,11 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/199-2019-Hatarozat-Eu-haziorvosi-praxisjog-2019-12-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "200/2019. Kt. határozat – Sürgősségi indítvány a Szentendre és Térsége TDM Nonprofit Korlátolt Felelősségű Társaság új ügyvezetőjének megválasztásáról",
-    "datum": "",
+    "datum": "2019-12-19",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2019-es-hatarozatok",
     "id": "hatarozat-2019-200",
     "mellekletek": [
@@ -101777,7 +101774,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/200-2019-Hatarozat-Surg-ind-TDM-uj-ugyvez-2019-12-19-honlapra.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "201/2019. Kt. határozat – Előterjesztés a „Belvárosi csapadékvíz elvezetés kivitelezése” tárgyú közbeszerzési eljárás tárgyában",
@@ -101792,7 +101789,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/201-2019-Hatarozat-Belv-csapadekviz-kozbesz-2019-12-19.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "202/2019. Kt. határozat – Előterjesztés Szentendre, Paprikabíró u. 16. szám alatti, 1073 hrsz-ú kivett irodaház megjelölésű ingatlanra vonatkozó elővásárlási joggal történő rendelkezésről",
@@ -101807,7 +101804,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/202-2019-Hatarozat-Paprikabiro-16-ing-elov-jog-1073-hrsz-2019-12-19.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "203/2019. Kt. határozat – Előterjesztés a belső ellenőrzési feladatok ellátásáról szóló megbízási szerződésről",
@@ -101820,7 +101817,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/203-2019-Hatarozat-Belso-ellenorz-megb-szerzodes-felmond-2019-12-19.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "204/2019. Kt. határozat – Előterjesztés az EuroVelo 6 kerékpáros útvonal fejlesztéséről, a kerékpáros híd kérdéséről",
@@ -101833,7 +101830,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Tkdp5W4kKH4wSt2/204-2019-Hatarozat-EuroVelo6-kerekparos-hid-2019-12-19.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "1/2020. polgármesteri döntés (veszélyhelyzet) – hulladékudvar bezárása",
@@ -102011,7 +102008,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/013-2020-Hatarozat-allashelyek-beremeles.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "14/2020. polgármesteri döntés (veszélyhelyzet) – könyvtár használat",
@@ -102026,7 +102023,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/014-2020-Hatarozat-konyvtar.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "15/2020. polgármesteri döntés (veszélyhelyzet) – Hivatal juttatások felfüggesztés",
@@ -102039,7 +102036,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/015-2020-Hatarozat-Hivatal-juttatasok-felfuggesztes-1.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "16/2020. polgármesteri döntés (veszélyhelyzet) – VSZ NZrt. felmentés túlóra határozat alól",
@@ -102052,7 +102049,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/016-2020-Hatarozat-VSZ-felmentes-tulora-hatarozat-alol-1.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "17/2020. polgármesteri döntés (veszélyhelyzet) – helyiségbérleti díjfizetés felfüggesztése",
@@ -102065,7 +102062,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/017-2020-Hatarozat-helyisegberleti-dijfizetes-felfuggesztese-1.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "18/2020. polgármesteri döntés (veszélyhelyzet) – „Belvárosi csapadékvíz elvezetés kivitelezése” tárgyú 2. közbeszerzési eljárás",
@@ -102080,7 +102077,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/018-2020-Hatarozat-Belvarosi-csapadekviz-kozbesz-2020-04-08.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "19/2020. polgármesteri döntés (veszélyhelyzet) – a Nemzeti Kulturális Alap Örökségvédelem Kollégiuma 207135/91 altéma kódszámú kiírt felhíváson történő indulásról",
@@ -102095,7 +102092,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/019-2020-Hatarozat-NKA-palyazat-I-Bogdanyi-u-41-2020-04-08.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "20/2020. polgármesteri döntés (veszélyhelyzet) – a Nemzeti Kulturális Alap Örökségvédelem Kollégiuma 207135/91 altéma kódszámú kiírt felhíváson történő indulásról",
@@ -102110,7 +102107,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/020-2020-Hatarozat-NKA-palyazat-II-Kossuth-u-4-2020-04-08.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "21/2020. polgármesteri döntés (veszélyhelyzet) – Szentendre Város Önkormányzat és az AQUAPALACE Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság között a Postás Strand üzemeltetésére kötendő szerződésről",
@@ -102126,7 +102123,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/021-2020-Hatarozat-Aquapalace-Kft-Postas-Strand-uzemelt-szerz-2020-04-08.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "22/2020. polgármesteri döntés (veszélyhelyzet) – a Magyar Kajak-Kenu Szövetséggel kötendő együttműködési megállapodásról",
@@ -102141,7 +102138,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/022-2020-Hatarozat-Kajak-Kenu-Szov-egyuttm-megall-2020-04-08.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "23/2020. polgármesteri döntés (veszélyhelyzet) – a Városi Szolgáltató Nonprofit Zrt. tulajdonában álló fűtőmű energiahatékonysági korszerűsítéséről",
@@ -102156,7 +102153,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/023-2020-Hatarozat-VSZ-futomu-korszerusites-2020-04-08.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "24/2020. polgármesteri döntés (veszélyhelyzet) – Szentendre, Bajcsy-Zsilinszky u. 3., 2427 hrsz-ú (Bodor udvar) ingatlan ingyenes használatba vételéről közfeladat-ellátás céljára",
@@ -102174,7 +102171,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/024-2020-Hatarozat-Bodor-udvar-ingy-haszn-vetel-2020-04-08.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "becsult_datum": "2020-04-08",
@@ -102225,7 +102222,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/027-2020-Hatarozat-Aquapalace-ugyvezeto.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "28/2020. polgármesteri döntés (veszélyhelyzet) – közterület-használati díj",
@@ -102238,7 +102235,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/028-2020-Hatarozat-kozterulet-hasznalat-dij.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "29/2020. polgármesteri döntés (veszélyhelyzet) – VSZ NZrt. üzleti terv módosítás",
@@ -102251,7 +102248,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/029-2020-Hatarozat-VSZ-uzleti-terv-mod.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "30/2020. polgármesteri döntés (veszélyhelyzet) – a Bükkös parti piac bezárásáról szóló 3/2020. (III.16.) számú határozat hatályon kívül helyezéséről",
@@ -102264,7 +102261,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/030-2020-Hatarozat-piac-hatarozat-hatalyon-kivul-helyezese.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "31/2020. polgármesteri döntés (veszélyhelyzet) – bérleti díj elengedés határozat módosítása",
@@ -102277,7 +102274,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/031-2020-Hatarozat-berleti-dij-elengedes-hatarozat-modositas.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "32/2020. polgármesteri döntés (veszélyhelyzet) – a gördeszkapálya használatának átmeneti megtiltásáról szóló 6/2020. (III.22.) számú határozat hatályon kívül helyezéséről",
@@ -102290,7 +102287,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/032-2020-Hatarozat-Gorkorcsolya-palya-hatarozat-visszavonasa.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "33/2020. polgármesteri döntés (veszélyhelyzet) – Szentendre Város Önkormányzat és a Városi Szolgáltató Nonprofit Zrt. között a veszélyhelyzeti közétkeztetés ellátása és a köz- és gyermekétkeztetési feladatok veszélyhelyzet miatti többletköltségének rendezése céljából kötendő szerződésről",
@@ -102305,7 +102302,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/033-2020-Hatarozat-Rendk-kozetkeztetesi-szerzodes-2020-05-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "34/2020. polgármesteri döntés (veszélyhelyzet) – Szentendrei Rendészeti Igazgatóság Szervezeti és Működési Szabályzatának módosításáról",
@@ -102322,7 +102319,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/034-2020-Hatarozat-SZERI-SZMSZ-mod-2020-05-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "35/2020. polgármesteri döntés (veszélyhelyzet) – az iskola-fogorvosi feladat-ellátási szerződés módosításáról",
@@ -102340,7 +102337,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/035-2020-Hatarozat-Iskola-fogorv-f-ellatasi-szerz-mod-2020-05-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "36/2020. polgármesteri döntés (veszélyhelyzet) – a háziorvosi ügyeleti szolgáltatás tárgyú közbeszerzési eljárás megindításáról",
@@ -102356,7 +102353,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/036-2020-Hatarozat-Haziorvosi-ugyeleti-szolg-kozbesz-2020-05-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "37/2020. polgármesteri döntés (veszélyhelyzet) – az Aquapalace Kft. 2019. évi számviteli törvény szerinti egyszerűsített éves beszámolójának elfogadásáról és saját tőke helyzetének rendezéséről",
@@ -102372,7 +102369,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/037-2020-Hatarozat-Aquapalace-Kft-I-egysz-eves-besz-sajat-toke-rend-2020-05-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "38/2020. polgármesteri döntés (veszélyhelyzet) – az Aquapalace Kft. 2019. évi számviteli törvény szerinti egyszerűsített éves beszámolójának elfogadásáról és saját tőke helyzetének rendezéséről",
@@ -102388,7 +102385,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/038-2020-Hatarozat-Aquapalace-Kft-II-egysz-eves-besz-sajat-toke-rend-2020-05-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "39/2020. polgármesteri döntés (veszélyhelyzet) – Kő-hegyi ingatlanok pályázat útján történő értékesítéséről",
@@ -102404,7 +102401,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/039-2020-Hatarozat-Ko-hegyi-ing-paly-ertekesites-2020-05-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "40/2020. polgármesteri döntés (veszélyhelyzet) – az önkormányzat tulajdonában álló, Cseresznyés útnál lévő ingatlanrészek cseréje telek-kiegészítés címén, Szentendre Építési Szabályzata alapján",
@@ -102420,7 +102417,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/040-2020-Hatarozat-Cseresznyes-u-ingatlanreszek-csereje-2020-05-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "41/2020. polgármesteri döntés (veszélyhelyzet) – az önkormányzat tulajdonában álló Berek utca Szabályozási Terv alapján értékesíthető részének és a Tegez utcában lévő ingatlan értékesítésre kijelöléséről",
@@ -102435,7 +102432,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/041-2020-Hatarozat-Berek-u-telek-kieg-ert-I-2020-05-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "42/2020. polgármesteri döntés (veszélyhelyzet) – az önkormányzat tulajdonában álló Berek utca Szabályozási Terv alapján értékesíthető részének és a Tegez utcában lévő ingatlan értékesítésre kijelöléséről",
@@ -102450,7 +102447,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/042-2020-Hatarozat-Tegez-u-ing-ert-kijeloles-II-2020-05-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "becsult_datum": "2020-05-13",
@@ -102480,7 +102477,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/044-2020-Hatarozat-Gy-joleti-gy-vedelmi-feladat-ellatas-2020-05-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "45/2020. polgármesteri döntés (veszélyhelyzet) – Gondozási Központ Szentendre 2019. évi szakmai munkájáról szóló beszámoló elfogadásáról",
@@ -102495,7 +102492,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/045-2020-Hatarozat-Gondozasi-Kozpont-beszamolo-2020-05-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "46/2020. polgármesteri döntés (veszélyhelyzet) – a Szentendrei II. Rákóczi Ferenc Általános Iskola és Gimnázium iskolaudvar fejlesztés támogatásáról",
@@ -102513,7 +102510,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/046-2020-Hatarozat-Rakoczi-iskolaudvar-fejlesztes-2020-05-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "47/2020. polgármesteri döntés (veszélyhelyzet) – az AQUAPALACE Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság ügyvezetője munkaszerződésének módosításáról",
@@ -102529,7 +102526,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/047-2020-Hatarozat-Aquapalace-Kft-ugyvez-munkaszerz-mod-2020-05-13.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "48/2020. polgármesteri döntés (veszélyhelyzet) – játszótér határozat hatályon kívül helyezése",
@@ -102542,7 +102539,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/048-2020-Hatarozat-jatszoter-hatarozat-hatalyon-kivul-helyezese-1.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "49/2020. polgármesteri döntés (veszélyhelyzet) – Városi Szolgáltató Nonprofit Zrt-vel kapcsolatos döntésekről",
@@ -102557,7 +102554,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/049-2020-Hatarozat-VSZ-penzugyi-dontesek.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "50/2020. polgármesteri döntés (veszélyhelyzet) – a nem közművel összegyűjtött háztartási szennyvízzel kapcsolatos közszolgáltatás biztosítására közszolgáltató kiválasztása tárgyában",
@@ -102573,7 +102570,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/050-2020-Hatarozat-Nem-kozm-hazt-szennyviz-kozszolg-bizt-2020-06-10.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "51/2020. polgármesteri döntés (veszélyhelyzet) – az AQUAPALACE Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság alapító okiratának módosításáról",
@@ -102589,7 +102586,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/051-2020-Hatarozat-Aquapalace-Kft-AOK-mod-2020-06-10.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "52/2020. polgármesteri döntés (veszélyhelyzet) – a 7353 hrsz-ú névtelen közterület, a 017/17, a 05/19 hrsz-ú névtelen utak, valamint a 016/9 és a 07/18 hrsz-ú névtelen közutak elnevezéséről",
@@ -102604,7 +102601,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/052-2020-Hatarozat-Kozter-elnev-I-Verbena-koz-2020-06-10.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "53/2020. polgármesteri döntés (veszélyhelyzet) – a 7353 hrsz-ú névtelen közterület, a 017/17, a 05/19 hrsz-ú névtelen utak, valamint a 016/9 és a 07/18 hrsz-ú névtelen közutak elnevezéséről",
@@ -102619,7 +102616,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/053-2020-Hatarozat-Kozter-elnev-II-Vitorla-u-2020-06-10.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "54/2020. polgármesteri döntés (veszélyhelyzet) – a 7353 hrsz-ú névtelen közterület, a 017/17, a 05/19 hrsz-ú névtelen utak, valamint a 016/9 és a 07/18 hrsz-ú névtelen közutak elnevezéséről",
@@ -102634,7 +102631,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/054-2020-Hatarozat-Kozter-elnev-III-Matroz-u-2020-06-10.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "55/2020. polgármesteri döntés (veszélyhelyzet) – a 7353 hrsz-ú névtelen közterület, a 017/17, a 05/19 hrsz-ú névtelen utak, valamint a 016/9 és a 07/18 hrsz-ú névtelen közutak elnevezéséről",
@@ -102649,7 +102646,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/055-2020-Hatarozat-Kozter-elnev-IV-Tavirozsa-u-2020-06-10.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "56/2020. polgármesteri döntés (veszélyhelyzet) – a 7353 hrsz-ú névtelen közterület, a 017/17, a 05/19 hrsz-ú névtelen utak, valamint a 016/9 és a 07/18 hrsz-ú névtelen közutak elnevezéséről",
@@ -102664,7 +102661,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/056-2020-Hatarozat-Kozter-elnev-V-Tutaj-u-2020-06-10.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "57/2020. polgármesteri döntés (veszélyhelyzet) – a Szentendre, Bajcsy-Zsilinszky u. 3., 2427 hrsz-ú (Bodor udvar) ingatlan ingyenes használatba vételéről szóló megállapodás-tervezet módosításáról",
@@ -102681,7 +102678,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/057-2020-Hatarozat-Bodor-udvar-megallapodas-tervezet-mod-2020-06-10.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "58/2020. polgármesteri döntés (veszélyhelyzet) – a Szentendre, Pap-szigeten lévő 4472 hrsz-ú kivett beépítetlen terület megjelölésű és a Bogdányi utca 21. szám alatti 1888/1/G hrsz-ú, üzletház megnevezésű ingatlanra vonatkozó elővásárlási joggal történő rendelkezésről",
@@ -102696,7 +102693,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/058-2020-Hatarozat-Pap-sziget-ing-elovas-joggal-rendelk-I-2020-06-10.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "59/2020. polgármesteri döntés (veszélyhelyzet) – a Szentendre, Pap-szigeten lévő 4472 hrsz-ú kivett beépítetlen terület megjelölésű és a Bogdányi utca 21. szám alatti 1888/1/G hrsz-ú, üzletház megnevezésű ingatlanra vonatkozó elővásárlási joggal történő rendelkezésről",
@@ -102711,7 +102708,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/059-2020-Hatarozat-Bogdanyi-u-21-elovas-joggal-rendelk-II-2020-06-10.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "60/2020. polgármesteri döntés (veszélyhelyzet) – a „Szentendre, Kálvária út, Kálvária tér és Hamvas Béla utca közötti szakasz felújítása” tárgyú beruházás tárgyában",
@@ -102724,7 +102721,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/060-2020-Hatarozat-Kalvaria-Hamvas-kozotti-felujitas-2020-06-10.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "61/2020. polgármesteri döntés (veszélyhelyzet) – a Szentendrei Kulturális Központ Nonprofit Kft. 2019. évre szóló – számviteli törvény szerinti – egyszerűsített éves beszámolójának elfogadásáról",
@@ -102740,7 +102737,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/061-2020-Hatarozat-Kult-NKft-2019-evi-beszamolo-2020-06-10.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "62/2020. polgármesteri döntés (veszélyhelyzet) – a Városi Szolgáltató Nonprofit Zrt. 2019. évre szóló számviteli törvény szerinti mérleg- és eredménybeszámolójáról",
@@ -102755,7 +102752,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/062-2020-Hatarozat-VSz-NZrt-2019-evi-beszamolo-2020-06-10.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "63/2020. polgármesteri döntés (veszélyhelyzet) – Szentendre Város Önkormányzat tartozásai rendezésére rendkívüli önkormányzati támogatás igényléséről",
@@ -102770,7 +102767,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/063-2020-Hatarozat-Onk-tart-rendk-tam-igenyles-2020-06-10.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "64/2020. polgármesteri döntés (veszélyhelyzet) – a polgármester és az alpolgármester illetményéről és költségtérítéséről",
@@ -102785,7 +102782,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/064-2020-Hatarozat-Polgarm-es-alpolgarm-illetm-es-koltsegter-2020-06-10.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "65/2020. polgármesteri döntés (veszélyhelyzet) – Szentendre Város Fenntartható Fejlődése program (Local Agenda 21) felülvizsgálatáról",
@@ -102800,7 +102797,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/065-2020-Hatarozat-Local-Agenda-21-felulvizsg-2020-06-10.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "66/2020. polgármesteri döntés (veszélyhelyzet) – a Kossuth Lajos u. 30. A. ép. fszt. 2. (927 hrsz.) és a Dunakorzó 26. B. lph. II. em. 7. (1792/2/A/21 hrsz.) szám alatti lakások bérbeadási jogcímének módosításáról",
@@ -102815,7 +102812,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/066-2020-Hatarozat-Kossuth-30-lakas-b-adasi-jogc-mod-I-2020-06-10.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "67/2020. polgármesteri döntés (veszélyhelyzet) – a Kossuth Lajos u. 30. A. ép. fszt. 2. (927 hrsz.) és a Dunakorzó 26. B. lph. II. em. 7. (1792/2/A/21 hrsz.) szám alatti lakások bérbeadási jogcímének módosításáról",
@@ -102830,7 +102827,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/067-2020-Hatarozat-Dunakorzo-26-lakas-b-adasi-jogc-mod-II-2020-06-10.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "68/2020. polgármesteri döntés (veszélyhelyzet) – Szentendre Város Önkormányzat Képviselő-testülete Jóléti Bizottságának 35/2020. (III.09.) JB. sz. határozatának hatályon kívül helyezéséről",
@@ -102845,7 +102842,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/068-2020-Hatarozat-Joleti-biz-hat-h-kivul-h-Jo-tanulo-jo-sportolo-2020-06-10.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "69/2020. polgármesteri döntés (veszélyhelyzet) – Szentendrei Kulturális Központ Nonprofit Kft. által kiadott Szentendre és Vidéke c. lap szerkesztősége részére ingyenes helyiség biztosítása tárgyában",
@@ -102861,7 +102858,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/069-2020-Hatarozat-Szentendre-es-Videke-lap-szerk-ingy-helyiseg-bizt-2020-06-10.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "70/2020. polgármesteri döntés (veszélyhelyzet) – a Szentendrei Kulturális Központ Nonprofit Kft. szervezésében rendezendő 2020. augusztus 20-i Szentendre városi ünnepség programjáról",
@@ -102880,7 +102877,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/070-2020-Hatarozat-Augusztus-20-i-unnepi-program-2020-06-10.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "71/2020. polgármesteri döntés (veszélyhelyzet) – a 2020. augusztus 28-30-i Szentendre Éjjel-Nappal Nyitva Fesztiválról",
@@ -102895,7 +102892,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/071-2020-Hatarozat-Ejjel-Nappal-Nyitva-Fesztival-program-2020-06-10.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "72/2020. polgármesteri döntés (veszélyhelyzet) – a Ferenczy Múzeumi Centrum 2019. évi beszámolójának és 2020. évi munkatervének elfogadásáról",
@@ -102913,7 +102910,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/072-2020-Hatarozat-FMC-beszamolo-munkaterv-2020-06-10.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "73/2020. polgármesteri döntés (veszélyhelyzet) – a Hamvas Béla Pest Megyei Könyvtár 2019. évi beszámolójának és 2020. évi munkatervének elfogadásáról",
@@ -102931,7 +102928,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/073-2020-Hatarozat-HBPMK-beszamolo-munkaterv-2020-06-10.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "74/2020. polgármesteri döntés (veszélyhelyzet) – a 3047 hrsz-ú, természetben Gellért utca 4. fszt. 3. ajtószám alatti szociális bérlakásra kiírt pályázat eredményéről",
@@ -102948,7 +102945,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/074-2020-Hatarozat-Szoc-berlakas-paly-Gellert-u-4-2020-06-10.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "75/2020. polgármesteri döntés (veszélyhelyzet) – magánszemély és magánszemély részletfizetési kérelméről",
@@ -102962,7 +102959,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/075-2020-Hatarozat-Reszletfiz-kerelem-Horvath-J-2020-06-10.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "becsult_datum": "2020-06-10",
@@ -102994,7 +102991,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/077-2020-Hatarozat-HBPMK-igazgatoi-uj-palyazat-kiiras-2020-06-10.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "becsult_datum": "2020-06-10",
@@ -103025,7 +103022,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/079-2020-Hatarozat-Strategiai-es-Belso-ellenorzesi-terv-2020-06-10.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "80/2020. polgármesteri döntés (veszélyhelyzet) – járási egészségterv készítéséről",
@@ -103040,7 +103037,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/080-2020-Hatarozat-Jarasi-egeszsegterv-2020-06-10.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "136/2020. polgármesteri döntés (veszélyhelyzet) – Jelentés a lejárt határidejű önkormányzati határozatok végrehajtásáról",
@@ -103053,7 +103050,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/136-2020-Hatarozat-Lejart-h-onk-hat-vegrehajtasa-2020-11-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "137/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés a „Szentendre, Vasvári Pál úti tagóvoda tetőcsere” tárgyú beruházás tárgyában",
@@ -103071,7 +103068,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/137-2020-Hatarozat-Vasvari-tagovoda-tetocsere-2020-11-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "138/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés az AQUAPALACE Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság új ügyvezetőjének megválasztásáról",
@@ -103087,7 +103084,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/138-2020-Hatarozat-Aquapalace-Kft-uj-ugyvezeto-2020-11-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "139/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés Szentendre Város Önkormányzatának téli útüzemeltetési szabályzata és a Városi Szolgáltató Nonprofit Zrt. téli útüzemeltetésről szóló közszolgáltatási szerződésének módosításáról",
@@ -103105,7 +103102,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/139-2020-Hatarozat-VSz-NZrt-teli-utuzem-kozszolg-szerz-mod-2020-11-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "140/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés Szentendre Város Önkormányzat és a Szentendre Városi Sportegyesület közötti együttműködési megállapodás módosításáról",
@@ -103123,7 +103120,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/140-2020-Hatarozat-SZVSE-szerzodes-modositas-2020-11-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "141/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés a Szentendre, Izbégen lévő 0294/45 hrsz-ú szántó megjelölésű ingatlanra vonatkozó elővásárlási joggal történő rendelkezésről",
@@ -103138,7 +103135,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/141-2020-Hatarozat-Izbegi-szanto-elov-jog-0294-45-hrsz-2020-11-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "142/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés Czóbel Múzeum Alkotmány u. 14. szám alatti Társasház ingatlanban lévő helyiségei rendezéséről",
@@ -103154,7 +103151,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/142-2020-Hatarozat-Czobel-Muzeum-tarsashaz-helyisegei-2020-11-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "143/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. Vezérigazgató munkabérének megállapításáról",
@@ -103169,7 +103166,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/143-2020-Hatarozat-VSz-NZrt-Vezerig-munkaber-2020-11-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "144/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés Szentendrei Kulturális Központ Nonprofit Kft. előadó-művészeti ügyvezetői pályázat kiírásáról",
@@ -103188,7 +103185,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/144-2020-Hatarozat-Kult-NKft-muveszeti-vezetoi-palyazat-kiirasa-2020-11-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "145/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés a 89/2020. (IX.9.) Kt. sz. határozat módosításáról",
@@ -103201,7 +103198,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/145-2020-Hatarozat-89-2020-IX-9-Kt-hatarozat-modositasa-2020-11-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "146/2020. polgármesteri döntés (veszélyhelyzet) – Sürgősségi indítvány a Budapest Bank Zrt. helyiségbérleti szerződésének hosszabbításáról",
@@ -103214,7 +103211,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/146-2020-Hatarozat-Surg-ind-Budapest-Bank-Zrt-helyisegberl-szerz-meghosszabbitas-2020-11-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "147/2020. polgármesteri döntés (veszélyhelyzet) – Sürgősségi indítvány a 135/2020. (X.14.) Kt. sz. határozat módosításáról",
@@ -103227,7 +103224,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/147-2020-Hatarozat-Surg-ind-135-2020-X-14-Kt-hatarozat-mod-2020-11-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "148/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés az Önkormányzat tulajdonában álló Egres út 58. szám (3561 hrsz) alatti ingatlan értékesítésre kijelöléséről",
@@ -103242,7 +103239,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/148-2020-Hatarozat-Egres-u-58-ing-ert-3561-hrsz-2020-11-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "149/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés ………….. részletfizetési kérelméről",
@@ -103255,7 +103252,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/149-2020-Hatarozat-reszletfiz-kerelem-2020-11-11-honlapra.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "150/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés Szociális lakáspályázatok eredményéről",
@@ -103272,7 +103269,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/150-2020-Hatarozat-Szocialis-lakaspalyazat-2020-11-11-honlapra.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "151/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés a V8 Uszoda és Szabadidőközpont sávfelosztás póthatáridő kéréséről",
@@ -103287,7 +103284,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/151-2020-Hatarozat-V8-savfelosztas-pothatarido-2020-11-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "152/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés az újszülöttek születési támogatásáról",
@@ -103302,7 +103299,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/152-2020-Hatarozat-Ujsz-szuletesi-tamogatas-2020-11-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "153/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés 1+1 programra benyújtott pályázatok támogatásáról",
@@ -103317,7 +103314,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/153-2020-Hatarozat-11-program-palyazatok-tamogatasa-2020-11-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "154/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés a Ferenczy Múzeumi Centrum 2021. évi kiállítási tervének jóváhagyásáról",
@@ -103332,7 +103329,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/154-2020-Hatarozat-FMC-kiallitasi-terv-2020-11-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "155/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés a Szentendrei Kulturális Központ 2020. évi Advent Szentendrén programtervéről",
@@ -103350,7 +103347,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/155-2020-Hatarozat-Kult-NKft-advent-program-2020-11-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "156/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés a „Talentum” Szentendre Jövőjéért Ösztöndíj odaítéléséről",
@@ -103363,7 +103360,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/156-2020-Hatarozat-Talentum-osztondij-2020-11-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "157/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés a kulturális célokra elkülönített keretösszeg felhasználásáról",
@@ -103378,7 +103375,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/157-2020-Hatarozat-Kult-keretosszeg-felhaszn-2020-11-11.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "158/2020. polgármesteri döntés (veszélyhelyzet) – vendéglátó üzletek bérleti díj kedvezmény",
@@ -103391,7 +103388,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/158-2020-Hatarozat-vendeglatos-berletidijkedvezmeny.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "159/2020. polgármesteri döntés (veszélyhelyzet) – kötelezettségvállalás szabályozása",
@@ -103404,7 +103401,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/159-2020-Hatarozat-kotelezettsegvallalas-szabalyozasa.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "160/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés a villamos energia 2021-re Szentendre tárgyú közbeszerzési eljárás lezárásáról",
@@ -103419,7 +103416,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/160-2020-Hatarozat-Villamos-energia-kozbeszlezarasa-2020-11-25.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "161/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés a BURSA HUNGARICA Ösztöndíjpályázatra benyújtott pályázatok elbírálásáról",
@@ -103434,7 +103431,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/161-2020-Hatarozat-Bursa-Hungarica-palyazatok-elbiralasa-2020-11-25-honlapra.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "162/2020. polgármesteri döntés (veszélyhelyzet) – Sürgősségi indítvány a Belvárosi csapadékvíz elvezetés kivitelezés tárgyú közbeszerzési eljárás lezárásáról",
@@ -103449,7 +103446,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/162-2020-Hatarozat-Belvarosi-csapadekviz-kozbesz-lezarasa-2020-11-25.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "163/2020. polgármesteri döntés (veszélyhelyzet) – Gondozási Központ Idősek klubja bezárás",
@@ -103462,7 +103459,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/163-2020-Hatarozat-2020-Gondozasi-kozpont-Idosek-klubja-bezaras.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "164/2020. polgármesteri döntés (veszélyhelyzet) – Sürgősségi indítvány a 2021. évi belső ellenőrzési tervről",
@@ -103477,7 +103474,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/164-2020-Hatarozat-Belso-ellenorzesi-terv-2020-12-9.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "165/2020. polgármesteri döntés (veszélyhelyzet) – Sürgősségi indítvány praxisfejlesztési támogatásról",
@@ -103493,7 +103490,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/165-2020-Hatarozat-Praxisfejl-tamogatas-I-2020-12-9.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "166/2020. polgármesteri döntés (veszélyhelyzet) – Sürgősségi indítvány praxisfejlesztési támogatásról",
@@ -103509,7 +103506,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/166-2020-Hatarozat-Praxisfejl-tamogatas-II-2020-12-9.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "167/2020. polgármesteri döntés (veszélyhelyzet) – Sürgősségi indítvány praxisfejlesztési támogatásról",
@@ -103525,7 +103522,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/167-2020-Hatarozat-Praxisfejl-tamogatas-III-2020-12-9.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "168/2020. polgármesteri döntés (veszélyhelyzet) – Sürgősségi indítvány praxisfejlesztési támogatásról",
@@ -103541,7 +103538,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/168-2020-Hatarozat-Praxisfejl-tamogatas-IV-2020-12-9.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "169/2020. polgármesteri döntés (veszélyhelyzet) – Sürgősségi indítvány a Városi Szolgáltató Nonprofit Zrt. részére nyújtott tagi kölcsönről",
@@ -103556,7 +103553,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/169-2020-Hatarozat-VSz-NZrt-tagi-kolcson-2020-12-9.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "170/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés bankszámla szerződés és bankszámla hitel szerződés kötéséről",
@@ -103569,7 +103566,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/170-2020-Hatarozat-Bankszla-szerzodes-es-hitelszerz-I-2020-10-9.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "171/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés bankszámla szerződés és bankszámla hitel szerződés kötéséről",
@@ -103582,7 +103579,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/171-2020-Hatarozat-Bankszla-szerzodes-es-hitelszerz-II-2020-10-9.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "172/2020. polgármesteri döntés (veszélyhelyzet) – Sürgősségi indítvány a Városi Szolgáltató Nonprofit Zrt. folyószámlahitel szerződéséről",
@@ -103597,7 +103594,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/172-2020-Hatarozat-VSz-NZrt-folyoszamlahitel-szerzodes-2020-12-9.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "173/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés a Bükkös patak revitalizációs tervezésének indításáról",
@@ -103610,7 +103607,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/173-2020-Hatarozat-Bukkos-patak-revit-tervezes-inditasa-2020-12-9.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "174/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés katolikus óvoda és közösségi tér létesítése érdekében SZÉSZ módosítás a 0281/77 és 0281/79 hrsz-ú telkeken – telepítési tanulmányterv véleményezése, belterületbe vonás",
@@ -103627,7 +103624,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/174-2020-Hatarozat-Katolikus-ovoda-szesz-modositas-2020-10-9.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "175/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés Szentendre, Déli városkapu városrészben külterületi ingatlanok belterületbe vonásáról",
@@ -103642,7 +103639,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/175-2020-Hatarozat-Deli-varosr-ing-belteruletbe-vonasa-2020-12-9.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "176/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés a térítésmentesen tulajdonba kapott ingatlanokkal kapcsolatos, az MNV Zrt-hez benyújtandó nyilatkozatról",
@@ -103657,7 +103654,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/176-2020-Hatarozat-Tulajdonba-kapott-ing-kapcs-MNV-Zrt-nyilatkozat-Z-2020-12-9.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "177/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés az Önkormányzat tulajdonában álló Csiga köz egy részének (6024 hrsz) SZÉSZ szerinti értékesítésre kijelöléséről",
@@ -103672,7 +103669,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/177-2020-Hatarozat-Csiga-koz-SZESZ-szerinti-ertekesitese-Z-2020-12-9.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "178/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés a HUNGARO-DM Bt. és a Folklór-Komfort Kft. tartozásának elengedéséről és területhasználati díj kedvezmény nyújtásáról",
@@ -103687,7 +103684,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/178-2020-Hatarozat-Tartozas-eleng-es-ter-haszn-dij-kedv-Hungaro-FK-2020-12-9.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "179/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés a 0269 és a 0196 hrsz-ú névtelen közutak elnevezéséről",
@@ -103702,7 +103699,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/179-2020-Hatarozat-Kozut-elnevezes-I-Parlag-u-0269-hrsz-2020-12-9.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "180/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés a 0269 és a 0196 hrsz-ú névtelen közutak elnevezéséről",
@@ -103717,7 +103714,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/180-2020-Hatarozat-Kozut-elnevezes-II-Tompa-u-0196-hrsz-2020-12-9.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "181/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés az AQUAPALACE Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság ideiglenes ügyvezetője ügyvezetői jogviszonyának megszüntetéséről",
@@ -103733,7 +103730,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/181-2020-Hatarozat-Aquapalace-Kft-ideigl-ugyvez-jogv-megszuntetese-2020-12-9.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "182/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés a Hamvas Béla Pest Megyei Könyvtár Szervezeti és Működési Szabályzatának elfogadásáról",
@@ -103751,7 +103748,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/182-2020-Hatarozat-HBPMK-SZMSZ-2020-12-9.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "183/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés a Képviselő-testület 2021. évi munkatervének elfogadásáról",
@@ -103766,7 +103763,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/183-2020-Hatarozat-Kt-2021-evi-munkaterve-2020-12-9.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "184/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés az újszülöttek születési támogatásáról",
@@ -103781,7 +103778,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/184-2020-Hatarozat-Ujszulottek-szuletesi-tamogatasa-2020-12-9.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "185/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés a Szentendrei Kulturális Központ Nonprofit Kft. 2021. évi munkatervéről",
@@ -103799,7 +103796,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/185-2020-Hatarozat-Kult-Kft-2021-evi-munkaterv-202-12-9.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "186/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés a Magyar Kultúra Napja 2021. évi programjáról",
@@ -103816,7 +103813,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/186-2020-Hatarozat-Magyar-Kultura-Napja-program-2020-12-9.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "187/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés részletfizetési kérelemről",
@@ -103829,7 +103826,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/187-2020-Hatarozat-Reszletfizetesi-kerelem-vizdij-Z-2020-12-9.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "188/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés költségelven történő lakás bérbeadásokról",
@@ -103844,7 +103841,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/188-2020-Hatarozat-Koltsegelven-torteno-lakasberbeadas-I-Z-2020-12-9-honlapra.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "189/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés költségelven történő lakás bérbeadásokról",
@@ -103859,7 +103856,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/189-2020-Hatarozat-Koltsegelven-torteno-lakasberbeadas-II-Z-2020-12-9-honlapra.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "190/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés költségelven történő lakás bérbeadásokról",
@@ -103874,7 +103871,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/190-2020-Hatarozat-Koltsegelven-torteno-lakasberbeadas-III-Z-2020-12-9-honlapra.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "191/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés az Aquapalace Kft. likviditási helyzete miatt szükségessé vált támogatási igényről",
@@ -103891,7 +103888,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/191-2020-Hatarozat-Aquapalace-Kft-tamogatas-2020-12-16.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "192/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés a Szociális-Egészségügyi keret felhasználásáról",
@@ -103907,7 +103904,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/192-2020-Hatarozat-Szoc-eu-keret-felhaszn-I-Voroskereszt-2020-12-16.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "193/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés a Szociális-Egészségügyi keret felhasználásáról",
@@ -103923,7 +103920,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/193-2020-Hatarozat-Szoc-eu-keret-felhaszn-II-Maltai-Szer-szolg-2020-12-16.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "194/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés a Szociális-Egészségügyi keret felhasználásáról",
@@ -103939,7 +103936,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/194-2020-Hatarozat-Szoc-eu-keret-felhaszn-III-Peter-Pal-Karitasz-2020-12-16.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "195/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés a Szociális-Egészségügyi keret felhasználásáról",
@@ -103955,7 +103952,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/195-2020-Hatarozat-Szoc-eu-keret-felhaszn-IV-Gond-Kp-Vedonoi-Szolg-2020-12-16.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "196/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés a Szociális-Egészségügyi keret felhasználásáról",
@@ -103971,7 +103968,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/196-2020-Hatarozat-Szoc-eu-keret-felhaszn-V-Csaladsegito-2020-12-16.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "197/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés 1+1 programra benyújtott pályázatok támogatásáról",
@@ -103986,7 +103983,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/197-2020-Hatarozat-11-program-palyazat-tam-2020-12-16.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "198/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés tűz- és munkavédelmi feladatok központosítása a Szentendrei Rendészeti Igazgatóságnál",
@@ -104005,7 +104002,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/198-2020-Hatarozat-Tuz-es-munkavedelem-kozp-2020-12-16.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "199/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés Bogdányi utca 11. szám alatti, 1874 hrsz-ú ingatlanban lévő üzlethelyiség átalakítása nyilvános mosdóvá",
@@ -104020,7 +104017,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/199-2020-Hatarozat-Nyilvanos-mosdo-Bogdanyi-11-2020-12-16.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "200/2020. polgármesteri döntés (veszélyhelyzet) – Kötelezettségvállalás szabályozása",
@@ -104033,7 +104030,7 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/FC9JrjLCZT76FY4/200-2020-Hatarozat-kotelezettsegvallalas-szabalyozasa-2020.pdf",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "1/2020. Kt. határozat – Sürgősségi indítvány Szentendre Szabadtéri Néprajzi Múzeum Közalapítvány alapító okiratának módosításáról",

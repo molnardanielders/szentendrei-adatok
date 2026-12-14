@@ -1,6 +1,6 @@
 {
-  "darab": 792,
-  "forras": "© OpenStreetMap-közreműködők (https://www.openstreetmap.org/copyright); Szentendre 2/2019. (I.22.) önkormányzati rendelet 1. melléklete",
+  "darab": 808,
+  "forras": "© OpenStreetMap-közreműködők (https://www.openstreetmap.org/copyright); Szentendre 2/2019. (I.22.) önkormányzati rendelet 1. melléklete; Nemzeti Választási Iroda, szavazóköri címjegyzék (ogy2026): https://vtr.valasztas.hu/ogy2026/data/04112100/ver/14/SzavkorKereso-14-126.json",
   "kozteruletek": [
     {
       "csatlakozik": [
@@ -13,6 +13,7 @@
         19.077274
       ],
       "nev": "Ábrányi Emil utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         41730046
@@ -30,6 +31,7 @@
         19.069853
       ],
       "nev": "Acél utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24763493
@@ -46,6 +48,7 @@
         19.07093
       ],
       "nev": "Áchim András utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         432370338
@@ -89,6 +92,7 @@
         19.082666
       ],
       "nev": "Ady Endre út",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24763450,
@@ -124,6 +128,7 @@
         19.083282
       ],
       "nev": "Áfonya utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         77117355,
@@ -141,6 +146,7 @@
         19.06191
       ],
       "nev": "Ág utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         401822460
@@ -157,6 +163,7 @@
         19.057217
       ],
       "nev": "Agyagos utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         401822453
@@ -176,6 +183,7 @@
         19.080573
       ],
       "nev": "Akácfa utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         265404584
@@ -190,6 +198,7 @@
         19.073969
       ],
       "nev": "Alakulótér",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         553855405
@@ -206,6 +215,7 @@
         19.071404
       ],
       "nev": "Alkony köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         261392459,
@@ -223,6 +233,7 @@
         19.071963
       ],
       "nev": "Alkony utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         301354093,
@@ -246,6 +257,7 @@
         19.07589
       ],
       "nev": "Alkotmány utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         27942893,
@@ -261,6 +273,7 @@
         19.075408
       ],
       "nev": "Állomás tér",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         56271469,
@@ -280,6 +293,7 @@
         19.057409
       ],
       "nev": "Alma utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         305926244
@@ -296,6 +310,7 @@
         19.076049
       ],
       "nev": "Almás utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         75732795
@@ -313,6 +328,7 @@
         19.062921
       ],
       "nev": "Álmos utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         61327064
@@ -329,7 +345,9 @@
         47.666003,
         19.076971
       ],
-      "nev": "Alsó Duna köz",
+      "nev": "Alsó-Duna köz",
+      "nev_osm": "Alsó Duna köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         175325200
@@ -347,6 +365,7 @@
         19.077734
       ],
       "nev": "Alsóhegy utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         198055319,
@@ -359,6 +378,7 @@
       "egyiranyu_osm": null,
       "kozeppont": null,
       "nev": "Alsú-Duna köz",
+      "nvi": false,
       "osm": false,
       "osm_utak": [],
       "varosi_jegyzek": true
@@ -378,6 +398,7 @@
         19.077429
       ],
       "nev": "Angyal utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         198055310,
@@ -396,6 +417,7 @@
         19.057168
       ],
       "nev": "Anna köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         432373368
@@ -419,6 +441,7 @@
         19.054156
       ],
       "nev": "Anna utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         305925692,
@@ -441,6 +464,7 @@
         19.028347
       ],
       "nev": "Annavölgyi út",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         32799170,
@@ -449,6 +473,16 @@
         977536040,
         977536041
       ],
+      "varosi_jegyzek": false
+    },
+    {
+      "csatlakozik": [],
+      "egyiranyu_osm": null,
+      "kozeppont": null,
+      "nev": "Apáti Abkarovics B. utca",
+      "nvi": true,
+      "osm": false,
+      "osm_utak": [],
       "varosi_jegyzek": false
     },
     {
@@ -462,6 +496,7 @@
         19.065162
       ],
       "nev": "Apáti Abkarovics Béla utca",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         219405635
@@ -479,6 +514,7 @@
         19.076029
       ],
       "nev": "Apor híd",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         75413559
@@ -499,6 +535,7 @@
         19.073394
       ],
       "nev": "Áprily Lajos tér",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         27942868,
@@ -522,6 +559,7 @@
         19.077532
       ],
       "nev": "Apród utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         198055316
@@ -539,6 +577,7 @@
         19.071794
       ],
       "nev": "Aradi utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24763484
@@ -557,6 +596,7 @@
         19.073869
       ],
       "nev": "Arany János utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         71366415,
@@ -569,6 +609,7 @@
       "egyiranyu_osm": null,
       "kozeppont": null,
       "nev": "Arasz utca",
+      "nvi": false,
       "osm": false,
       "osm_utak": [],
       "varosi_jegyzek": true
@@ -583,7 +624,9 @@
         47.684568,
         19.08371
       ],
-      "nev": "Árboc utca",
+      "nev": "Árbóc utca",
+      "nev_osm": "Árboc utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         334100441
@@ -600,6 +643,7 @@
         19.085577
       ],
       "nev": "Árnyas köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         78509762
@@ -618,6 +662,7 @@
         19.067991
       ],
       "nev": "Árok utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         74890005,
@@ -639,6 +684,7 @@
         19.074924
       ],
       "nev": "Árpád utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         87772858,
@@ -651,6 +697,7 @@
       "egyiranyu_osm": null,
       "kozeppont": null,
       "nev": "Árpádházi Szent Erzsébet tér",
+      "nvi": false,
       "osm": false,
       "osm_utak": [],
       "varosi_jegyzek": true
@@ -660,6 +707,7 @@
       "egyiranyu_osm": null,
       "kozeppont": null,
       "nev": "Árva utca",
+      "nvi": false,
       "osm": false,
       "osm_utak": [],
       "varosi_jegyzek": true
@@ -672,6 +720,7 @@
         19.0787
       ],
       "nev": "Árvácska köz",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         582177161
@@ -683,6 +732,7 @@
       "egyiranyu_osm": null,
       "kozeppont": null,
       "nev": "Árvácska utca",
+      "nvi": true,
       "osm": false,
       "osm_utak": [],
       "varosi_jegyzek": true
@@ -692,6 +742,7 @@
       "egyiranyu_osm": null,
       "kozeppont": null,
       "nev": "Árvalányhaj utca",
+      "nvi": false,
       "osm": false,
       "osm_utak": [],
       "varosi_jegyzek": true
@@ -709,6 +760,7 @@
         19.075337
       ],
       "nev": "Arzén utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737336,
@@ -727,6 +779,7 @@
         19.058652
       ],
       "nev": "Ászok utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         75722102
@@ -744,6 +797,7 @@
         19.058311
       ],
       "nev": "Aszú utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24763513
@@ -764,6 +818,7 @@
         19.074473
       ],
       "nev": "Attila utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24763483,
@@ -784,6 +839,7 @@
         19.069222
       ],
       "nev": "Avar utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         229401263
@@ -800,6 +856,7 @@
         19.071903
       ],
       "nev": "Babér utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         432373933
@@ -818,6 +875,7 @@
         19.080092
       ],
       "nev": "Bagoly utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         235214240
@@ -838,6 +896,7 @@
         19.073486
       ],
       "nev": "Bajcsy-Zsilinszky utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24763472,
@@ -859,6 +918,7 @@
         19.073316
       ],
       "nev": "Balázs Árpád utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         71398661
@@ -877,6 +937,7 @@
         19.064711
       ],
       "nev": "Bánáti Sverák József utca",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         172263716
@@ -888,6 +949,7 @@
       "egyiranyu_osm": null,
       "kozeppont": null,
       "nev": "Bánáti Sverák utca",
+      "nvi": true,
       "osm": false,
       "osm_utak": [],
       "varosi_jegyzek": true
@@ -902,6 +964,7 @@
         19.079452
       ],
       "nev": "Barackos köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         27943047,
@@ -975,6 +1038,7 @@
         19.058968
       ],
       "nev": "Barackos út",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         22933108,
@@ -1007,6 +1071,7 @@
       "egyiranyu_osm": null,
       "kozeppont": null,
       "nev": "Barackvirág köz",
+      "nvi": false,
       "osm": false,
       "osm_utak": [],
       "varosi_jegyzek": true
@@ -1034,6 +1099,7 @@
         19.077461
       ],
       "nev": "Barackvirág utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737681,
@@ -1054,6 +1120,7 @@
         19.056055
       ],
       "nev": "Bárány utca",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         305926245
@@ -1070,6 +1137,7 @@
         19.071126
       ],
       "nev": "Barátság köz",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         98701670
@@ -1089,6 +1157,7 @@
         19.075808
       ],
       "nev": "Barcsay Jenő tér",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         162141449
@@ -1106,6 +1175,7 @@
         19.056849
       ],
       "nev": "Barka utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         328725720
@@ -1132,6 +1202,7 @@
         19.076809
       ],
       "nev": "Bartók Béla út",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24738424,
@@ -1145,6 +1216,7 @@
       "egyiranyu_osm": null,
       "kozeppont": null,
       "nev": "Bartók Béla utca",
+      "nvi": false,
       "osm": false,
       "osm_utak": [],
       "varosi_jegyzek": true
@@ -1159,6 +1231,7 @@
         19.079085
       ],
       "nev": "Bartók köz",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         402670465
@@ -1176,6 +1249,7 @@
         19.077241
       ],
       "nev": "Batthyány utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         175325201
@@ -1194,6 +1268,7 @@
         19.039856
       ],
       "nev": "Bazsalikom utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         221475204
@@ -1209,7 +1284,9 @@
         47.691728,
         19.076941
       ],
-      "nev": "Beg utca",
+      "nev": "Bég utca",
+      "nev_osm": "Beg utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         314459404
@@ -1227,6 +1304,7 @@
         19.075362
       ],
       "nev": "Béke köz",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         428586083
@@ -1243,6 +1321,7 @@
         19.078019
       ],
       "nev": "Bem utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         233439982
@@ -1259,6 +1338,7 @@
         19.079766
       ],
       "nev": "Bérc köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         170086888
@@ -1280,6 +1360,7 @@
         19.08078
       ],
       "nev": "Bérc utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737695,
@@ -1298,6 +1379,7 @@
         19.077124
       ],
       "nev": "Bercsényi utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         76503762
@@ -1314,6 +1396,7 @@
         19.07587
       ],
       "nev": "Berek köz",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         432379506
@@ -1342,6 +1425,7 @@
         19.076753
       ],
       "nev": "Berek utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         265404581,
@@ -1361,6 +1445,7 @@
         19.083747
       ],
       "nev": "Berkenye köz",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         401822944,
@@ -1387,6 +1472,7 @@
         19.077744
       ],
       "nev": "Berkenye utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737745,
@@ -1411,10 +1497,21 @@
         19.057673
       ],
       "nev": "Bessenyei köz",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         334100396
       ],
+      "varosi_jegyzek": false
+    },
+    {
+      "csatlakozik": [],
+      "egyiranyu_osm": null,
+      "kozeppont": null,
+      "nev": "Bessenyei utca",
+      "nvi": true,
+      "osm": false,
+      "osm_utak": [],
       "varosi_jegyzek": false
     },
     {
@@ -1428,6 +1525,7 @@
         19.060735
       ],
       "nev": "Bíbor utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         402667721
@@ -1445,6 +1543,7 @@
         19.064758
       ],
       "nev": "Bimbó utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         218457078
@@ -1461,6 +1560,7 @@
         19.082863
       ],
       "nev": "Birs köz",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         432380175
@@ -1481,6 +1581,7 @@
         19.081611
       ],
       "nev": "Bodza utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         334100397,
@@ -1500,6 +1601,7 @@
         19.064913
       ],
       "nev": "Bogáncs utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         76090477,
@@ -1512,6 +1614,7 @@
       "egyiranyu_osm": null,
       "kozeppont": null,
       "nev": "Bogdányi út",
+      "nvi": true,
       "osm": false,
       "osm_utak": [],
       "varosi_jegyzek": true
@@ -1546,6 +1649,7 @@
         19.077661
       ],
       "nev": "Bogdányi utca",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         24737082,
@@ -1566,6 +1670,7 @@
         19.063452
       ],
       "nev": "Bojtorján utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         432380868
@@ -1583,6 +1688,7 @@
         19.063093
       ],
       "nev": "Bokréta utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         76095761
@@ -1599,6 +1705,7 @@
         19.078987
       ],
       "nev": "Bokros utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         235265160
@@ -1616,6 +1723,7 @@
         19.072086
       ],
       "nev": "Bölcsőde köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737126
@@ -1633,6 +1741,7 @@
         19.077838
       ],
       "nev": "Boldog utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         278044390
@@ -1653,6 +1762,7 @@
         19.085345
       ],
       "nev": "Boldogtanyai út",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         235265156
@@ -1669,6 +1779,7 @@
         19.084446
       ],
       "nev": "Bölény utca",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         277761338
@@ -1680,6 +1791,7 @@
       "egyiranyu_osm": null,
       "kozeppont": null,
       "nev": "Bolgár köz",
+      "nvi": false,
       "osm": false,
       "osm_utak": [],
       "varosi_jegyzek": true
@@ -1697,6 +1809,7 @@
         19.077288
       ],
       "nev": "Bolgár utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737525,
@@ -1714,6 +1827,7 @@
         19.062874
       ],
       "nev": "Bolygó utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         305926246
@@ -1730,6 +1844,7 @@
         19.074854
       ],
       "nev": "Bor utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         75732792
@@ -1746,6 +1861,7 @@
         19.079331
       ],
       "nev": "Borbolya utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         78509766
@@ -1764,6 +1880,7 @@
         19.079609
       ],
       "nev": "Boróka utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24738357
@@ -1775,6 +1892,7 @@
       "egyiranyu_osm": null,
       "kozeppont": null,
       "nev": "Boromissza Tibor utca",
+      "nvi": false,
       "osm": false,
       "osm_utak": [],
       "varosi_jegyzek": true
@@ -1791,6 +1909,7 @@
         19.063817
       ],
       "nev": "Boromisza Tibor utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         172263714
@@ -1808,6 +1927,7 @@
         19.081253
       ],
       "nev": "Borostyán utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         78509767
@@ -1826,6 +1946,7 @@
         19.077611
       ],
       "nev": "Borpince utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         198892133,
@@ -1845,6 +1966,7 @@
         19.037986
       ],
       "nev": "Borsika utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         334100399
@@ -1866,6 +1988,7 @@
         19.064543
       ],
       "nev": "Borz utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         75590139,
@@ -1885,6 +2008,7 @@
         19.068131
       ],
       "nev": "Botond utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         229401266
@@ -1896,6 +2020,7 @@
       "egyiranyu_osm": null,
       "kozeppont": null,
       "nev": "Bubán tér",
+      "nvi": false,
       "osm": false,
       "osm_utak": [],
       "varosi_jegyzek": true
@@ -1910,6 +2035,7 @@
         19.06897
       ],
       "nev": "Bükkös köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         76565460
@@ -1953,6 +2079,7 @@
         19.068533
       ],
       "nev": "Bükkös part",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         75414444,
@@ -1990,6 +2117,7 @@
         19.063653
       ],
       "nev": "Bükkös patak köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         134241078
@@ -2007,6 +2135,7 @@
         19.064724
       ],
       "nev": "Búzavirág utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737252,
@@ -2027,6 +2156,7 @@
         19.072181
       ],
       "nev": "Céh utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         41729902
@@ -2046,6 +2176,7 @@
         19.081271
       ],
       "nev": "Cincér utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         235265164,
@@ -2064,6 +2195,7 @@
         19.084756
       ],
       "nev": "Cinke utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737678
@@ -2082,6 +2214,7 @@
         19.068629
       ],
       "nev": "Csabagyöngye utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24763497
@@ -2099,6 +2232,7 @@
         19.039571
       ],
       "nev": "Csalán utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         221475206
@@ -2116,6 +2250,7 @@
         19.075249
       ],
       "nev": "Csalitos utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         799066348
@@ -2133,6 +2268,7 @@
         19.08048
       ],
       "nev": "Csalogány utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         278044391
@@ -2151,6 +2287,7 @@
         19.035671
       ],
       "nev": "Csányi utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         221476369
@@ -2170,6 +2307,7 @@
         19.055183
       ],
       "nev": "Csapás utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         75654098,
@@ -2190,6 +2328,7 @@
         19.070772
       ],
       "nev": "Csend utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         71125634,
@@ -2202,6 +2341,16 @@
       "varosi_jegyzek": true
     },
     {
+      "csatlakozik": [],
+      "egyiranyu_osm": null,
+      "kozeppont": null,
+      "nev": "Csepp utca",
+      "nvi": true,
+      "osm": false,
+      "osm_utak": [],
+      "varosi_jegyzek": false
+    },
+    {
       "csatlakozik": [
         "Cserebogár utca"
       ],
@@ -2211,6 +2360,7 @@
         19.078547
       ],
       "nev": "Cserebogár köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         799290143
@@ -2229,6 +2379,7 @@
         19.079976
       ],
       "nev": "Cserebogár utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         334100402
@@ -2277,6 +2428,7 @@
         19.060399
       ],
       "nev": "Cseresznyés út",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         32841106,
@@ -2310,6 +2462,7 @@
         19.039055
       ],
       "nev": "Cserfa utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         221475596
@@ -2328,6 +2481,7 @@
         19.065107
       ],
       "nev": "Cserjés utca",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         76095758
@@ -2346,6 +2500,7 @@
         19.060133
       ],
       "nev": "Cserkész utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         334100403
@@ -2366,6 +2521,7 @@
         19.066697
       ],
       "nev": "Csermely utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         74929381
@@ -2384,6 +2540,7 @@
         19.051632
       ],
       "nev": "Csicserkó utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         76583020,
@@ -2401,6 +2558,7 @@
         19.066228
       ],
       "nev": "Csiga köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         77115612
@@ -2418,6 +2576,7 @@
         19.073581
       ],
       "nev": "Csillag köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24763448
@@ -2435,6 +2594,7 @@
         19.07266
       ],
       "nev": "Csillag utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         27943086
@@ -2449,6 +2609,7 @@
         19.037196
       ],
       "nev": "Csillagfürt utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         1328562682
@@ -2466,6 +2627,7 @@
         19.05962
       ],
       "nev": "Csiperke utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         433248169
@@ -2482,6 +2644,7 @@
         19.068115
       ],
       "nev": "Csipke köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         71361927
@@ -2498,6 +2661,7 @@
         19.075425
       ],
       "nev": "Csipkebogyó utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         369834286
@@ -2514,6 +2678,7 @@
         19.048009
       ],
       "nev": "Csíz utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         261392517,
@@ -2531,6 +2696,7 @@
         19.07936
       ],
       "nev": "Csóka köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         293764988
@@ -2553,6 +2719,7 @@
         19.074685
       ],
       "nev": "Csóka utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         293764989,
@@ -2572,6 +2739,7 @@
         19.07292
       ],
       "nev": "Csónak utca",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         943898165,
@@ -2590,6 +2758,7 @@
         19.079909
       ],
       "nev": "Csősz utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         78509775,
@@ -2607,6 +2776,7 @@
         19.075666
       ],
       "nev": "Csúcs köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         432383073
@@ -2624,6 +2794,7 @@
         19.081815
       ],
       "nev": "Czóbel sétány",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         200957873,
@@ -2643,6 +2814,7 @@
         19.061506
       ],
       "nev": "Czotter Aladár utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         27942749
@@ -2660,6 +2832,7 @@
         19.052967
       ],
       "nev": "Dália utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         134659891,
@@ -2680,6 +2853,7 @@
         19.076026
       ],
       "nev": "Dalmát utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24763457
@@ -2700,6 +2874,7 @@
         19.055236
       ],
       "nev": "Damjanich utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         32840984
@@ -2722,6 +2897,7 @@
         19.075865
       ],
       "nev": "Daru-piac tér",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         27943057,
@@ -2742,6 +2918,7 @@
         19.064892
       ],
       "nev": "Daru utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         27943132
@@ -2759,6 +2936,7 @@
         19.065517
       ],
       "nev": "Deák Ferenc utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         27942703
@@ -2778,6 +2956,7 @@
         19.06443
       ],
       "nev": "Debreceni utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24763510
@@ -2804,6 +2983,7 @@
         19.061359
       ],
       "nev": "Deli Antal utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737202,
@@ -2823,6 +3003,7 @@
         19.06842
       ],
       "nev": "Dera utca",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         987506583
@@ -2841,6 +3022,7 @@
         19.086099
       ],
       "nev": "Derecskei utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737697
@@ -2858,6 +3040,7 @@
         19.082961
       ],
       "nev": "Dereglye utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         334100404
@@ -2869,6 +3052,7 @@
       "egyiranyu_osm": null,
       "kozeppont": null,
       "nev": "Dézsma tér",
+      "nvi": false,
       "osm": false,
       "osm_utak": [],
       "varosi_jegyzek": true
@@ -2888,6 +3072,7 @@
         19.077509
       ],
       "nev": "Dézsma utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         334100407
@@ -2905,6 +3090,7 @@
         19.071926
       ],
       "nev": "Diófa utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         71365361
@@ -2922,6 +3108,7 @@
         19.067146
       ],
       "nev": "Dobogókői út",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         222962348,
@@ -2954,6 +3141,7 @@
         19.074293
       ],
       "nev": "Dobozi utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         220812567,
@@ -2973,6 +3161,7 @@
         19.075719
       ],
       "nev": "Dodola utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         162141159
@@ -2984,6 +3173,7 @@
       "egyiranyu_osm": null,
       "kozeppont": null,
       "nev": "Dombalja köz",
+      "nvi": false,
       "osm": false,
       "osm_utak": [],
       "varosi_jegyzek": true
@@ -3000,6 +3190,7 @@
         19.041757
       ],
       "nev": "Dombalja utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         221475699,
@@ -3017,6 +3208,7 @@
         19.061709
       ],
       "nev": "Domboldal köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         334100405
@@ -3037,6 +3229,7 @@
         19.076297
       ],
       "nev": "Dombtető út",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         194201806,
@@ -3054,6 +3247,7 @@
         18.998635
       ],
       "nev": "Dömörkapu út",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         107692083,
@@ -3076,6 +3270,7 @@
         19.075172
       ],
       "nev": "Dongó utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         261392473
@@ -3106,6 +3301,7 @@
         19.070679
       ],
       "nev": "Dózsa György út",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         8091935,
@@ -3166,6 +3362,7 @@
         19.069618
       ],
       "nev": "Dr. Cséby Antal utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         532049703
@@ -3184,6 +3381,7 @@
         19.072577
       ],
       "nev": "Dr. Nagy Lajos utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24763479,
@@ -3207,6 +3405,7 @@
         19.076407
       ],
       "nev": "Dumtsa Jenő utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         75413550,
@@ -3241,6 +3440,7 @@
         19.078075
       ],
       "nev": "Duna korzó",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         10372625,
@@ -3269,6 +3469,7 @@
         19.078818
       ],
       "nev": "Duna parti sétány",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         29269124,
@@ -3287,6 +3488,7 @@
         19.078947
       ],
       "nev": "Dunaár utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         198055311,
@@ -3329,6 +3531,7 @@
         19.073735
       ],
       "nev": "Dunakanyar körút",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         75722099,
@@ -3396,6 +3599,7 @@
         19.085677
       ],
       "nev": "Dunakanyar sétány",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         29269238,
@@ -3413,6 +3617,7 @@
         19.076928
       ],
       "nev": "Dunaparti kerékpárút",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         175445625,
@@ -3435,6 +3640,7 @@
         19.068768
       ],
       "nev": "Egres köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24738167
@@ -3473,6 +3679,7 @@
         19.070714
       ],
       "nev": "Egres út",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         75003544,
@@ -3500,6 +3707,7 @@
         19.070696
       ],
       "nev": "Előd utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         229401265
@@ -3518,6 +3726,7 @@
         19.061179
       ],
       "nev": "Eötvös utca",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         275820745,
@@ -3535,6 +3744,7 @@
         19.075393
       ],
       "nev": "Eper köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         433245849
@@ -3553,11 +3763,22 @@
         19.076663
       ],
       "nev": "Eper utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737060
       ],
       "varosi_jegyzek": true
+    },
+    {
+      "csatlakozik": [],
+      "egyiranyu_osm": null,
+      "kozeppont": null,
+      "nev": "Eperfa tanya",
+      "nvi": true,
+      "osm": false,
+      "osm_utak": [],
+      "varosi_jegyzek": false
     },
     {
       "csatlakozik": [
@@ -3571,6 +3792,7 @@
         19.069139
       ],
       "nev": "Erdélyi utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         229401264
@@ -3589,6 +3811,7 @@
         19.060226
       ],
       "nev": "Erdész köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         433246195
@@ -3612,6 +3835,7 @@
         19.05922
       ],
       "nev": "Erdész utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         203557633
@@ -3633,6 +3857,7 @@
         19.081222
       ],
       "nev": "Erdősor utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         235265173
@@ -3649,6 +3874,7 @@
         19.047604
       ],
       "nev": "Erdőszél utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         261392458
@@ -3666,6 +3892,7 @@
         19.065759
       ],
       "nev": "Eső utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         74890014
@@ -3680,6 +3907,7 @@
         19.078051
       ],
       "nev": "Evező utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         314466348
@@ -3697,6 +3925,7 @@
         19.040807
       ],
       "nev": "Ezerjófű utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         221475877
@@ -3713,6 +3942,7 @@
         19.083232
       ],
       "nev": "Fácán utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         278044383
@@ -3730,6 +3960,7 @@
         19.062951
       ],
       "nev": "Fafaragó utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         546635582
@@ -3747,6 +3978,7 @@
         19.083011
       ],
       "nev": "Fagyal köz",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         432380176
@@ -3763,6 +3995,7 @@
         19.074226
       ],
       "nev": "Fagyöngy utca",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         433246674
@@ -3779,6 +4012,7 @@
         19.043908
       ],
       "nev": "Fahéj utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         221479377
@@ -3790,6 +4024,7 @@
       "egyiranyu_osm": null,
       "kozeppont": null,
       "nev": "Fakopács utca",
+      "nvi": true,
       "osm": false,
       "osm_utak": [],
       "varosi_jegyzek": true
@@ -3805,6 +4040,7 @@
         19.043693
       ],
       "nev": "Fakopáncs utca",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         221479376
@@ -3823,6 +4059,7 @@
         19.08259
       ],
       "nev": "Farkas utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         235265146
@@ -3839,6 +4076,7 @@
         19.050774
       ],
       "nev": "Farkasles utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         1235275233
@@ -3856,6 +4094,7 @@
         19.082202
       ],
       "nev": "Fecske utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         293764323
@@ -3874,6 +4113,7 @@
         19.057216
       ],
       "nev": "Fehérvíz utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         83687983,
@@ -3900,6 +4140,7 @@
         19.068406
       ],
       "nev": "Felhő utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737310
@@ -3911,6 +4152,7 @@
       "egyiranyu_osm": null,
       "kozeppont": null,
       "nev": "Felleg utca",
+      "nvi": false,
       "osm": false,
       "osm_utak": [],
       "varosi_jegyzek": true
@@ -3920,6 +4162,7 @@
       "egyiranyu_osm": null,
       "kozeppont": null,
       "nev": "Felső köz",
+      "nvi": false,
       "osm": false,
       "osm_utak": [],
       "varosi_jegyzek": true
@@ -3935,6 +4178,7 @@
         19.077736
       ],
       "nev": "Felsőhegy utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         314463662
@@ -3946,6 +4190,7 @@
       "egyiranyu_osm": null,
       "kozeppont": null,
       "nev": "Felsőhegyi utca",
+      "nvi": false,
       "osm": false,
       "osm_utak": [],
       "varosi_jegyzek": true
@@ -3962,6 +4207,7 @@
         19.06977
       ],
       "nev": "Fény utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24763444
@@ -3980,6 +4226,7 @@
         19.075111
       ],
       "nev": "Fenyő utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         40118820,
@@ -4001,6 +4248,7 @@
         19.076473
       ],
       "nev": "Ferenczy Károly köz",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         165629685
@@ -4018,6 +4266,7 @@
         19.07537
       ],
       "nev": "Fertő köz",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         334100408
@@ -4036,6 +4285,7 @@
         19.060838
       ],
       "nev": "Festő utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         61326774
@@ -4052,6 +4302,7 @@
         19.059498
       ],
       "nev": "Fészek utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         401822448
@@ -4069,6 +4320,7 @@
         19.072193
       ],
       "nev": "Fiastyúk utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24763442,
@@ -4087,6 +4339,7 @@
         19.053967
       ],
       "nev": "Flórián utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         334100409,
@@ -4109,6 +4362,7 @@
         19.076291
       ],
       "nev": "Fő tér",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737343,
@@ -4134,6 +4388,7 @@
         19.061724
       ],
       "nev": "Fogoly utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737076
@@ -4150,6 +4405,7 @@
         19.07
       ],
       "nev": "Folyondár utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         334100411
@@ -4167,6 +4423,7 @@
         19.059205
       ],
       "nev": "Forgách utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         334100412,
@@ -4192,6 +4449,7 @@
         19.044036
       ],
       "nev": "Forrás utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         31964723,
@@ -4222,6 +4480,7 @@
         19.076376
       ],
       "nev": "Fortuna köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         334100413
@@ -4238,6 +4497,7 @@
         19.05581
       ],
       "nev": "Frangepán utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         334100414
@@ -4254,6 +4514,7 @@
         19.06724
       ],
       "nev": "Füge köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         334100415
@@ -4276,6 +4537,7 @@
         19.073652
       ],
       "nev": "Fulco deák utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         75414446,
@@ -4294,11 +4556,22 @@
         19.079659
       ],
       "nev": "Fülemüle utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         334100416
       ],
       "varosi_jegyzek": true
+    },
+    {
+      "csatlakozik": [],
+      "egyiranyu_osm": null,
+      "kozeppont": null,
+      "nev": "Fülöp tanya",
+      "nvi": true,
+      "osm": false,
+      "osm_utak": [],
+      "varosi_jegyzek": false
     },
     {
       "csatlakozik": [
@@ -4311,6 +4584,7 @@
         19.077835
       ],
       "nev": "Fürdő utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         175329538,
@@ -4328,6 +4602,7 @@
         19.06293
       ],
       "nev": "Fürj köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         76663298
@@ -4348,6 +4623,7 @@
         19.062057
       ],
       "nev": "Fürj utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         27942729,
@@ -4368,6 +4644,7 @@
         19.077016
       ],
       "nev": "Futó utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         198893786,
@@ -4387,6 +4664,7 @@
         19.055166
       ],
       "nev": "Füves utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         76706794
@@ -4404,6 +4682,7 @@
         19.067669
       ],
       "nev": "Füzes köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         27942684
@@ -4421,6 +4700,7 @@
         19.068045
       ],
       "nev": "Füzes park",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         27942676
@@ -4439,6 +4719,7 @@
         19.081257
       ],
       "nev": "Fűzfa utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24738379,
@@ -4457,6 +4738,7 @@
         19.080048
       ],
       "nev": "Galagonya utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         334100417
@@ -4474,6 +4756,7 @@
         19.065951
       ],
       "nev": "Galamb József utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         104154777,
@@ -4495,6 +4778,7 @@
         19.062546
       ],
       "nev": "Galamb utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         27942732
@@ -4514,6 +4798,7 @@
         19.037255
       ],
       "nev": "Galóca utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         221474276
@@ -4530,6 +4815,7 @@
         19.067195
       ],
       "nev": "Gébics utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         77115616
@@ -4547,6 +4833,7 @@
         19.053037
       ],
       "nev": "Gellért utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         334100418
@@ -4563,6 +4850,7 @@
         19.065297
       ],
       "nev": "Gém utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         334100424
@@ -4582,6 +4870,7 @@
         19.0771
       ],
       "nev": "Gerinc utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         987518289,
@@ -4600,6 +4889,7 @@
         19.082462
       ],
       "nev": "Gerle utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         235265144
@@ -4619,6 +4909,7 @@
         19.081286
       ],
       "nev": "Gesztenye utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24738342
@@ -4636,6 +4927,7 @@
         19.073933
       ],
       "nev": "Gesztenyés híd",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         238898400
@@ -4652,6 +4944,7 @@
         19.080474
       ],
       "nev": "Gólya köz",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         77115619
@@ -4663,6 +4956,7 @@
       "egyiranyu_osm": null,
       "kozeppont": null,
       "nev": "Gólya utca",
+      "nvi": false,
       "osm": false,
       "osm_utak": [],
       "varosi_jegyzek": true
@@ -4677,6 +4971,7 @@
         19.065897
       ],
       "nev": "Gólyahír utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         27943122
@@ -4693,6 +4988,7 @@
         19.059593
       ],
       "nev": "Gomba köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         334100420
@@ -4710,6 +5006,7 @@
         19.060486
       ],
       "nev": "Gomba utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         203557641
@@ -4724,6 +5021,7 @@
         18.990266
       ],
       "nev": "Görbe hajtás",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         193000264
@@ -4742,6 +5040,7 @@
         19.076906
       ],
       "nev": "Görög utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         428586816
@@ -4760,6 +5059,7 @@
         19.076455
       ],
       "nev": "Gőzhajó utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         198887162,
@@ -4777,6 +5077,7 @@
         19.066072
       ],
       "nev": "Gulyás utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         367700234
@@ -4794,6 +5095,7 @@
         19.077387
       ],
       "nev": "Gyepes utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24738301
@@ -4810,6 +5112,7 @@
         19.052443
       ],
       "nev": "Gyertyán utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         261392468
@@ -4826,6 +5129,7 @@
         19.075217
       ],
       "nev": "Gyík utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         334100421
@@ -4842,6 +5146,7 @@
         19.077583
       ],
       "nev": "Gyökér utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         314459401
@@ -4862,6 +5167,7 @@
         19.06723
       ],
       "nev": "Gyöngyvirág utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737399
@@ -4879,6 +5185,7 @@
         19.082791
       ],
       "nev": "Gyopár utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         235265143,
@@ -4900,6 +5207,7 @@
         19.059288
       ],
       "nev": "György utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         134659890
@@ -4914,6 +5222,7 @@
         19.049286
       ],
       "nev": "Gyulafirátóti kálvária",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         1393596387
@@ -4930,6 +5239,7 @@
         19.055272
       ],
       "nev": "Gyurgyalag utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         76706795
@@ -4946,6 +5256,7 @@
         19.078161
       ],
       "nev": "Hajnal köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         433249462
@@ -4968,6 +5279,7 @@
         19.074577
       ],
       "nev": "Hajnal utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         261392482,
@@ -4989,6 +5301,7 @@
         19.076756
       ],
       "nev": "Hajó utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         943898157
@@ -5006,6 +5319,7 @@
         19.077207
       ],
       "nev": "Hajós utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         175329539
@@ -5023,6 +5337,7 @@
         19.078656
       ],
       "nev": "Halász utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         198892207,
@@ -5043,6 +5358,7 @@
         19.061421
       ],
       "nev": "Hamvas Béla utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         83687978,
@@ -5060,6 +5376,7 @@
         19.070546
       ],
       "nev": "Hangya utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         71365355
@@ -5076,6 +5393,7 @@
         19.063905
       ],
       "nev": "Harangvirág utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         74929380
@@ -5092,11 +5410,22 @@
         19.058902
       ],
       "nev": "Haraszt utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         75590135
       ],
       "varosi_jegyzek": true
+    },
+    {
+      "csatlakozik": [],
+      "egyiranyu_osm": null,
+      "kozeppont": null,
+      "nev": "Haris utca",
+      "nvi": true,
+      "osm": false,
+      "osm_utak": [],
+      "varosi_jegyzek": false
     },
     {
       "csatlakozik": [
@@ -5112,6 +5441,7 @@
         19.059509
       ],
       "nev": "Harkály utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737141
@@ -5129,6 +5459,7 @@
         19.060259
       ],
       "nev": "Harmat utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24763515
@@ -5145,6 +5476,7 @@
         19.079414
       ],
       "nev": "Hársfa utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         314462461
@@ -5161,6 +5493,7 @@
         19.073662
       ],
       "nev": "Hárslevelű köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         78043622,
@@ -5178,6 +5511,7 @@
         19.086498
       ],
       "nev": "Határ utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         160130780,
@@ -5196,6 +5530,7 @@
         19.087088
       ],
       "nev": "Hegyalja utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         278044389
@@ -5212,6 +5547,7 @@
         19.045968
       ],
       "nev": "Hegybíró utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         76583029
@@ -5229,6 +5565,7 @@
         19.081751
       ],
       "nev": "Hegymester köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         305924778
@@ -5247,6 +5584,7 @@
         19.081694
       ],
       "nev": "Hegymester utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         170086887,
@@ -5264,6 +5602,7 @@
         19.06469
       ],
       "nev": "Héja utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         334100425
@@ -5282,6 +5621,7 @@
         19.029975
       ],
       "nev": "Hérics utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         191646700,
@@ -5300,6 +5640,7 @@
         19.036718
       ],
       "nev": "Hermelin utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         221474275
@@ -5319,6 +5660,7 @@
         19.082425
       ],
       "nev": "Híd utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         277761825,
@@ -5338,6 +5680,7 @@
         19.075449
       ],
       "nev": "Hild lépcső",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         270192942,
@@ -5356,6 +5699,7 @@
         19.082675
       ],
       "nev": "Hóbogyó utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         314462462
@@ -5372,6 +5716,7 @@
         19.061078
       ],
       "nev": "Hód utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         334100426
@@ -5392,6 +5737,7 @@
         19.073359
       ],
       "nev": "Hold utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737327,
@@ -5421,6 +5767,7 @@
         19.078638
       ],
       "nev": "Holló utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         235265170
@@ -5435,6 +5782,7 @@
         19.060465
       ],
       "nev": "Homoktövis utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         723127459
@@ -5455,6 +5803,7 @@
         19.069107
       ],
       "nev": "Honvéd utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737412,
@@ -5472,6 +5821,7 @@
         19.066014
       ],
       "nev": "Hörcsög utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         402665708
@@ -5488,6 +5838,7 @@
         19.076771
       ],
       "nev": "Horgász utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         987805886
@@ -5508,6 +5859,7 @@
         19.084678
       ],
       "nev": "Horgony utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737731,
@@ -5527,6 +5879,7 @@
         19.056819
       ],
       "nev": "Horhos utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         401822449
@@ -5543,6 +5896,7 @@
         19.073239
       ],
       "nev": "Hóvirág utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         401822939
@@ -5560,6 +5914,7 @@
         19.060516
       ],
       "nev": "Huba köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         383668653
@@ -5579,6 +5934,7 @@
         19.0598
       ],
       "nev": "Huba utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737204,
@@ -5594,6 +5950,7 @@
         19.082266
       ],
       "nev": "Hullám utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         77693478,
@@ -5613,6 +5970,7 @@
         19.075901
       ],
       "nev": "Hunyadi köz",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         365151583
@@ -5634,6 +5992,7 @@
         19.076099
       ],
       "nev": "Hunyadi utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         27942902
@@ -5650,6 +6009,7 @@
         19.064307
       ],
       "nev": "Húr utca",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         987809988
@@ -5668,6 +6028,7 @@
         19.072543
       ],
       "nev": "Ibolya utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         71365352,
@@ -5686,6 +6047,7 @@
         19.076037
       ],
       "nev": "Ignatovity Jakov utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         142517530,
@@ -5702,7 +6064,9 @@
         47.676149,
         19.064434
       ],
-      "nev": "Íjász utca",
+      "nev": "Ijász utca",
+      "nev_osm": "Íjász utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         401824032
@@ -5720,6 +6084,7 @@
         19.083673
       ],
       "nev": "Ilona köz",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         235265155
@@ -5739,6 +6104,7 @@
         19.076494
       ],
       "nev": "Ilosvai Varga István utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         162141660
@@ -5757,6 +6123,7 @@
         19.075498
       ],
       "nev": "Inda utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         71361934,
@@ -5775,6 +6142,7 @@
         19.071228
       ],
       "nev": "Ipar utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737493,
@@ -5800,6 +6168,7 @@
         19.065863
       ],
       "nev": "Irányi Dániel utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         35868069
@@ -5819,6 +6188,7 @@
         19.078323
       ],
       "nev": "Irtás utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         194201821,
@@ -5840,6 +6210,7 @@
         19.076005
       ],
       "nev": "Iskola utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737089,
@@ -5859,6 +6230,7 @@
         19.074998
       ],
       "nev": "Janicsár utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         229395638,
@@ -5877,6 +6249,7 @@
         19.075427
       ],
       "nev": "Jankó János utca",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         41729953
@@ -5899,6 +6272,7 @@
         19.059909
       ],
       "nev": "János utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737209,
@@ -5918,6 +6292,7 @@
         19.073803
       ],
       "nev": "Jázmin köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         40118821
@@ -5940,6 +6315,7 @@
         19.074574
       ],
       "nev": "Jázmin utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         76455650
@@ -5958,6 +6334,7 @@
         19.063188
       ],
       "nev": "Jegenye utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         74929394
@@ -5974,6 +6351,7 @@
         19.064254
       ],
       "nev": "Jeges köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         334100427
@@ -5992,6 +6370,7 @@
         19.062619
       ],
       "nev": "Jeges utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         71365348
@@ -6012,6 +6391,7 @@
         19.05731
       ],
       "nev": "Jobbágy utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         134659893,
@@ -6024,6 +6404,7 @@
       "egyiranyu_osm": null,
       "kozeppont": null,
       "nev": "Jókai Mór utca",
+      "nvi": true,
       "osm": false,
       "osm_utak": [],
       "varosi_jegyzek": true
@@ -6042,6 +6423,7 @@
         19.076795
       ],
       "nev": "Jókai utca",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         75413564,
@@ -6060,6 +6442,7 @@
         19.051482
       ],
       "nev": "Jósika utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         433262796,
@@ -6090,6 +6473,7 @@
         19.059105
       ],
       "nev": "József Attila utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737196,
@@ -6112,6 +6496,7 @@
         19.049948
       ],
       "nev": "József utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         291322590,
@@ -6135,6 +6520,7 @@
         19.057232
       ],
       "nev": "Kacor utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         415772112
@@ -6151,6 +6537,7 @@
         19.074008
       ],
       "nev": "Kada köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         319429882
@@ -6167,6 +6554,7 @@
         19.069788
       ],
       "nev": "Kada utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         433266111
@@ -6186,6 +6574,7 @@
         19.049532
       ],
       "nev": "Kadarka utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         76583025
@@ -6197,6 +6586,7 @@
       "egyiranyu_osm": null,
       "kozeppont": null,
       "nev": "Kakukk köz",
+      "nvi": false,
       "osm": false,
       "osm_utak": [],
       "varosi_jegyzek": true
@@ -6215,6 +6605,7 @@
         19.081117
       ],
       "nev": "Kakukk utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24738336,
@@ -6234,6 +6625,7 @@
         19.066317
       ],
       "nev": "Kalászi út",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         112443044,
@@ -6270,6 +6662,7 @@
         19.069067
       ],
       "nev": "Kálvária tér",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         84011664,
@@ -6308,6 +6701,7 @@
         19.059009
       ],
       "nev": "Kálvária út",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         32840972,
@@ -6330,6 +6724,7 @@
         19.084468
       ],
       "nev": "Kamilla utca",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         299276057
@@ -6346,6 +6741,7 @@
         19.08495
       ],
       "nev": "Kankalin köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         278044385
@@ -6364,6 +6760,7 @@
         19.083996
       ],
       "nev": "Kankalin utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         278044387
@@ -6384,6 +6781,7 @@
         19.074347
       ],
       "nev": "Kanonok utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         71365344
@@ -6400,6 +6798,7 @@
         19.073421
       ],
       "nev": "Kánya utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         293764991
@@ -6417,6 +6816,7 @@
         19.076492
       ],
       "nev": "Kapás köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         229397462
@@ -6438,6 +6838,7 @@
         19.053168
       ],
       "nev": "Kapisztrán utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         191625952
@@ -6454,6 +6855,7 @@
         19.056415
       ],
       "nev": "Kapocs utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         401822450
@@ -6481,6 +6883,7 @@
         19.038265
       ],
       "nev": "Kaptató utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         221475202,
@@ -6499,6 +6902,7 @@
         19.055481
       ],
       "nev": "Károly utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         83691726,
@@ -6518,6 +6922,7 @@
         19.076133
       ],
       "nev": "Kassai utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         433268799
@@ -6534,6 +6939,7 @@
         19.030382
       ],
       "nev": "Katica utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         221478636
@@ -6551,6 +6957,7 @@
         19.054215
       ],
       "nev": "Katona József utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737188
@@ -6570,6 +6977,7 @@
         19.0455
       ],
       "nev": "Kavics utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         76583030,
@@ -6590,6 +6998,7 @@
         19.050389
       ],
       "nev": "Kékesi utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         76583034,
@@ -6607,6 +7016,7 @@
         19.039039
       ],
       "nev": "Kéki utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         305926151
@@ -6623,6 +7033,7 @@
         19.072533
       ],
       "nev": "Kelta köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         547361116
@@ -6640,6 +7051,7 @@
         19.051963
       ],
       "nev": "Kengyel utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         401649380
@@ -6658,6 +7070,7 @@
         19.077592
       ],
       "nev": "Kert utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         198885348
@@ -6676,6 +7089,7 @@
         19.07775
       ],
       "nev": "Kertész utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         175329542,
@@ -6695,6 +7109,7 @@
         19.076785
       ],
       "nev": "Kígyó utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         233171920,
@@ -6716,6 +7131,7 @@
         19.083861
       ],
       "nev": "Kikelet utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         235265149
@@ -6734,6 +7150,7 @@
         19.063019
       ],
       "nev": "Kikerics utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         76095762,
@@ -6752,6 +7169,7 @@
         19.076692
       ],
       "nev": "Kilátó utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24738285
@@ -6768,6 +7186,7 @@
         19.041212
       ],
       "nev": "Király-völgyi út",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         186051039,
@@ -6787,6 +7206,7 @@
         19.077138
       ],
       "nev": "Kisfaludy utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         175329540,
@@ -6808,6 +7228,7 @@
         19.052857
       ],
       "nev": "Kisforrás utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         27942790
@@ -6825,6 +7246,7 @@
         19.053624
       ],
       "nev": "Klapka utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737211
@@ -6839,6 +7261,7 @@
         19.076555
       ],
       "nev": "Kmetty János tér",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         628896564
@@ -6855,6 +7278,7 @@
         19.079372
       ],
       "nev": "Kócsag utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         170086885
@@ -6871,6 +7295,7 @@
         19.060938
       ],
       "nev": "Kocsigyári híd",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         134661718
@@ -6889,10 +7314,21 @@
         19.06543
       ],
       "nev": "Kőfaragó utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         335105872
       ],
+      "varosi_jegyzek": false
+    },
+    {
+      "csatlakozik": [],
+      "egyiranyu_osm": null,
+      "kozeppont": null,
+      "nev": "Kőhegy",
+      "nvi": true,
+      "osm": false,
+      "osm_utak": [],
       "varosi_jegyzek": false
     },
     {
@@ -6903,6 +7339,7 @@
         19.034498
       ],
       "nev": "Kőhegy lejtő",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         186579770
@@ -6921,6 +7358,7 @@
         19.036435
       ],
       "nev": "Kőhegyi út",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         308934097,
@@ -6941,6 +7379,7 @@
         19.085023
       ],
       "nev": "Kőhíd utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         433272628
@@ -6962,6 +7401,7 @@
         19.077439
       ],
       "nev": "Kökény utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737042,
@@ -6981,6 +7421,7 @@
         19.053107
       ],
       "nev": "Kökörcsin utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         987818332
@@ -6999,6 +7440,7 @@
         19.073225
       ],
       "nev": "Kölcsey utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24763465
@@ -7015,6 +7457,7 @@
         19.065739
       ],
       "nev": "Kömény utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         71361926,
@@ -7033,6 +7476,7 @@
         19.056131
       ],
       "nev": "Kondor Béla utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         383666851,
@@ -7050,6 +7494,7 @@
         19.070431
       ],
       "nev": "Kopár utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         78043620
@@ -7070,6 +7515,7 @@
         19.075163
       ],
       "nev": "Kör utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         229394749,
@@ -7088,6 +7534,7 @@
         19.071324
       ],
       "nev": "Kőris utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         78043621
@@ -7108,6 +7555,7 @@
         19.080328
       ],
       "nev": "Korniss Dezső sétány",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         255433772,
@@ -7125,6 +7573,7 @@
         19.057241
       ],
       "nev": "Korona utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         412630148
@@ -7142,6 +7591,7 @@
         19.074433
       ],
       "nev": "Körte köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         71365363
@@ -7164,6 +7614,7 @@
         19.075662
       ],
       "nev": "Körte utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         40118819
@@ -7189,6 +7640,7 @@
         19.076369
       ],
       "nev": "Kossuth Lajos utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737095,
@@ -7224,6 +7676,7 @@
         19.068462
       ],
       "nev": "Kovács László utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         75413556,
@@ -7245,6 +7698,7 @@
         19.055516
       ],
       "nev": "Köves lépcső",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         497878587
@@ -7256,6 +7710,7 @@
       "egyiranyu_osm": null,
       "kozeppont": null,
       "nev": "Köves utca",
+      "nvi": false,
       "osm": false,
       "osm_utak": [],
       "varosi_jegyzek": true
@@ -7272,6 +7727,7 @@
         19.061782
       ],
       "nev": "Kövidinka utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24763517
@@ -7288,6 +7744,7 @@
         19.025269
       ],
       "nev": "Kövirózsa utca",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         215413915
@@ -7304,6 +7761,7 @@
         19.077903
       ],
       "nev": "Középhegy utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         215065142
@@ -7322,6 +7780,7 @@
         19.064276
       ],
       "nev": "Kőzúzó köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         335105873,
@@ -7341,6 +7800,7 @@
         19.067077
       ],
       "nev": "Kőzúzó utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         76566215
@@ -7366,6 +7826,7 @@
         19.075336
       ],
       "nev": "Kucsera Ferenc utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24763473,
@@ -7383,6 +7844,7 @@
         19.076621
       ],
       "nev": "Kulacs utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         987518290
@@ -7403,6 +7865,7 @@
         19.070065
       ],
       "nev": "Kun utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         229401268
@@ -7421,6 +7884,7 @@
         19.057848
       ],
       "nev": "Kurta utca",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         987117582
@@ -7438,6 +7902,7 @@
         19.073209
       ],
       "nev": "Kuruc köz",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         229393824
@@ -7449,6 +7914,7 @@
       "egyiranyu_osm": null,
       "kozeppont": null,
       "nev": "Kuruc utca",
+      "nvi": false,
       "osm": false,
       "osm_utak": [],
       "varosi_jegyzek": true
@@ -7466,6 +7932,7 @@
         19.049802
       ],
       "nev": "Kút utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         76583016,
@@ -7479,6 +7946,7 @@
       "egyiranyu_osm": null,
       "kozeppont": null,
       "nev": "Kuvik utca",
+      "nvi": false,
       "osm": false,
       "osm_utak": [],
       "varosi_jegyzek": true
@@ -7493,6 +7961,7 @@
         19.077605
       ],
       "nev": "Ladik utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         433012951,
@@ -7511,6 +7980,7 @@
         19.086406
       ],
       "nev": "Láncfű utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         278054974,
@@ -7528,11 +7998,22 @@
         19.038594
       ],
       "nev": "Lapos utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         433275743
       ],
       "varosi_jegyzek": true
+    },
+    {
+      "csatlakozik": [],
+      "egyiranyu_osm": null,
+      "kozeppont": null,
+      "nev": "László telep",
+      "nvi": true,
+      "osm": false,
+      "osm_utak": [],
+      "varosi_jegyzek": false
     },
     {
       "csatlakozik": [
@@ -7545,6 +8026,7 @@
         19.077747
       ],
       "nev": "Lázár cár tér",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         41729965,
@@ -7563,6 +8045,7 @@
         19.035939
       ],
       "nev": "Leander utca",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         221478630
@@ -7579,6 +8062,7 @@
         19.043165
       ],
       "nev": "Leányka utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         305926147
@@ -7593,6 +8077,7 @@
         19.06885
       ],
       "nev": "Lehel köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         433803408
@@ -7610,6 +8095,7 @@
         19.067536
       ],
       "nev": "Lehel utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737100,
@@ -7629,6 +8115,7 @@
         19.069619
       ],
       "nev": "Lejtő utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         71361935
@@ -7649,6 +8136,7 @@
         19.056606
       ],
       "nev": "Lepke utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         203557640
@@ -7660,6 +8148,7 @@
       "egyiranyu_osm": null,
       "kozeppont": null,
       "nev": "Lévai utca",
+      "nvi": true,
       "osm": false,
       "osm_utak": [],
       "varosi_jegyzek": true
@@ -7678,6 +8167,7 @@
         19.066606
       ],
       "nev": "Lévay utca",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         24737109,
@@ -7696,6 +8186,7 @@
         19.07781
       ],
       "nev": "Levél köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         401822940
@@ -7714,6 +8205,7 @@
         19.079108
       ],
       "nev": "Levél utca",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         235214239
@@ -7732,6 +8224,7 @@
         19.070496
       ],
       "nev": "Levendula utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737376
@@ -7748,6 +8241,7 @@
         19.055681
       ],
       "nev": "Liget utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         1042034763
@@ -7764,6 +8258,7 @@
         19.077378
       ],
       "nev": "Ligeti Erika tér",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         1175747953
@@ -7785,6 +8280,7 @@
         19.066872
       ],
       "nev": "Liliom utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737401
@@ -7805,6 +8301,7 @@
         19.046915
       ],
       "nev": "Líra utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         145335338,
@@ -7824,6 +8321,7 @@
         19.071216
       ],
       "nev": "Ljubojevics Demeter utca",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         24737127
@@ -7840,6 +8338,7 @@
         19.08722
       ],
       "nev": "Lomb utca",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         278054976
@@ -7856,6 +8355,7 @@
         19.070773
       ],
       "nev": "Lombos utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         78043628
@@ -7874,6 +8374,7 @@
         19.076741
       ],
       "nev": "Lövész utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         175329546
@@ -7894,6 +8395,7 @@
         19.075999
       ],
       "nev": "Luther tér",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         75413560,
@@ -7906,9 +8408,20 @@
       "egyiranyu_osm": null,
       "kozeppont": null,
       "nev": "Lyubojevics Demeter tér",
+      "nvi": false,
       "osm": false,
       "osm_utak": [],
       "varosi_jegyzek": true
+    },
+    {
+      "csatlakozik": [],
+      "egyiranyu_osm": null,
+      "kozeppont": null,
+      "nev": "Lyubojevics Demeter utca",
+      "nvi": true,
+      "osm": false,
+      "osm_utak": [],
+      "varosi_jegyzek": false
     },
     {
       "csatlakozik": [
@@ -7920,6 +8433,7 @@
         19.078253
       ],
       "nev": "Magas utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         78509779
@@ -7937,6 +8451,7 @@
         19.055493
       ],
       "nev": "Makkos utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         433804164
@@ -7951,6 +8466,7 @@
         19.043336
       ],
       "nev": "Malenkij robot",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         1393596386
@@ -7968,6 +8484,7 @@
         19.041417
       ],
       "nev": "Málinkó utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         221475598
@@ -7979,6 +8496,7 @@
       "egyiranyu_osm": null,
       "kozeppont": null,
       "nev": "Málna köz",
+      "nvi": false,
       "osm": false,
       "osm_utak": [],
       "varosi_jegyzek": true
@@ -7996,6 +8514,7 @@
         19.072336
       ],
       "nev": "Málna utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         40314275,
@@ -8017,6 +8536,7 @@
         19.077116
       ],
       "nev": "Malom utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         198888877,
@@ -8035,6 +8555,7 @@
         19.071089
       ],
       "nev": "Mályva utca",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         71365357
@@ -8051,6 +8572,7 @@
         19.076612
       ],
       "nev": "Mandula köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         326979378
@@ -8069,6 +8591,7 @@
         19.077161
       ],
       "nev": "Mandula utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         27943033
@@ -8087,6 +8610,7 @@
         19.071838
       ],
       "nev": "Margaréta utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         75732798
@@ -8101,6 +8625,7 @@
         19.051317
       ],
       "nev": "Margitka híd",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         328725726
@@ -8119,6 +8644,7 @@
         19.058737
       ],
       "nev": "Mária utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         134659892,
@@ -8145,6 +8671,7 @@
         19.07509
       ],
       "nev": "Martinovics utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         76503769
@@ -8171,6 +8698,7 @@
         19.06524
       ],
       "nev": "Mathiász utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         254769233,
@@ -8193,6 +8721,7 @@
         19.072697
       ],
       "nev": "Mátyás király utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         233729810,
@@ -8212,6 +8741,7 @@
         19.081446
       ],
       "nev": "Medve utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         235265145
@@ -8228,6 +8758,7 @@
         19.078159
       ],
       "nev": "Meggy köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         433804492
@@ -8244,6 +8775,7 @@
         19.066597
       ],
       "nev": "Meggyfa köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         71361933
@@ -8262,6 +8794,7 @@
         19.069592
       ],
       "nev": "Meggyfa utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         71361930
@@ -8278,6 +8811,7 @@
         19.080357
       ],
       "nev": "Meggyvágó utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         78509778
@@ -8296,6 +8830,7 @@
         19.073984
       ],
       "nev": "Méhész utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737323,
@@ -8316,6 +8851,7 @@
         19.06139
       ],
       "nev": "Ménes utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         203557635,
@@ -8333,6 +8869,7 @@
         19.068598
       ],
       "nev": "Menta utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         262050157
@@ -8351,6 +8888,7 @@
         19.031495
       ],
       "nev": "Menyét utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         221476988
@@ -8367,6 +8905,7 @@
         19.079642
       ],
       "nev": "Meredek utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         78509760
@@ -8384,6 +8923,7 @@
         19.08271
       ],
       "nev": "Mese utca",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         401808931
@@ -8401,6 +8941,7 @@
         19.043139
       ],
       "nev": "Mester utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         76583015
@@ -8420,6 +8961,7 @@
         19.052136
       ],
       "nev": "Mikszáth Kálmán utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         191625950
@@ -8437,6 +8979,7 @@
         19.035306
       ],
       "nev": "Mimóza utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         221478628
@@ -8453,6 +8996,7 @@
         19.075375
       ],
       "nev": "Mirtusz utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         433805225
@@ -8464,6 +9008,7 @@
       "egyiranyu_osm": null,
       "kozeppont": null,
       "nev": "Modok Mária tér",
+      "nvi": false,
       "osm": false,
       "osm_utak": [],
       "varosi_jegyzek": true
@@ -8481,6 +9026,7 @@
         19.076877
       ],
       "nev": "Mogyoró utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         27943061,
@@ -8498,6 +9044,7 @@
         19.071577
       ],
       "nev": "Moha utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         75732790
@@ -8516,6 +9063,7 @@
         19.065422
       ],
       "nev": "Mókus híd",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         61327327
@@ -8532,6 +9080,7 @@
         19.077962
       ],
       "nev": "Mókus köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         433805458
@@ -8548,6 +9097,7 @@
         19.08289
       ],
       "nev": "Mókus utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         278044384
@@ -8565,6 +9115,7 @@
         19.071146
       ],
       "nev": "Möller István utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737427
@@ -8584,6 +9135,7 @@
         19.066987
       ],
       "nev": "Móricz Zsigmond utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737402
@@ -8600,6 +9152,7 @@
         19.031432
       ],
       "nev": "Mormota utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         221478631
@@ -8616,6 +9169,7 @@
         19.047622
       ],
       "nev": "Morzsa utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         261392448
@@ -8632,6 +9186,7 @@
         19.037256
       ],
       "nev": "Muflon köz",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         221474278
@@ -8651,6 +9206,7 @@
         19.036837
       ],
       "nev": "Muflon utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         221474277
@@ -8669,6 +9225,7 @@
         19.076674
       ],
       "nev": "Munkácsy utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         220167800
@@ -8688,6 +9245,7 @@
         19.069354
       ],
       "nev": "Muskátli utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737416
@@ -8705,6 +9263,7 @@
         19.0677
       ],
       "nev": "Muskotály utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         75722100
@@ -8723,6 +9282,7 @@
         19.069321
       ],
       "nev": "Must köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         71361937
@@ -8740,6 +9300,7 @@
         19.039535
       ],
       "nev": "Mustár utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         433805740
@@ -8758,6 +9319,7 @@
         19.063975
       ],
       "nev": "Művész tér",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         283588399,
@@ -8775,6 +9337,7 @@
         19.074329
       ],
       "nev": "Nádas utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         305924781
@@ -8786,6 +9349,7 @@
       "egyiranyu_osm": null,
       "kozeppont": null,
       "nev": "Nagy Lajos utca",
+      "nvi": false,
       "osm": false,
       "osm_utak": [],
       "varosi_jegyzek": true
@@ -8801,6 +9365,7 @@
         19.06366
       ],
       "nev": "Nagybányai utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24763509
@@ -8819,6 +9384,7 @@
         19.065215
       ],
       "nev": "Nagyváradi utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24763506,
@@ -8845,6 +9411,7 @@
         19.070066
       ],
       "nev": "Nap utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24738156,
@@ -8862,6 +9429,7 @@
         19.071396
       ],
       "nev": "Napfény utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         433806770
@@ -8882,6 +9450,7 @@
         19.077347
       ],
       "nev": "Napos sétány",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         75732785
@@ -8898,6 +9467,7 @@
         19.075979
       ],
       "nev": "Napraforgó utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         314462460
@@ -8914,6 +9484,7 @@
         19.074626
       ],
       "nev": "Napsugár köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         433807974
@@ -8930,6 +9501,7 @@
         19.077388
       ],
       "nev": "Nárcisz utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         334100434
@@ -8946,6 +9518,7 @@
         19.073867
       ],
       "nev": "Naspolya utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         75732787
@@ -8963,6 +9536,7 @@
         19.054904
       ],
       "nev": "Nefelejcs utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         334100431,
@@ -8970,6 +9544,16 @@
         548776543
       ],
       "varosi_jegyzek": true
+    },
+    {
+      "csatlakozik": [],
+      "egyiranyu_osm": null,
+      "kozeppont": null,
+      "nev": "Névtelen utca",
+      "nvi": true,
+      "osm": false,
+      "osm_utak": [],
+      "varosi_jegyzek": false
     },
     {
       "csatlakozik": [
@@ -8982,6 +9566,7 @@
         19.068977
       ],
       "nev": "Nyár utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         71366416
@@ -8998,6 +9583,7 @@
         19.046048
       ],
       "nev": "Nyárfa dűlő",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         198513514
@@ -9016,6 +9602,7 @@
         19.059911
       ],
       "nev": "Nyerges utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         75590134,
@@ -9034,6 +9621,7 @@
         19.032782
       ],
       "nev": "Nyest utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         221476989
@@ -9050,6 +9638,7 @@
         19.050708
       ],
       "nev": "Nyílhegy utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         433809323
@@ -9066,6 +9655,7 @@
         19.078814
       ],
       "nev": "Nyírfa utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         75732782
@@ -9082,6 +9672,7 @@
         19.081581
       ],
       "nev": "Nyúl utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         235265174
@@ -9099,6 +9690,7 @@
         19.057452
       ],
       "nev": "Nyuszt utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         334100432,
@@ -9116,6 +9708,7 @@
         19.054379
       ],
       "nev": "Ökörszem utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         433809793
@@ -9132,6 +9725,7 @@
         19.051142
       ],
       "nev": "Ölyv köz",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         1368816030
@@ -9151,6 +9745,7 @@
         19.05181
       ],
       "nev": "Ölyv utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         203557634,
@@ -9168,6 +9763,7 @@
         19.080825
       ],
       "nev": "Orbán tér",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         198055313,
@@ -9186,6 +9782,7 @@
         19.07205
       ],
       "nev": "Orgona utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         27943091
@@ -9203,6 +9800,7 @@
         19.073537
       ],
       "nev": "Őrtorony utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24763480
@@ -9214,6 +9812,7 @@
       "egyiranyu_osm": null,
       "kozeppont": null,
       "nev": "Ostor utca",
+      "nvi": false,
       "osm": false,
       "osm_utak": [],
       "varosi_jegyzek": true
@@ -9236,6 +9835,7 @@
         19.064494
       ],
       "nev": "Ösvény utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737251,
@@ -9254,6 +9854,7 @@
         19.070324
       ],
       "nev": "Ősz utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         27942809
@@ -9273,6 +9874,7 @@
         19.063303
       ],
       "nev": "Őszapó utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         27942742,
@@ -9293,6 +9895,7 @@
         19.066855
       ],
       "nev": "Otelló utca",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         24763523
@@ -9304,6 +9907,7 @@
       "egyiranyu_osm": null,
       "kozeppont": null,
       "nev": "Othelló utca",
+      "nvi": true,
       "osm": false,
       "osm_utak": [],
       "varosi_jegyzek": true
@@ -9319,6 +9923,7 @@
         19.069795
       ],
       "nev": "Óvíz utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         71365343,
@@ -9338,6 +9943,7 @@
         19.084058
       ],
       "nev": "Őz utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         235265148
@@ -9356,6 +9962,7 @@
         19.058318
       ],
       "nev": "Őzláb utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         203557637
@@ -9374,6 +9981,7 @@
         19.066618
       ],
       "nev": "Pacsirta utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         76663297
@@ -9391,6 +9999,7 @@
         19.060571
       ],
       "nev": "Páfrány utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737282
@@ -9408,6 +10017,7 @@
         19.078227
       ],
       "nev": "Palánta utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         433813797
@@ -9424,6 +10034,7 @@
         19.049087
       ],
       "nev": "Pálma köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         265966590,
@@ -9443,6 +10054,7 @@
         19.050736
       ],
       "nev": "Pálma utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         77115617
@@ -9461,6 +10073,7 @@
         19.07617
       ],
       "nev": "Pannónia utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737514,
@@ -9480,6 +10093,7 @@
         19.053866
       ],
       "nev": "Panoráma út",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         203557639
@@ -9501,6 +10115,7 @@
         19.07352
       ],
       "nev": "Paprikabíró utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24763478,
@@ -9529,6 +10144,7 @@
         19.083185
       ],
       "nev": "Papszigeti út",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737729,
@@ -9548,6 +10164,7 @@
         19.032107
       ],
       "nev": "Parlag utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         457482437,
@@ -9565,6 +10182,7 @@
         19.075455
       ],
       "nev": "Pásztor köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         27942930,
@@ -9589,6 +10207,7 @@
         19.046054
       ],
       "nev": "Pásztor utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         76583022,
@@ -9607,6 +10226,7 @@
         19.061438
       ],
       "nev": "Patak köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         134240443
@@ -9622,7 +10242,9 @@
         47.679931,
         19.068549
       ],
-      "nev": "Patak Sor utca",
+      "nev": "Patak sor utca",
+      "nev_osm": "Patak Sor utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         367700259
@@ -9642,6 +10264,7 @@
         19.067642
       ],
       "nev": "Patak utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         388875757
@@ -9658,6 +10281,7 @@
         19.063321
       ],
       "nev": "Patakpart utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         987591128
@@ -9674,6 +10298,7 @@
         19.047905
       ],
       "nev": "Patkó utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         261392449
@@ -9694,7 +10319,9 @@
         47.669385,
         19.07464
       ],
-      "nev": "Pátriárka utca",
+      "nev": "Pátriarka utca",
+      "nev_osm": "Pátriárka utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         76020525,
@@ -9716,6 +10343,7 @@
         19.056881
       ],
       "nev": "Patron utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         334327088
@@ -9732,6 +10360,7 @@
         19.059935
       ],
       "nev": "Pázsit utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         75590144
@@ -9748,6 +10377,7 @@
         19.060002
       ],
       "nev": "Perc köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         134659894
@@ -9765,6 +10395,7 @@
         19.067171
       ],
       "nev": "Perczel Mór utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         382852711,
@@ -9783,6 +10414,7 @@
         19.041667
       ],
       "nev": "Pereszke utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         221476370
@@ -9803,6 +10435,7 @@
         19.076475
       ],
       "nev": "Péter Pál utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         75415128,
@@ -9823,6 +10456,7 @@
         19.076742
       ],
       "nev": "Petőfi Sándor utca",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         233729478
@@ -9834,6 +10468,7 @@
       "egyiranyu_osm": null,
       "kozeppont": null,
       "nev": "Petőfi utca",
+      "nvi": true,
       "osm": false,
       "osm_utak": [],
       "varosi_jegyzek": true
@@ -9849,6 +10484,7 @@
         19.080275
       ],
       "nev": "Petyina utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         278044377,
@@ -9869,6 +10505,7 @@
         19.032365
       ],
       "nev": "Pézsma utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         221478633
@@ -9883,6 +10520,7 @@
         19.072625
       ],
       "nev": "Piac híd",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         218948048
@@ -9900,6 +10538,7 @@
         19.073194
       ],
       "nev": "Piac köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         433816819
@@ -9916,6 +10555,7 @@
         19.072883
       ],
       "nev": "Piactér",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         382852718
@@ -9933,6 +10573,7 @@
         19.054924
       ],
       "nev": "Pilisi utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         191625954,
@@ -9952,6 +10593,7 @@
         19.072438
       ],
       "nev": "Pillangó köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         71365354
@@ -9970,6 +10612,7 @@
         19.072601
       ],
       "nev": "Pillangó utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         71365353
@@ -9988,6 +10631,7 @@
         19.034117
       ],
       "nev": "Pinty utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         221476368
@@ -10006,6 +10650,7 @@
         19.06407
       ],
       "nev": "Pipacs utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         218457083,
@@ -10024,6 +10669,7 @@
         19.064585
       ],
       "nev": "Pipiske utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         115917586,
@@ -10042,6 +10688,7 @@
         19.070807
       ],
       "nev": "Pirkadat köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         261392506
@@ -10056,6 +10703,7 @@
         19.071017
       ],
       "nev": "Pirkadat tér",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         987907690
@@ -10074,6 +10722,7 @@
         19.071093
       ],
       "nev": "Pirkadat utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         301354094,
@@ -10082,6 +10731,16 @@
         946628106
       ],
       "varosi_jegyzek": true
+    },
+    {
+      "csatlakozik": [],
+      "egyiranyu_osm": null,
+      "kozeppont": null,
+      "nev": "Pismány",
+      "nvi": true,
+      "osm": false,
+      "osm_utak": [],
+      "varosi_jegyzek": false
     },
     {
       "csatlakozik": [
@@ -10100,6 +10759,7 @@
         19.076408
       ],
       "nev": "Pismány utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         75732793
@@ -10117,6 +10777,7 @@
         19.071837
       ],
       "nev": "Piszke köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         987931491,
@@ -10135,6 +10796,7 @@
         19.065678
       ],
       "nev": "Pitypang utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         75590143,
@@ -10152,6 +10814,7 @@
         19.059659
       ],
       "nev": "Pocok utca",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         987928852
@@ -10168,6 +10831,7 @@
         19.026934
       ],
       "nev": "Podkámen dűlő",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         186816923
@@ -10184,6 +10848,7 @@
         19.054133
       ],
       "nev": "Pomázi köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         282431930,
@@ -10215,6 +10880,7 @@
         19.050596
       ],
       "nev": "Pomázi út",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737181,
@@ -10240,6 +10906,7 @@
         19.070551
       ],
       "nev": "Prés köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         71361932
@@ -10251,6 +10918,7 @@
       "egyiranyu_osm": null,
       "kozeppont": null,
       "nev": "Prés utca",
+      "nvi": true,
       "osm": false,
       "osm_utak": [],
       "varosi_jegyzek": true
@@ -10267,6 +10935,7 @@
         19.044305
       ],
       "nev": "Puskin utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         76583014,
@@ -10286,6 +10955,7 @@
         19.075403
       ],
       "nev": "Püspök sor",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         27942966,
@@ -10304,6 +10974,7 @@
         19.068698
       ],
       "nev": "Puttony utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         71365360
@@ -10318,6 +10989,7 @@
         19.071231
       ],
       "nev": "Quad track I.",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         1299499879
@@ -10332,6 +11004,7 @@
         19.073451
       ],
       "nev": "Quad track II.",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         1299500929,
@@ -10347,6 +11020,7 @@
         19.074126
       ],
       "nev": "Quad track III.",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         1299500931
@@ -10367,6 +11041,7 @@
         19.076224
       ],
       "nev": "Rab Ráby tér",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         229397461,
@@ -10388,6 +11063,7 @@
         19.055276
       ],
       "nev": "Radnóti Miklós utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         75722103,
@@ -10406,6 +11082,7 @@
         19.055682
       ],
       "nev": "Radnóti sétány",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         433826905
@@ -10431,6 +11108,7 @@
         19.073574
       ],
       "nev": "Rákóczi Ferenc utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24763460,
@@ -10452,7 +11130,9 @@
         47.669115,
         19.07174
       ],
-      "nev": "Rakódczay Pál utca",
+      "nev": "Rakodczay Pál utca",
+      "nev_osm": "Rakódczay Pál utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         382848745,
@@ -10466,6 +11146,7 @@
       "egyiranyu_osm": null,
       "kozeppont": null,
       "nev": "Ratkó utca",
+      "nvi": false,
       "osm": false,
       "osm_utak": [],
       "varosi_jegyzek": true
@@ -10480,6 +11161,7 @@
         19.079605
       ],
       "nev": "Ravasz László püspök utca",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         277768618
@@ -10498,6 +11180,7 @@
         19.082544
       ],
       "nev": "Rege utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         401805753,
@@ -10515,6 +11198,7 @@
         19.077922
       ],
       "nev": "Rekettye utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24738439
@@ -10534,6 +11218,7 @@
         19.071676
       ],
       "nev": "Remény utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737314
@@ -10551,6 +11236,7 @@
         19.069288
       ],
       "nev": "Remete utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         71365358
@@ -10567,6 +11253,7 @@
         19.07127
       ],
       "nev": "Repkény utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         433068404
@@ -10583,6 +11270,7 @@
         19.079933
       ],
       "nev": "Rét köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         235265163
@@ -10604,6 +11292,7 @@
         19.07932
       ],
       "nev": "Rét utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         235265162,
@@ -10617,6 +11306,7 @@
       "egyiranyu_osm": null,
       "kozeppont": null,
       "nev": "Réti sétány",
+      "nvi": true,
       "osm": false,
       "osm_utak": [],
       "varosi_jegyzek": true
@@ -10631,6 +11321,7 @@
         19.079281
       ],
       "nev": "Réti utca",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         198890869
@@ -10647,6 +11338,7 @@
         19.063727
       ],
       "nev": "Rétifű utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         76663300
@@ -10667,6 +11359,7 @@
         19.079168
       ],
       "nev": "Rév utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737084
@@ -10683,6 +11376,7 @@
         19.063825
       ],
       "nev": "Rezeda utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         27943119
@@ -10700,6 +11394,7 @@
         19.068811
       ],
       "nev": "Rézsű köz",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         71365359
@@ -10716,6 +11411,7 @@
         19.076784
       ],
       "nev": "Ribizke köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         314462464
@@ -10735,6 +11431,7 @@
         19.067605
       ],
       "nev": "Ribizli utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737291,
@@ -10756,6 +11453,7 @@
         19.078328
       ],
       "nev": "Rigó utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         278044379,
@@ -10774,6 +11472,7 @@
         19.067443
       ],
       "nev": "Ringló utca",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         76096647
@@ -10788,6 +11487,7 @@
         19.074224
       ],
       "nev": "Róbert sétány",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         671799713
@@ -10805,6 +11505,7 @@
         19.062767
       ],
       "nev": "Róka köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         71365347
@@ -10823,6 +11524,7 @@
         19.063161
       ],
       "nev": "Róka utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         71365349
@@ -10841,6 +11543,7 @@
         19.075413
       ],
       "nev": "Római sánc köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737639,
@@ -10870,6 +11573,7 @@
         19.069978
       ],
       "nev": "Római sánc utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737154,
@@ -10894,6 +11598,7 @@
         19.074714
       ],
       "nev": "Római tábor köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         314463351
@@ -10910,6 +11615,7 @@
         19.072001
       ],
       "nev": "Római temető utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         87772860
@@ -10926,6 +11632,7 @@
         19.073787
       ],
       "nev": "Római várkert utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         145335356
@@ -10942,6 +11649,7 @@
         19.072669
       ],
       "nev": "Rövid utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         27943165
@@ -10958,6 +11666,7 @@
         19.074
       ],
       "nev": "Rozetta utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         87772863,
@@ -10977,6 +11686,7 @@
         19.039251
       ],
       "nev": "Rozmaring utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         221475205
@@ -10988,6 +11698,7 @@
       "egyiranyu_osm": null,
       "kozeppont": null,
       "nev": "Rózsa kert",
+      "nvi": true,
       "osm": false,
       "osm_utak": [],
       "varosi_jegyzek": true
@@ -11003,6 +11714,7 @@
         19.071176
       ],
       "nev": "Rózsa köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         228324232,
@@ -11025,6 +11737,7 @@
         19.066737
       ],
       "nev": "Rózsa utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737374,
@@ -11047,6 +11760,7 @@
         19.077749
       ],
       "nev": "Rózsakert",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         198895571
@@ -11063,11 +11777,22 @@
         19.068654
       ],
       "nev": "Rőzse köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         71361931
       ],
       "varosi_jegyzek": true
+    },
+    {
+      "csatlakozik": [],
+      "egyiranyu_osm": null,
+      "kozeppont": null,
+      "nev": "Rőzse utca",
+      "nvi": true,
+      "osm": false,
+      "osm_utak": [],
+      "varosi_jegyzek": false
     },
     {
       "csatlakozik": [
@@ -11079,6 +11804,7 @@
         19.077417
       ],
       "nev": "Rügy utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24738385
@@ -11097,6 +11823,7 @@
         19.073159
       ],
       "nev": "Sánc köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         219396708
@@ -11113,6 +11840,7 @@
         19.04323
       ],
       "nev": "Sárfű utca",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         433855102
@@ -11131,6 +11859,7 @@
         19.054738
       ],
       "nev": "Sarkantyú utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         76706807,
@@ -11148,6 +11877,7 @@
         19.066848
       ],
       "nev": "Sármány utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         75590140
@@ -11164,6 +11894,7 @@
         19.071434
       ],
       "nev": "Saru köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         433855361
@@ -11183,6 +11914,7 @@
         19.069508
       ],
       "nev": "Sas utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737114
@@ -11202,6 +11934,7 @@
         19.065966
       ],
       "nev": "Sáska utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         74890008
@@ -11220,6 +11953,7 @@
         19.086537
       ],
       "nev": "Sellő utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         293764324,
@@ -11237,6 +11971,7 @@
         19.066979
       ],
       "nev": "Seregély utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         401818937
@@ -11254,6 +11989,7 @@
         19.035295
       ],
       "nev": "Sikló utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         221478635
@@ -11271,6 +12007,7 @@
         19.054439
       ],
       "nev": "Sirály utca",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         203557638,
@@ -11289,6 +12026,7 @@
         19.082051
       ],
       "nev": "Sólyom utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         170086884
@@ -11305,6 +12043,7 @@
         19.087414
       ],
       "nev": "Som utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         278044382
@@ -11323,6 +12062,7 @@
         19.057493
       ],
       "nev": "Sörét utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         203557636
@@ -11339,6 +12079,7 @@
         19.087804
       ],
       "nev": "Sövény utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         40268133,
@@ -11356,6 +12097,7 @@
         19.074006
       ],
       "nev": "Stéger Ferenc köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         198055317
@@ -11372,6 +12114,7 @@
         19.079028
       ],
       "nev": "Strand utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         305924784
@@ -11392,11 +12135,22 @@
         19.068147
       ],
       "nev": "Stromfeld Aurél utca",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         24737503
       ],
       "varosi_jegyzek": true
+    },
+    {
+      "csatlakozik": [],
+      "egyiranyu_osm": null,
+      "kozeppont": null,
+      "nev": "Stromfeld utca",
+      "nvi": true,
+      "osm": false,
+      "osm_utak": [],
+      "varosi_jegyzek": false
     },
     {
       "csatlakozik": [
@@ -11408,6 +12162,7 @@
         19.055666
       ],
       "nev": "Sün utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         433855454,
@@ -11427,6 +12182,7 @@
         19.069081
       ],
       "nev": "Szabadkai utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         290402763
@@ -11444,6 +12200,7 @@
         19.050672
       ],
       "nev": "Szajkó utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         265966591
@@ -11463,6 +12220,7 @@
         19.082827
       ],
       "nev": "Szalonka utca",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         278044381
@@ -11481,6 +12239,7 @@
         19.073207
       ],
       "nev": "Szamóca utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         71125632
@@ -11497,6 +12256,7 @@
         19.04651
       ],
       "nev": "Szántó utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         191624530,
@@ -11516,6 +12276,7 @@
         19.028242
       ],
       "nev": "Szárazpatak utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         261392461
@@ -11527,6 +12288,7 @@
       "egyiranyu_osm": null,
       "kozeppont": null,
       "nev": "Szarka utca",
+      "nvi": false,
       "osm": false,
       "osm_utak": [],
       "varosi_jegyzek": true
@@ -11541,6 +12303,7 @@
         19.037362
       ],
       "nev": "Szarvas köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         221475203
@@ -11559,6 +12322,7 @@
         19.084838
       ],
       "nev": "Szarvas utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         277761567,
@@ -11590,6 +12354,7 @@
         19.035234
       ],
       "nev": "Szarvashegyi út",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         75413570,
@@ -11618,6 +12383,7 @@
         19.065887
       ],
       "nev": "Szatmári utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24763505,
@@ -11635,6 +12401,7 @@
         19.059525
       ],
       "nev": "Széchenyi István tér",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         83687980,
@@ -11652,6 +12419,7 @@
         19.0788
       ],
       "nev": "Szeder utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         433855934
@@ -11669,6 +12437,7 @@
         19.066378
       ],
       "nev": "Szegedi utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         172263333
@@ -11686,6 +12455,7 @@
         19.053033
       ],
       "nev": "Szegély utca",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         433816967
@@ -11702,6 +12472,7 @@
         19.053248
       ],
       "nev": "Szegfű utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         334100439
@@ -11718,6 +12489,7 @@
         19.054364
       ],
       "nev": "Szél utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         261392487
@@ -11734,6 +12506,7 @@
         19.076556
       ],
       "nev": "Szeles utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         75732796
@@ -11750,6 +12523,7 @@
         19.065101
       ],
       "nev": "Szélkerék köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         27943124
@@ -11774,6 +12548,7 @@
         19.066903
       ],
       "nev": "Szélkerék utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         27943116
@@ -11788,6 +12563,7 @@
         19.037369
       ],
       "nev": "Szélső utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         434336631
@@ -11804,6 +12580,7 @@
         19.08211
       ],
       "nev": "Szénás utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         235265147
@@ -11828,6 +12605,7 @@
         19.072095
       ],
       "nev": "Szent István utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         75414445,
@@ -11881,6 +12659,7 @@
         19.048317
       ],
       "nev": "Szentlászlói út",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24736955,
@@ -11922,7 +12701,9 @@
         47.667299,
         19.066423
       ],
-      "nev": "Szerb Kálvária tér",
+      "nev": "Szerb kálvária tér",
+      "nev_osm": "Szerb Kálvária tér",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         434337076
@@ -11939,6 +12720,7 @@
         19.077767
       ],
       "nev": "Szerb köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         198892217
@@ -11957,6 +12739,7 @@
         19.077871
       ],
       "nev": "Szerb utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         198055318
@@ -11974,6 +12757,7 @@
         19.080939
       ],
       "nev": "Sziget utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         27943040,
@@ -11992,6 +12776,7 @@
         19.07759
       ],
       "nev": "Szikla utca",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         235265172
@@ -12003,6 +12788,7 @@
       "egyiranyu_osm": null,
       "kozeppont": null,
       "nev": "Sziklás utca",
+      "nvi": true,
       "osm": false,
       "osm_utak": [],
       "varosi_jegyzek": true
@@ -12017,6 +12803,7 @@
         19.076745
       ],
       "nev": "Szilfa utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         77115613
@@ -12033,6 +12820,7 @@
         19.075198
       ],
       "nev": "Szilva köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         434337633
@@ -12050,6 +12838,7 @@
         19.033581
       ],
       "nev": "Szilvafa utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         221478627
@@ -12066,6 +12855,7 @@
         19.077428
       ],
       "nev": "Szirom köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         314459403
@@ -12087,6 +12877,7 @@
         19.075923
       ],
       "nev": "Szirom utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         314459402,
@@ -12106,6 +12897,7 @@
         19.077928
       ],
       "nev": "Szirt utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         235265171
@@ -12120,6 +12912,7 @@
         19.082998
       ],
       "nev": "Szitakötő utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         606701018,
@@ -12138,6 +12931,7 @@
         19.081764
       ],
       "nev": "Szivárvány utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         401808932,
@@ -12156,6 +12950,7 @@
         19.071894
       ],
       "nev": "Szkíta köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         988018475
@@ -12170,6 +12965,7 @@
         19.040609
       ],
       "nev": "Szmerdán híd",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         481269060
@@ -12187,6 +12983,7 @@
         19.054939
       ],
       "nev": "Szmolnica sétány",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         83691735
@@ -12207,6 +13004,7 @@
         19.0614
       ],
       "nev": "Szobrász utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         61326762,
@@ -12226,6 +13024,7 @@
         19.084248
       ],
       "nev": "Szöcske utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737740,
@@ -12245,6 +13044,7 @@
         19.063195
       ],
       "nev": "Szofrics Pál utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         75722104
@@ -12262,6 +13062,7 @@
         19.067157
       ],
       "nev": "Szőke Lajos utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         76565461
@@ -12273,6 +13074,7 @@
       "egyiranyu_osm": null,
       "kozeppont": null,
       "nev": "Szőlő köz",
+      "nvi": true,
       "osm": false,
       "osm_utak": [],
       "varosi_jegyzek": true
@@ -12287,10 +13089,21 @@
         19.076842
       ],
       "nev": "Szőlő utca",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         270561498
       ],
+      "varosi_jegyzek": false
+    },
+    {
+      "csatlakozik": [],
+      "egyiranyu_osm": null,
+      "kozeppont": null,
+      "nev": "Sztaravoda",
+      "nvi": true,
+      "osm": false,
+      "osm_utak": [],
       "varosi_jegyzek": false
     },
     {
@@ -12318,6 +13131,7 @@
         19.056089
       ],
       "nev": "Sztaravodai út",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         145335408,
@@ -12358,6 +13172,7 @@
         19.082684
       ],
       "nev": "Sztelin tér",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         293764325
@@ -12374,6 +13189,7 @@
         19.075999
       ],
       "nev": "Sztelin utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         760587161
@@ -12393,6 +13209,7 @@
         19.04935
       ],
       "nev": "Szűcs József utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         76583027
@@ -12410,6 +13227,7 @@
         19.065121
       ],
       "nev": "Szúnyog utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         74929391
@@ -12421,6 +13239,7 @@
       "egyiranyu_osm": null,
       "kozeppont": null,
       "nev": "Szüret köz",
+      "nvi": false,
       "osm": false,
       "osm_utak": [],
       "varosi_jegyzek": true
@@ -12439,6 +13258,7 @@
         19.069765
       ],
       "nev": "Szüret utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         71361929,
@@ -12459,6 +13279,7 @@
         19.070286
       ],
       "nev": "Tábor utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         71125633
@@ -12482,6 +13303,7 @@
         19.049006
       ],
       "nev": "Táltos utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         75590137
@@ -12493,6 +13315,7 @@
       "egyiranyu_osm": null,
       "kozeppont": null,
       "nev": "Tambura köz",
+      "nvi": false,
       "osm": false,
       "osm_utak": [],
       "varosi_jegyzek": true
@@ -12508,6 +13331,7 @@
         19.05208
       ],
       "nev": "Tambura utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         434343166,
@@ -12521,6 +13345,7 @@
       "egyiranyu_osm": null,
       "kozeppont": null,
       "nev": "Támfal köz",
+      "nvi": false,
       "osm": false,
       "osm_utak": [],
       "varosi_jegyzek": true
@@ -12530,6 +13355,7 @@
       "egyiranyu_osm": null,
       "kozeppont": null,
       "nev": "Táncsics Mihály utca",
+      "nvi": true,
       "osm": false,
       "osm_utak": [],
       "varosi_jegyzek": true
@@ -12546,6 +13372,7 @@
         19.058858
       ],
       "nev": "Táncsics utca",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         134659889
@@ -12563,6 +13390,7 @@
         19.056343
       ],
       "nev": "Tarka utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         328725721
@@ -12579,6 +13407,7 @@
         19.043242
       ],
       "nev": "Tárkony utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         434343624
@@ -12597,6 +13426,7 @@
         19.050584
       ],
       "nev": "Tarsoly utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         401649381,
@@ -12614,6 +13444,7 @@
         19.05878
       ],
       "nev": "Tas utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         434343821
@@ -12625,6 +13456,7 @@
       "egyiranyu_osm": null,
       "kozeppont": null,
       "nev": "Tatár köz",
+      "nvi": false,
       "osm": false,
       "osm_utak": [],
       "varosi_jegyzek": true
@@ -12642,6 +13474,7 @@
         19.067086
       ],
       "nev": "Tátika utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737257
@@ -12659,6 +13492,7 @@
         19.065874
       ],
       "nev": "Tavasz utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737223
@@ -12675,6 +13509,7 @@
         19.079239
       ],
       "nev": "Teátrum utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         198889253,
@@ -12700,6 +13535,7 @@
         19.053278
       ],
       "nev": "Tegez utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         76706796,
@@ -12726,6 +13562,7 @@
         19.06933
       ],
       "nev": "Tél utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         27942802
@@ -12743,6 +13580,7 @@
         19.07382
       ],
       "nev": "Telep utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         35154514,
@@ -12766,6 +13604,7 @@
         19.075354
       ],
       "nev": "Temető utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24763451,
@@ -12783,6 +13622,7 @@
         19.075527
       ],
       "nev": "Templom tér",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         395657944,
@@ -12807,6 +13647,7 @@
         19.063086
       ],
       "nev": "Templom utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         75590935
@@ -12823,6 +13664,7 @@
         19.058407
       ],
       "nev": "Tilinkó utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         383668657
@@ -12840,6 +13682,7 @@
         19.078015
       ],
       "nev": "Tinódi köz",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         198888603,
@@ -12857,6 +13700,7 @@
         19.043513
       ],
       "nev": "Tiszafa utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         434344403,
@@ -12875,6 +13719,7 @@
         19.078114
       ],
       "nev": "Tisztás utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         235265161
@@ -12895,6 +13740,7 @@
         19.07293
       ],
       "nev": "Tiszteletes utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         75414448
@@ -12911,6 +13757,7 @@
         19.078918
       ],
       "nev": "Toboz utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         75732791
@@ -12922,6 +13769,7 @@
       "egyiranyu_osm": null,
       "kozeppont": null,
       "nev": "Toldi köz",
+      "nvi": false,
       "osm": false,
       "osm_utak": [],
       "varosi_jegyzek": true
@@ -12937,6 +13785,7 @@
         19.07432
       ],
       "nev": "Toldi utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         229396011
@@ -12954,6 +13803,7 @@
         19.080034
       ],
       "nev": "Tölgy utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         235265169
@@ -12970,6 +13820,7 @@
         19.074813
       ],
       "nev": "Tölgyfa köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         434344738
@@ -12981,6 +13832,7 @@
       "egyiranyu_osm": null,
       "kozeppont": null,
       "nev": "Tölgyfa utca",
+      "nvi": false,
       "osm": false,
       "osm_utak": [],
       "varosi_jegyzek": true
@@ -12999,6 +13851,7 @@
         19.066613
       ],
       "nev": "Tómellék utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24763500
@@ -13015,6 +13868,7 @@
         19.041395
       ],
       "nev": "Tompa utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         191643645
@@ -13033,6 +13887,7 @@
         19.053706
       ],
       "nev": "Török Ignác utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737216,
@@ -13051,6 +13906,7 @@
         19.075973
       ],
       "nev": "Török köz",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         395657874,
@@ -13068,6 +13924,7 @@
         19.073223
       ],
       "nev": "Törökvölgyi köz",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         1219610627
@@ -13087,6 +13944,7 @@
         19.072948
       ],
       "nev": "Törökvölgyi út",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         74890013,
@@ -13105,6 +13963,7 @@
         19.077825
       ],
       "nev": "Tövis utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         314462457
@@ -13121,6 +13980,7 @@
         19.071076
       ],
       "nev": "Tücsök utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         71365356
@@ -13139,6 +13999,7 @@
         19.043206
       ],
       "nev": "Tuja utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         290012451,
@@ -13159,6 +14020,7 @@
         19.087023
       ],
       "nev": "Tulipán utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         278054978
@@ -13175,6 +14037,7 @@
         19.0809
       ],
       "nev": "Turul köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         401822941
@@ -13191,6 +14054,7 @@
         19.081405
       ],
       "nev": "Tutaj utca",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         784465006
@@ -13211,6 +14075,7 @@
         19.058064
       ],
       "nev": "Túzok utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         76706802,
@@ -13230,6 +14095,7 @@
         19.070184
       ],
       "nev": "Tűzvirág utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         336743950
@@ -13247,10 +14113,21 @@
         19.066606
       ],
       "nev": "Tyúkos dűlő",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         77117357
       ],
+      "varosi_jegyzek": false
+    },
+    {
+      "csatlakozik": [],
+      "egyiranyu_osm": null,
+      "kozeppont": null,
+      "nev": "Tyúkosdűlő",
+      "nvi": true,
+      "osm": false,
+      "osm_utak": [],
       "varosi_jegyzek": false
     },
     {
@@ -13266,6 +14143,7 @@
         19.074491
       ],
       "nev": "Tyúkosdűlő utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         293764992,
@@ -13283,6 +14161,7 @@
         19.080014
       ],
       "nev": "Üde utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24738038
@@ -13299,6 +14178,7 @@
         19.075765
       ],
       "nev": "Ulcisia köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         233729555
@@ -13316,6 +14196,7 @@
         19.067242
       ],
       "nev": "Ungvári utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         27942686
@@ -13332,6 +14213,7 @@
         19.062808
       ],
       "nev": "Ürge utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         266618605
@@ -13348,6 +14230,7 @@
         19.070987
       ],
       "nev": "Üstökös utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         401822947
@@ -13364,6 +14247,7 @@
         19.07396
       ],
       "nev": "Vackor köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         71365364
@@ -13386,6 +14270,7 @@
         19.081492
       ],
       "nev": "Vadász utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         235265142,
@@ -13406,6 +14291,7 @@
         19.032643
       ],
       "nev": "Vaddisznó utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         221478632,
@@ -13426,6 +14312,7 @@
         19.086197
       ],
       "nev": "Vadkacsa utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         78509773,
@@ -13447,6 +14334,7 @@
         19.058545
       ],
       "nev": "Vadőr utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         334328055
@@ -13464,6 +14352,7 @@
         19.068572
       ],
       "nev": "Vadrózsa utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737302
@@ -13480,6 +14369,7 @@
         19.063518
       ],
       "nev": "Vadvirág utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         74929375
@@ -13494,6 +14384,7 @@
         19.063165
       ],
       "nev": "Vajda Lajos híd",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         134240446
@@ -13511,6 +14402,7 @@
         19.064366
       ],
       "nev": "Vajda Lajos utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737234
@@ -13528,11 +14420,22 @@
         19.07461
       ],
       "nev": "Vak Bottyán utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         434355239
       ],
       "varosi_jegyzek": true
+    },
+    {
+      "csatlakozik": [],
+      "egyiranyu_osm": null,
+      "kozeppont": null,
+      "nev": "Vakond köz",
+      "nvi": true,
+      "osm": false,
+      "osm_utak": [],
+      "varosi_jegyzek": false
     },
     {
       "csatlakozik": [
@@ -13545,6 +14448,7 @@
         19.063481
       ],
       "nev": "Vándor utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         77117356
@@ -13566,7 +14470,9 @@
         47.701129,
         19.04278
       ],
-      "nev": "Vanilia utca",
+      "nev": "Vanília utca",
+      "nev_osm": "Vanilia utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         221475597
@@ -13581,6 +14487,7 @@
         19.076231
       ],
       "nev": "Váralja lépcső",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         395171750
@@ -13600,6 +14507,7 @@
         19.075357
       ],
       "nev": "Várdomb utca",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         229395931,
@@ -13620,6 +14528,7 @@
         19.06642
       ],
       "nev": "Vargánya utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         74890003,
@@ -13637,6 +14546,7 @@
         19.072585
       ],
       "nev": "Varjú köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         293764993
@@ -13657,6 +14567,7 @@
         19.083335
       ],
       "nev": "Várkonyi Zoltán utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         293764994
@@ -13675,6 +14586,7 @@
         19.075078
       ],
       "nev": "Városház tér",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         75922435
@@ -13693,6 +14605,7 @@
         19.068342
       ],
       "nev": "Városkapu utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         474903289,
@@ -13711,6 +14624,7 @@
         19.063422
       ],
       "nev": "Vásárhelyi Pál utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737220
@@ -13728,6 +14642,7 @@
         19.07677
       ],
       "nev": "Vastagh György utca",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         239368888
@@ -13766,6 +14681,7 @@
         19.070196
       ],
       "nev": "Vasúti villasor",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737140,
@@ -13792,6 +14708,7 @@
         19.066731
       ],
       "nev": "Vasvári Pál köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         27942716
@@ -13819,6 +14736,7 @@
         19.063523
       ],
       "nev": "Vasvári Pál utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24736933,
@@ -13840,6 +14758,7 @@
         19.08165
       ],
       "nev": "Vércse utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         401805758
@@ -13856,6 +14775,7 @@
         19.033889
       ],
       "nev": "Veréb köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         221478634,
@@ -13873,6 +14793,7 @@
         19.051037
       ],
       "nev": "Vessző utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         434355502
@@ -13889,6 +14810,7 @@
         19.061078
       ],
       "nev": "Vészi Endre utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         401822455,
@@ -13904,6 +14826,7 @@
         19.031374
       ],
       "nev": "Vetés utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         191645512
@@ -13920,6 +14843,7 @@
         19.071192
       ],
       "nev": "Vezér köz",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         282721790
@@ -13937,6 +14861,7 @@
         19.08457
       ],
       "nev": "Vidra utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737737
@@ -13953,6 +14878,7 @@
         19.058853
       ],
       "nev": "Vihar utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         1411473011
@@ -13971,6 +14897,7 @@
         19.055505
       ],
       "nev": "Villám utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         401822454,
@@ -13990,6 +14917,7 @@
         19.070933
       ],
       "nev": "Villasor köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         676647532
@@ -14006,6 +14934,7 @@
         19.069848
       ],
       "nev": "Vincellér köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         71361936
@@ -14022,6 +14951,7 @@
         19.079788
       ],
       "nev": "Viola utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         434356434
@@ -14040,6 +14970,7 @@
         19.070755
       ],
       "nev": "Virág utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         76565458
@@ -14054,6 +14985,7 @@
         19.076228
       ],
       "nev": "Virágok és kívánságok tere",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         1043785707
@@ -14071,6 +15003,7 @@
         19.071143
       ],
       "nev": "Vitéz utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24763490
@@ -14082,6 +15015,7 @@
       "egyiranyu_osm": null,
       "kozeppont": null,
       "nev": "Vízmosás utca",
+      "nvi": false,
       "osm": false,
       "osm_utak": [],
       "varosi_jegyzek": true
@@ -14094,6 +15028,7 @@
         19.083884
       ],
       "nev": "Völgy utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         278044388
@@ -14105,6 +15040,7 @@
       "egyiranyu_osm": null,
       "kozeppont": null,
       "nev": "Völgyi út",
+      "nvi": false,
       "osm": false,
       "osm_utak": [],
       "varosi_jegyzek": true
@@ -14119,6 +15055,7 @@
         19.063014
       ],
       "nev": "Vörösbegy utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         75590136,
@@ -14147,6 +15084,7 @@
         19.063139
       ],
       "nev": "Vörösgyűrű sétány",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737269,
@@ -14169,6 +15107,7 @@
         19.073232
       ],
       "nev": "Vörösmarty utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         41729911,
@@ -14187,6 +15126,7 @@
         19.078096
       ],
       "nev": "Vujicsics Tihamér tér",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         1260759123
@@ -14201,6 +15141,7 @@
         19.075727
       ],
       "nev": "Vuk Karadzsics tér",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         988044059
@@ -14220,6 +15161,7 @@
         19.051189
       ],
       "nev": "Wesselényi utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         334100437
@@ -14237,6 +15179,7 @@
         19.067069
       ],
       "nev": "Wolf Gedeon utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24737485
@@ -14253,6 +15196,7 @@
         19.055056
       ],
       "nev": "Zabla utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         624420174
@@ -14269,6 +15213,7 @@
         19.07855
       ],
       "nev": "Zápor utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         314462463
@@ -14285,6 +15230,7 @@
         19.07248
       ],
       "nev": "Zefír köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         987803990
@@ -14302,6 +15248,7 @@
         19.072242
       ],
       "nev": "Zene köz",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         198055314
@@ -14318,6 +15265,7 @@
         19.056187
       ],
       "nev": "Zengő utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         434357970
@@ -14335,6 +15283,7 @@
         19.077196
       ],
       "nev": "Zenta utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         693313995
@@ -14351,6 +15300,7 @@
         19.085772
       ],
       "nev": "Zerge utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         401808934
@@ -14368,6 +15318,7 @@
         19.051439
       ],
       "nev": "Zergevirág utca",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         232193932,
@@ -14386,6 +15337,7 @@
         19.049215
       ],
       "nev": "Zilah utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         76583037
@@ -14402,6 +15354,7 @@
         19.04462
       ],
       "nev": "Zimmer János utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         76583021
@@ -14420,6 +15373,7 @@
         19.06432
       ],
       "nev": "Zivatar utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         74929384
@@ -14437,6 +15391,7 @@
         19.069714
       ],
       "nev": "Zöld utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         71365342
@@ -14455,6 +15410,7 @@
         19.076591
       ],
       "nev": "Zrínyi utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         24763452
@@ -14466,6 +15422,7 @@
       "egyiranyu_osm": null,
       "kozeppont": null,
       "nev": "Zsák utca",
+      "nvi": false,
       "osm": false,
       "osm_utak": [],
       "varosi_jegyzek": true
@@ -14480,6 +15437,7 @@
         19.076559
       ],
       "nev": "Zsálya köz",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         278044378
@@ -14498,6 +15456,7 @@
         19.076667
       ],
       "nev": "Zsálya utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         261392460,
@@ -14516,6 +15475,7 @@
         19.034975
       ],
       "nev": "Zsurló utca",
+      "nvi": false,
       "osm": true,
       "osm_utak": [
         1328562037,
@@ -14536,6 +15496,7 @@
         19.070495
       ],
       "nev": "Zúzmara utca",
+      "nvi": true,
       "osm": true,
       "osm_utak": [
         71366417
@@ -14543,7 +15504,8 @@
       "varosi_jegyzek": true
     }
   ],
-  "leiras": "Szentendre közterületei: név, csatlakozó utcák, egyirányúság (OpenStreetMap), és hogy szerepel-e a város behajtási rendeletének közterület-jegyzékében.",
+  "leiras": "Szentendre közterületei: név, csatlakozó utcák, egyirányúság (OpenStreetMap), és hogy szerepel-e a város behajtási rendeletének közterület-jegyzékében, illetve a Nemzeti Választási Iroda szavazóköri címjegyzékében (nvi). A név írásmódja az NVI szerinti, ha ott szerepel; az eltérő OpenStreetMap-alak a nev_osm mezőben.",
   "licenc": "ODbL-1.0",
-  "osm_letoltve": "2026-12-06"
+  "nvi_allapot": "2026-04-11T21:00:00.08168664+02:00",
+  "osm_letoltve": "2026-12-13"
 }
