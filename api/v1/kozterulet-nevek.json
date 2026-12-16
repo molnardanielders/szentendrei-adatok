@@ -190,6 +190,33 @@
     {
       "biztos": false,
       "dok": true,
+      "eredeti": "Boldogtanya út",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 35/2016. Kt. határozat – Előterjesztés Szentendre Város Önkormányzatát megillető elővásárlási jogról történő rendelkezésről (Boldogtanya út 29., Szentlászlói út 29., Szentlászlói út 2730/1 hrsz., Szentendre belterület 4432 hrsz-ú ingatlan, Budapest belterület 60003/2 hrsz-ú ingatlan )",
+          "url": "/dokumentum/hatarozat-2016-035"
+        },
+        {
+          "forras": "városi dokumentum: 36/2016. Kt. határozat – Előterjesztés Szentendre Város Önkormányzatát megillető elővásárlási jogról történő rendelkezésről (Boldogtanya út 29., Szentlászlói út 29., Szentlászlói út 2730/1 hrsz., Szentendre belterület 4432 hrsz-ú ingatlan, Budapest belterület 60003/2 hrsz-ú ingatlan )",
+          "url": "/dokumentum/hatarozat-2016-036"
+        },
+        {
+          "forras": "városi dokumentum: 37/2016. Kt. határozat – Előterjesztés Szentendre Város Önkormányzatát megillető elővásárlási jogról történő rendelkezésről (Boldogtanya út 29., Szentlászlói út 29., Szentlászlói út 2730/1 hrsz., Szentendre belterület 4432 hrsz-ú ingatlan, Budapest belterület 60003/2 hrsz-ú ingatlan )",
+          "url": "/dokumentum/hatarozat-2016-037"
+        }
+      ],
+      "id": "nev-boldogtanya-ut",
+      "indok": "elütés (1 betű eltérés); dokumentumban csak javaslat",
+      "jeloltek": [
+        "Boldogtanyai út"
+      ],
+      "kozep": null,
+      "mod": "elires",
+      "nev": "Boldogtanyai út"
+    },
+    {
+      "biztos": false,
+      "dok": true,
       "eredeti": "Derecske utca",
       "forrasok": [
         {
@@ -441,12 +468,12 @@
           "url": "/dokumentum/hatalyos-2017-26"
         },
         {
-          "forras": "városi dokumentum: 179/2019. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt, a Szentendrei Kulturális Központ Nonprofit Kft, az AQUAPALACE Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság, valamint a Szentendre és Térsége TDM Nonprofit Kft., új felügyelő bizottsági tagjainak megválasztásáról és a Városi Szolgáltató Nonprofit Zrt. alapszabályának további módosításáról",
-          "url": "/dokumentum/hatarozat-2019-179"
+          "forras": "városi dokumentum: 136/2016. Kt. határozat – Előterjesztés a Szentendréért Közalapítvány alapító okiratának módosításáról",
+          "url": "/dokumentum/hatarozat-2016-136"
         },
         {
-          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 3/2014 (II.4.) önkormányzati rendelete a hulladékgazdálkodási közszolgáltatásról",
-          "url": "/dokumentum/rendelet-2014-03"
+          "forras": "városi dokumentum: 179/2019. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt, a Szentendrei Kulturális Központ Nonprofit Kft, az AQUAPALACE Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság, valamint a Szentendre és Térsége TDM Nonprofit Kft., új felügyelő bizottsági tagjainak megválasztásáról és a Városi Szolgáltató Nonprofit Zrt. alapszabályának további módosításáról",
+          "url": "/dokumentum/hatarozat-2019-179"
         }
       ],
       "id": "nev-szmolnyica-setany",
@@ -1872,6 +1899,10 @@
       "eredeti": "Radnóti út",
       "forrasok": [
         {
+          "forras": "városi dokumentum: 157/2016. Kt. határozat – Előterjesztés a Szentendre, belterület 2730/8 hrsz.-ú, kivett beépítetlen terület megjelölésű (volt Kocsigyár területén található) ingatlanra vonatkozó elővásárlási jogról történő rendelkezésről",
+          "url": "/dokumentum/hatarozat-2016-157"
+        },
+        {
           "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 12/2010. (IV. 15.) Önk. sz. rendelete az állattartásról",
           "url": "/dokumentum/rendelet-2010-12"
         }
@@ -1901,6 +1932,25 @@
         }
       ],
       "id": "nev-rakoczi-ferenc-ut",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Rákóczi Ferenc utca"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Rákóczi Ferenc utca"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Rákóczi út",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 280/2016. Kt. határozat – Előterjesztés Szentendrei Önkormányzat által működtetett iskolák, valamint a Nevelési Tanácsadó által használt vagyonelemek átadása és vagyonkezelésbe adása a KLIK részére",
+          "url": "/dokumentum/hatarozat-2016-280"
+        }
+      ],
+      "id": "nev-rakoczi-ut",
       "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
       "jeloltek": [
         "Rákóczi Ferenc utca"

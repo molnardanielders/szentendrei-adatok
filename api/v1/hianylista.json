@@ -131,7 +131,7 @@
       "osszes": 196
     }
   },
-  "frissitve": "2026-12-15",
+  "frissitve": "2026-12-16",
   "kezi_altalanos": [
     {
       "eredmeny": "Nem találtunk korábbi adatigénylést ezekre a határozatokra; a találatok más ügyekről szóltak.",
@@ -174,9 +174,9 @@
   ],
   "osszesites": {
     "csak_melleklet": 1,
-    "emlites": 5,
+    "emlites": 8,
     "jegyzokonyvben": 21,
-    "nem_talaltuk": 3
+    "nem_talaltuk": 0
   },
   "tetelek": [
     {
@@ -192,13 +192,13 @@
           "eredmeny": "A címe szerepel, de nincs hozzá fájl.",
           "hol": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
           "lepes": "hatarozatoldal",
-          "mikor": "2026-12-15"
+          "mikor": "2026-12-16"
         },
         {
           "eredmeny": "A határozat szövege nincs a mappában; a sorszámával 1 melléklet-nevű fájl van: 082-2026-Melleklet-01-Interpellacio-2026-04-30.pdf",
           "hol": "https://ph.szentendre.hu/nextcloud/index.php/s/Qqi7ijZBjaMYNss",
           "lepes": "evfolyam_mappa",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": [
             {
               "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/082-2026-Melleklet-01-Interpellacio-2026-04-30.pdf",
@@ -210,14 +210,14 @@
           "eredmeny": "Egyetlen fájl nevében sem szerepel a száma.",
           "hol": "a testületi és bizottsági ülésanyagok jegyzéke",
           "lepes": "ulesanyag_fajlok",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": []
         },
         {
           "eredmeny": "A határozat szövege megvan: Képviselő-testület, 2026-04-30 – 9 TU jkv 2026 04 30 keresheto közli („… határozata: …”).",
           "hol": "a saját archívum (kb. 13 000 dokumentum teljes szövege)",
           "lepes": "archivum_szoveg",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": [
             {
               "cim": "Képviselő-testület, 2026-04-30 – 9 TU jkv 2026 04 30 keresheto",
@@ -247,13 +247,13 @@
           "eredmeny": "A címe szerepel, de nincs hozzá fájl.",
           "hol": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
           "lepes": "hatarozatoldal",
-          "mikor": "2026-12-15"
+          "mikor": "2026-12-16"
         },
         {
           "eredmeny": "A határozat szövege nincs a mappában; a sorszámával 3 melléklet-nevű fájl van: 130-2026-Melleklet-01-Interpellacio-Kun-Cs-2026-06-24.pdf, 130-2026-Melleklet-02-Interpellacio-Kun-Csaba.pdf, 130-2026-Melleklet-03-valasz-parkolasi-rendelet.pdf",
           "hol": "https://ph.szentendre.hu/nextcloud/index.php/s/Qqi7ijZBjaMYNss",
           "lepes": "evfolyam_mappa",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": [
             {
               "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/130-2026-Melleklet-01-Interpellacio-Kun-Cs-2026-06-24.pdf",
@@ -273,14 +273,14 @@
           "eredmeny": "Egyetlen fájl nevében sem szerepel a száma.",
           "hol": "a testületi és bizottsági ülésanyagok jegyzéke",
           "lepes": "ulesanyag_fajlok",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": []
         },
         {
           "eredmeny": "A határozat szövege megvan: Képviselő-testület, 2026-06-24 – 14 TU jkv 2026 06 24 keresheto közli („… határozata: …”).",
           "hol": "a saját archívum (kb. 13 000 dokumentum teljes szövege)",
           "lepes": "archivum_szoveg",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": [
             {
               "cim": "Képviselő-testület, 2026-06-24 – 14 TU jkv 2026 06 24 keresheto",
@@ -310,27 +310,27 @@
           "eredmeny": "A címe szerepel, de nincs hozzá fájl.",
           "hol": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
           "lepes": "hatarozatoldal",
-          "mikor": "2026-12-15"
+          "mikor": "2026-12-16"
         },
         {
           "eredmeny": "Nincs olyan fájl, amelynek a neve a sorszámával kezdődne.",
           "hol": "https://ph.szentendre.hu/nextcloud/index.php/s/Qqi7ijZBjaMYNss",
           "lepes": "evfolyam_mappa",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": []
         },
         {
           "eredmeny": "Egyetlen fájl nevében sem szerepel a száma.",
           "hol": "a testületi és bizottsági ülésanyagok jegyzéke",
           "lepes": "ulesanyag_fajlok",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": []
         },
         {
           "eredmeny": "3 dokumentum hivatkozik rá a számával és a dátumával, de a szövegét nem közli.",
           "hol": "a saját archívum (kb. 13 000 dokumentum teljes szövege)",
           "lepes": "archivum_szoveg",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": [
             {
               "cim": "Képviselő-testület, 2026-09-24 – 18 TU jkv.keresheto 2026 09 24",
@@ -386,27 +386,27 @@
           "eredmeny": "A címe szerepel, de nincs hozzá fájl.",
           "hol": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
           "lepes": "hatarozatoldal",
-          "mikor": "2026-12-15"
+          "mikor": "2026-12-16"
         },
         {
           "eredmeny": "Nincs olyan fájl, amelynek a neve a sorszámával kezdődne.",
           "hol": "https://ph.szentendre.hu/nextcloud/index.php/s/Qqi7ijZBjaMYNss",
           "lepes": "evfolyam_mappa",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": []
         },
         {
           "eredmeny": "Egyetlen fájl nevében sem szerepel a száma.",
           "hol": "a testületi és bizottsági ülésanyagok jegyzéke",
           "lepes": "ulesanyag_fajlok",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": []
         },
         {
           "eredmeny": "4 dokumentum hivatkozik rá a számával és a dátumával, de a szövegét nem közli.",
           "hol": "a saját archívum (kb. 13 000 dokumentum teljes szövege)",
           "lepes": "archivum_szoveg",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": [
             {
               "cim": "Képviselő-testület, 2026-10-29 – 20 TU jkv keresheto 2026 10 29",
@@ -472,27 +472,27 @@
           "eredmeny": "A címe szerepel, de nincs hozzá fájl.",
           "hol": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
           "lepes": "hatarozatoldal",
-          "mikor": "2026-12-15"
+          "mikor": "2026-12-16"
         },
         {
           "eredmeny": "Nincs olyan fájl, amelynek a neve a sorszámával kezdődne.",
           "hol": "https://ph.szentendre.hu/nextcloud/index.php/s/Qqi7ijZBjaMYNss",
           "lepes": "evfolyam_mappa",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": []
         },
         {
           "eredmeny": "Egyetlen fájl nevében sem szerepel a száma.",
           "hol": "a testületi és bizottsági ülésanyagok jegyzéke",
           "lepes": "ulesanyag_fajlok",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": []
         },
         {
           "eredmeny": "3 dokumentum hivatkozik rá a számával és a dátumával, de a szövegét nem közli.",
           "hol": "a saját archívum (kb. 13 000 dokumentum teljes szövege)",
           "lepes": "archivum_szoveg",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": [
             {
               "cim": "Képviselő-testület, 2026-11-26 – 22 TU jkv 2026 11 26 keresheto",
@@ -548,13 +548,13 @@
           "eredmeny": "A címe szerepel, de nincs hozzá fájl.",
           "hol": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
           "lepes": "hatarozatoldal",
-          "mikor": "2026-12-15"
+          "mikor": "2026-12-16"
         },
         {
           "eredmeny": "A határozat szövege nincs a mappában; a sorszámával 3 melléklet-nevű fájl van: 177-2026-Melleklet-01-Interpellacio-elfogadasa-2026-09-24.pdf, 177-2026-Melleklet-02-Interpellacio-2025-09-24.pdf, 177-2026-Melleklet-03-Valasz.pdf",
           "hol": "https://ph.szentendre.hu/nextcloud/index.php/s/Qqi7ijZBjaMYNss",
           "lepes": "evfolyam_mappa",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": [
             {
               "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/177-2026-Melleklet-01-Interpellacio-elfogadasa-2026-09-24.pdf",
@@ -574,14 +574,14 @@
           "eredmeny": "Egyetlen fájl nevében sem szerepel a száma.",
           "hol": "a testületi és bizottsági ülésanyagok jegyzéke",
           "lepes": "ulesanyag_fajlok",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": []
         },
         {
           "eredmeny": "A határozat szövege megvan: Képviselő-testület, 2026-09-24 – 18 TU jkv.keresheto 2026 09 24 közli („… határozata: …”).",
           "hol": "a saját archívum (kb. 13 000 dokumentum teljes szövege)",
           "lepes": "archivum_szoveg",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": [
             {
               "cim": "Képviselő-testület, 2026-09-24 – 18 TU jkv.keresheto 2026 09 24",
@@ -611,13 +611,13 @@
           "eredmeny": "A címe szerepel, de nincs hozzá fájl.",
           "hol": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
           "lepes": "hatarozatoldal",
-          "mikor": "2026-12-15"
+          "mikor": "2026-12-16"
         },
         {
           "eredmeny": "A határozat szövege nincs a mappában; a sorszámával 3 melléklet-nevű fájl van: 015-2025-Melleklet-01-Interpellacio-elfogadasa-I-Tablaerdo-2025-01-30.pdf, 015-2025-Melleklet-02-Interpellacio-I.pdf, 015-2025-Melleklet-03-valasz-interpellaciora-I.pdf",
           "hol": "https://ph.szentendre.hu/nextcloud/index.php/s/2qipawacs2zcz86",
           "lepes": "evfolyam_mappa",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": [
             {
               "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/015-2025-Melleklet-01-Interpellacio-elfogadasa-I-Tablaerdo-2025-01-30.pdf",
@@ -637,14 +637,14 @@
           "eredmeny": "Egyetlen fájl nevében sem szerepel a száma.",
           "hol": "a testületi és bizottsági ülésanyagok jegyzéke",
           "lepes": "ulesanyag_fajlok",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": []
         },
         {
           "eredmeny": "A határozat szövege megvan: Képviselő-testület, 2025-01-30 – 1 TU jkv 2025 01 30 keresheto közli („… határozata: …”).",
           "hol": "a saját archívum (kb. 13 000 dokumentum teljes szövege)",
           "lepes": "archivum_szoveg",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": [
             {
               "cim": "Képviselő-testület, 2025-01-30 – 1 TU jkv 2025 01 30 keresheto",
@@ -674,13 +674,13 @@
           "eredmeny": "A címe szerepel, de nincs hozzá fájl.",
           "hol": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
           "lepes": "hatarozatoldal",
-          "mikor": "2026-12-15"
+          "mikor": "2026-12-16"
         },
         {
           "eredmeny": "A határozat szövege nincs a mappában; a sorszámával 4 melléklet-nevű fájl van: 016-2025-Melleklet-01-Interpellacio-elfogadasa-II-Spar-2025-01-30.pdf, 016-2025-Melleklet-02-interpelllacio-2-1-melleklete.pdf, 016-2025-Melleklet-03-interpelllacio-2-2-melleklete.pdf, 016-2025-Melleklet-04-interpellacio-II.pdf",
           "hol": "https://ph.szentendre.hu/nextcloud/index.php/s/2qipawacs2zcz86",
           "lepes": "evfolyam_mappa",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": [
             {
               "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/016-2025-Melleklet-01-Interpellacio-elfogadasa-II-Spar-2025-01-30.pdf",
@@ -704,14 +704,14 @@
           "eredmeny": "Egyetlen fájl nevében sem szerepel a száma.",
           "hol": "a testületi és bizottsági ülésanyagok jegyzéke",
           "lepes": "ulesanyag_fajlok",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": []
         },
         {
           "eredmeny": "A határozat szövege megvan: Képviselő-testület, 2025-01-30 – 1 TU jkv 2025 01 30 keresheto közli („… határozata: …”).",
           "hol": "a saját archívum (kb. 13 000 dokumentum teljes szövege)",
           "lepes": "archivum_szoveg",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": [
             {
               "cim": "Képviselő-testület, 2025-01-30 – 1 TU jkv 2025 01 30 keresheto",
@@ -741,13 +741,13 @@
           "eredmeny": "A címe szerepel, de nincs hozzá fájl.",
           "hol": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
           "lepes": "hatarozatoldal",
-          "mikor": "2026-12-15"
+          "mikor": "2026-12-16"
         },
         {
           "eredmeny": "A határozat szövege nincs a mappában; a sorszámával 3 melléklet-nevű fájl van: 037-2025-Melleklet-01-Interpellacio-elfogadasa-feltett-kerdesek-2025-02-27.pdf, 037-2025-Melleklet-02-38-39-hez-hez-melleklet-Interpellaciok-dr-Filo-Andras-kivonva.pdf, 037-2025-Melleklet-03-38-39-hez-mellekletek-dr-Filo-Andras-interpellaciok-valaszai.pdf",
           "hol": "https://ph.szentendre.hu/nextcloud/index.php/s/2qipawacs2zcz86",
           "lepes": "evfolyam_mappa",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": [
             {
               "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/037-2025-Melleklet-01-Interpellacio-elfogadasa-feltett-kerdesek-2025-02-27.pdf",
@@ -767,14 +767,14 @@
           "eredmeny": "Egyetlen fájl nevében sem szerepel a száma.",
           "hol": "a testületi és bizottsági ülésanyagok jegyzéke",
           "lepes": "ulesanyag_fajlok",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": []
         },
         {
           "eredmeny": "A határozat szövege megvan: Képviselő-testület, 2025-02-27 – 3 TU jkv 2025 02 27 keresheto közli („… határozata: …”).",
           "hol": "a saját archívum (kb. 13 000 dokumentum teljes szövege)",
           "lepes": "archivum_szoveg",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": [
             {
               "cim": "Képviselő-testület, 2025-02-27 – 3 TU jkv 2025 02 27 keresheto",
@@ -804,13 +804,13 @@
           "eredmeny": "A címe szerepel, de nincs hozzá fájl.",
           "hol": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
           "lepes": "hatarozatoldal",
-          "mikor": "2026-12-15"
+          "mikor": "2026-12-16"
         },
         {
           "eredmeny": "A határozat szövege nincs a mappában; a sorszámával 1 melléklet-nevű fájl van: 038-2025-Melleklet-01-Interpellacio-elfogadasa-Pilis-Daniel-vegzettsege-2025-02-27.pdf",
           "hol": "https://ph.szentendre.hu/nextcloud/index.php/s/2qipawacs2zcz86",
           "lepes": "evfolyam_mappa",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": [
             {
               "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/038-2025-Melleklet-01-Interpellacio-elfogadasa-Pilis-Daniel-vegzettsege-2025-02-27.pdf",
@@ -822,14 +822,14 @@
           "eredmeny": "Egyetlen fájl nevében sem szerepel a száma.",
           "hol": "a testületi és bizottsági ülésanyagok jegyzéke",
           "lepes": "ulesanyag_fajlok",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": []
         },
         {
           "eredmeny": "A határozat szövege megvan: Képviselő-testület, 2025-02-27 – 3 TU jkv 2025 02 27 keresheto közli („… határozata: …”).",
           "hol": "a saját archívum (kb. 13 000 dokumentum teljes szövege)",
           "lepes": "archivum_szoveg",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": [
             {
               "cim": "Képviselő-testület, 2025-02-27 – 3 TU jkv 2025 02 27 keresheto",
@@ -859,13 +859,13 @@
           "eredmeny": "A címe szerepel, de nincs hozzá fájl.",
           "hol": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
           "lepes": "hatarozatoldal",
-          "mikor": "2026-12-15"
+          "mikor": "2026-12-16"
         },
         {
           "eredmeny": "A határozat szövege nincs a mappában; a sorszámával 1 melléklet-nevű fájl van: 039-2025-Melleklet-01-Interpellacio-elfogadasa-jegyzo-mukodese-2025-02-27.pdf",
           "hol": "https://ph.szentendre.hu/nextcloud/index.php/s/2qipawacs2zcz86",
           "lepes": "evfolyam_mappa",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": [
             {
               "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/039-2025-Melleklet-01-Interpellacio-elfogadasa-jegyzo-mukodese-2025-02-27.pdf",
@@ -877,14 +877,14 @@
           "eredmeny": "Egyetlen fájl nevében sem szerepel a száma.",
           "hol": "a testületi és bizottsági ülésanyagok jegyzéke",
           "lepes": "ulesanyag_fajlok",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": []
         },
         {
           "eredmeny": "A határozat szövege megvan: Képviselő-testület, 2025-02-27 – 3 TU jkv 2025 02 27 keresheto közli („… határozata: …”).",
           "hol": "a saját archívum (kb. 13 000 dokumentum teljes szövege)",
           "lepes": "archivum_szoveg",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": [
             {
               "cim": "Képviselő-testület, 2025-02-27 – 3 TU jkv 2025 02 27 keresheto",
@@ -914,13 +914,13 @@
           "eredmeny": "A címe szerepel, de nincs hozzá fájl.",
           "hol": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
           "lepes": "hatarozatoldal",
-          "mikor": "2026-12-15"
+          "mikor": "2026-12-16"
         },
         {
           "eredmeny": "A határozat szövege nincs a mappában; a sorszámával 4 melléklet-nevű fájl van: 062-2025-Melleklet-01-Interpellacio-elfogadasa-Tablaerdo-2025-03-27.pdf, 062-2025-Melleklet-02-Interpellacio-dr-Filo-Andras-kivonva.pdf, 062-2025-Melleklet-03-interpell-valasz-tablaerdo-2-1.pdf, 062-2025-Melleklet-04-interp-valasz-melleklete.pdf",
           "hol": "https://ph.szentendre.hu/nextcloud/index.php/s/2qipawacs2zcz86",
           "lepes": "evfolyam_mappa",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": [
             {
               "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/062-2025-Melleklet-01-Interpellacio-elfogadasa-Tablaerdo-2025-03-27.pdf",
@@ -944,14 +944,14 @@
           "eredmeny": "Egyetlen fájl nevében sem szerepel a száma.",
           "hol": "a testületi és bizottsági ülésanyagok jegyzéke",
           "lepes": "ulesanyag_fajlok",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": []
         },
         {
           "eredmeny": "A határozat szövege megvan: Képviselő-testület, 2025-03-27 – 5 TU jkv 2025 03 27 keresheto közli („… határozata: …”).",
           "hol": "a saját archívum (kb. 13 000 dokumentum teljes szövege)",
           "lepes": "archivum_szoveg",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": [
             {
               "cim": "Képviselő-testület, 2025-03-27 – 5 TU jkv 2025 03 27 keresheto",
@@ -981,13 +981,13 @@
           "eredmeny": "A címe szerepel, de nincs hozzá fájl.",
           "hol": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
           "lepes": "hatarozatoldal",
-          "mikor": "2026-12-15"
+          "mikor": "2026-12-16"
         },
         {
           "eredmeny": "A határozat szövege nincs a mappában; a sorszámával 2 melléklet-nevű fájl van: 138-2025-Melleklet-01-Interpellaciora-valasz-2025-06-26.pdf, 138-2025-Melleklet-02-interpellacio-valasz.pdf",
           "hol": "https://ph.szentendre.hu/nextcloud/index.php/s/2qipawacs2zcz86",
           "lepes": "evfolyam_mappa",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": [
             {
               "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/138-2025-Melleklet-01-Interpellaciora-valasz-2025-06-26.pdf",
@@ -1003,14 +1003,14 @@
           "eredmeny": "Egyetlen fájl nevében sem szerepel a száma.",
           "hol": "a testületi és bizottsági ülésanyagok jegyzéke",
           "lepes": "ulesanyag_fajlok",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": []
         },
         {
           "eredmeny": "A határozat szövege megvan: Képviselő-testület, 2025-06-25 – 12 TU jkv 2025 06 25 keresheto közli („… határozata: …”).",
           "hol": "a saját archívum (kb. 13 000 dokumentum teljes szövege)",
           "lepes": "archivum_szoveg",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": [
             {
               "cim": "Képviselő-testület, 2025-06-25 – 12 TU jkv 2025 06 25 keresheto",
@@ -1040,13 +1040,13 @@
           "eredmeny": "A címe szerepel, de nincs hozzá fájl.",
           "hol": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
           "lepes": "hatarozatoldal",
-          "mikor": "2026-12-15"
+          "mikor": "2026-12-16"
         },
         {
           "eredmeny": "A határozat szövege nincs a mappában; a sorszámával 1 melléklet-nevű fájl van: 167-2025-Melleklet-01-Interpellacio-Torvenyesseg-ZART-2025-09-25.pdf",
           "hol": "https://ph.szentendre.hu/nextcloud/index.php/s/2qipawacs2zcz86",
           "lepes": "evfolyam_mappa",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": [
             {
               "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/167-2025-Melleklet-01-Interpellacio-Torvenyesseg-ZART-2025-09-25.pdf",
@@ -1058,14 +1058,14 @@
           "eredmeny": "Egyetlen fájl nevében sem szerepel a száma.",
           "hol": "a testületi és bizottsági ülésanyagok jegyzéke",
           "lepes": "ulesanyag_fajlok",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": []
         },
         {
           "eredmeny": "Egyetlen dokumentum sem idézi a számával és a dátumával.",
           "hol": "a saját archívum (kb. 13 000 dokumentum teljes szövege)",
           "lepes": "archivum_szoveg",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": []
         },
         {
@@ -1090,13 +1090,13 @@
           "eredmeny": "A címe szerepel, de nincs hozzá fájl.",
           "hol": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
           "lepes": "hatarozatoldal",
-          "mikor": "2026-12-15"
+          "mikor": "2026-12-16"
         },
         {
           "eredmeny": "A határozat szövege nincs a mappában; a sorszámával 3 melléklet-nevű fájl van: 187-2025-Melleklet-01-Interpellacio-kozmegh-kerdesek-2025-10-30.pdf, 187-2025-Melleklet-02-Interpellacio-Kozmeghallg-2025-09-25.pdf, 187-2025-Melleklet-03-Valasz-interpellaciora-Kozmeghallg-2025-oktober-1.pdf",
           "hol": "https://ph.szentendre.hu/nextcloud/index.php/s/2qipawacs2zcz86",
           "lepes": "evfolyam_mappa",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": [
             {
               "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/187-2025-Melleklet-01-Interpellacio-kozmegh-kerdesek-2025-10-30.pdf",
@@ -1116,14 +1116,14 @@
           "eredmeny": "Egyetlen fájl nevében sem szerepel a száma.",
           "hol": "a testületi és bizottsági ülésanyagok jegyzéke",
           "lepes": "ulesanyag_fajlok",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": []
         },
         {
           "eredmeny": "A határozat szövege megvan: Képviselő-testület, 2025-10-30 – 18 TU jkv 2025 10 30 keresheto közli („… határozata: …”).",
           "hol": "a saját archívum (kb. 13 000 dokumentum teljes szövege)",
           "lepes": "archivum_szoveg",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": [
             {
               "cim": "Képviselő-testület, 2025-10-30 – 18 TU jkv 2025 10 30 keresheto",
@@ -1153,13 +1153,13 @@
           "eredmeny": "A címe szerepel, de nincs hozzá fájl.",
           "hol": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2025-os-hatarozatok",
           "lepes": "hatarozatoldal",
-          "mikor": "2026-12-15"
+          "mikor": "2026-12-16"
         },
         {
           "eredmeny": "A határozat szövege nincs a mappában; a sorszámával 3 melléklet-nevű fájl van: 188-2025-Melleklet-01-Interpellacio-lakossagi-tajekoztatas-i-kerdes-2025-10-30.pdf, 188-2025-Melleklet-02-Interpellacio-lak-tajekozt-2025-10-30.pdf, 188-2025-Melleklet-03-Valasz-interpellaciora-lak-tajekozt-2025-oktober-2.pdf",
           "hol": "https://ph.szentendre.hu/nextcloud/index.php/s/2qipawacs2zcz86",
           "lepes": "evfolyam_mappa",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": [
             {
               "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/2qipawacs2zcz86/188-2025-Melleklet-01-Interpellacio-lakossagi-tajekoztatas-i-kerdes-2025-10-30.pdf",
@@ -1179,14 +1179,14 @@
           "eredmeny": "Egyetlen fájl nevében sem szerepel a száma.",
           "hol": "a testületi és bizottsági ülésanyagok jegyzéke",
           "lepes": "ulesanyag_fajlok",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": []
         },
         {
           "eredmeny": "A határozat szövege megvan: Képviselő-testület, 2025-10-30 – 18 TU jkv 2025 10 30 keresheto közli („… határozata: …”).",
           "hol": "a saját archívum (kb. 13 000 dokumentum teljes szövege)",
           "lepes": "archivum_szoveg",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": [
             {
               "cim": "Képviselő-testület, 2025-10-30 – 18 TU jkv 2025 10 30 keresheto",
@@ -1238,14 +1238,14 @@
           "eredmeny": "Egyetlen fájl nevében sem szerepel a száma.",
           "hol": "a testületi és bizottsági ülésanyagok jegyzéke",
           "lepes": "ulesanyag_fajlok",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": []
         },
         {
           "eredmeny": "A határozat szövege megvan: Képviselő-testület, 2024-01-31 – 1 TU jkv 2024 01 31 keresheto közli („… határozata: …”).",
           "hol": "a saját archívum (kb. 13 000 dokumentum teljes szövege)",
           "lepes": "archivum_szoveg",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": [
             {
               "cim": "Képviselő-testület, 2024-01-31 – 1 TU jkv 2024 01 31 keresheto",
@@ -1297,14 +1297,14 @@
           "eredmeny": "Egyetlen fájl nevében sem szerepel a száma.",
           "hol": "a testületi és bizottsági ülésanyagok jegyzéke",
           "lepes": "ulesanyag_fajlok",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": []
         },
         {
           "eredmeny": "A határozat szövege megvan: Képviselő-testület, 2024-06-26 – 11 TU jkv 2024 06 26 közli („… határozata: …”).",
           "hol": "a saját archívum (kb. 13 000 dokumentum teljes szövege)",
           "lepes": "archivum_szoveg",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": [
             {
               "cim": "Képviselő-testület, 2024-06-26 – 11 TU jkv 2024 06 26",
@@ -1360,14 +1360,14 @@
           "eredmeny": "Egyetlen fájl nevében sem szerepel a száma.",
           "hol": "a testületi és bizottsági ülésanyagok jegyzéke",
           "lepes": "ulesanyag_fajlok",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": []
         },
         {
           "eredmeny": "A határozat szövege megvan: Képviselő-testület, 2024-06-26 – 11 TU jkv 2024 06 26 közli („… határozata: …”).",
           "hol": "a saját archívum (kb. 13 000 dokumentum teljes szövege)",
           "lepes": "archivum_szoveg",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": [
             {
               "cim": "Képviselő-testület, 2024-06-26 – 11 TU jkv 2024 06 26",
@@ -1423,14 +1423,14 @@
           "eredmeny": "Egyetlen fájl nevében sem szerepel a száma.",
           "hol": "a testületi és bizottsági ülésanyagok jegyzéke",
           "lepes": "ulesanyag_fajlok",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": []
         },
         {
           "eredmeny": "A határozat szövege megvan: Képviselő-testület, 2024-06-26 – 11 TU jkv 2024 06 26 közli („… határozata: …”).",
           "hol": "a saját archívum (kb. 13 000 dokumentum teljes szövege)",
           "lepes": "archivum_szoveg",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": [
             {
               "cim": "Képviselő-testület, 2024-06-26 – 11 TU jkv 2024 06 26",
@@ -1473,14 +1473,14 @@
           "eredmeny": "Egyetlen fájl nevében sem szerepel a száma.",
           "hol": "a testületi és bizottsági ülésanyagok jegyzéke",
           "lepes": "ulesanyag_fajlok",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": []
         },
         {
           "eredmeny": "3 dokumentum hivatkozik rá a számával és a dátumával, de a szövegét nem közli.",
           "hol": "a saját archívum (kb. 13 000 dokumentum teljes szövege)",
           "lepes": "archivum_szoveg",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": [
             {
               "cim": "Képviselő-testület, 2024-10-31 – 20 TU jkv 2024 10 31 keresheto",
@@ -1549,14 +1549,14 @@
           "eredmeny": "Egyetlen fájl nevében sem szerepel a száma.",
           "hol": "a testületi és bizottsági ülésanyagok jegyzéke",
           "lepes": "ulesanyag_fajlok",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": []
         },
         {
           "eredmeny": "A határozat szövege megvan: Képviselő-testület, 2020-02-12 – 3 TU jkv 2020 02 12 1 közli („… határozata: …”).",
           "hol": "a saját archívum (kb. 13 000 dokumentum teljes szövege)",
           "lepes": "archivum_szoveg",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": [
             {
               "cim": "Képviselő-testület, 2020-02-12 – 3 TU jkv 2020 02 12 1",
@@ -1619,6 +1619,16 @@
               "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/a4TmAYWK6tdtLKM/2020/12-TU-jkv-nyilt-2020-09-09.pdf"
             },
             {
+              "cim": "Képviselő-testület, 2020-09-09 – eloterjesztes lejart 2020 szeptember",
+              "datum": "2020-09-09",
+              "datum_idezetbol": "2020-04-08",
+              "id": "ules-testuleti-3d16f90edbe4-471fdb07",
+              "idezet": "ecember 31-i hatályba lépéssel. Tervezési szerződéskötés folyamatban. Eredeti határidő:. azonnal A Polgármester a Képviselő-testület feladat- és hatáskörében a 25/2020. (IV.8.) sz. határozatban döntött a közérdekű célból kiírt lakásbérleti pályázat eredményéről A határozat végrehajtása megtörtént. 68. Szentendre Város Önkormányzat P",
+              "szoveg": false,
+              "tipus": "ulesanyag",
+              "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Test%C3%BCleti%20%C3%BCl%C3%A9sek/2020/TEST%C3%9CLETI%20%C3%9CL%C3%89S%202020.09.09%20ny%C3%ADlt.zip"
+            },
+            {
               "cim": "38/2020. Kt. határozat – Jelentés a lejárt határidejű önkormányzati határozatok végrehajtásáról",
               "datum": "2020-03-11",
               "datum_idezetbol": "2020-02-12",
@@ -1627,16 +1637,6 @@
               "szoveg": false,
               "tipus": "hatarozat",
               "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/3J5jc83n4c4WCgd/038-2020-Hatarozat-Lejart-hatari-onk-hat-vegrehajt-2020-03-11.pdf"
-            },
-            {
-              "cim": "84/2020. Kt. határozat – Jelentés a lejárt határidejű önkormányzati határozatok végrehajtásáról",
-              "datum": "2020-09-09",
-              "datum_idezetbol": "2020-04-08",
-              "id": "hatarozat-2020-084",
-              "idezet": "határozat végrehajtása megtörtént. 22/2020. (IV.8.) sz. határozat végrehajtása megtörtént. 24/2020. (IV.8.) sz. határozat végrehajtása megtörtént. 25/2020. (IV.8.) sz. határozat végrehajtása megtörtént. 26/2020. (IV.8.) sz. határozat végrehajtása megtörtént. 33/2020. (V.13.) sz. határozat végrehajtása megtörtént.",
-              "szoveg": false,
-              "tipus": "hatarozat",
-              "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/3J5jc83n4c4WCgd/084-2020-Hatarozat-Lejart-onk-hat-vegrehajtasa-2020-09-09.pdf"
             }
           ]
         },
@@ -1675,14 +1675,14 @@
           "eredmeny": "Egyetlen fájl nevében sem szerepel a száma.",
           "hol": "a testületi és bizottsági ülésanyagok jegyzéke",
           "lepes": "ulesanyag_fajlok",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": []
         },
         {
           "eredmeny": "A határozat szövege megvan: Képviselő-testület, 2020-02-12 – 3 TU jkv 2020 02 12 1 közli („… határozata: …”).",
           "hol": "a saját archívum (kb. 13 000 dokumentum teljes szövege)",
           "lepes": "archivum_szoveg",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": [
             {
               "cim": "Képviselő-testület, 2020-02-12 – 3 TU jkv 2020 02 12 1",
@@ -1723,6 +1723,16 @@
               "szoveg": false,
               "tipus": "ulesanyag",
               "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/a4TmAYWK6tdtLKM/2020/12-TU-jkv-nyilt-2020-09-09.pdf"
+            },
+            {
+              "cim": "Képviselő-testület, 2020-09-09 – eloterjesztes lejart 2020 szeptember",
+              "datum": "2020-09-09",
+              "datum_idezetbol": "2020-04-08",
+              "id": "ules-testuleti-3d16f90edbe4-471fdb07",
+              "idezet": "szerződéskötés megtörtént, a lakás birtokbaadása megtörtént. Eredeti határidő: 2020. április 30. A Polgármester a Képviselő-testület feladat- és hatáskörében a 26/2020. (IV.8.) sz. határozatban döntött a Ferenczy Múzeumi Centrum múzeumigazgatói kinevezésről A határozat végrehajtása megtörtént. 69. Szentendre Város Önkormányzat Polgá",
+              "szoveg": false,
+              "tipus": "ulesanyag",
+              "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Test%C3%BCleti%20%C3%BCl%C3%A9sek/2020/TEST%C3%9CLETI%20%C3%9CL%C3%89S%202020.09.09%20ny%C3%ADlt.zip"
             },
             {
               "cim": "84/2020. Kt. határozat – Jelentés a lejárt határidejű önkormányzati határozatok végrehajtásáról",
@@ -1771,14 +1781,14 @@
           "eredmeny": "Egyetlen fájl nevében sem szerepel a száma.",
           "hol": "a testületi és bizottsági ülésanyagok jegyzéke",
           "lepes": "ulesanyag_fajlok",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": []
         },
         {
           "eredmeny": "A határozat szövege megvan: Képviselő-testület, 2020-03-11 – 7 TU jkv 2020 03 11 közli („… határozata: …”).",
           "hol": "a saját archívum (kb. 13 000 dokumentum teljes szövege)",
           "lepes": "archivum_szoveg",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": [
             {
               "cim": "Képviselő-testület, 2020-03-11 – 7 TU jkv 2020 03 11",
@@ -1809,6 +1819,16 @@
               "szoveg": false,
               "tipus": "ulesanyag",
               "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/a4TmAYWK6tdtLKM/2020/12-TU-jkv-nyilt-2020-09-09.pdf"
+            },
+            {
+              "cim": "Képviselő-testület, 2020-09-09 – eloterjesztes lejart 2020 szeptember",
+              "datum": "2020-09-09",
+              "datum_idezetbol": "2020-05-13",
+              "id": "ules-testuleti-3d16f90edbe4-471fdb07",
+              "idezet": "vonatkozó pályáztatás zajlik. Eredeti határidő: 2020. július 31. Új határidő: 2020. december 31. A Polgármester a Képviselő-testület feladat- és hatáskörében a 43/2020. (V.13.) sz. határozatban döntött Szentendre Város Pedagógiai díj adományozásáról A határozat végrehajtása megtörtént. 75. Szentendre Város Önkormányzat Polgármestere",
+              "szoveg": false,
+              "tipus": "ulesanyag",
+              "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Test%C3%BCleti%20%C3%BCl%C3%A9sek/2020/TEST%C3%9CLETI%20%C3%9CL%C3%89S%202020.09.09%20ny%C3%ADlt.zip"
             },
             {
               "cim": "84/2020. Kt. határozat – Jelentés a lejárt határidejű önkormányzati határozatok végrehajtásáról",
@@ -1857,14 +1877,14 @@
           "eredmeny": "Egyetlen fájl nevében sem szerepel a száma.",
           "hol": "a testületi és bizottsági ülésanyagok jegyzéke",
           "lepes": "ulesanyag_fajlok",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": []
         },
         {
           "eredmeny": "A határozat szövege megvan: Képviselő-testület, 2020-07-15 – 10 Rendk TU 2020 07 15 közli („… határozata: …”).",
           "hol": "a saját archívum (kb. 13 000 dokumentum teljes szövege)",
           "lepes": "archivum_szoveg",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": [
             {
               "cim": "Képviselő-testület, 2020-07-15 – 10 Rendk TU 2020 07 15",
@@ -1895,6 +1915,16 @@
               "szoveg": false,
               "tipus": "ulesanyag",
               "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/a4TmAYWK6tdtLKM/2020/12-TU-jkv-nyilt-2020-09-09.pdf"
+            },
+            {
+              "cim": "Képviselő-testület, 2020-09-09 – eloterjesztes lejart 2020 szeptember",
+              "datum": "2020-09-09",
+              "datum_idezetbol": "2020-06-10",
+              "id": "ules-testuleti-3d16f90edbe4-471fdb07",
+              "idezet": "behajtásra. A szerződéskötés 2020.06.30-án megtörtént. 39 Eredeti határidő: 2020. június 30. A Polgármester a Képviselő-testület feladat- és hatáskörében a 76/2020. (VI.10.) sz. határozatban döntött Szentendre Város Semmelweis Díj adományozásáról A határozat végrehajtása megtörtént. 95. Szentendre Város Önkormányzat Polgármestere",
+              "szoveg": false,
+              "tipus": "ulesanyag",
+              "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Test%C3%BCleti%20%C3%BCl%C3%A9sek/2020/TEST%C3%9CLETI%20%C3%9CL%C3%89S%202020.09.09%20ny%C3%ADlt.zip"
             },
             {
               "cim": "Képviselő-testület, 2020-10-14 – 15 TU jkv nyilt 2020 10 14 1",
@@ -1973,14 +2003,14 @@
           "eredmeny": "Egyetlen fájl nevében sem szerepel a száma.",
           "hol": "a testületi és bizottsági ülésanyagok jegyzéke",
           "lepes": "ulesanyag_fajlok",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": []
         },
         {
           "eredmeny": "A határozat szövege megvan: Képviselő-testület, 2020-07-15 – 10 Rendk TU 2020 07 15 közli („… határozata: …”).",
           "hol": "a saját archívum (kb. 13 000 dokumentum teljes szövege)",
           "lepes": "archivum_szoveg",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": [
             {
               "cim": "Képviselő-testület, 2020-07-15 – 10 Rendk TU 2020 07 15",
@@ -2033,6 +2063,16 @@
               "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/a4TmAYWK6tdtLKM/2020/12-TU-jkv-nyilt-2020-09-09.pdf"
             },
             {
+              "cim": "Képviselő-testület, 2020-09-09 – eloterjesztes lejart 2020 szeptember",
+              "datum": "2020-09-09",
+              "datum_idezetbol": "2020-06-10",
+              "id": "ules-testuleti-3d16f90edbe4-471fdb07",
+              "idezet": "döntés a szeptemberi képviselő-testületi ülés napirendi pontja. Eredeti határidő: azonnal 40 A Polgármester a Képviselő-testület feladat- és hatáskörében a 78/2020. (VI.10.) sz. határozatban döntött Szentendre Város Díszpolgára Cím és PRO URBE Emlékérem adományozásáról A határozat végrehajtása megtörtént. 97. Szentendre Város Önk",
+              "szoveg": false,
+              "tipus": "ulesanyag",
+              "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Test%C3%BCleti%20%C3%BCl%C3%A9sek/2020/TEST%C3%9CLETI%20%C3%9CL%C3%89S%202020.09.09%20ny%C3%ADlt.zip"
+            },
+            {
               "cim": "Képviselő-testület, 2021-09-16 – 5 TU jkv 2021 09 16",
               "datum": "2021-09-16",
               "datum_idezetbol": "2020-07-15",
@@ -2051,16 +2091,6 @@
               "szoveg": false,
               "tipus": "hatarozat",
               "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/3J5jc83n4c4WCgd/084-2020-Hatarozat-Lejart-onk-hat-vegrehajtasa-2020-09-09.pdf"
-            },
-            {
-              "cim": "22/2021. polgármesteri döntés (veszélyhelyzet) – Jelentés a lejárt határidejű önkormányzati határozatok végrehajtásáról",
-              "datum": "2021-02-10",
-              "datum_idezetbol": "2020-07-15",
-              "id": "hatarozat-2021-vh-022",
-              "idezet": "végrehajtása folyamatban van Új határidő: 2021. június 30. 67/2020. (VII.15.) Kt. sz. határozat végrehajtása folyamatban van Új határidő: 2021. december 31. 78/2020. (VII.15.) Kt. sz. határozat végrehajtása folyamatban van Új határidő: 2021. február 15. 81/2020. (VII.15.) Kt. sz. határozat végrehajtása folyamatban van Új határidő:",
-              "szoveg": false,
-              "tipus": "hatarozat",
-              "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/zTMzyCkxxWaMSAw/022-2021-Hatarozat-Lejart-h-ideju-onk-hat-vegrehajt-2021-02-10.pdf"
             }
           ]
         },
@@ -2074,10 +2104,10 @@
       "szam": "78/2020 vh"
     },
     {
-      "allapot": "nem_talaltuk",
+      "allapot": "emlites",
       "becsult_datum": "2017-09-14",
       "cim": "227/2017. Kt. határozat – Előterjesztés a Városi Kitüntető díjak adományozásáról",
-      "datum_idezetbol": "",
+      "datum_idezetbol": "2017-09-14",
       "eszlelve": "2026-12-11",
       "evfolyam": "2017",
       "id": "hatarozat-2017-227",
@@ -2099,15 +2129,26 @@
           "eredmeny": "Egyetlen fájl nevében sem szerepel a száma.",
           "hol": "a testületi és bizottsági ülésanyagok jegyzéke",
           "lepes": "ulesanyag_fajlok",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": []
         },
         {
-          "eredmeny": "Egyetlen dokumentum sem idézi a számával és a dátumával.",
+          "eredmeny": "1 dokumentum hivatkozik rá a számával és a dátumával, de a szövegét nem közli.",
           "hol": "a saját archívum (kb. 13 000 dokumentum teljes szövege)",
           "lepes": "archivum_szoveg",
-          "mikor": "2026-12-15",
-          "talalatok": []
+          "mikor": "2026-12-16",
+          "talalatok": [
+            {
+              "cim": "258/2017. Kt. határozat – Jelentés a lejárt határidejű önkormányzati határozatok végrehajtásáról",
+              "datum": "2017-11-16",
+              "datum_idezetbol": "2017-09-14",
+              "id": "hatarozat-2017-258",
+              "idezet": "at végrehajtása megtörtént. 213/2017. (IX.14.) Kt. sz. határozat végrehajtása megtörtént. 222/2017. (IX.14.) Kt. sz. határozat végrehajtása megtörtént. 227/2017. (IX.14.) Kt. sz. határozat végrehajtása megtörtént. 228/2017. (IX.14.) Kt. sz. határozat végrehajtása megtörtént. 230/2017. (X.12.) Kt. sz. határozat végrehajtása megtö",
+              "szoveg": false,
+              "tipus": "hatarozat",
+              "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JiSmBRj4gDcDPaX/258-2017-Hatarozat-Lejart-hatarideju-hat-vegrehajtasa-2017-11-16.pdf"
+            }
+          ]
         },
         {
           "eredmeny": "Nem találtuk a határozat szövegét; csak más települések és jogszabályok találatai jöttek.",
@@ -2119,10 +2160,10 @@
       "szam": "227/2017"
     },
     {
-      "allapot": "nem_talaltuk",
+      "allapot": "emlites",
       "becsult_datum": "2017-09-14",
       "cim": "228/2017. Kt. határozat – Előterjesztés a Pest Megyei Kitüntető díjak adományozásának javaslattételéről",
-      "datum_idezetbol": "",
+      "datum_idezetbol": "2017-09-14",
       "eszlelve": "2026-12-11",
       "evfolyam": "2017",
       "id": "hatarozat-2017-228",
@@ -2144,15 +2185,26 @@
           "eredmeny": "Egyetlen fájl nevében sem szerepel a száma.",
           "hol": "a testületi és bizottsági ülésanyagok jegyzéke",
           "lepes": "ulesanyag_fajlok",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": []
         },
         {
-          "eredmeny": "Egyetlen dokumentum sem idézi a számával és a dátumával.",
+          "eredmeny": "1 dokumentum hivatkozik rá a számával és a dátumával, de a szövegét nem közli.",
           "hol": "a saját archívum (kb. 13 000 dokumentum teljes szövege)",
           "lepes": "archivum_szoveg",
-          "mikor": "2026-12-15",
-          "talalatok": []
+          "mikor": "2026-12-16",
+          "talalatok": [
+            {
+              "cim": "258/2017. Kt. határozat – Jelentés a lejárt határidejű önkormányzati határozatok végrehajtásáról",
+              "datum": "2017-11-16",
+              "datum_idezetbol": "2017-09-14",
+              "id": "hatarozat-2017-258",
+              "idezet": "ározat végrehajtása megtörtént. 222/2017. (IX.14.) Kt. sz. határozat végrehajtása megtörtént. 227/2017. (IX.14.) Kt. sz. határozat végrehajtása megtörtént. 228/2017. (IX.14.) Kt. sz. határozat végrehajtása megtörtént. 230/2017. (X.12.) Kt. sz. határozat végrehajtása megtörtént. 233/2017. (X.12.) Kt. sz. határozat végrehajtása megtör",
+              "szoveg": false,
+              "tipus": "hatarozat",
+              "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/JiSmBRj4gDcDPaX/258-2017-Hatarozat-Lejart-hatarideju-hat-vegrehajtasa-2017-11-16.pdf"
+            }
+          ]
         },
         {
           "eredmeny": "Nem találtuk a határozat szövegét; a találatok más településekről szóltak.",
@@ -2189,15 +2241,35 @@
           "eredmeny": "Egyetlen fájl nevében sem szerepel a száma.",
           "hol": "a testületi és bizottsági ülésanyagok jegyzéke",
           "lepes": "ulesanyag_fajlok",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": []
         },
         {
-          "eredmeny": "1 dokumentum hivatkozik rá a számával és a dátumával, de a szövegét nem közli.",
+          "eredmeny": "3 dokumentum hivatkozik rá a számával és a dátumával, de a szövegét nem közli.",
           "hol": "a saját archívum (kb. 13 000 dokumentum teljes szövege)",
           "lepes": "archivum_szoveg",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": [
+            {
+              "cim": "Képviselő-testület, 2018 – 1 TÜ jkv.-nyílt 2018.-01.18",
+              "datum": "",
+              "datum_idezetbol": "2017-11-16",
+              "id": "ules-jegyzokonyvek-9730e303b00b",
+              "idezet": "z. határozat 235/2017. (X.12.) Kt. sz. határozat 263/2017. (XI.16.) Kt. sz. határozat 268/2017. (XI.16.) Kt. sz. határozat 270/2017. (XI.16.) Kt. sz. határozat 271/2017. (XI.16.) Kt. sz. határozat 276/2017. (XII.7.) Kt. sz. határozat 277/2017. (XII.7.) Kt. sz. határozat 281/2017. (XII.7.) Kt. sz. határozat 282/2017. (XII.7.) Kt. sz. hat",
+              "szoveg": false,
+              "tipus": "ulesanyag",
+              "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/a4TmAYWK6tdtLKM/2018/1-T%C3%9C-jkv.-ny%C3%ADlt-2018.-01.18.pdf"
+            },
+            {
+              "cim": "Képviselő-testület, 2018 – LEJÁRT 2018. január KÉSZ+",
+              "datum": "",
+              "datum_idezetbol": "2017-11-16",
+              "id": "ules-testuleti-8216f0577de0-db142f19",
+              "idezet": "zerzési eljárás eredményhirdetése megtörtént, a közbeszerzési szerződések megkötésre kerültek. Módosított határidő: 2017. december 31. A Képviselő-testület a 271/2017. (XI.16.) Kt. sz. határozatban döntött a Szentendre Város Mecénása Díj adományozásáról A határozat végrehajtása megtörtént. A Képviselő-testület úgy döntött, hogy Szente",
+              "szoveg": false,
+              "tipus": "ulesanyag",
+              "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Test%C3%BCleti%20%C3%BCl%C3%A9sek/2018/2018.01%20janu%C3%A1r%20ny%C3%ADlt.zip"
+            },
             {
               "cim": "1/2018. Kt. határozat – Jelentés a lejárt határidejű önkormányzati határozatok végrehajtásáról",
               "datum": "2018-01-18",
@@ -2220,10 +2292,10 @@
       "szam": "271/2017"
     },
     {
-      "allapot": "nem_talaltuk",
+      "allapot": "emlites",
       "becsult_datum": "2016-01-21",
       "cim": "212/2016. Kt. határozat – Előterjesztés bérlői tartozásból eredő részletfizetési kérelemről – magánszemély és magánszemély",
-      "datum_idezetbol": "",
+      "datum_idezetbol": "2016-09-08",
       "eszlelve": "2026-12-11",
       "evfolyam": "2016",
       "id": "hatarozat-2016-212",
@@ -2245,15 +2317,26 @@
           "eredmeny": "Egyetlen fájl nevében sem szerepel a száma.",
           "hol": "a testületi és bizottsági ülésanyagok jegyzéke",
           "lepes": "ulesanyag_fajlok",
-          "mikor": "2026-12-15",
+          "mikor": "2026-12-16",
           "talalatok": []
         },
         {
-          "eredmeny": "Egyetlen dokumentum sem idézi a számával és a dátumával.",
+          "eredmeny": "1 dokumentum hivatkozik rá a számával és a dátumával, de a szövegét nem közli.",
           "hol": "a saját archívum (kb. 13 000 dokumentum teljes szövege)",
           "lepes": "archivum_szoveg",
-          "mikor": "2026-12-15",
-          "talalatok": []
+          "mikor": "2026-12-16",
+          "talalatok": [
+            {
+              "cim": "251/2016. Kt. határozat – Jelentés a lejárt határidejű önkormányzati határozatok végrehajtásáról",
+              "datum": "2016-11-17",
+              "datum_idezetbol": "2016-09-08",
+              "id": "hatarozat-2016-251",
+              "idezet": "határozat végrehajtása megtörtént. 191/2016. (VII.21.) Kt. sz. határozat végrehajtása megtörtént. 211/2016. (IX.8.) Kt. sz. határozat végrehajtása megtörtént. 212/2016. (IX.8.) Kt. sz. határozat végrehajtása megtörtént. 214/2016. (IX.8.) Kt. sz. határozat végrehajtása megtörtént. 215/2016. (IX.8.) Kt. sz. határozat végrehajtása megtör",
+              "szoveg": false,
+              "tipus": "hatarozat",
+              "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/KwSbwCEPxba3JAr/251-2016-Hatarozat-Jelentes-a-lejart-hatarideju-onkormanyzati-hatarozatok-vegrehajtasarol.pdf"
+            }
+          ]
         }
       ],
       "szam": "212/2016"
