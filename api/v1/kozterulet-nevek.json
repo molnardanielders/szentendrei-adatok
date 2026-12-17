@@ -7,16 +7,16 @@
       "eredeti": "Bolgár-Kertész utca",
       "forrasok": [
         {
+          "forras": "városi dokumentum: 16/2013. Kt. határozat – Előterjesztés „Bolgár-Kertész utcai parkolót elválasztó” védősáv kialakításáról",
+          "url": "/dokumentum/hatarozat-2013-016"
+        },
+        {
+          "forras": "városi dokumentum: 179/2013. Kt. határozat – Előterjesztés a Bolgár-Kertész utcai parkoló palettán parkoló kialakításáról",
+          "url": "/dokumentum/hatarozat-2013-179"
+        },
+        {
           "forras": "városi dokumentum: 141/2017. Kt. határozat – Előterjesztés a Szentendre 4829 hrsz-ú (Ady Endre út 88. sz.),valamint a 919/1 hrsz-ú (Bolgár-Kertész utcai parkoló) ingatlanok értékesítésére kiírt pályázatok eredményének kihirdetéséről",
           "url": "/dokumentum/hatarozat-2017-141"
-        },
-        {
-          "forras": "városi dokumentum: 142/2017. Kt. határozat – Előterjesztés a Szentendre 4829 hrsz-ú (Ady Endre út 88.), valamint a 919/1 hrsz-ú (Bolgár-Kertész utcai parkoló) ingatlanok értékesítésére kiírt pályázatok eredményének kihirdetéséről",
-          "url": "/dokumentum/hatarozat-2017-142"
-        },
-        {
-          "forras": "városi dokumentum: 120/2018. Kt. határozat – Előterjesztés a Szentendre 919/1 hrsz.-ú (Bolgár-Kertész utcai parkoló) ingatlanra kötött adásvételi szerződésről",
-          "url": "/dokumentum/hatarozat-2018-120"
         }
       ],
       "id": "nev-bolgar-kertesz-utca",
@@ -340,6 +340,10 @@
       "eredeti": "Károlyi utca",
       "forrasok": [
         {
+          "forras": "városi dokumentum: 135/2014. Kt. határozat – Előterjesztés kültéri fitness park létesítése a Püspökmajori lakótelep Károlyi utcai részén",
+          "url": "/dokumentum/hatarozat-2014-135"
+        },
+        {
           "forras": "városi dokumentum: 75/2025. Kt. határozat – Sürgősségi indítvány Szentendre új településtervének elkészítésére vonatkozó beszerzési eljárás lezárásáról",
           "url": "/dokumentum/hatarozat-2025-075"
         }
@@ -510,6 +514,25 @@
     },
     {
       "biztos": false,
+      "dok": true,
+      "eredeti": "Toldy köz",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 268/2014. Kt. határozat – Előterjesztés a Művészeti Tanács rendelkezésére álló keretösszeg felhasználásáról",
+          "url": "/dokumentum/hatarozat-2014-268"
+        }
+      ],
+      "id": "nev-toldy-koz",
+      "indok": "elütés (1 betű eltérés); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Toldi köz"
+      ],
+      "kozep": null,
+      "mod": "elires",
+      "nev": "Toldi köz"
+    },
+    {
+      "biztos": false,
       "eredeti": "Vadzsa utca",
       "forrasok": [
         {
@@ -577,6 +600,27 @@
       "kozep": null,
       "mod": "elires",
       "nev": "Avar utca"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Zádor utca",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 92/2015. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. hulladékgyűjtő gépjármű közbeszerzéséről",
+          "url": "/dokumentum/hatarozat-2015-092"
+        }
+      ],
+      "id": "nev-zador-utca",
+      "indok": "elütés (1 betű eltérés); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Vadőr utca",
+        "Zápor utca",
+        "Kacor utca"
+      ],
+      "kozep": null,
+      "mod": "elires",
+      "nev": "Vadőr utca"
     },
     {
       "biztos": false,
@@ -872,6 +916,33 @@
       "kozep": null,
       "mod": "jelleg",
       "nev": "Berkenye köz"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Bimbó út",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 258/2014. Kt. határozat – Előterjesztés a Concerto program kapcsán a VSZN Zrt. által kötött tervezési szerződések átruházásáról, a Püspökmajori és Bimbó úti óvodák energetikai korszerűsítéséről, és a Hamvas Béla 2-10. társasház energetikai korszerűsítésével kapcsolatos pótmunkákról I:",
+          "url": "/dokumentum/hatarozat-2014-258"
+        },
+        {
+          "forras": "városi dokumentum: 259/2014. Kt. határozat – Előterjesztés a Concerto program kapcsán a VSZN Zrt. által kötött tervezési szerződések átruházásáról, a Püspökmajori és Bimbó úti óvodák energetikai korszerűsítéséről, és a Hamvas Béla 2-10. társasház energetikai korszerűsítésével kapcsolatos pótmunkákról II.",
+          "url": "/dokumentum/hatarozat-2014-259"
+        },
+        {
+          "forras": "városi dokumentum: 260/2014. Kt. határozat – Előterjesztés a Concerto program kapcsán a VSZN Zrt. által kötött tervezési szerződések átruházásáról, a Püspökmajori és Bimbó úti óvodák energetikai korszerűsítéséről, és a Hamvas Béla 2-10. társasház energetikai korszerűsítésével kapcsolatos pótmunkákról III.",
+          "url": "/dokumentum/hatarozat-2014-260"
+        }
+      ],
+      "id": "nev-bimbo-ut",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Bimbó utca"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Bimbó utca"
     },
     {
       "biztos": false,
@@ -1318,6 +1389,25 @@
     {
       "biztos": false,
       "dok": true,
+      "eredeti": "Hamvas Béla út",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 67/2014. Kt. határozat – Sürgősségi indítvány a CONCERTO program keretén belül megvalósuló Hamvas Béla út 2-10. szám alatti társasház energetikai korszerűsítés fejlesztés kivitelezés megkezdéséről",
+          "url": "/dokumentum/hatarozat-2014-067"
+        }
+      ],
+      "id": "nev-hamvas-bela-ut",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Hamvas Béla utca"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Hamvas Béla utca"
+    },
+    {
+      "biztos": false,
+      "dok": true,
       "eredeti": "Hunyadi János út",
       "forrasok": [
         {
@@ -1384,6 +1474,25 @@
       "kozep": null,
       "mod": "jelleg",
       "nev": "Kossuth Lajos utca"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Kovács László út",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 161/2015. Kt. határozat – Előterjesztés ingatlanok értékesítésre történő kijelöléséről",
+          "url": "/dokumentum/hatarozat-2015-161"
+        }
+      ],
+      "id": "nev-kovacs-laszlo-ut",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Kovács László utca"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Kovács László utca"
     },
     {
       "biztos": false,
@@ -1692,6 +1801,29 @@
     },
     {
       "biztos": false,
+      "dok": true,
+      "eredeti": "Móricz Zsigmond út",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 125/2013. Kt. határozat – Előterjesztés a gyermekétkeztetés biztosításáról a Móricz Zsigmond Gimnáziumban",
+          "url": "/dokumentum/hatarozat-2013-125"
+        },
+        {
+          "forras": "városi dokumentum: 159/2013. Kt. határozat – Előterjesztés a gyermekétkeztetés biztosításáról a Bárczi Gusztáv Általános Iskolában és a Móricz Zsigmond Gimnáziumban",
+          "url": "/dokumentum/hatarozat-2013-159"
+        }
+      ],
+      "id": "nev-moricz-zsigmond-ut",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Móricz Zsigmond utca"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Móricz Zsigmond utca"
+    },
+    {
+      "biztos": false,
       "eredeti": "Napraforgó köz",
       "forrasok": [
         {
@@ -1726,6 +1858,25 @@
       ],
       "mod": "jelleg",
       "nev": "Napraforgó utca"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Névtelen út",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 21/2013. Kt. határozat – Előterjesztés a Kalászi út Magyar Állam tulajdonába kerüléséről",
+          "url": "/dokumentum/hatarozat-2013-021"
+        }
+      ],
+      "id": "nev-nevtelen-ut",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Névtelen utca"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Névtelen utca"
     },
     {
       "biztos": false,
@@ -1905,6 +2056,10 @@
         {
           "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 12/2010. (IV. 15.) Önk. sz. rendelete az állattartásról",
           "url": "/dokumentum/rendelet-2010-12"
+        },
+        {
+          "forras": "városi dokumentum: 56/2013. Kt. határozat – Előterjesztés Szentendre Város Önkormányzat „Alvó ingatlanként” megjelölt ingatlanjaira vonatkozó hasznosítási javaslatról",
+          "url": "/dokumentum/hatarozat-2013-056"
         }
       ],
       "id": "nev-radnoti-ut",
@@ -2087,16 +2242,16 @@
       "eredeti": "Szabadkai út",
       "forrasok": [
         {
+          "forras": "városi dokumentum: 157/2013. Kt. határozat – Előterjesztés a Szabadkai úti szükséglakások jövőbeni hasznosításáról",
+          "url": "/dokumentum/hatarozat-2013-157"
+        },
+        {
           "forras": "városi dokumentum: 43/2017. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. tulajdonában álló, Szentendre Város Önkormányzata által használt ingatlanok tulajdonjogi helyzetének rendezéséről",
           "url": "/dokumentum/hatarozat-2017-043"
         },
         {
           "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 17/2023. (V.3.) önkormányzati rendelete a pénzbeli és természetbeni szociális és gyermekvédelmi ellátásokról",
           "url": "/dokumentum/hatalyos-2023-17"
-        },
-        {
-          "forras": "városi dokumentum: 123/2018. Kt. határozat – Előterjesztés Magyar Vöröskereszt Pest Megyei Szervezet Utcai Gondozó Szolgálatának ingyenes helyiség biztosítása átmeneti időszakra",
-          "url": "/dokumentum/hatarozat-2018-123"
         }
       ],
       "id": "nev-szabadkai-ut",
@@ -2220,6 +2375,10 @@
         {
           "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 26/2017. (VII.31.) önkormányzati rendelete Szentendre Építési Szabályzatáról",
           "url": "/dokumentum/rendelet-2017-26"
+        },
+        {
+          "forras": "városi dokumentum: 137/2014. Kt. határozat – Előterjesztés a szentendrei külterületi 0290/28 hrsz-ú (Sztaravoda út menti) ingatlanra vonatkozó elővásárlási joggal történő rendelkezésről",
+          "url": "/dokumentum/hatarozat-2014-137"
         }
       ],
       "id": "nev-sztaravoda-ut",
@@ -2389,16 +2548,16 @@
       "eredeti": "Vasvári Pál út",
       "forrasok": [
         {
+          "forras": "városi dokumentum: 49/2013. Kt. határozat – Előterjesztés a Szentendre Város Óvodai Intézménye alapító okiratának módosításáról",
+          "url": "/dokumentum/hatarozat-2013-049"
+        },
+        {
           "forras": "városi dokumentum: 117/2020. Kt. határozat – Sürgősségi indítvány a „Szentendre, Vasvári Pál úti tagóvoda tetőcsere” tárgyú beruházás tárgyában",
           "url": "/dokumentum/hatarozat-2020-117"
         },
         {
           "forras": "városi dokumentum: 137/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés a „Szentendre, Vasvári Pál úti tagóvoda tetőcsere” tárgyú beruházás tárgyában",
           "url": "/dokumentum/hatarozat-2020-vh-137"
-        },
-        {
-          "forras": "városi dokumentum: 158/2021. Kt. határozat – Előterjesztés a „Szentendre, Vasvári Pál úti tagóvoda tetőcsere” tárgyú beruházás tárgyában",
-          "url": "/dokumentum/hatarozat-2021-158"
         }
       ],
       "id": "nev-vasvari-pal-ut",
@@ -2504,6 +2663,29 @@
       "kozep": null,
       "mod": "jelleg",
       "nev": "Vezér köz"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Városház utca",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 80/2013. Kt. határozat – Előterjesztés az étkeztetési feladatok ellátásáról a Móricz Zsigmond Gimnáziumban valamint a Petzelt József Szakközépiskola és Szakiskolában",
+          "url": "/dokumentum/hatarozat-2013-080"
+        },
+        {
+          "forras": "városi dokumentum: 86/2013. Kt. határozat – Előterjesztés Vujcsics Tihamér Zeneiskola valamint Szentendrei Nevelési Tanácsadó és Logopédiai Intézet működtetésének átvételéről",
+          "url": "/dokumentum/hatarozat-2013-086"
+        }
+      ],
+      "id": "nev-varoshaz-utca",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Városház tér"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Városház tér"
     },
     {
       "biztos": false,

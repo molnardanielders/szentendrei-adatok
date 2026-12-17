@@ -1150,6 +1150,16 @@
     "ut": "2024/14-soron-kivuli-TU-2024-07-10-hitelesitett.pdf"
   },
   {
+    "etag": "99b8125a8403c8ebc0a139192d8703be",
+    "ev": "2026",
+    "id": "ules-jegyzokonyvek-5c936531b591",
+    "meret": 2221823,
+    "modositva": "Wed, 16 Dec 2026 09:02:56 GMT",
+    "nev": "23-Kozmegh-anonim-hitelesített-2026-12-02.pdf",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/a4TmAYWK6tdtLKM/2026/12.%20December/23-Kozmegh-anonim-hiteles%C3%ADtett-2026-12-02.pdf",
+    "ut": "2026/12. December/23-Kozmegh-anonim-hitelesített-2026-12-02.pdf"
+  },
+  {
     "etag": "561496299dc5ee930762fa516d20e132",
     "ev": "2025",
     "id": "ules-jegyzokonyvek-5e6434205861",
@@ -1232,6 +1242,7 @@
   {
     "etag": "e5adaf7c38ab40b998608838c520e62a",
     "ev": "2026",
+    "forrasbol_eltunt": "2026-12-17",
     "id": "ules-jegyzokonyvek-6531360d416d",
     "meret": 2198316,
     "modositva": "Tue, 15 Dec 2026 13:39:19 GMT",
@@ -2002,6 +2013,7 @@
   {
     "etag": "30e46651258cc661d89e7496a9007098",
     "ev": "2026",
+    "forrasbol_eltunt": "2026-12-17",
     "id": "ules-jegyzokonyvek-a05c252b288e",
     "meret": 218616,
     "modositva": "Tue, 15 Dec 2026 08:05:20 GMT",
@@ -2268,6 +2280,16 @@
     "nev": "18-TU-jkv-2025-10-30-hitelesitett.pdf",
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/a4TmAYWK6tdtLKM/2025/10.%20Okt%C3%B3ber/18-TU-jkv-2025-10-30-hitelesitett.pdf",
     "ut": "2025/10. Október/18-TU-jkv-2025-10-30-hitelesitett.pdf"
+  },
+  {
+    "etag": "0685c8c97361100fe5c3023340e46c86",
+    "ev": "2026",
+    "id": "ules-jegyzokonyvek-b9f36898df13",
+    "meret": 218567,
+    "modositva": "Wed, 16 Dec 2026 08:43:53 GMT",
+    "nev": "23-Kozmeghallgatas-jkv-Anonim-keresheto-2026-12-02.pdf",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/a4TmAYWK6tdtLKM/2026/12.%20December/23-Kozmeghallgatas-jkv-Anonim-keresheto-2026-12-02.pdf",
+    "ut": "2026/12. December/23-Kozmeghallgatas-jkv-Anonim-keresheto-2026-12-02.pdf"
   },
   {
     "etag": "f10c6c871f0e170d075d8f1b8e617cb1",

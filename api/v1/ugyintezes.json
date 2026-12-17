@@ -7,7 +7,7 @@
       "helyek": [
         {
           "cim": "2000 Szentendre, Dózsa György út 8.",
-          "ellenorizve": "2026-12-16",
+          "ellenorizve": "2026-12-17",
           "email": "1818@1818.hu",
           "forras": "https://kormanyhivatalok.hu/kormanyhivatalok/pest/megye/kormanyablak/szentendre-2000",
           "megjegyzes_forras": [
@@ -28,7 +28,7 @@
         },
         {
           "cim": "2022 Tahitótfalu, Szabadság tér 3.",
-          "ellenorizve": "2026-12-16",
+          "ellenorizve": "2026-12-17",
           "email": "1818@1818.hu",
           "forras": "https://kormanyhivatalok.hu/kormanyhivatalok/pest/megye/kormanyablak/tahitotfalu-2022",
           "megjegyzes_forras": [
@@ -49,7 +49,7 @@
         },
         {
           "cim": "2000 Szentendre, Dunakanyar körút 1.",
-          "ellenorizve": "2026-12-16",
+          "ellenorizve": "2026-12-17",
           "email": "foldhivatal.szentendre@pest.gov.hu",
           "forras": "https://kormanyhivatalok.hu/kormanyhivatalok/pest/megye/ugyfelszolgalat/szentendre-2000-4",
           "kiegeszites": "Tulajdoni lap, ingatlan-nyilvántartás.",
@@ -69,7 +69,7 @@
         },
         {
           "cim": "2000 Szentendre, Városház tér 4.",
-          "ellenorizve": "2026-12-16",
+          "ellenorizve": "2026-12-17",
           "email": "epites.szentendre@pest.gov.hu",
           "forras": "https://kormanyhivatalok.hu/kormanyhivatalok/pest/megye/ugyfelszolgalat/szentendre-2000-1",
           "megjegyzes_forras": [
@@ -86,7 +86,7 @@
         },
         {
           "cim": "2000 Szentendre, Dózsa György út 8.",
-          "ellenorizve": "2026-12-16",
+          "ellenorizve": "2026-12-17",
           "email": "jarasihivatal.szentendre@pest.gov.hu",
           "forras": "https://kormanyhivatalok.hu/kormanyhivatalok/pest/megye/ugyfelszolgalat/szentendre-2000",
           "megjegyzes_forras": [
@@ -104,7 +104,7 @@
         },
         {
           "cim": "2000 Szentendre, Dózsa György út 8.",
-          "ellenorizve": "2026-12-16",
+          "ellenorizve": "2026-12-17",
           "email": "gyamugy.szentendre@pest.gov.hu",
           "forras": "https://kormanyhivatalok.hu/kormanyhivatalok/pest/megye/ugyfelszolgalat/szentendre-2000-0",
           "megjegyzes_forras": [
@@ -122,7 +122,7 @@
         },
         {
           "cim": "2000 Szentendre, Dunakanyar körút 1.",
-          "ellenorizve": "2026-12-16",
+          "ellenorizve": "2026-12-17",
           "email": "szentendre.foglalkoztatas@pest.gov.hu",
           "forras": "https://kormanyhivatalok.hu/kormanyhivatalok/pest/megye/ugyfelszolgalat/szentendre-2000-3",
           "kiegeszites": "Álláskeresési ügyek.",
@@ -142,7 +142,7 @@
         },
         {
           "cim": "2000 Szentendre, Városház tér 1.",
-          "ellenorizve": "2026-12-16",
+          "ellenorizve": "2026-12-17",
           "email": "antsz.szentendre@pest.gov.hu",
           "forras": "https://kormanyhivatalok.hu/kormanyhivatalok/pest/megye/ugyfelszolgalat/szentendre-2000-2",
           "megjegyzes_forras": [
@@ -160,7 +160,7 @@
         },
         {
           "cim": "2000 Szentendre, Duna korzó 25.",
-          "ellenorizve": "2026-12-16",
+          "ellenorizve": "2026-12-17",
           "forras": "https://kormanyhivatalok.hu/kormanyhivatalok/pest/megye/ugyfelszolgalat/szentendre-2000-5",
           "megjegyzes_forras": [
             "Előjegyzés, időpont kérése: 08:00-08:30",
@@ -184,7 +184,7 @@
       "helyek": [
         {
           "cim": "2000 Szentendre, Városház tér 3",
-          "ellenorizve": "2026-12-16",
+          "ellenorizve": "2026-12-17",
           "email": "ugyfelszolgalat@szentendre.hu",
           "forras": "https://szentendre.hu/kapcsolat",
           "megjegyzes_forras": [
@@ -203,7 +203,7 @@
         },
         {
           "cim": "„Fehér Ház”, 2000 Szentendre, Duna korzó 25.",
-          "ellenorizve": "2026-12-16",
+          "ellenorizve": "2026-12-17",
           "email": "ugyfelszolgalat@szentendre.hu",
           "forras": "https://szentendre.hu/kapcsolat",
           "kiegeszites": "Bejelentések (köztisztaság, utak, parkok, téli útüzemeltetés, önkormányzati ingatlanok), bérelhető városi ingatlanok, iratok leadása.",
@@ -222,7 +222,7 @@
         },
         {
           "cim": "2000 Szentendre, Duna korzó 25.",
-          "ellenorizve": "2026-12-16",
+          "ellenorizve": "2026-12-17",
           "email": "info@mohubudapest.hu",
           "forras": "https://szentendre.hu/ugyintezes/problemat-jelentek-be/hulladekszallitas",
           "kiegeszites": "A gyűjtési napok utcánként: <a href=\"/hulladek\">Hulladéknaptár térképen</a>.",
@@ -247,7 +247,7 @@
       "helyek": [
         {
           "cim": "2000 Szentendre, Kanonok utca 1.",
-          "ellenorizve": "2026-12-16",
+          "ellenorizve": "2026-12-17",
           "email": null,
           "forras": "https://www.szeirendelo.hu/kapcsolat/",
           "kiegeszites": "Az egyes szakrendelések rendelési ideje és az online időpontkérés: <a href=\"https://www.szeirendelo.hu/szakrendelesek/\">szeirendelo.hu</a>.",
@@ -266,7 +266,7 @@
         },
         {
           "cim": "2000 Szentendre, Bükkös part 27.",
-          "ellenorizve": "2026-12-16",
+          "ellenorizve": "2026-12-17",
           "email": null,
           "forras": "https://szentendre.hu/elet-a-varosban/egeszsegugy/orvosi-ellatas/orvosi-ugyelet",
           "kiegeszites": "Indulás előtt is a 1830-at hívja.",
@@ -288,7 +288,7 @@
         },
         {
           "cim": "2600 Vác, Argenti Döme tér 1-3.",
-          "ellenorizve": "2026-12-16",
+          "ellenorizve": "2026-12-17",
           "email": null,
           "forras": "https://szentendre.hu/elet-a-varosban/egeszsegugy/orvosi-ellatas/orvosi-ugyelet",
           "kiegeszites": "Indulás előtt is a 1830-at hívja.",
@@ -317,7 +317,7 @@
       "helyek": [
         {
           "cim": "2000 Szentendre, Dobogókői út 7. (InterSpar)",
-          "ellenorizve": "2026-12-16",
+          "ellenorizve": "2026-12-17",
           "email": null,
           "forras": "https://szentendre.hu/elet-a-varosban/egeszsegugy/gyogyszertarak",
           "megjegyzes_forras": [],
@@ -337,7 +337,7 @@
         },
         {
           "cim": "2000 Szentendre, Kanonok utca 4.",
-          "ellenorizve": "2026-12-16",
+          "ellenorizve": "2026-12-17",
           "email": null,
           "forras": "https://szentendre.hu/elet-a-varosban/egeszsegugy/gyogyszertarak",
           "megjegyzes_forras": [],
@@ -358,7 +358,7 @@
         },
         {
           "cim": "2000 Szentendre, Ady Endre út 26.",
-          "ellenorizve": "2026-12-16",
+          "ellenorizve": "2026-12-17",
           "email": null,
           "forras": "https://szentendre.hu/elet-a-varosban/egeszsegugy/gyogyszertarak",
           "megjegyzes_forras": [],
@@ -378,7 +378,7 @@
         },
         {
           "cim": "2000 Szentendre, Sas utca 10.",
-          "ellenorizve": "2026-12-16",
+          "ellenorizve": "2026-12-17",
           "email": null,
           "forras": "https://szentendre.hu/elet-a-varosban/egeszsegugy/gyogyszertarak",
           "megjegyzes_forras": [],
@@ -398,7 +398,7 @@
         },
         {
           "cim": "2000 Szentendre, Kálvária út 33.",
-          "ellenorizve": "2026-12-16",
+          "ellenorizve": "2026-12-17",
           "email": null,
           "forras": "https://szentendre.hu/elet-a-varosban/egeszsegugy/gyogyszertarak",
           "megjegyzes_forras": [],
@@ -418,7 +418,7 @@
         },
         {
           "cim": "2000 Szentendre, Dózsa György út 20.",
-          "ellenorizve": "2026-12-16",
+          "ellenorizve": "2026-12-17",
           "email": null,
           "forras": "https://szentendre.hu/elet-a-varosban/egeszsegugy/gyogyszertarak",
           "megjegyzes_forras": [],
@@ -437,7 +437,7 @@
         },
         {
           "cim": "2013 Pomáz, Huszár utca 25.",
-          "ellenorizve": "2026-12-16",
+          "ellenorizve": "2026-12-17",
           "email": null,
           "forras": "https://szentendre.hu/elet-a-varosban/egeszsegugy/gyogyszertarak",
           "megjegyzes_forras": [
@@ -459,7 +459,7 @@
         },
         {
           "cim": "1039 Budapest, Mátyás király út 2.",
-          "ellenorizve": "2026-12-16",
+          "ellenorizve": "2026-12-17",
           "email": null,
           "forras": "https://szentendre.hu/elet-a-varosban/egeszsegugy/gyogyszertarak",
           "megjegyzes_forras": [
@@ -482,12 +482,12 @@
       ]
     }
   ],
-  "frissitve": "2026-12-16",
+  "frissitve": "2026-12-17",
   "kozlemenyek": [
     {
       "forras": "https://kormanyhivatalok.hu/kormanyhivatalok/pest/megye/kormanyablak/szentendre-2000",
       "kiado": "Pest Vármegyei Kormányhivatal",
-      "szoveg": "2026. november 23. és december 21. között szünetel az akadálymentes ügyfélfogadás a szentendrei kormányablakban. Technikai okok miatt november 23. és december 21. között szünetel az akadálymentes ügyfélfogadás a Szentendre, Dózsa György út 8. szám alatti kormányablakban. Jelzett napon az alábbi közeli kormányablakokban biztosított az ügyintézés: Tahitótfalu, Szabadság tér 3. Pilisvörösvár, Fő utca 66. Telefonos elérhetőség: 1818. Megértésüket köszönjük!"
+      "szoveg": "Tájékoztatjuk tisztelt Ügyfeleinket, hogy a Pest Megyei Kormányhivatalának kormányablakai 2026. december 23-án 11.00 és 16.00 óra között tart nyitva. A kormányablak 2026. december 24. és 2027. január 03. között zárva tart. 2026. november 23. és december 21. között szünetel az akadálymentes ügyfélfogadás a szentendrei kormányablakban. Technikai okok miatt november 23. és december 21. között szünetel az akadálymentes ügyfélfogadás a Szentendre, Dózsa György út 8. szám alatti kormányablakban. Jelzett napon az alábbi közeli kormányablakokban biztosított az ügyintézés: Tahitótfalu, Szabadság tér 3. Pilisvörösvár, Fő utca 66. Telefonos elérhetőség: 1818. Megértésüket köszönjük!"
     },
     {
       "datum": "2026-12-09",
