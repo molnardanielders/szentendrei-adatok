@@ -1152,6 +1152,7 @@
   {
     "etag": "99b8125a8403c8ebc0a139192d8703be",
     "ev": "2026",
+    "forrasbol_eltunt": "2026-12-18",
     "id": "ules-jegyzokonyvek-5c936531b591",
     "meret": 2221823,
     "modositva": "Wed, 16 Dec 2026 09:02:56 GMT",
@@ -2092,6 +2093,16 @@
     "ut": "2023/1-TU-jkv-2023-01-25-hitelesitett.pdf"
   },
   {
+    "etag": "f95639eda0951fab98a6a6054d3e1b18",
+    "ev": "2026",
+    "id": "ules-jegyzokonyvek-a6c012064c80",
+    "meret": 2296951,
+    "modositva": "Thu, 17 Dec 2026 09:28:42 GMT",
+    "nev": "23-Kozmegh-anonim-hitelesített-2026-12-02_kivonva.pdf",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/a4TmAYWK6tdtLKM/2026/12.%20December/23-Kozmegh-anonim-hiteles%C3%ADtett-2026-12-02_kivonva.pdf",
+    "ut": "2026/12. December/23-Kozmegh-anonim-hitelesített-2026-12-02_kivonva.pdf"
+  },
+  {
     "etag": "443ab3966c1ff2582c95491ea9be5b71",
     "ev": "2026",
     "id": "ules-jegyzokonyvek-a71da81a3c77",
@@ -2284,6 +2295,7 @@
   {
     "etag": "0685c8c97361100fe5c3023340e46c86",
     "ev": "2026",
+    "forrasbol_eltunt": "2026-12-18",
     "id": "ules-jegyzokonyvek-b9f36898df13",
     "meret": 218567,
     "modositva": "Wed, 16 Dec 2026 08:43:53 GMT",
@@ -2820,6 +2832,16 @@
     "nev": "14-Kozmeghallgatas-2025-06-30-anonimizalt-keresheto.pdf",
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/a4TmAYWK6tdtLKM/2025/6.%20J%C3%BAnius/14-Kozmeghallgatas-2025-06-30-anonimizalt-keresheto.pdf",
     "ut": "2025/6. Június/14-Kozmeghallgatas-2025-06-30-anonimizalt-keresheto.pdf"
+  },
+  {
+    "etag": "a4d2dc34d00f650438ea60e98d36724f",
+    "ev": "2026",
+    "id": "ules-jegyzokonyvek-ebf4a2cf9f70",
+    "meret": 206730,
+    "modositva": "Thu, 17 Dec 2026 09:09:47 GMT",
+    "nev": "23-Kozmeghallgatas-jkv-Anonim-keresheto-2026-12-02_kivonva.pdf",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/a4TmAYWK6tdtLKM/2026/12.%20December/23-Kozmeghallgatas-jkv-Anonim-keresheto-2026-12-02_kivonva.pdf",
+    "ut": "2026/12. December/23-Kozmeghallgatas-jkv-Anonim-keresheto-2026-12-02_kivonva.pdf"
   },
   {
     "etag": "a6f79afd52ec246cff7773e0d164c396",

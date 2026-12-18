@@ -9214,6 +9214,11 @@
     "letoltve": "2026-12-11",
     "sha256": "b355287f921bbc9cb23951ffe2eb0611d8a38a570085174b1d454b2ad85d09bc"
   },
+  "ules-jegyzokonyvek-a6c012064c80": {
+    "etag": "f95639eda0951fab98a6a6054d3e1b18",
+    "letoltve": "2026-12-18",
+    "sha256": "f1429ab2b576c63974153e2d6f631fec6191a5e003b8be82920c239d08481b38"
+  },
   "ules-jegyzokonyvek-a71da81a3c77": {
     "etag": "443ab3966c1ff2582c95491ea9be5b71",
     "letoltve": "2026-12-09",
@@ -9578,6 +9583,11 @@
     "etag": "ff133c7b9dc733369c3632fb0b118eec",
     "letoltve": "2026-12-09",
     "sha256": "7bbacdef3bce457028891fb503fd28ee31657b58882c97dfe68704279f62d39e"
+  },
+  "ules-jegyzokonyvek-ebf4a2cf9f70": {
+    "etag": "a4d2dc34d00f650438ea60e98d36724f",
+    "letoltve": "2026-12-18",
+    "sha256": "0979e1ff5c7d5f4dcb1211b30ecf636c95d6ae8ba7075183361d7eda18752aef"
   },
   "ules-jegyzokonyvek-ebf5485c7a9a": {
     "etag": "a6f79afd52ec246cff7773e0d164c396",
@@ -10398,6 +10408,11 @@
     "etag": "eb8a20d050c37cc503bad05a7e6196c0",
     "letoltve": "2026-12-12",
     "sha256": "9aff145f071a3f127ab80cffb7f6ec7862c72aab328e07a603bfc2df220d0afa"
+  },
+  "ules-testuleti-2b05ec44798c": {
+    "etag": "47a0d9682aa97e4264c4ab8574c7f97e",
+    "letoltve": "2026-12-18",
+    "sha256": "4072e2f1bba4d3defddad0512ef2ccb4b7857ff451099d4e1d8f10357fb980a0"
   },
   "ules-testuleti-2bc367442f7d": {
     "etag": "f4f038d5eacb6b50ca32114e13f42f89",

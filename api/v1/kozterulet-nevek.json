@@ -446,6 +446,29 @@
     {
       "biztos": false,
       "dok": true,
+      "eredeti": "Szaravodai út",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 92/2012. Kt. határozat – Előterjesztés Szentendre, belterületi 3476/4 hrsz-ú, természetben Szaravodai úti temető parkolójában fekvő ingatlanon található felépítményekkel kapcsolatos jogi helyzet rendezéséről",
+          "url": "/dokumentum/hatarozat-2012-092"
+        },
+        {
+          "forras": "városi dokumentum: 93/2012. Kt. határozat – Előterjesztés Szentendre, belterületi 3476/4 hrsz-ú, természetben Szaravodai úti temető parkolójában fekvő ingatlanon található felépítményekkel kapcsolatos jogi helyzet rendezéséről",
+          "url": "/dokumentum/hatarozat-2012-093"
+        }
+      ],
+      "id": "nev-szaravodai-ut",
+      "indok": "elütés (1 betű eltérés); dokumentumban csak javaslat",
+      "jeloltek": [
+        "Sztaravodai út"
+      ],
+      "kozep": null,
+      "mod": "elires",
+      "nev": "Sztaravodai út"
+    },
+    {
+      "biztos": false,
+      "dok": true,
       "eredeti": "Szentlászálói út",
       "forrasok": [
         {
@@ -472,12 +495,12 @@
           "url": "/dokumentum/hatalyos-2017-26"
         },
         {
-          "forras": "városi dokumentum: 136/2016. Kt. határozat – Előterjesztés a Szentendréért Közalapítvány alapító okiratának módosításáról",
-          "url": "/dokumentum/hatarozat-2016-136"
+          "forras": "városi dokumentum: 315/2013. Kt. határozat – Előterjesztés a Szentendre Sportjáért Közalapítvány és a Szentendréért Közalapítvány új felügyelő bizottsági tagjának megválasztása",
+          "url": "/dokumentum/hatarozat-2013-315"
         },
         {
-          "forras": "városi dokumentum: 179/2019. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt, a Szentendrei Kulturális Központ Nonprofit Kft, az AQUAPALACE Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság, valamint a Szentendre és Térsége TDM Nonprofit Kft., új felügyelő bizottsági tagjainak megválasztásáról és a Városi Szolgáltató Nonprofit Zrt. alapszabályának további módosításáról",
-          "url": "/dokumentum/hatarozat-2019-179"
+          "forras": "városi dokumentum: 136/2016. Kt. határozat – Előterjesztés a Szentendréért Közalapítvány alapító okiratának módosításáról",
+          "url": "/dokumentum/hatarozat-2016-136"
         }
       ],
       "id": "nev-szmolnyica-setany",
@@ -1012,6 +1035,25 @@
     {
       "biztos": false,
       "dok": true,
+      "eredeti": "Csicserkó dűlő",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 102/2012. Kt. határozat – Előterjesztés a szentendrei 0281/7 hrsz-ú, természetben a Csicserkó dűlőben, a Vasvári Pál utca mellett lévő nem szabályozott területen található ingatlanra vonatkozó elővásárlási joggal történő rendelkezésről",
+          "url": "/dokumentum/hatarozat-2012-102"
+        }
+      ],
+      "id": "nev-csicserko-dulo",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Csicserkó utca"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Csicserkó utca"
+    },
+    {
+      "biztos": false,
+      "dok": true,
       "eredeti": "Csiperke köz",
       "forrasok": [
         {
@@ -1507,16 +1549,16 @@
           "url": "https://mohubudapest.hu/szentendre"
         },
         {
+          "forras": "városi dokumentum: 181/2012. Kt. határozat – Előterjesztés a Gazdasági Ellátó Szervezet megszüntetéséről",
+          "url": "/dokumentum/hatarozat-2012-181"
+        },
+        {
           "forras": "városi dokumentum: 169/2017. Kt. határozat – Előterjesztés a Fenntartható közlekedésfejlesztés Pest megyében VEKOP-5.3.2-15 kódszáma pályázati felhívással kapcsolatos döntés kiegészítése, módosítása",
           "url": "/dokumentum/hatarozat-2017-169"
         },
         {
           "forras": "városi dokumentum: 149/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés ………….. részletfizetési kérelméről",
           "url": "/dokumentum/hatarozat-2020-vh-149"
-        },
-        {
-          "forras": "városi dokumentum: 187/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés részletfizetési kérelemről",
-          "url": "/dokumentum/hatarozat-2020-vh-187"
         }
       ],
       "id": "nev-kalvaria-utca",
@@ -2377,8 +2419,8 @@
           "url": "/dokumentum/rendelet-2017-26"
         },
         {
-          "forras": "városi dokumentum: 137/2014. Kt. határozat – Előterjesztés a szentendrei külterületi 0290/28 hrsz-ú (Sztaravoda út menti) ingatlanra vonatkozó elővásárlási joggal történő rendelkezésről",
-          "url": "/dokumentum/hatarozat-2014-137"
+          "forras": "városi dokumentum: 335/2013. Kt. határozat – Előterjesztés a Sztaravoda út és a 11-es számú főút közötti 3427/1 hrsz-ú ingatlan törzsvagyonból történő kivonásáról",
+          "url": "/dokumentum/hatarozat-2013-335"
         }
       ],
       "id": "nev-sztaravoda-ut",
@@ -2389,6 +2431,29 @@
       "kozep": null,
       "mod": "jelleg",
       "nev": "Sztaravoda"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Széchenyi utca",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 67/2012. Kt. határozat – Előterjesztés az önkormányzat reorganizációjáról",
+          "url": "/dokumentum/hatarozat-2012-067"
+        },
+        {
+          "forras": "városi dokumentum: 201/2026. Kt. határozat – Szentendre Dunakanyar Kozetk NKft megalapitasa",
+          "url": "/dokumentum/hatarozat-2026-201"
+        }
+      ],
+      "id": "nev-szechenyi-utca",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Széchenyi István tér"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Széchenyi István tér"
     },
     {
       "biztos": false,
@@ -2584,8 +2649,8 @@
           "url": "/dokumentum/hatalyos-2025-25"
         },
         {
-          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 34/2005.(X.18.) számú rendelete Szentendre Város zöldfelületeinek használatáról és védelméről",
-          "url": "/dokumentum/rendelet-2005-34"
+          "forras": "városi dokumentum: 42/2012. Kt. határozat – Előterjesztés Szentendre Város Önkormányzat Képviselő-testületének a város forgalmi és parkolási rendjéről és a parkolási díjakról, a védett és korlátozott övezetekbe történő behajtás rendjéről, valamint a parkoló építés pénzbeli megváltásáról szóló 23/2007. (IV.13.) Önk. sz. rendeletének módosításáról szóló …/2012. (…) önkormányzati rendelet megalkotásáról",
+          "url": "/dokumentum/hatarozat-2012-042"
         }
       ],
       "id": "nev-vasvari-lakotelep",
@@ -3459,16 +3524,16 @@
           "url": "https://mohubudapest.hu/szentendre"
         },
         {
+          "forras": "városi dokumentum: 336/2013. Kt. határozat – Előterjesztés a Panoráma utca részterülete telek-kiegészítés céljára történő értékesítéséről",
+          "url": "/dokumentum/hatarozat-2013-336"
+        },
+        {
           "forras": "városi dokumentum: 128/2019. Kt. határozat – Előterjesztés a szentendrei Pálma köz és Panoráma utca telekalakításáról",
           "url": "/dokumentum/hatarozat-2019-128"
         },
         {
           "forras": "városi dokumentum: 200/2023. Kt. határozat – Előterjesztés telekalakítási eljárásról a Vándor utca 9168-9170, 9172-9174, 9176-9178 helyrajzi számú, Barackos út 6954- 6953/3 helyrajzi számú, Szilfa utca 5890 helyrajzi számú, Panoráma utca 7192, 7196 helyrajzi számú ingatlanok vonatkozásában",
           "url": "/dokumentum/hatarozat-2023-200"
-        },
-        {
-          "forras": "városi dokumentum: 156/2025. Kt. határozat – Előterjesztés Panoráma utca vízvezeték szolgalmi jog bejegyzésről, 7134 és 7191/3 hrsz",
-          "url": "/dokumentum/hatarozat-2025-156"
         }
       ],
       "id": "nev-panorama-utca",

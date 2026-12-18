@@ -2190,6 +2190,7 @@
     "datum": "2026-12-02",
     "fajl_id": "ules-jegyzokonyvek-5c936531b591",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "forrasbol_eltunt": "2026-12-18",
     "gyujtemeny": "jegyzokonyvek",
     "gyujtemeny_nev": "Testületi ülések jegyzőkönyvei",
     "id": "ules-jegyzokonyvek-5c936531b591",
@@ -3974,6 +3975,25 @@
   },
   {
     "belso_ut": "",
+    "cim": "Képviselő-testület, 2026-12-02 – 23-Kozmegh-anonim-hitelesített-2026-12-02 kivonva",
+    "datum": "2026-12-02",
+    "fajl_id": "ules-jegyzokonyvek-a6c012064c80",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "gyujtemeny": "jegyzokonyvek",
+    "gyujtemeny_nev": "Testületi ülések jegyzőkönyvei",
+    "id": "ules-jegyzokonyvek-a6c012064c80",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Képviselő-testület",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-12",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/a4TmAYWK6tdtLKM/2026/12.%20December/23-Kozmegh-anonim-hiteles%C3%ADtett-2026-12-02_kivonva.pdf"
+  },
+  {
+    "belso_ut": "",
     "cim": "Képviselő-testület, 2026-05-20 – 11 TU jkv 2026 05 20 hitelesített",
     "datum": "2026-05-20",
     "fajl_id": "ules-jegyzokonyvek-a71da81a3c77",
@@ -4339,6 +4359,7 @@
     "datum": "2026-12-02",
     "fajl_id": "ules-jegyzokonyvek-b9f36898df13",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "forrasbol_eltunt": "2026-12-18",
     "gyujtemeny": "jegyzokonyvek",
     "gyujtemeny_nev": "Testületi ülések jegyzőkönyvei",
     "id": "ules-jegyzokonyvek-b9f36898df13",
@@ -5358,6 +5379,25 @@
     "tipus": "ulesanyag",
     "ules_honap": "2025-06",
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/a4TmAYWK6tdtLKM/2025/6.%20J%C3%BAnius/14-Kozmeghallgatas-2025-06-30-anonimizalt-keresheto.pdf"
+  },
+  {
+    "belso_ut": "",
+    "cim": "Képviselő-testület, 2026-12-02 – 23-Kozmeghallgatas-jkv-Anonim-keresheto-2026-12-02 kivonva",
+    "datum": "2026-12-02",
+    "fajl_id": "ules-jegyzokonyvek-ebf4a2cf9f70",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "gyujtemeny": "jegyzokonyvek",
+    "gyujtemeny_nev": "Testületi ülések jegyzőkönyvei",
+    "id": "ules-jegyzokonyvek-ebf4a2cf9f70",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Képviselő-testület",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-12",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/a4TmAYWK6tdtLKM/2026/12.%20December/23-Kozmeghallgatas-jkv-Anonim-keresheto-2026-12-02_kivonva.pdf"
   },
   {
     "belso_ut": "",

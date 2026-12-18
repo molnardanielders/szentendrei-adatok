@@ -1,5 +1,5 @@
 {
-  "frissitve": "2026-12-17",
+  "frissitve": "2026-12-18",
   "temak": {
     "hulladek": {
       "cim": "Hulladékudvar, lom, zöldhulladék",
@@ -18,21 +18,21 @@
       "szakaszok": [
         {
           "cim": "Mi legyen a lommal?",
-          "ellenorizve": "2026-12-17",
+          "ellenorizve": "2026-12-18",
           "forras": "https://szentendre.hu/elet-a-varosban/zold-szentendre/hulladek-mit-hova",
           "html": "<p>A lomhulladék elszállítása <strong>évente egy alkalommal, házhoz menő rendszerben</strong> történik, előre egyeztetett időpontban.</p>\n<p>Időpontot kérhetsz:</p>\n<p><strong>MOHU Budapest Zrt.</strong> </p>\n<p>E-mail:</p>\n<p><strong>info@mohubudapest.hu</strong></p>\n<p>Telefon:</p>\n<p><strong>+36 1 776 7777</strong></p>\n<p>A lomtalanítás nem a mindennapi háztartási hulladék elszállítására szolgál. A külön gyűjtendő, veszélyes vagy más módon kezelendő hulladékot ne helyezd ki lomként.</p>",
           "minta": "^Mi legyen a lommal"
         },
         {
           "cim": "Zöldhulladék és fenyőfa",
-          "ellenorizve": "2026-12-17",
+          "ellenorizve": "2026-12-18",
           "forras": "https://szentendre.hu/elet-a-varosban/zold-szentendre/hulladek-mit-hova",
           "html": "<p>A zöldhulladék elszállítása a hulladéknaptárban meghatározott körzetek és időpontok szerint történik. A Szentendre App erről is személyre szabott push üzenetet küld.</p>\n<p>Az év eleji zöldhulladék-gyűjtés a <strong>díszítőelemektől teljesen megtisztított fenyőfák</strong> házhoz menő elszállításával kezdődik. Ezt követően március végétől kéthetente folytatódik a zöldhulladék gyűjtése.</p>\n<p>A zöldhulladékot:</p>\n<ul>\n<li>a szolgáltató logójával ellátott, lebomló zsákban,</li>\n<li>illetve az előírásoknak megfelelően darabolva</li>\n</ul>\n<p>készítsd elő elszállításra.</p>\n<p>A pontos időpontokat és a kihelyezés aktuális szabályait mindig a hulladéknaptárban ellenőrizd.</p>",
           "minta": "^Zöldhulladék és fenyőfa"
         },
         {
           "cim": "Hová viheted azt, ami nem kerülhet a kukába?",
-          "ellenorizve": "2026-12-17",
+          "ellenorizve": "2026-12-18",
           "forras": "https://szentendre.hu/elet-a-varosban/zold-szentendre/hulladek-mit-hova",
           "html": "<p>Egyes hulladéktípusokat nem szabad a kommunális vagy a szelektív gyűjtőedénybe tenni. Ezek leadására a <strong>hulladékudvarok</strong> és más kijelölt gyűjtőpontok szolgálnak.</p>\n<p>Mielőtt elindulsz, ellenőrizd, hogy az adott hulladék leadható-e a kiválasztott hulladékudvarban, milyen mennyiségben és milyen feltételekkel veszik át.</p>\n<h4>Nem tudod, hová tartozik egy hulladék?</h4>\n<p>Használd a MOHU <strong>„Mit hova dobjak?”</strong> útmutatóját, vagy ellenőrizd a hulladékudvarokra vonatkozó aktuális információkat.</p>\n<p><a href=\"https://mohu.hu/hu/mit-hova-dobjak\">MOHU Budapest – Mit hova dobjak?</a></p>\n<h4>Értesítést kérsz a szelektív hulladékszállításról?</h4>\n<p>Ha szeretnél személyre szabott értesítést kapni arról, hogy a lakóhelyeden mikor szállítják el a szelektív hulladékot, töltsd le a városi applikációt!</p>",
           "minta": "^Hová viheted"
@@ -66,42 +66,42 @@
       "szakaszok": [
         {
           "cim": "Aktuális parkolási díjak",
-          "ellenorizve": "2026-12-17",
+          "ellenorizve": "2026-12-18",
           "forras": "https://szentendre.hu/elet-a-varosban/kozlekedes-es-parkolas/parkolas/parkolasi-dijak-es-zonak",
           "html": "<p>A díjak 2026. szeptember 1-jétől érvényesek.</p>\n<table>\n<thead>\n<tr>\n<th>Parkolási zóna</th>\n<th>Személygépkocsi óradíja</th>\n<th>Mobilparkolási zónakód</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>I. zóna</td>\n<td>600 Ft</td>\n<td>2012</td>\n</tr>\n<tr>\n<td>II. zóna</td>\n<td>600 Ft</td>\n<td>2012</td>\n</tr>\n<tr>\n<td>III. zóna</td>\n<td>780 Ft</td>\n<td>2013</td>\n</tr>\n</tbody>\n</table>\n<p>Az I. és II. zónában az autóbuszok és a 3,5 tonnánál nagyobb megengedett össztömegű tehergépkocsik díja 3500 Ft/óra. A minimálisan megfizetendő parkolási idő 15 perc.</p>\n<p>A díjköteles időszak mindhárom zónában <strong>minden nap 9:00 és 20:00 között</strong> van.</p>",
           "minta": "^Aktuális parkolási díjak"
         },
         {
           "cim": "Jegyvásárlás és mobilparkolás",
-          "ellenorizve": "2026-12-17",
+          "ellenorizve": "2026-12-18",
           "forras": "https://szentendre.hu/elet-a-varosban/kozlekedes-es-parkolas/parkolas/parkolasi-dijak-es-zonak",
           "html": "<p>A parkolási díjat a várakozás megkezdésekor parkolóautomatánál vagy mobilparkolással kell megfizetni. Mobilparkolás indításakor mindig ellenőrizd a zónakódot, a rendszámot és a visszaigazolást.</p>\n<p>A kijelölt fizetős zónákon kívül a KRESZ és a helyi jelzések betartásával ingyenesen is lehet parkolni. Mindig a helyszíni táblák és útburkolati jelek az irányadók.</p>\n<p> a <a href=\"https://szentendreirendeszet.hu/parkolasi-dijak-zonak/\">Szentendrei Rendészeti Igazgatóság hivatalos térképén és tájékoztatójában</a> ellenőrizheted.</p>\n<a href=\"https://szentendreirendeszet.hu/parkolasi-dijak-zonak/\">Tovább a Rendészet oldalára</a>",
           "minta": "^Jegyvásárlás és mobilparkolás"
         },
         {
           "cim": "A 2027-es kedvezményes parkolás díjai",
-          "ellenorizve": "2026-12-17",
+          "ellenorizve": "2026-12-18",
           "forras": "https://szentendre.hu/elet-a-varosban/kozlekedes-es-parkolas/parkolas/parkolasi-kedvezmeny-szentendreieknek",
           "html": "<p>A 2027-es évre az adott ingatlanhoz regisztrált gépjárművek után fizetendő éves megváltási díj:</p>\n<table>\n<thead>\n<tr>\n<th>Regisztrált gépjárművek száma</th>\n<th>Éves díj</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1 gépjármű</td>\n<td>10 000 Ft</td>\n</tr>\n<tr>\n<td>2 gépjármű</td>\n<td>20 000 Ft</td>\n</tr>\n<tr>\n<td>3 gépjármű</td>\n<td>40 000 Ft</td>\n</tr>\n<tr>\n<td>4 gépjármű</td>\n<td>80 000 Ft</td>\n</tr>\n</tbody>\n</table>\n<p>A 2027-es kedvezményes várakozási engedély 2028. január 31-ig érvényes. A díjak és az igénybevétel részletes feltételei a Rendészeti Igazgatóság tájékoztatójában találhatók.</p>",
           "minta": "kedvezményes parkolás díjai"
         },
         {
           "cim": "Gépjármű-regisztráció és díjfizetés",
-          "ellenorizve": "2026-12-17",
+          "ellenorizve": "2026-12-18",
           "forras": "https://szentendre.hu/elet-a-varosban/kozlekedes-es-parkolas/parkolas/parkolasi-kedvezmeny-szentendreieknek",
           "html": "<p>A kedvezményes parkoláshoz a gépjárművet minden évben újra kell regisztrálni. A 2027-es regisztráció 2026. szeptember 1-jétől intézhető.</p>\n<h4>Online ügyintézés</h4>\n<p>A regisztráció az <a href=\"https://ugyfelablak.szentendre.hu/\">Ügyfélablakban</a> elektronikusan is elvégezhető. A folyamat végén a megváltási díj bankkártyával vagy átutalással fizethető meg.</p>\n<a href=\"https://ugyfelablak.szentendre.hu/\"> Kedvezmény igénylése</a>\n<h4>Személyes ügyintézés</h4>\n<p>A gépjármű tulajdonosa vagy üzembentartója személyesen is regisztrálhat a Rendészeti Igazgatóság parkolási ügyfélszolgálatán.</p>\n<p>A regisztrációhoz szükséges dokumentumok:</p>\n<ul>\n<li>\n<p><strong>Magánszemélyeknek:</strong></p>\n<ul>\n<li>\n<p>érvényes személyazonosító igazolvány, útlevél vagy fényképes vezetői engedély,</p>\n</li>\n<li>\n<p>lakcímkártya és</p>\n</li>\n<li>\n<p>a gépjármű forgalmi engedélye.</p>\n</li>\n</ul>\n</li>\n<li>\n<p><strong>Jogi személyeknek:</strong></p>\n<ul>\n<li>\n<p>cégkivonat vagy a nyilvántartásba vételt igazoló határozat,</p>\n</li>\n<li>\n<p>a gépjármű forgalmi engedélye.</p>\n</li>\n</ul>\n</li>\n</ul>\n<p>Az ideiglenes szentendrei lakcímmel rendelkező magánszemélyek kizárólag személyesen intézhetik a regisztrációt.</p>",
           "minta": "^Gépjármű-regisztráció"
         },
         {
           "cim": "Fontos tudnivalók a kedvezmény használatáról",
-          "ellenorizve": "2026-12-17",
+          "ellenorizve": "2026-12-18",
           "forras": "https://szentendre.hu/elet-a-varosban/kozlekedes-es-parkolas/parkolas/parkolasi-kedvezmeny-szentendreieknek",
           "html": "<p>A kedvezményes várakozási engedély nem jogosít fel minden szentendrei parkolóhely díjmentes használatára. A kedvezmény a szabályozásban meghatározott parkolási övezetekben érvényesíthető, a III. parkolási zóna területein nem.</p>\n<p><strong>A belvárosi védett övezetben lakókra külön behajtási és várakozási szabályok vonatkoznak</strong>. Az ott érvényes behajtási hozzájárulás és várakozási engedély önmagában nem biztosít jogosultságot a II. parkolási zónában történő kedvezményes várakozásra; ehhez <strong>külön gépjármű-regisztráció szükséges</strong>.</p>\n<p>A gépjármű adataiban bekövetkező változást – például tulajdonos- vagy üzembentartó-változást, illetve rendszámcserét – 15 napon belül be kell jelenteni a Rendészeti Igazgatóságnak.</p>",
           "minta": "^Fontos tudnivalók"
         },
         {
           "cim": "Parkolási ügyfélszolgálat",
-          "ellenorizve": "2026-12-17",
+          "ellenorizve": "2026-12-18",
           "forras": "https://szentendre.hu/elet-a-varosban/kozlekedes-es-parkolas/parkolas/parkolasi-kedvezmeny-szentendreieknek",
           "html": "<p><strong>Szentendrei Rendészeti Igazgatóság – parkolási ügyintézés</strong></p>\n<p>Cím: 2000 Szentendre, Paprikabíró utca 21.</p>\n<p><strong>Ügyfélfogadás:</strong></p>\n<table>\n<tbody>\n<tr>\n<td>Hétfő:</td>\n<td>8.00–12.00 és 12.30–17.45</td>\n</tr>\n<tr>\n<td>Szerda: </td>\n<td>11.00–15.45</td>\n</tr>\n<tr>\n<td>Péntek:</td>\n<td>8.00–12.45</td>\n</tr>\n</tbody>\n</table>\n<p>Telefon: +36 26 300 407 / parkolás</p>\n<p>E-mail: parkolas.szeri@szentendre.hu</p>",
           "minta": "^Parkolási ügyfélszolgálat"

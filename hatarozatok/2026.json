@@ -2904,11 +2904,11 @@
   },
   {
     "cim": "197/2026. Kt. határozat – Interpelláció elfogadása",
-    "datum": "",
+    "datum": "2026-10-29",
     "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
     "id": "hatarozat-2026-197",
     "mellekletek": [
-      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/197-2026-Interpellacio-elfogadasa-dr-Filo-2026-10-29.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/197-2026-Melleklet-dr_Filo_Andras_interpellacio.pdf",
       "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/197-2026-Melleklet-valasz_spar_kisajatitasok-dr-Filo.pdf"
     ],
     "szam": "197/2026",
@@ -2917,7 +2917,7 @@
     ],
     "tipus": "hatarozat",
     "ures_link": false,
-    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/197-2026-Hatarozat-hez-melleklet-dr_Filo_Andras_interpellacio.pdf"
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/197-2026-Interpellacio-elfogadasa-dr-Filo-2026-10-29.pdf"
   },
   {
     "cim": "198/2026. Kt. határozat – Interpelláció elfogadása",
@@ -2934,5 +2934,199 @@
     "tipus": "hatarozat",
     "ures_link": false,
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/198-2026-Interpellacio-elfogadasa-Kun-Cs-2026-10-29.pdf"
+  },
+  {
+    "cim": "199/2026. Kt. határozat – Varosi ovodak SzMSZ",
+    "datum": "2026-11-26",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
+    "id": "hatarozat-2026-199",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/199-2026-Melleklet_ovoda_szmsz.pdf"
+    ],
+    "szam": "199/2026",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/199-2026-Hatarozat-Varosi%20ovodak-SzMSZ-2026-11-26.pdf"
+  },
+  {
+    "cim": "200/2026. Kt. határozat – VSz NZrt sikossagment kozbesz",
+    "datum": "2026-11-26",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
+    "id": "hatarozat-2026-200",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/200-2026-Melleklet-osszegezes-kozbesz.pdf"
+    ],
+    "szam": "200/2026",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/200-2026-HatarozatVSz-NZrt-sikossagment-kozbesz-2026-11-26.pdf"
+  },
+  {
+    "cim": "201/2026. Kt. határozat – Szentendre Dunakanyar Kozetk NKft megalapitasa",
+    "datum": "2026-11-26",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
+    "id": "hatarozat-2026-201",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/201-2026-Melleklet-alapito%20okirat-kivonva.pdf"
+    ],
+    "szam": "201/2026",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/201-2026-Hatarozat-Szentendre-Dunakanyar-Kozetk-NKft-megalapitasa-2026-11-26.pdf"
+  },
+  {
+    "cim": "202/2026. Kt. határozat – Kozetkezt szolg szerz mod",
+    "datum": "2026-11-26",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
+    "id": "hatarozat-2026-202",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/202-2026-Melleklet-kozetkeztetesi-szolgaltatasi_szerzodes_2026.pdf"
+    ],
+    "szam": "202/2026",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/202-2026-Hatarozat-Kozetkezt-szolg-szerz-mod-2026-11-26.pdf"
+  },
+  {
+    "cim": "203/2026. Kt. határozat – Folyoszamlahitel szerzodes",
+    "datum": "2026-11-26",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
+    "id": "hatarozat-2026-203",
+    "mellekletek": [],
+    "szam": "203/2026",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/203-2026-Hatarozat-Folyoszamlahitel-szerzodes-2026-11-26.pdf"
+  },
+  {
+    "cim": "204/2026. Kt. határozat – Arvizvedelmi vedmuvek",
+    "datum": "2026-11-26",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
+    "id": "hatarozat-2026-204",
+    "mellekletek": [],
+    "szam": "204/2026",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/204-2026-Hatarozat-Arvizvedelmi-vedmuvek-2026-11-26.pdf"
+  },
+  {
+    "cim": "205/2026. Kt. határozat – Szennyvíz kozszolg díj mod",
+    "datum": "2026-11-26",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
+    "id": "hatarozat-2026-205",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/205-2026-Melleklet-Kozszolgaltatasi_szerzodes_Palterra_1_modos%C3%ADtas_szennyv%C3%ADz.pdf"
+    ],
+    "szam": "205/2026",
+    "temak": [
+      "környezet",
+      "közszolgáltatás"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/205-2026-Hatarozat-Szennyv%C3%ADz-kozszolg-d%C3%ADj-mod-2026-11-26.pdf"
+  },
+  {
+    "cim": "206/2026. Kt. határozat – Mocca Negra fejl uj telepulesterv",
+    "datum": "2026-11-26",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
+    "id": "hatarozat-2026-206",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/206-2026-Melleklet-Egyuttmuk-megall-Mocca.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/206-2026-Melleklet-Foepiteszi-feljegyzes-Mocca.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/206-2026-Melleklet-Telepulesrend-szerzodes-Mocca.pdf",
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/206-2026-Melleklet-Telep%C3%ADtesi-tanulmanyterv-Mocca_kivonva.pdf"
+    ],
+    "szam": "206/2026",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/206-2026-Hatarozat-Mocca-Negra-fejl-uj-telepulesterv-2026-11-26.pdf"
+  },
+  {
+    "cim": "207/2026. Kt. határozat – Surg i Kozbesz vizsgalolampa kezeloszek",
+    "datum": "2026-11-26",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
+    "id": "hatarozat-2026-207",
+    "mellekletek": [
+      "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/207-2026-Melleklet-Keretmegallapodas%20Kezeloszekek%20MTKO-25-93-2024_kivonva.pdf"
+    ],
+    "szam": "207/2026",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/207-2026-Hatarozat-Surg-i-Kozbesz-vizsgalolampa-kezeloszek-2026-11-26.pdf"
+  },
+  {
+    "cim": "208/2026. Kt. határozat – Dumtsa u 3 ing ert kijel 2346 hrsz",
+    "datum": "2026-11-26",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
+    "id": "hatarozat-2026-208",
+    "mellekletek": [],
+    "szam": "208/2026",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/208-2026-Hatarozat-Dumtsa-u-3-ing-ert-kijel-2346-hrsz-2026-11-26.pdf"
+  },
+  {
+    "cim": "209/2026. Kt. határozat – Vasuti villasor Kozuzo koz ing torzsv kivonas 9342 23 hrsz",
+    "datum": "2026-11-26",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
+    "id": "hatarozat-2026-209",
+    "mellekletek": [],
+    "szam": "209/2026",
+    "temak": [
+      "ingatlan"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/209-2026-Hatarozat-Vasuti-villasor-Kozuzo-koz-ing-torzsv-kivonas-9342-23-hrsz-2026-11-26.pdf"
+  },
+  {
+    "cim": "210/2026. Kt. határozat – Kozuzo u Sporttelep Dunakanyar SE tul h mod",
+    "datum": "2026-11-26",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
+    "id": "hatarozat-2026-210",
+    "mellekletek": [],
+    "szam": "210/2026",
+    "temak": [
+      "sport"
+    ],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/210-2026-Hatarozat-Kozuzo-u-Sporttelep-Dunakanyar-SE-tul-h-mod-2026-11-26.pdf"
+  },
+  {
+    "cim": "211/2026. Kt. határozat – Felterj jog gyak kozuti jeltotablak",
+    "datum": "2026-11-26",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
+    "id": "hatarozat-2026-211",
+    "mellekletek": [],
+    "szam": "211/2026",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/211-2026-Hatarozat-Felterj-jog-gyak-kozuti-jeltotablak-2026-11-26.pdf"
+  },
+  {
+    "cim": "212/2026. Kt. határozat – Lejart h onkorm hat vegreh",
+    "datum": "2026-11-26",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
+    "id": "hatarozat-2026-212",
+    "mellekletek": [],
+    "szam": "212/2026",
+    "temak": [],
+    "tipus": "hatarozat",
+    "ures_link": false,
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Qqi7ijZBjaMYNss/212-2026-Hatarozat-Lejart-h-onkorm-hat-vegreh-2026-11-26.pdf"
   }
 ]
