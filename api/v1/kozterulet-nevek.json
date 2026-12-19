@@ -277,6 +277,10 @@
       "eredeti": "Igantovity Jakov utca",
       "forrasok": [
         {
+          "forras": "városi dokumentum: a járművel történő behajtás és várakozás rendjéről",
+          "url": "/dokumentum/hatalyos-2026-31"
+        },
+        {
           "forras": "városi dokumentum: Szentendre Város Önkormányzata Képviselő-testületének 31/2026. (XI. 30.) önkormányzati rendelete a járművel történő behajtás és várakozás rendjéről",
           "url": "/dokumentum/rendelet-2026-31"
         }
@@ -916,6 +920,26 @@
       ],
       "mod": "jelleg",
       "nev": "Attila utca"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Barackos utca",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 96/2011. Kt. határozat – Előterjesztés Szentendre településrendezési terve felülvizsgálat véleményezési eljárásáról",
+          "url": "/dokumentum/hatarozat-2011-096"
+        }
+      ],
+      "id": "nev-barackos-utca",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Barackos köz",
+        "Barackos út"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Barackos köz"
     },
     {
       "biztos": false,
@@ -1847,6 +1871,10 @@
       "eredeti": "Móricz Zsigmond út",
       "forrasok": [
         {
+          "forras": "városi dokumentum: 81/2011. Kt. határozat – Előterjesztés az Önkormányzat 2011. évi költségvetéséről szóló …/2011.(…) önkormányzati rendelet megalkotásáról",
+          "url": "/dokumentum/hatarozat-2011-081"
+        },
+        {
           "forras": "városi dokumentum: 125/2013. Kt. határozat – Előterjesztés a gyermekétkeztetés biztosításáról a Móricz Zsigmond Gimnáziumban",
           "url": "/dokumentum/hatarozat-2013-125"
         },
@@ -2100,8 +2128,8 @@
           "url": "/dokumentum/rendelet-2010-12"
         },
         {
-          "forras": "városi dokumentum: 56/2013. Kt. határozat – Előterjesztés Szentendre Város Önkormányzat „Alvó ingatlanként” megjelölt ingatlanjaira vonatkozó hasznosítási javaslatról",
-          "url": "/dokumentum/hatarozat-2013-056"
+          "forras": "városi dokumentum: 225/2012. Kt. határozat – Előterjesztés a Radnóti út alatti – szentendrei 9360/1, 9360/12, 9360/13, 9377/1 hrsz-ú – lakóterületi fejlesztéssel kapcsolatos telekalakítási szerződés elfogadásáról",
+          "url": "/dokumentum/hatarozat-2012-225"
         }
       ],
       "id": "nev-radnoti-ut",
@@ -2442,7 +2470,7 @@
           "url": "/dokumentum/hatarozat-2012-067"
         },
         {
-          "forras": "városi dokumentum: 201/2026. Kt. határozat – Szentendre Dunakanyar Kozetk NKft megalapitasa",
+          "forras": "városi dokumentum: 201/2026. Kt. határozat – Előterjesztés a Szentendre-Dunakanyar Közétkeztetési Nonprofit Kft. megalakításáról",
           "url": "/dokumentum/hatarozat-2026-201"
         }
       ],
@@ -2669,16 +2697,16 @@
       "eredeti": "Vasvári út",
       "forrasok": [
         {
+          "forras": "városi dokumentum: 36/2011. Kt. határozat – Előterjesztés hatástanulmány készítéséről",
+          "url": "/dokumentum/hatarozat-2011-036"
+        },
+        {
           "forras": "városi dokumentum: 117/2020. Kt. határozat – Sürgősségi indítvány a „Szentendre, Vasvári Pál úti tagóvoda tetőcsere” tárgyú beruházás tárgyában",
           "url": "/dokumentum/hatarozat-2020-117"
         },
         {
           "forras": "városi dokumentum: 137/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés a „Szentendre, Vasvári Pál úti tagóvoda tetőcsere” tárgyú beruházás tárgyában",
           "url": "/dokumentum/hatarozat-2020-vh-137"
-        },
-        {
-          "forras": "városi dokumentum: 158/2021. Kt. határozat – Előterjesztés a „Szentendre, Vasvári Pál úti tagóvoda tetőcsere” tárgyú beruházás tárgyában",
-          "url": "/dokumentum/hatarozat-2021-158"
         }
       ],
       "id": "nev-vasvari-ut",

@@ -286,6 +286,25 @@
   },
   {
     "belso_ut": "",
+    "cim": "Képviselő-testület, 2026-12 – Kun Csaba interpellacio",
+    "datum": "",
+    "fajl_id": "ules-interpellaciok-1b6b71715bf2",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "gyujtemeny": "interpellaciok",
+    "gyujtemeny_nev": "Interpellációk",
+    "id": "ules-interpellaciok-1b6b71715bf2",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Képviselő-testület",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-12",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2026/12.%20December/interpellacio_kun_csaba/Kun_Csaba_interpellacio.pdf"
+  },
+  {
+    "belso_ut": "",
     "cim": "Képviselő-testület, 2026-04 – 30 interpellacio valasz kivonva",
     "datum": "",
     "fajl_id": "ules-interpellaciok-21c0c67dfac0",
@@ -2955,6 +2974,25 @@
     "tipus": "ulesanyag",
     "ules_honap": "",
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2024/%C3%81prilis/valasz_interpellaciora.pdf"
+  },
+  {
+    "belso_ut": "",
+    "cim": "Képviselő-testület, 2026-12 – valasz interpellacio",
+    "datum": "",
+    "fajl_id": "ules-interpellaciok-eea5c0869394",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "gyujtemeny": "interpellaciok",
+    "gyujtemeny_nev": "Interpellációk",
+    "id": "ules-interpellaciok-eea5c0869394",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Képviselő-testület",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-12",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Interpell%C3%A1ci%C3%B3k/2026/12.%20December/interpellacio_kun_csaba/valasz_interpellacio_.pdf"
   },
   {
     "belso_ut": "2022_aprilis/Civil_Haz/kerdes_Laarne_Szaniszlo_Eva_Civil_Haz.pdf",
