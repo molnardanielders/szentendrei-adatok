@@ -88557,6 +88557,87 @@
   },
   {
     "belso_ut": "",
+    "cim": "Bizottság (KJKB_rk), 2025-11-19 – KJKB rk ules jkv melleklet 134 1b advent plakat",
+    "datum": "2025-11-19",
+    "fajl_id": "ules-bizottsagi_jkv-0070a853ed72",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-0070a853ed72",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB_rk)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-11",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2025/11.%20November/KJKB_rk/2025-11-19_KJKB%20rk%20ules_jkv%20melleklet_134_1b_advent_plakat.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (PEB), 2026-07-28 – PEB rk ules jegyzokonyv nyilt hitelesitett",
+    "datum": "2026-07-28",
+    "fajl_id": "ules-bizottsagi_jkv-01e40447b407",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-01e40447b407",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (PEB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-07",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/7.%20J%C3%BAlius/PEB/2026-07-28_PEB%20rk%20ules_jegyzokonyv_nyilt_hitelesitett.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2026-09-22 – KJKB ules jkv melleklet 118 1a SZEI SZMSZ 2026",
+    "datum": "2026-09-22",
+    "fajl_id": "ules-bizottsagi_jkv-0222847cce59",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-0222847cce59",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-09",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/9.%20Szeptember/KJKB/2026-09-22_KJKB%20ules_jkv%20melleklet_118_1a_SZEI%20SZMSZ_2026.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2026-09-22 – KJKB ules jkv melleklet 126 2026 okt 23 programterv",
+    "datum": "2026-09-22",
+    "fajl_id": "ules-bizottsagi_jkv-022f8030d7e2",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-022f8030d7e2",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "pályázat",
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-09",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/9.%20Szeptember/KJKB/2026-09-22_KJKB%20ules_jkv%20melleklet_126_2026%20okt%2023%20programterv.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
     "cim": "Bizottság (KJKB), 2026-10-27 – KJKB ules jegyzokonyv nyilt keresheto",
     "datum": "2026-10-27",
     "fajl_id": "ules-bizottsagi_jkv-03252b89b088",
@@ -88573,6 +88654,26 @@
     "tipus": "ulesanyag",
     "ules_honap": "2026-10",
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/10.%20Okt%C3%B3ber/KJKB/2026-10-27_KJKB%20ules_jegyzokonyv_nyilt_keresheto.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJK), 2025-04-22 – KJK jegyzokonyv nyilt melleklettel hitelesitett",
+    "datum": "2025-04-22",
+    "fajl_id": "ules-bizottsagi_jkv-03333c58ba15",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-03333c58ba15",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJK)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-04",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2025/4.%20%C3%81prilis/KJK/2025-04-22_KJK_jegyzokonyv_nyilt_melleklettel_hitelesitett.pdf",
     "van_szoveg": true
   },
   {
@@ -88594,6 +88695,166 @@
     "tipus": "ulesanyag",
     "ules_honap": "2026-11",
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/11.%20November/KJKB/2026-11-24_KJKB%20ules_jkv%20melleklet_163_szilveszteri%20programterv.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (VVKB), 2025-01-27 – VVKB ules jegyzokonyv nyilt keresheto",
+    "datum": "2025-01-27",
+    "fajl_id": "ules-bizottsagi_jkv-03c729806265",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-03c729806265",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (VVKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-01",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2025/1.%20Janu%C3%A1r/VVKB/2025-01-27_VVKB%20ules_jegyzokonyv_nyilt_keresheto.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (VVKB), 2025-12-08 – VVKB ules jegyzokonyv nyilt keresheto",
+    "datum": "2025-12-08",
+    "fajl_id": "ules-bizottsagi_jkv-04efdcb01422",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-04efdcb01422",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (VVKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-12",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2025/12.%20December/VVKB/2025-12-08_VVKB%20ules_jegyzokonyv_nyilt_keresheto.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (VVKB), 2026-04-27 – VVKB ules jkv melleklet 54 SZERI beszam",
+    "datum": "2026-04-27",
+    "fajl_id": "ules-bizottsagi_jkv-051efe235618",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-051efe235618",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (VVKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-04",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/4.%20%C3%81prilis/VVKB/2026-04-27_VVKB%20ules_jkv%20melleklet_54_SZERI%20beszam.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2026-09-22 – KJKB ules jkv melleklet 116 ovodai beszamolo 2025 2026",
+    "datum": "2026-09-22",
+    "fajl_id": "ules-bizottsagi_jkv-062609e0c2e9",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-062609e0c2e9",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-09",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/9.%20Szeptember/KJKB/2026-09-22_KJKB%20ules_jkv%20melleklet_116_ovodai%20beszamolo_2025%202026.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2026-09-22 – KJKB ules jkv melleklet 118 1c Betegellatasi Etikai Kodex",
+    "datum": "2026-09-22",
+    "fajl_id": "ules-bizottsagi_jkv-08888e2b1c0d",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-08888e2b1c0d",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-09",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/9.%20Szeptember/KJKB/2026-09-22_KJKB%20ules_jkv%20melleklet_118_1c_Betegellatasi%20Etikai%20Kodex.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (PEB), 2025-02-26 – PEB jegyzokonyv nyilt melleklettel keresheto",
+    "datum": "2025-02-26",
+    "fajl_id": "ules-bizottsagi_jkv-08bd8a3ee4af",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-08bd8a3ee4af",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (PEB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-02",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2025/2.%20Febru%C3%A1r/PEB/2025-02-26_PEB_jegyzokonyv_nyilt_melleklettel_keresheto.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2026-04-28 – KJKB ules jkv melleklet 55 1k publikacios lista",
+    "datum": "2026-04-28",
+    "fajl_id": "ules-bizottsagi_jkv-08e1d474b02a",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-08e1d474b02a",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-04",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/4.%20%C3%81prilis/KJKB/2026-04-28_KJKB%20ules_jkv%20melleklet_55_1k_publikacios%20lista.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (VVKB), 2026-04-27 – VVKB ules jkv melleklet 55 Polgarorseg beszam",
+    "datum": "2026-04-27",
+    "fajl_id": "ules-bizottsagi_jkv-08e8e45c4633",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-08e8e45c4633",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (VVKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-04",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/4.%20%C3%81prilis/VVKB/2026-04-27_VVKB%20ules_jkv%20melleklet_55_Polgarorseg%20beszam.pdf",
     "van_szoveg": true
   },
   {
@@ -88634,6 +88895,86 @@
     "tipus": "ulesanyag",
     "ules_honap": "2026-11",
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/11.%20November/VVKB/2026-11-23_VVKB%20ules_jegyzokonyv_nyilt_keresheto.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2026-03-24 – KJKB ules jegyzokonyv nyilt hitelesitett",
+    "datum": "2026-03-24",
+    "fajl_id": "ules-bizottsagi_jkv-0df1b6268aed",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-0df1b6268aed",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-03",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/3.%20M%C3%A1rcius/KJKB/2026-03-24_KJKB%20ules_jegyzokonyv_nyilt_hitelesitett.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJKB_rk), 2025-11-19 – KJKB rk ules jkv keresheto",
+    "datum": "2025-11-19",
+    "fajl_id": "ules-bizottsagi_jkv-0e1eff5632cf",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-0e1eff5632cf",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB_rk)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-11",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2025/11.%20November/KJKB_rk/2025-11-19_KJKB%20rk%20ules_jkv_keresheto.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (VVKB), 2026-06-22 – VVKB ules jegyzokonyv nyilt hitelesitett",
+    "datum": "2026-06-22",
+    "fajl_id": "ules-bizottsagi_jkv-102250594932",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-102250594932",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (VVKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-06",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/6.%20J%C3%BAnius/VVKB/2026-06-22_VVKB%20ules_jegyzokonyv_nyilt_hitelesitett.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2026-04-28 – KJKB ules jkv melleklet 55 2a FMC munkaterv online feltoltes",
+    "datum": "2026-04-28",
+    "fajl_id": "ules-bizottsagi_jkv-111d441f8567",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-111d441f8567",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-04",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/4.%20%C3%81prilis/KJKB/2026-04-28_KJKB%20ules_jkv%20melleklet_55_2a_FMC%20munkaterv_online%20feltoltes.pdf",
     "van_szoveg": true
   },
   {
@@ -88698,6 +89039,26 @@
   },
   {
     "belso_ut": "",
+    "cim": "Bizottság (KJK), 2025-04-22 – KJK jegyzokonyv nyilt melleklettel keresheto",
+    "datum": "2025-04-22",
+    "fajl_id": "ules-bizottsagi_jkv-1907c06a0c04",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-1907c06a0c04",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJK)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-04",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2025/4.%20%C3%81prilis/KJK/2025-04-22_KJK_jegyzokonyv_nyilt_melleklettel_keresheto.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
     "cim": "Bizottság (PEB), 2026-10-28 – PEB jegyzokonyv keresheto",
     "datum": "2026-10-28",
     "fajl_id": "ules-bizottsagi_jkv-194773886905",
@@ -88714,6 +89075,47 @@
     "tipus": "ulesanyag",
     "ules_honap": "2026-10",
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/10.%20Okt%C3%B3ber/PEB/2026-10-28_PEB_jegyzokonyv_keresheto.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2026-04-28 – KJKB ules jkv melleklet 55 2b FMC munkaterv fedlap",
+    "datum": "2026-04-28",
+    "fajl_id": "ules-bizottsagi_jkv-1e5f6f7d4205",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-1e5f6f7d4205",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-04",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/4.%20%C3%81prilis/KJKB/2026-04-28_KJKB%20ules_jkv%20melleklet_55_2b_FMC%20munkaterv%20fedlap.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJKB_rk), 2025-11-19 – KJKB rk ules jkv melleklet 134 1a adventi programok 2025",
+    "datum": "2025-11-19",
+    "fajl_id": "ules-bizottsagi_jkv-1e803c0bb5e0",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-1e803c0bb5e0",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "pályázat",
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB_rk)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-11",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2025/11.%20November/KJKB_rk/2025-11-19_KJKB%20rk%20ules_jkv%20melleklet_134_1a_adventi%20programok_2025.pdf",
     "van_szoveg": true
   },
   {
@@ -88739,6 +89141,127 @@
   },
   {
     "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2026-04-28 – KJKB ules jkv melleklet 55 1b FMC beszamolo fedlap",
+    "datum": "2026-04-28",
+    "fajl_id": "ules-bizottsagi_jkv-2617bea8f3a5",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-2617bea8f3a5",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-04",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/4.%20%C3%81prilis/KJKB/2026-04-28_KJKB%20ules_jkv%20melleklet_55_1b_FMC%20beszamolo%20fedlap.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (PEB), 2025-11-19 – PEB jegyzokonyv NYILT hitelesitett",
+    "datum": "2025-11-19",
+    "fajl_id": "ules-bizottsagi_jkv-273e3a30b30a",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-273e3a30b30a",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (PEB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-11",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2025/11.%20November/PEB/2025-11-19_PEB_jegyzokonyv_NYILT_hitelesitett.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (PEB), 2025-10-29 – PEB jegyzokonyv NYILT hitelesitett",
+    "datum": "2025-10-29",
+    "fajl_id": "ules-bizottsagi_jkv-2b2a4e57ce6f",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-2b2a4e57ce6f",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (PEB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-10",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2025/10.%20Okt%C3%B3ber/PEB/2025-10-29_PEB_jegyzokonyv_NYILT_hitelesitett.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (VVKB), 2026-05-18 – VVKB ules jegyzokonyv nyilt keresheto",
+    "datum": "2026-05-18",
+    "fajl_id": "ules-bizottsagi_jkv-2c51a2eab2d6",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-2c51a2eab2d6",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (VVKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-05",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/5.%20M%C3%A1jus/VVKB/2026-05-18_VVKB%20ules_jegyzokonyv_nyilt_keresheto.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2026-04-28 – KJKB ules jkv melleklet 55 1d FMC beszamolo melleklet kiallitasok",
+    "datum": "2026-04-28",
+    "fajl_id": "ules-bizottsagi_jkv-2d4093e2adf7",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-2d4093e2adf7",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-04",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/4.%20%C3%81prilis/KJKB/2026-04-28_KJKB%20ules_jkv%20melleklet_55_1d_FMC%20beszamolo%20melleklet_kiallitasok.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2026-04-28 – KJKB ules jkv melleklet 59 Gondozasi Kozpont szakmai program",
+    "datum": "2026-04-28",
+    "fajl_id": "ules-bizottsagi_jkv-2e1b9831adcb",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-2e1b9831adcb",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "pályázat",
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-04",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/4.%20%C3%81prilis/KJKB/2026-04-28_KJKB%20ules_jkv%20melleklet_59_Gondozasi%20Kozpont_%20szakmai%20program.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
     "cim": "Bizottság (VVKB), 2026-01-26 – VVKB ules jegyzokonyv melleklet 11 VVKB beszamolo 2025",
     "datum": "2026-01-26",
     "fajl_id": "ules-bizottsagi_jkv-2f9b8b105a9f",
@@ -88759,6 +89282,47 @@
   },
   {
     "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2026-04-28 – KJKB ules jkv melleklet 70 pedagogus tovabbkepzesi intezmenyi program",
+    "datum": "2026-04-28",
+    "fajl_id": "ules-bizottsagi_jkv-2fdb86c168bb",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-2fdb86c168bb",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "pályázat",
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-04",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/4.%20%C3%81prilis/KJKB/2026-04-28_KJKB%20ules_jkv%20melleklet_70_pedagogus%20tovabbkepzesi%20intezmenyi%20program.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2025-10-28 – KJKB ules jegyzokonyv nyilt hitelesitett",
+    "datum": "2025-10-28",
+    "fajl_id": "ules-bizottsagi_jkv-30c009a1c315",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-30c009a1c315",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-10",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2025/10.%20Okt%C3%B3ber/KJKB/2025-10-28_KJKB%20ules_jegyzokonyv_nyilt_hitelesitett.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
     "cim": "Bizottság (KJKB), 2026-02-24 – KJKB ules jkv melleklet 20 KULT Kft munkaterv 2026 alairt kivonva",
     "datum": "2026-02-24",
     "fajl_id": "ules-bizottsagi_jkv-3212c9aa3e2c",
@@ -88775,6 +89339,46 @@
     "tipus": "ulesanyag",
     "ules_honap": "2026-02",
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/2.%20Febru%C3%A1r/KJKB/2026-02-24_KJKB%20ules_jkv%20melleklet_20_KULT%20Kft%20munkaterv_2026_alairt_kivonva.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2025-11-18 – KJKB ules jegyzokonyv nyilt keresheto",
+    "datum": "2025-11-18",
+    "fajl_id": "ules-bizottsagi_jkv-32fcfe4b9fef",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-32fcfe4b9fef",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-11",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2025/11.%20November/KJKB/2025-11-18_KJKB%20ules_jegyzokonyv_nyilt_keresheto.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2026-04-28 – KJKB ules jkv melleklet 71 Talentum palyazati kiiras",
+    "datum": "2026-04-28",
+    "fajl_id": "ules-bizottsagi_jkv-33b268baa204",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-33b268baa204",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-04",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/4.%20%C3%81prilis/KJKB/2026-04-28_KJKB%20ules_jkv%20melleklet_71_Talentum_palyazati%20kiiras.pdf",
     "van_szoveg": true
   },
   {
@@ -88800,6 +89404,26 @@
   },
   {
     "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2026-04-28 – KJKB ules jkv melleklet 55 1a FMC beszamolo online feltoltes",
+    "datum": "2026-04-28",
+    "fajl_id": "ules-bizottsagi_jkv-346d5afe4df9",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-346d5afe4df9",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-04",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/4.%20%C3%81prilis/KJKB/2026-04-28_KJKB%20ules_jkv%20melleklet_55_1a_FMC%20beszamolo_online%20feltoltes.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
     "cim": "Bizottság (KJKB), 2026-02-24 – KJKB ules jegyzokonyv nyilt keresheto",
     "datum": "2026-02-24",
     "fajl_id": "ules-bizottsagi_jkv-3702b8cc5472",
@@ -88820,6 +89444,67 @@
   },
   {
     "belso_ut": "",
+    "cim": "Bizottság (KJKB_rk), 2025-11-19 – KJKB rk ules jkv melleklet 135 szilveszteri programterv",
+    "datum": "2025-11-19",
+    "fajl_id": "ules-bizottsagi_jkv-379bb13c272a",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-379bb13c272a",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "pályázat",
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB_rk)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-11",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2025/11.%20November/KJKB_rk/2025-11-19_KJKB%20rk%20ules_jkv%20melleklet_135_szilveszteri%20programterv.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2026-09-22 – KJKB ules jkv melleklet 113 bolcsodei munkaterv 2026 2027 kivonva",
+    "datum": "2026-09-22",
+    "fajl_id": "ules-bizottsagi_jkv-37e2b7bb9ef5",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-37e2b7bb9ef5",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-09",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/9.%20Szeptember/KJKB/2026-09-22_KJKB%20ules_jkv%20melleklet_113_bolcsodei%20munkaterv_%202026%202027_kivonva.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (PEB), 2026-03-25 – PEB jegyzokonyv NYILT hitelesitett",
+    "datum": "2026-03-25",
+    "fajl_id": "ules-bizottsagi_jkv-37e455cfdca7",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-37e455cfdca7",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (PEB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-03",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/3.%20M%C3%A1rcius/PEB/2026-03-25_PEB_jegyzokonyv_NYILT_hitelesitett.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
     "cim": "Bizottság (KJKB), 2026-02-24 – KJKB ules jkv melleklet 24 TDM 2026 evi munkaterv",
     "datum": "2026-02-24",
     "fajl_id": "ules-bizottsagi_jkv-3818007802c6",
@@ -88836,6 +89521,26 @@
     "tipus": "ulesanyag",
     "ules_honap": "2026-02",
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/2.%20Febru%C3%A1r/KJKB/2026-02-24_KJKB%20ules_jkv%20melleklet_24_TDM_2026%20evi%20munkaterv.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (VVKB), 2025-03-24 – VVKB ules jegyzokonyv nyilt keresheto",
+    "datum": "2025-03-24",
+    "fajl_id": "ules-bizottsagi_jkv-3a61e6430119",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-3a61e6430119",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (VVKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-03",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2025/3.%20M%C3%A1rcius/VVKB/2025-03-24_VVKB%20ules_jegyzokonyv_nyilt_keresheto.pdf",
     "van_szoveg": true
   },
   {
@@ -88880,6 +89585,67 @@
   },
   {
     "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2026-04-28 – KJKB ules jkv melleklet 65 Gyermeknap programterv",
+    "datum": "2026-04-28",
+    "fajl_id": "ules-bizottsagi_jkv-400c4c947e13",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-400c4c947e13",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "pályázat",
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-04",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/4.%20%C3%81prilis/KJKB/2026-04-28_KJKB%20ules_jkv%20melleklet_65_Gyermeknap_programterv.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (PEB), 2026-07-28 – PEB rk ules jegyzokonyv nyilt keresheto",
+    "datum": "2026-07-28",
+    "fajl_id": "ules-bizottsagi_jkv-4311b43792d2",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-4311b43792d2",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (PEB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-07",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/7.%20J%C3%BAlius/PEB/2026-07-28_PEB%20rk%20ules_jegyzokonyv_nyilt_keresheto.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2026-09-22 – KJKB ules jkv melleklet 118 1b szervezeti abra",
+    "datum": "2026-09-22",
+    "fajl_id": "ules-bizottsagi_jkv-4506b621f028",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-4506b621f028",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-09",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/9.%20Szeptember/KJKB/2026-09-22_KJKB%20ules_jkv%20melleklet_118_1b_szervezeti%20abra.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
     "cim": "Bizottság (KJKB), 2026-01-27 – KJKB ules jegyzokonyv melleklet 12 KJKB munkaterv 2026",
     "datum": "2026-01-27",
     "fajl_id": "ules-bizottsagi_jkv-452d16f05511",
@@ -88896,6 +89662,66 @@
     "tipus": "ulesanyag",
     "ules_honap": "2026-01",
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/1.%20Janu%C3%A1r/KJKB/2026-01-27_KJKB%20ules_jegyzokonyv%20melleklet_12_KJKB_munkaterv_2026.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (PEB-KJKB), 2026-05-19 – PEB KJKB egyuttes ules jkv melleklet KJKB 98 2 kozhaszn jelentes alairt",
+    "datum": "2026-05-19",
+    "fajl_id": "ules-bizottsagi_jkv-452eee0ce20f",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-452eee0ce20f",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (PEB-KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-05",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/5.%20M%C3%A1jus/PEB-KJKB/2026-05-19_PEB_KJKB_egyuttes%20ules_jkv_melleklet_KJKB%2098_2_kozhaszn%20jelentes_alairt.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2025-12-09 – KJKB ules jegyzokonyv nyilt hitelesitett",
+    "datum": "2025-12-09",
+    "fajl_id": "ules-bizottsagi_jkv-45ceebb47997",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-45ceebb47997",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-12",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2025/12.%20December/KJKB/2025-12-09_KJKB%20ules_jegyzokonyv_nyilt_hitelesitett.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2026-09-22 – KJKB ules jkv melleklet 127 Dunakanyar SE beszamolo kivonva",
+    "datum": "2026-09-22",
+    "fajl_id": "ules-bizottsagi_jkv-47162f71aa4c",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-47162f71aa4c",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-09",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/9.%20Szeptember/KJKB/2026-09-22_KJKB%20ules_jkv%20melleklet_127_Dunakanyar%20SE_beszamolo_kivonva.pdf",
     "van_szoveg": true
   },
   {
@@ -88920,6 +89746,46 @@
   },
   {
     "belso_ut": "",
+    "cim": "Bizottság (PEB), 2026-08-26 – rk PEB jegyzokonyv HITELESITETT",
+    "datum": "2026-08-26",
+    "fajl_id": "ules-bizottsagi_jkv-4973cdb59455",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-4973cdb59455",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (PEB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-08",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/8.%20Augusztus/PEB/2026-08-26_rk_PEB_jegyzokonyv_HITELESITETT.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJKB_rk), 2025-11-19 – KJKB rk ules jkv melleklet 133 FMC kiállitasok 2026",
+    "datum": "2025-11-19",
+    "fajl_id": "ules-bizottsagi_jkv-4a5d3eb3fef1",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-4a5d3eb3fef1",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB_rk)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-11",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2025/11.%20November/KJKB_rk/2025-11-19_KJKB%20rk%20ules_jkv%20melleklet_133_FMC%20ki%C3%A1llitasok_2026.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
     "cim": "Bizottság (PEB), 2026-01-28 – PEB jegyzokonyv NYILT hitelesitett",
     "datum": "2026-01-28",
     "fajl_id": "ules-bizottsagi_jkv-4ac1ebd0a960",
@@ -88936,6 +89802,46 @@
     "tipus": "ulesanyag",
     "ules_honap": "2026-01",
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/1.%20Janu%C3%A1r/PEB/2026-01-28_PEB_jegyzokonyv_NYILT_hitelesitett.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2025-10-28 – KJKB ules jkv melleklet 122 HBPMK SzMSz",
+    "datum": "2025-10-28",
+    "fajl_id": "ules-bizottsagi_jkv-4b08e361e886",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-4b08e361e886",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-10",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2025/10.%20Okt%C3%B3ber/KJKB/2025-10-28_KJKB%20ules_jkv%20melleklet_122_HBPMK%20SzMSz.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (VVKB), 2025-11-17 – VVKB ules jegyzokonyv nyilt keresheto",
+    "datum": "2025-11-17",
+    "fajl_id": "ules-bizottsagi_jkv-4c5e07016706",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-4c5e07016706",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (VVKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-11",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2025/11.%20November/VVKB/2025-11-17_VVKB%20ules_jegyzokonyv_nyilt_keresheto.pdf",
     "van_szoveg": true
   },
   {
@@ -88960,6 +89866,147 @@
   },
   {
     "belso_ut": "",
+    "cim": "Bizottság (PEB), 2026-04-29 – PEB jegyzokonyv NYILT.hitelesitett",
+    "datum": "2026-04-29",
+    "fajl_id": "ules-bizottsagi_jkv-4c951e9a14f0",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-4c951e9a14f0",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (PEB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-04",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/4.%20%C3%81prilis/PEB/2026-04-29_PEB_jegyzokonyv_NYILT.hitelesitett.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2025-12-09 – KJKB ules jegyzokonyv melleklet 139 ujevi koncert programterv",
+    "datum": "2025-12-09",
+    "fajl_id": "ules-bizottsagi_jkv-4cdbf41977e9",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-4cdbf41977e9",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "pályázat",
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-12",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2025/12.%20December/KJKB/2025-12-09_KJKB%20ules_jegyzokonyv%20melleklet_139_ujevi%20koncert_programterv.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2026-04-28 – KJKB ules jkv melleklet 56 1a fedlap",
+    "datum": "2026-04-28",
+    "fajl_id": "ules-bizottsagi_jkv-4e4eba6a9905",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-4e4eba6a9905",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-04",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/4.%20%C3%81prilis/KJKB/2026-04-28_KJKB%20ules_jkv%20melleklet_56_1a_fedlap.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (VVKB), 2025-02-24 – VVKB ules jegyzokonyv nyilt hitelesitett",
+    "datum": "2025-02-24",
+    "fajl_id": "ules-bizottsagi_jkv-4ef5dee30030",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-4ef5dee30030",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (VVKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-02",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2025/2.%20Febru%C3%A1r/VVKB/2025-02-24_VVKB%20ules_jegyzokonyv_nyilt_hitelesitett.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (PEB), 2026-04-29 – PEB jegyzokonyv NYILT.keresheto",
+    "datum": "2026-04-29",
+    "fajl_id": "ules-bizottsagi_jkv-5008e4405524",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-5008e4405524",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (PEB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-04",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/4.%20%C3%81prilis/PEB/2026-04-29_PEB_jegyzokonyv_NYILT.keresheto.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (PEB-KJKB), 2026-05-19 – PEB KJKB egyuttes ules jkv melleklet KJKB 98 3 konyvvizsgaloi jelentes",
+    "datum": "2026-05-19",
+    "fajl_id": "ules-bizottsagi_jkv-50fb06cffec2",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-50fb06cffec2",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (PEB-KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-05",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/5.%20M%C3%A1jus/PEB-KJKB/2026-05-19_PEB_KJKB_egyuttes%20ules_jkv_melleklet_KJKB%2098_3_konyvvizsgaloi%20jelentes.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2026-09-22 – KJKB ules jkv melleklet 121 kulugyi beszam",
+    "datum": "2026-09-22",
+    "fajl_id": "ules-bizottsagi_jkv-5256a6b626ba",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-5256a6b626ba",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-09",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/9.%20Szeptember/KJKB/2026-09-22_KJKB%20ules_jkv%20melleklet_121_kulugyi%20beszam.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
     "cim": "Bizottság (VVKB_rk), 2026-01-22 – VVKB rk ules jegyzokonyv nyilt hitelesitett",
     "datum": "2026-01-22",
     "fajl_id": "ules-bizottsagi_jkv-53b6d37b8e7b",
@@ -88976,6 +90023,146 @@
     "tipus": "ulesanyag",
     "ules_honap": "2026-01",
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/1.%20Janu%C3%A1r/VVKB_rk/2026-01-22_VVKB%20rk%20ules_jegyzokonyv_nyilt_hitelesitett.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (VVKB), 2026-02-23 – VVKB ules jegyzokonyv nyilt keresheto",
+    "datum": "2026-02-23",
+    "fajl_id": "ules-bizottsagi_jkv-59cf191ffef4",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-59cf191ffef4",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (VVKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-02",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/2.%20Febru%C3%A1r/VVKB/2026-02-23_VVKB%20ules_jegyzokonyv_nyilt_keresheto.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (PEB), 2025-03-26 – PEB jegyzokonyv nyilt keresheto",
+    "datum": "2025-03-26",
+    "fajl_id": "ules-bizottsagi_jkv-5af36ef57e6d",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-5af36ef57e6d",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (PEB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-03",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2025/3.%20M%C3%A1rcius/PEB/2025-03-26_PEB_jegyzokonyv_nyilt_keresheto.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (VVKB_rk), 2026-03-26 – VVKB rk ules jegyzokonyv nyilt hitelesitett",
+    "datum": "2026-03-26",
+    "fajl_id": "ules-bizottsagi_jkv-5dfef82068b9",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-5dfef82068b9",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (VVKB_rk)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-03",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/3.%20M%C3%A1rcius/VVKB_rk/2026-03-26_VVKB%20rk%20ules_jegyzokonyv_nyilt_hitelesitett.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2026-04-28 – KJKB ules jkv melleklet 55 1g intezmenyi strategia kivonva",
+    "datum": "2026-04-28",
+    "fajl_id": "ules-bizottsagi_jkv-5e8b33dcc9e5",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-5e8b33dcc9e5",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-04",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/4.%20%C3%81prilis/KJKB/2026-04-28_KJKB%20ules_jkv%20melleklet_55_1g_intezmenyi%20strategia_kivonva.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (PEB), 2026-02-25 – PEB jegyzokonyv NYILT keresheto",
+    "datum": "2026-02-25",
+    "fajl_id": "ules-bizottsagi_jkv-6098f54bc9ed",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-6098f54bc9ed",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (PEB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-02",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/2.%20Febru%C3%A1r/PEB/2026-02-25_PEB_jegyzokonyv_NYILT_keresheto.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2026-03-24 – KJKB ules jegyzokonyv nyilt keresheto",
+    "datum": "2026-03-24",
+    "fajl_id": "ules-bizottsagi_jkv-6300e9d1a727",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-6300e9d1a727",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-03",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/3.%20M%C3%A1rcius/KJKB/2026-03-24_KJKB%20ules_jegyzokonyv_nyilt_keresheto.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2026-04-28 – KJKB ules jkv melleklet 54 1 konyvtar beszamolo",
+    "datum": "2026-04-28",
+    "fajl_id": "ules-bizottsagi_jkv-643df65e43d8",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-643df65e43d8",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-04",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/4.%20%C3%81prilis/KJKB/2026-04-28_KJKB%20ules_jkv%20melleklet_54_1_konyvtar_beszamolo.pdf",
     "van_szoveg": true
   },
   {
@@ -89000,6 +90187,66 @@
   },
   {
     "belso_ut": "",
+    "cim": "Bizottság (PEB), 2025-11-19 – PEB jegyzokonyv NYILT keresheto",
+    "datum": "2025-11-19",
+    "fajl_id": "ules-bizottsagi_jkv-6620e3457627",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-6620e3457627",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (PEB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-11",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2025/11.%20November/PEB/2025-11-19_PEB_jegyzokonyv_NYILT_keresheto.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (PEB_VVKB_KJKB), 2026-02-11 – PEB VVKB KJKB egyuttes ules jegyzokonyv nyilt hitelesitett",
+    "datum": "2026-02-11",
+    "fajl_id": "ules-bizottsagi_jkv-66c9a33940c6",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-66c9a33940c6",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (PEB_VVKB_KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-02",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/2.%20Febru%C3%A1r/PEB_VVKB_KJKB/2026-02-11_PEB_VVKB_KJKB_egyuttes%20ules_jegyzokonyv_nyilt_hitelesitett.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (PEB-KJKB_Együttes_Ülés), 2026-06-23 – PEB KJKB egyuttes ules jegyzokonyv nyilt keresheto",
+    "datum": "2026-06-23",
+    "fajl_id": "ules-bizottsagi_jkv-698f37b75bd2",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-698f37b75bd2",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (PEB-KJKB_Együttes_Ülés)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-06",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/6.%20J%C3%BAnius/PEB-KJKB_Egy%C3%BCttes_%C3%9Cl%C3%A9s/2026-06-23_PEB%20KJKB%20egyuttes%20ules_jegyzokonyv_nyilt_keresheto.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
     "cim": "Bizottság (KJKB), 2026-01-27 – KJKB ules jegyzokonyv nyilt hitelesitett",
     "datum": "2026-01-27",
     "fajl_id": "ules-bizottsagi_jkv-6ad8512978ee",
@@ -89016,6 +90263,167 @@
     "tipus": "ulesanyag",
     "ules_honap": "2026-01",
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/1.%20Janu%C3%A1r/KJKB/2026-01-27_KJKB%20ules_jegyzokonyv_nyilt_hitelesitett.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (PEB), 2026-08 – 2026 aug 26 PEB rk ules jegyzokonyv KERESHETO",
+    "datum": "",
+    "fajl_id": "ules-bizottsagi_jkv-6f639c477649",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-6f639c477649",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (PEB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-08",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/8.%20Augusztus/PEB/2026%20aug%2026_PEB%20rk%20ules_jegyzokonyv_KERESHETO.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJK), 2025-01-28 – KJK jegyzokonyv nyilt keresheto",
+    "datum": "2025-01-28",
+    "fajl_id": "ules-bizottsagi_jkv-70c0cbe9cc30",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-70c0cbe9cc30",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJK)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-01",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2025/1.%20Janu%C3%A1r/KJK/2025-01-28_KJK_jegyzokonyv_nyilt_keresheto.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (VVKB), 2025-01-27 – VVKB ules jegyzokonyv melleklet 8 VVKB munkaterv 2025",
+    "datum": "2025-01-27",
+    "fajl_id": "ules-bizottsagi_jkv-70f574dee960",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-70f574dee960",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (VVKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-01",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2025/1.%20Janu%C3%A1r/VVKB/2025-01-27_VVKB%20ules_jegyzokonyv%20melleklet_8_VVKB%20munkaterv_2025.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2026-04-28 – KJKB ules jegyzokonyv nyilt keresheto",
+    "datum": "2026-04-28",
+    "fajl_id": "ules-bizottsagi_jkv-712712dd9ad4",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-712712dd9ad4",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-04",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/4.%20%C3%81prilis/KJKB/2026-04-28_KJKB%20ules_jegyzokonyv_nyilt_keresheto.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2026-04-28 – KJKB ules jkv melleklet 55 2c FMC munkaterv",
+    "datum": "2026-04-28",
+    "fajl_id": "ules-bizottsagi_jkv-75f792b61d3c",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-75f792b61d3c",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-04",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/4.%20%C3%81prilis/KJKB/2026-04-28_KJKB%20ules_jkv%20melleklet_55_2c_FMC%20munkaterv.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (PEB-KJKB), 2026-05-19 – PEB KJKB egyuttes ules jkv melleklet KJKB 98 4 2026 evi programok",
+    "datum": "2026-05-19",
+    "fajl_id": "ules-bizottsagi_jkv-7656db352a15",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-7656db352a15",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "pályázat",
+      "ülés"
+    ],
+    "testulet": "Bizottság (PEB-KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-05",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/5.%20M%C3%A1jus/PEB-KJKB/2026-05-19_PEB_KJKB_egyuttes%20ules_jkv_melleklet_KJKB%2098_4_2026%20evi%20programok.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJK), 2025-02-25 – KJK jegyzokonyv nyilt",
+    "datum": "2025-02-25",
+    "fajl_id": "ules-bizottsagi_jkv-769208288ffe",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-769208288ffe",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJK)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-02",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2025/2.%20Febru%C3%A1r/KJK/2025-02-25_KJK_jegyzokonyv_nyilt.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (VVKB), 2026-04-27 – VVKB ules jkv melleklet 49 tuzvedelmi beszamolo",
+    "datum": "2026-04-27",
+    "fajl_id": "ules-bizottsagi_jkv-76b0e9c25fc8",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-76b0e9c25fc8",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (VVKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-04",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/4.%20%C3%81prilis/VVKB/2026-04-27_VVKB%20ules_jkv%20melleklet_49_tuzvedelmi%20beszamolo.pdf",
     "van_szoveg": true
   },
   {
@@ -89040,6 +90448,146 @@
   },
   {
     "belso_ut": "",
+    "cim": "Bizottság (VVKB), 2026-04-27 – VVKB ules jegyzokonyv nyilt keresheto",
+    "datum": "2026-04-27",
+    "fajl_id": "ules-bizottsagi_jkv-78b12a51cd49",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-78b12a51cd49",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (VVKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-04",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/4.%20%C3%81prilis/VVKB/2026-04-27_VVKB%20ules_jegyzokonyv_nyilt_keresheto.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (VVKB), 2026-09-21 – VVKB ules jegyzokonyv nyilt hitelesitett",
+    "datum": "2026-09-21",
+    "fajl_id": "ules-bizottsagi_jkv-793706d8086e",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-793706d8086e",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (VVKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-09",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/9.%20Szeptember/VVKB/2026-09-21_VVKB%20ules_jegyzokonyv_nyilt_hitelesitett.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2026-09-22 – KJKB ules jegyzokonyv nyilt keresheto",
+    "datum": "2026-09-22",
+    "fajl_id": "ules-bizottsagi_jkv-7972800830a8",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-7972800830a8",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-09",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/9.%20Szeptember/KJKB/2026-09-22_KJKB%20ules_jegyzokonyv_nyilt_keresheto.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (PEB), 2025-12-10 – PEB jegyzokonyv NYILT keresheto",
+    "datum": "2025-12-10",
+    "fajl_id": "ules-bizottsagi_jkv-7b6d84524954",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-7b6d84524954",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (PEB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-12",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2025/12.%20December/PEB/2025-12-10_PEB_jegyzokonyv_NYILT_keresheto.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2026-04-28 – KJKB ules jkv melleklet 54 3 konyvtar mutatok",
+    "datum": "2026-04-28",
+    "fajl_id": "ules-bizottsagi_jkv-7c7990ea994e",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-7c7990ea994e",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-04",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/4.%20%C3%81prilis/KJKB/2026-04-28_KJKB%20ules_jkv%20melleklet_54_3_konyvtar_mutatok.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (VVKB), 2025-03-24 – VVKB ules jegyzokonyv nyilt hitelesitett",
+    "datum": "2025-03-24",
+    "fajl_id": "ules-bizottsagi_jkv-7dfaf2740f2d",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-7dfaf2740f2d",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (VVKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-03",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2025/3.%20M%C3%A1rcius/VVKB/2025-03-24_VVKB_ules_jegyzokonyv_nyilt_hitelesitett.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (PEB), 2026-03-25 – PEB jegyzokonyv NYILT keresheto",
+    "datum": "2026-03-25",
+    "fajl_id": "ules-bizottsagi_jkv-8019c8efd7db",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-8019c8efd7db",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (PEB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-03",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/3.%20M%C3%A1rcius/PEB/2026-03-25_PEB_jegyzokonyv_NYILT_keresheto.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
     "cim": "Bizottság (KJKB), 2026-02-24 – KJKB ules jkv melleklet 25 2 beszam Muzeumok Ejszakaja 2025",
     "datum": "2026-02-24",
     "fajl_id": "ules-bizottsagi_jkv-80b39cbc70b2",
@@ -89056,6 +90604,26 @@
     "tipus": "ulesanyag",
     "ules_honap": "2026-02",
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/2.%20Febru%C3%A1r/KJKB/2026-02-24_KJKB%20ules_jkv%20melleklet_25_2_beszam_Muzeumok%20Ejszakaja_2025.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2025-12-09 – KJKB ules jegyzokonyv melleklet 138 KULT Kft munkaterv 2026",
+    "datum": "2025-12-09",
+    "fajl_id": "ules-bizottsagi_jkv-814e59146f2f",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-814e59146f2f",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-12",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2025/12.%20December/KJKB/2025-12-09_KJKB%20ules_jegyzokonyv%20melleklet_138_KULT%20Kft_munkaterv_2026.pdf",
     "van_szoveg": true
   },
   {
@@ -89080,6 +90648,166 @@
   },
   {
     "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2026-04-28 – KJKB ules jkv melleklet 55 1f muzeumi kuldetesnyilatkozat",
+    "datum": "2026-04-28",
+    "fajl_id": "ules-bizottsagi_jkv-8279bdcbba2f",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-8279bdcbba2f",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-04",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/4.%20%C3%81prilis/KJKB/2026-04-28_KJKB%20ules_jkv%20melleklet_55_1f_muzeumi%20kuldetesnyilatkozat.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2025-12-09 – KJKB ules jegyzokonyv nyilt keresheto",
+    "datum": "2025-12-09",
+    "fajl_id": "ules-bizottsagi_jkv-85b30d083e30",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-85b30d083e30",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-12",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2025/12.%20December/KJKB/2025-12-09_KJKB%20ules_jegyzokonyv_nyilt_keresheto.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2025-10-28 – KJKB ules jkv melleklet 126 Dunakanyar SE beszamolo",
+    "datum": "2025-10-28",
+    "fajl_id": "ules-bizottsagi_jkv-8889b375f3ce",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-8889b375f3ce",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-10",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2025/10.%20Okt%C3%B3ber/KJKB/2025-10-28_KJKB%20ules_jkv%20melleklet_126_Dunakanyar%20SE_beszamolo.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (VVKB), 2025-11-17 – VVKB ules jegyzokonyv nyilt hitelesitett",
+    "datum": "2025-11-17",
+    "fajl_id": "ules-bizottsagi_jkv-888b58d5301d",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-888b58d5301d",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (VVKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-11",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2025/11.%20November/VVKB/2025-11-17_VVKB%20ules_jegyzokonyv_nyilt_hitelesitett.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2026-04-28 – KJKB ules jkv melleklet 54 2 konyvtar munkaterv",
+    "datum": "2026-04-28",
+    "fajl_id": "ules-bizottsagi_jkv-8eaeb3963bc8",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-8eaeb3963bc8",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-04",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/4.%20%C3%81prilis/KJKB/2026-04-28_KJKB%20ules_jkv%20melleklet_54_2_konyvtar_munkaterv.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2026-04-28 – KJKB ules jkv melleklet 55 1e tudomanyos tevekenyseg",
+    "datum": "2026-04-28",
+    "fajl_id": "ules-bizottsagi_jkv-904d423fb7b8",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-904d423fb7b8",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-04",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/4.%20%C3%81prilis/KJKB/2026-04-28_KJKB%20ules_jkv%20melleklet_55_1e_tudomanyos%20tevekenyseg.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2026-04-28 – KJKB ules jkv melleklet 58 Gondozasi Kozpont 2025 evi beszam",
+    "datum": "2026-04-28",
+    "fajl_id": "ules-bizottsagi_jkv-91f75f579b69",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-91f75f579b69",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-04",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/4.%20%C3%81prilis/KJKB/2026-04-28_KJKB%20ules_jkv%20melleklet_58_Gondozasi%20Kozpont_2025%20evi%20beszam.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (PEB), 2025-03-26 – PEB jegyzokonyv nyilt hitelesitett",
+    "datum": "2025-03-26",
+    "fajl_id": "ules-bizottsagi_jkv-94ccf5656099",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-94ccf5656099",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (PEB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-03",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2025/3.%20M%C3%A1rcius/PEB/2025-03-26_PEB_jegyzokonyv_nyilt_hitelesitett.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
     "cim": "Bizottság (KJKB), 2026-01-27 – KJKB ules jegyzokonyv melleklet 6 kulugyi terv 2026",
     "datum": "2026-01-27",
     "fajl_id": "ules-bizottsagi_jkv-96037a1c58fa",
@@ -89100,6 +90828,26 @@
   },
   {
     "belso_ut": "",
+    "cim": "Bizottság (VVKB_rk), 2026-03-26 – VVKB rk ules jegyzokonyv nyilt keresheto",
+    "datum": "2026-03-26",
+    "fajl_id": "ules-bizottsagi_jkv-9b9682c586ec",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-9b9682c586ec",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (VVKB_rk)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-03",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/3.%20M%C3%A1rcius/VVKB_rk/2026-03-26_VVKB%20rk%20ules_jegyzokonyv_nyilt_keresheto.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
     "cim": "Bizottság (VVKB), 2026-11-23 – VVKB ules jegyzokonyv nyilt hitelesitett",
     "datum": "2026-11-23",
     "fajl_id": "ules-bizottsagi_jkv-9cb976842a71",
@@ -89116,6 +90864,107 @@
     "tipus": "ulesanyag",
     "ules_honap": "2026-11",
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/11.%20November/VVKB/2026-11-23_VVKB%20ules_jegyzokonyv_nyilt_hitelesitett.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (PEB-KJKB_Együttes_Ülés), 2026-06-23 – PEB KJKB egyuttes ules jkv melleklet KJKB 111 SZEN 2026 programja",
+    "datum": "2026-06-23",
+    "fajl_id": "ules-bizottsagi_jkv-9df50c1c7e26",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-9df50c1c7e26",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "pályázat",
+      "ülés"
+    ],
+    "testulet": "Bizottság (PEB-KJKB_Együttes_Ülés)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-06",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/6.%20J%C3%BAnius/PEB-KJKB_Egy%C3%BCttes_%C3%9Cl%C3%A9s/2026-06-23_PEB%20KJKB%20egyuttes%20ules_jkv%20melleklet_KJKB_111_SZEN_2026_programja.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (VVKB), 2025-01-27 – VVKB ules jegyzokonyv nyilt hitelesitett",
+    "datum": "2025-01-27",
+    "fajl_id": "ules-bizottsagi_jkv-a0324d4fc454",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-a0324d4fc454",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (VVKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-01",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2025/1.%20Janu%C3%A1r/VVKB/2025-01-27_VVKB%20ules_jegyzokonyv_nyilt_hitelesitett.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2026-04-28 – KJKB ules jkv melleklet 55 1c FMC beszamolo",
+    "datum": "2026-04-28",
+    "fajl_id": "ules-bizottsagi_jkv-a093ab869917",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-a093ab869917",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-04",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/4.%20%C3%81prilis/KJKB/2026-04-28_KJKB%20ules_jkv%20melleklet_55_1c_FMC%20beszamolo.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2026-04-28 – KJKB ules jkv melleklet 56 1b gyujtemenyezesi strategia",
+    "datum": "2026-04-28",
+    "fajl_id": "ules-bizottsagi_jkv-a1502a3e14d8",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-a1502a3e14d8",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-04",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/4.%20%C3%81prilis/KJKB/2026-04-28_KJKB%20ules_jkv%20melleklet_56_1b_gyujtemenyezesi%20strategia.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2026-04-28 – KJKB ules jkv melleklet 53 nemzetkozi kapcsolatok",
+    "datum": "2026-04-28",
+    "fajl_id": "ules-bizottsagi_jkv-a2176b05dfec",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-a2176b05dfec",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-04",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/4.%20%C3%81prilis/KJKB/2026-04-28_KJKB%20ules_jkv%20melleklet_53_nemzetkozi%20kapcsolatok.pdf",
     "van_szoveg": true
   },
   {
@@ -89160,6 +91009,88 @@
   },
   {
     "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2026-09-22 – KJKB ules jkv melleklet 125 2026 okt 6 programterv",
+    "datum": "2026-09-22",
+    "fajl_id": "ules-bizottsagi_jkv-a3d0d274b311",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-a3d0d274b311",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "pályázat",
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-09",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/9.%20Szeptember/KJKB/2026-09-22_KJKB%20ules_jkv%20melleklet_125_2026%20okt%206%20programterv.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2026-09-22 – KJKB ules jkv melleklet 115 ovodai munkaterv 2026 2027",
+    "datum": "2026-09-22",
+    "fajl_id": "ules-bizottsagi_jkv-a6e1e8c4181a",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-a6e1e8c4181a",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-09",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/9.%20Szeptember/KJKB/2026-09-22_KJKB%20ules_jkv%20melleklet_115_ovodai%20munkaterv_2026%202027.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2026-04-28 – KJKB ules jkv melleklet 66 Hosok Napja programterv",
+    "datum": "2026-04-28",
+    "fajl_id": "ules-bizottsagi_jkv-a767bb83d502",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-a767bb83d502",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "pályázat",
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-04",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/4.%20%C3%81prilis/KJKB/2026-04-28_KJKB%20ules_jkv%20melleklet_66_Hosok%20Napja_programterv.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJKB_rk), 2025-11-19 – KJKB rk ules jkv hitelesitett",
+    "datum": "2025-11-19",
+    "fajl_id": "ules-bizottsagi_jkv-a8183346079f",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-a8183346079f",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB_rk)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-11",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2025/11.%20November/KJKB_rk/2025-11-19_KJKB%20rk%20ules_jkv_hitelesitett.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
     "cim": "Bizottság (KJKB), 2026-11-24 – KJKB ules jegyzokonyv nyilt keresheto",
     "datum": "2026-11-24",
     "fajl_id": "ules-bizottsagi_jkv-a8a6a81286d9",
@@ -89180,6 +91111,226 @@
   },
   {
     "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2025-12-09 – KJKB ules jegyzokonyv melleklet 140 Magyar Kultura Napja",
+    "datum": "2025-12-09",
+    "fajl_id": "ules-bizottsagi_jkv-a95cdae6ff00",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-a95cdae6ff00",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-12",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2025/12.%20December/KJKB/2025-12-09_KJKB%20ules_jegyzokonyv%20melleklet_140_Magyar%20Kultura%20Napja.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2026-04-28 – KJKB ules jkv melleklet 55 1j allomanyvedelmi terv",
+    "datum": "2026-04-28",
+    "fajl_id": "ules-bizottsagi_jkv-aa0178115f01",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-aa0178115f01",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-04",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/4.%20%C3%81prilis/KJKB/2026-04-28_KJKB%20ules_jkv%20melleklet_55_1j_allomanyvedelmi%20terv.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2026-04-28 – KJKB ules jkv melleklet 55 1i digitalizalasi strategia",
+    "datum": "2026-04-28",
+    "fajl_id": "ules-bizottsagi_jkv-ac9a385c006f",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-ac9a385c006f",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-04",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/4.%20%C3%81prilis/KJKB/2026-04-28_KJKB%20ules_jkv%20melleklet_55_1i_digitalizalasi%20strategia.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJK), 2025-02-25 – KJK jegyzokonyv nyilt melleklettel keresheto",
+    "datum": "2025-02-25",
+    "fajl_id": "ules-bizottsagi_jkv-add1203e21dd",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-add1203e21dd",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJK)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-02",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2025/2.%20Febru%C3%A1r/KJK/2025-02-25_KJK_jegyzokonyv_nyilt_melleklettel_keresheto.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2025-11-18 – KJKB ules jegyzokonyv nyilt hitelesitett",
+    "datum": "2025-11-18",
+    "fajl_id": "ules-bizottsagi_jkv-ae5c700befe4",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-ae5c700befe4",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-11",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2025/11.%20November/KJKB/2025-11-18_KJKB%20ules_jegyzokonyv_nyilt_hitelesitett.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (PEB), 2025-12-10 – PEB jegyzokonyv NYILT hitelesitett",
+    "datum": "2025-12-10",
+    "fajl_id": "ules-bizottsagi_jkv-b0ef109dd471",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-b0ef109dd471",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (PEB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-12",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2025/12.%20December/PEB/2025-12-10_PEB_jegyzokonyv_NYILT_hitelesitett.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2026-09-22 – KJKB ules jegyzokonyv nyilt hitelesitett",
+    "datum": "2026-09-22",
+    "fajl_id": "ules-bizottsagi_jkv-b3921db0ef23",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-b3921db0ef23",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-09",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/9.%20Szeptember/KJKB/2026-09-22_KJKB%20ules_jegyzokonyv_nyilt_hitelesitett.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (VVKB), 2025-02-24 – VVKB ules jegyzokonyv nyilt keresheto",
+    "datum": "2025-02-24",
+    "fajl_id": "ules-bizottsagi_jkv-b4431afdc0c9",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-b4431afdc0c9",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (VVKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-02",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2025/2.%20Febru%C3%A1r/VVKB/2025-02-24_VVKB%20ules_jegyzokonyv_nyilt_keresheto.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (VVKB), 2026-02-23 – VVKB ules jegyzokonyv nyilt hitelesitett",
+    "datum": "2026-02-23",
+    "fajl_id": "ules-bizottsagi_jkv-b5271151ecb0",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-b5271151ecb0",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (VVKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-02",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/2.%20Febru%C3%A1r/VVKB/2026-02-23_VVKB%20ules_jegyzokonyv_nyilt_hitelesitett.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (PEB+VVKB), 2025-04-23 – PEB VVKB ules jegyzokonyv nyilt hitelesitett",
+    "datum": "2025-04-23",
+    "fajl_id": "ules-bizottsagi_jkv-b52eb914d950",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-b52eb914d950",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (PEB+VVKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-04",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2025/4.%20%C3%81prilis/PEB%2BVVKB/2025-04-23_PEB_VVKB%20ules_jegyzokonyv_nyilt_hitelesitett.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (PEB-KJKB), 2026-05-19 – PEB KJKB egyuttes ules jkv nyilt keresheto",
+    "datum": "2026-05-19",
+    "fajl_id": "ules-bizottsagi_jkv-b9a8c4de3f3c",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-b9a8c4de3f3c",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (PEB-KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-05",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/5.%20M%C3%A1jus/PEB-KJKB/2026-05-19_PEB_KJKB_egyuttes%20ules_jkv_nyilt_keresheto.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
     "cim": "Bizottság (KJKB), 2026-01-27 – KJKB ules jegyzokonyv nyilt keresheto",
     "datum": "2026-01-27",
     "fajl_id": "ules-bizottsagi_jkv-bae0414bdbf5",
@@ -89196,6 +91347,186 @@
     "tipus": "ulesanyag",
     "ules_honap": "2026-01",
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/1.%20Janu%C3%A1r/KJKB/2026-01-27_KJKB%20ules_jegyzokonyv_nyilt_keresheto.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (PEB-KJKB), 2026-05-19 – PEB KJKB egyuttes ules jkv nyilt hitelesitett",
+    "datum": "2026-05-19",
+    "fajl_id": "ules-bizottsagi_jkv-bc9a5b4764c7",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-bc9a5b4764c7",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (PEB-KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-05",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/5.%20M%C3%A1jus/PEB-KJKB/2026-05-19_PEB%20KJKB%20egyuttes%20ules_jkv_nyilt_hitelesitett.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJK), 2025-03-25 – KJK jegyzokonyv nyilt melleklettel keresheto",
+    "datum": "2025-03-25",
+    "fajl_id": "ules-bizottsagi_jkv-bcc2af3ff545",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-bcc2af3ff545",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJK)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-03",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2025/3.%20M%C3%A1rcius/KJK/2025-03-25_KJK_jegyzokonyv_nyilt_melleklettel_keresheto.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (PEB), 2025-02-26 – PEB jegyzokonyv nyilt melleklettel hitelesitett",
+    "datum": "2025-02-26",
+    "fajl_id": "ules-bizottsagi_jkv-bf4f3f1f0ab5",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-bf4f3f1f0ab5",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (PEB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-02",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2025/2.%20Febru%C3%A1r/PEB/2025-02-26_PEB_jegyzokonyv_nyilt_melleklettel_hitelesitett.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (VVKB), 2025-01-27 – VVKB ules jegyzokonyv melleklet 7 VVKB beszamolo 2024",
+    "datum": "2025-01-27",
+    "fajl_id": "ules-bizottsagi_jkv-c1533624f006",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-c1533624f006",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (VVKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-01",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2025/1.%20Janu%C3%A1r/VVKB/2025-01-27_VVKB%20ules_jegyzokonyv%20melleklet_7_VVKB%20beszamolo_2024.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (PEB-KJKB_Együttes_Ülés), 2026-06-23 – PEB KJKB egyuttes ules jegyzokonyv nyilt hitelesitett",
+    "datum": "2026-06-23",
+    "fajl_id": "ules-bizottsagi_jkv-c2f934fe6d28",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-c2f934fe6d28",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (PEB-KJKB_Együttes_Ülés)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-06",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/6.%20J%C3%BAnius/PEB-KJKB_Egy%C3%BCttes_%C3%9Cl%C3%A9s/2026-06-23_PEB%20KJKB%20egyuttes%20ules_jegyzokonyv_nyilt_hitelesitett.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (VVKB), 2026-03-23 – VVKB ules jegyzokonyv nyilt keresheto",
+    "datum": "2026-03-23",
+    "fajl_id": "ules-bizottsagi_jkv-c47fe830f949",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-c47fe830f949",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (VVKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-03",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/3.%20M%C3%A1rcius/VVKB/2026-03-23_VVKB%20ules_jegyzokonyv_nyilt_keresheto.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2026-04-28 – KJKB ules jkv melleklet 55 1h gyujtemenygyarapitasi es revizios terv",
+    "datum": "2026-04-28",
+    "fajl_id": "ules-bizottsagi_jkv-c52d9e95c85e",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-c52d9e95c85e",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-04",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/4.%20%C3%81prilis/KJKB/2026-04-28_KJKB%20ules_jkv%20melleklet_55_1h_gyujtemenygyarapitasi%20es%20revizios%20terv.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2025-10-28 – KJKB ules jegyzokonyv nyilt keresheto",
+    "datum": "2025-10-28",
+    "fajl_id": "ules-bizottsagi_jkv-c542783ccf37",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-c542783ccf37",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-10",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2025/10.%20Okt%C3%B3ber/KJKB/2025-10-28_KJKB%20ules_jegyzokonyv_nyilt_keresheto.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJK), 2025-03-25 – KJK jegyzokonyv nyilt melleklettel hitelesitett",
+    "datum": "2025-03-25",
+    "fajl_id": "ules-bizottsagi_jkv-c5a3f9b03d52",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-c5a3f9b03d52",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJK)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-03",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2025/3.%20M%C3%A1rcius/KJK/2025-03-25_KJK_jegyzokonyv_nyilt_melleklettel_hitelesitett.pdf",
     "van_szoveg": true
   },
   {
@@ -89221,6 +91552,27 @@
   },
   {
     "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2026-04-28 – KJKB ules jkv melleklet 64 Majalis programterv",
+    "datum": "2026-04-28",
+    "fajl_id": "ules-bizottsagi_jkv-c6f619b0168c",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-c6f619b0168c",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "pályázat",
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-04",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/4.%20%C3%81prilis/KJKB/2026-04-28_KJKB%20ules_jkv%20melleklet_64_Majalis%20programterv.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
     "cim": "Bizottság (KJKB), 2026-11-24 – KJKB ules jegyzokonyv nyilt hitelesitett",
     "datum": "2026-11-24",
     "fajl_id": "ules-bizottsagi_jkv-c8c787413c5f",
@@ -89241,6 +91593,46 @@
   },
   {
     "belso_ut": "",
+    "cim": "Bizottság (PEB), 2025-10-29 – PEB jegyzokonyv NYILT keresheto",
+    "datum": "2025-10-29",
+    "fajl_id": "ules-bizottsagi_jkv-cb614e31ef7e",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-cb614e31ef7e",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (PEB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-10",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2025/10.%20Okt%C3%B3ber/PEB/2025-10-29_PEB_jegyzokonyv_NYILT_keresheto.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (PEB), 2026-09-23 – PEB jegyzokonyv NYILT keresheto",
+    "datum": "2026-09-23",
+    "fajl_id": "ules-bizottsagi_jkv-ccb0e9ce0fd7",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-ccb0e9ce0fd7",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (PEB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-09",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/9.%20Szeptember/PEB/2026-09-23_PEB_jegyzokonyv_NYILT_keresheto.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
     "cim": "Bizottság (VVKB), 2026-10-26 – VVKB ules jegyzokonyv nyilt keresheto",
     "datum": "2026-10-26",
     "fajl_id": "ules-bizottsagi_jkv-cd3a735a7215",
@@ -89257,6 +91649,87 @@
     "tipus": "ulesanyag",
     "ules_honap": "2026-10",
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/10.%20Okt%C3%B3ber/VVKB/2026-10-26_VVKB%20ules_jegyzokonyv_nyilt_keresheto.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (VVKB), 2026-06-22 – VVKB ules jegyzokonyv nyilt keresheto",
+    "datum": "2026-06-22",
+    "fajl_id": "ules-bizottsagi_jkv-d009db29ab9e",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-d009db29ab9e",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (VVKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-06",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/6.%20J%C3%BAnius/VVKB/2026-06-22_VVKB%20ules_jegyzokonyv_nyilt_keresheto.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJK), 2025-01-28 – KJK jegyzokonyv nyilt hitelesitett",
+    "datum": "2025-01-28",
+    "fajl_id": "ules-bizottsagi_jkv-d0114747fab9",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-d0114747fab9",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJK)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-01",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2025/1.%20Janu%C3%A1r/KJK/2025-01-28_KJK_jegyzokonyv_nyilt_hitelesitett.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2026-04-28 – KJKB ules jkv melleklet 67 Nemzeti Osszetartazas Napja programterv",
+    "datum": "2026-04-28",
+    "fajl_id": "ules-bizottsagi_jkv-d1207b49802f",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-d1207b49802f",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "pályázat",
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-04",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/4.%20%C3%81prilis/KJKB/2026-04-28_KJKB%20ules_jkv%20melleklet_67_Nemzeti%20Osszetartazas%20Napja_programterv.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (VVKB), 2026-03-23 – VVKB ules jegyzokonyv nyilt hitelesitett",
+    "datum": "2026-03-23",
+    "fajl_id": "ules-bizottsagi_jkv-d22ffed9dc6c",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-d22ffed9dc6c",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (VVKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-03",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/3.%20M%C3%A1rcius/VVKB/2026-03-23_VVKB%20ules_jegyzokonyv_nyilt_hitelesitett.pdf",
     "van_szoveg": true
   },
   {
@@ -89321,6 +91794,46 @@
   },
   {
     "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2026-04-28 – KJKB ules jegyzokonyv nyilt hitelesitett",
+    "datum": "2026-04-28",
+    "fajl_id": "ules-bizottsagi_jkv-d6824e68fc4d",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-d6824e68fc4d",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-04",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/4.%20%C3%81prilis/KJKB/2026-04-28_KJKB%20ules_jegyzokonyv_nyilt_hitelesitett.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (PEB), 2025-01-29 – PEB jegyzokonyv nyilt keresheto",
+    "datum": "2025-01-29",
+    "fajl_id": "ules-bizottsagi_jkv-d6a25f16d59a",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-d6a25f16d59a",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (PEB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-01",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2025/1.%20Janu%C3%A1r/PEB/2025-01_29_PEB_jegyzokonyv_nyilt_keresheto.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
     "cim": "Bizottság (KJKB), 2026-02-24 – KJKB ules jkv melleklet 22 TDM 2025 evi szakmai beszam",
     "datum": "2026-02-24",
     "fajl_id": "ules-bizottsagi_jkv-d78fea094094",
@@ -89357,6 +91870,47 @@
     "tipus": "ulesanyag",
     "ules_honap": "2026-10",
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/10.%20Okt%C3%B3ber/PEB/2026-10-28_PEB_jegyzokonyv_nyilt_hitelesitett.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2026-04-28 – KJKB ules jkv melleklet 54 4 KIM velemeny",
+    "datum": "2026-04-28",
+    "fajl_id": "ules-bizottsagi_jkv-d824b177c9ef",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-d824b177c9ef",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-04",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/4.%20%C3%81prilis/KJKB/2026-04-28_KJKB%20ules_jkv%20melleklet_54_4_KIM%20velemeny.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2026-03-24 – KJKB ules jegyzokonyv melleklet 51 jo tanulo jo sportolo 2026",
+    "datum": "2026-03-24",
+    "fajl_id": "ules-bizottsagi_jkv-dfa151929c4b",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-dfa151929c4b",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "sport",
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-03",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/3.%20M%C3%A1rcius/KJKB/2026-03-24_KJKB%20ules_jegyzokonyv%20melleklet_51_jo_tanulo_jo_sportolo_2026.pdf",
     "van_szoveg": true
   },
   {
@@ -89421,6 +91975,26 @@
   },
   {
     "belso_ut": "",
+    "cim": "Bizottság (KJK), 2025-02-25 – KJK jegyzokonyv nyilt melleklettel hitelesitett",
+    "datum": "2025-02-25",
+    "fajl_id": "ules-bizottsagi_jkv-e9f18ab1a80f",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-e9f18ab1a80f",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJK)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-02",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2025/2.%20Febru%C3%A1r/KJK/2025-02-25_KJK_jegyzokonyv_nyilt_melleklettel_hitelesitett.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
     "cim": "Bizottság (KJKB), 2026-02-24 – KJKB ules jkv melleklet 16 2 SZEI epulet kihasznaltsaga",
     "datum": "2026-02-24",
     "fajl_id": "ules-bizottsagi_jkv-ea1f709c72dd",
@@ -89437,6 +92011,26 @@
     "tipus": "ulesanyag",
     "ules_honap": "2026-02",
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/2.%20Febru%C3%A1r/KJKB/2026-02-24_KJKB%20ules_jkv%20melleklet_16_2_SZEI%20epulet%20kihasznaltsaga.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (PEB-KJKB_Együttes_Ülés), 2026-06-23 – PEB KJKB egyuttes ules jkv melleklet PEB 127 Szentendreert Kozalapitvany kivonva",
+    "datum": "2026-06-23",
+    "fajl_id": "ules-bizottsagi_jkv-ea3e3467c898",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-ea3e3467c898",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (PEB-KJKB_Együttes_Ülés)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-06",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/6.%20J%C3%BAnius/PEB-KJKB_Egy%C3%BCttes_%C3%9Cl%C3%A9s/2026-06-23_PEB%20KJKB%20egyuttes%20ules_jkv%20melleklet_PEB_127_Szentendreert%20Kozalapitvany_kivonva.pdf",
     "van_szoveg": true
   },
   {
@@ -89461,6 +92055,107 @@
   },
   {
     "belso_ut": "",
+    "cim": "Bizottság (PEB-KJKB), 2026-05-19 – PEB KJKB egyuttes ules jkv melleklet KJKB 98 1 2025 beszamolo alairt",
+    "datum": "2026-05-19",
+    "fajl_id": "ules-bizottsagi_jkv-ecd25e4b744e",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-ecd25e4b744e",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (PEB-KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-05",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/5.%20M%C3%A1jus/PEB-KJKB/2026-05-19_PEB_KJKB_egyuttes%20ules_jkv_melleklet_KJKB%2098_1_2025_beszamolo_alairt.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (VVKB), 2026-05-18 – VVKB ules jegyzokonyv nyilt hitelesitett",
+    "datum": "2026-05-18",
+    "fajl_id": "ules-bizottsagi_jkv-ecee2955f12d",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-ecee2955f12d",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (VVKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-05",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/5.%20M%C3%A1jus/VVKB/2026-05-18_VVKB%20ules_jegyzokonyv_nyilt_hitelesitett.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (PEB-KJKB_Együttes_Ülés), 2026-06-23 – PEB KJKB egyuttes ules jkv melleklet KJKB 110 aug 20 programterv",
+    "datum": "2026-06-23",
+    "fajl_id": "ules-bizottsagi_jkv-ed32604cfa8f",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-ed32604cfa8f",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "pályázat",
+      "ülés"
+    ],
+    "testulet": "Bizottság (PEB-KJKB_Együttes_Ülés)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-06",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/6.%20J%C3%BAnius/PEB-KJKB_Egy%C3%BCttes_%C3%9Cl%C3%A9s/2026-06-23_PEB%20KJKB%20egyuttes%20ules_jkv%20melleklet_KJKB_110_aug%2020_programterv.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (VVKB), 2026-09-21 – VVKB ules jegyzokonyv nyilt keresheto",
+    "datum": "2026-09-21",
+    "fajl_id": "ules-bizottsagi_jkv-ef6041c725ef",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-ef6041c725ef",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (VVKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-09",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/9.%20Szeptember/VVKB/2026-09-21_VVKB%20ules_jegyzokonyv_nyilt_keresheto.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (PEB-KJKB_Együttes_Ülés), 2026-06-23 – PEB KJKB egyuttes ules jkv melleklet KJKB 109 Gyertyausztatas",
+    "datum": "2026-06-23",
+    "fajl_id": "ules-bizottsagi_jkv-ef63fc4f8e53",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-ef63fc4f8e53",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (PEB-KJKB_Együttes_Ülés)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-06",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/6.%20J%C3%BAnius/PEB-KJKB_Egy%C3%BCttes_%C3%9Cl%C3%A9s/2026-06-23_PEB%20KJKB%20egyuttes%20ules_jkv%20melleklet_KJKB_109_Gyertyausztatas.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
     "cim": "Bizottság (KJKB), 2026-01-27 – KJKB ules jegyzokonyv melleklet 11 melleklet 2 CSVMCS beszamolo 2025",
     "datum": "2026-01-27",
     "fajl_id": "ules-bizottsagi_jkv-f20032a57472",
@@ -89477,6 +92172,126 @@
     "tipus": "ulesanyag",
     "ules_honap": "2026-01",
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/1.%20Janu%C3%A1r/KJKB/2026-01-27_KJKB%20ules_jegyzokonyv%20melleklet_11_melleklet_2_CSVMCS%20beszamolo_2025.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (PEB), 2025-01-29 – PEB jegyzokonyv nyilt hitelesitett",
+    "datum": "2025-01-29",
+    "fajl_id": "ules-bizottsagi_jkv-f3c9ae9c6326",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-f3c9ae9c6326",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (PEB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-01",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2025/1.%20Janu%C3%A1r/PEB/2025-01_29_PEB_jegyzokonyv_nyilt_hitelesitett.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (VVKB), 2026-04-27 – VVKB ules jegyzokonyv nyilt hitelesitett",
+    "datum": "2026-04-27",
+    "fajl_id": "ules-bizottsagi_jkv-f90b081aed6a",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-f90b081aed6a",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (VVKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-04",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/4.%20%C3%81prilis/VVKB/2026-04-27_VVKB%20ules_jegyzokonyv_nyilt_hitelesitett.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (PEB_VVKB_KJKB), 2026-02-11 – PEB VVKB KJKB egyuttes ules jegyzokonyv nyilt keresheto",
+    "datum": "2026-02-11",
+    "fajl_id": "ules-bizottsagi_jkv-f96d82056336",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-f96d82056336",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (PEB_VVKB_KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-02",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/2.%20Febru%C3%A1r/PEB_VVKB_KJKB/2026-02-11_PEB_VVKB_KJKB_egyuttes%20ules_jegyzokonyv_nyilt_keresheto.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (KJKB), 2026-09-22 – KJKB ules jkv melleklet 114 bolcsodei beszamolo 2025 2026 kivonva",
+    "datum": "2026-09-22",
+    "fajl_id": "ules-bizottsagi_jkv-fcae15d5221f",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-fcae15d5221f",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (KJKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-09",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/9.%20Szeptember/KJKB/2026-09-22_KJKB%20ules_jkv%20melleklet_114_bolcsodei%20beszamolo_2025%202026_kivonva.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (PEB), 2026-09-23 – PEB jegyzokonyv NYILT hitelesitett",
+    "datum": "2026-09-23",
+    "fajl_id": "ules-bizottsagi_jkv-fe6933dad937",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-fe6933dad937",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (PEB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2026-09",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2026/9.%20Szeptember/PEB/2026-09-23_PEB_jegyzokonyv_NYILT_hitelesitett.pdf",
+    "van_szoveg": true
+  },
+  {
+    "belso_ut": "",
+    "cim": "Bizottság (VVKB), 2025-12-08 – VVKB ules jegyzokonyv nyilt hitelesitett",
+    "datum": "2025-12-08",
+    "fajl_id": "ules-bizottsagi_jkv-ff3443900d75",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/bizottsagi-ulesek",
+    "gyujtemeny": "bizottsagi_jkv",
+    "gyujtemeny_nev": "Bizottsági ülések jegyzőkönyvei",
+    "id": "ules-bizottsagi_jkv-ff3443900d75",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Bizottság (VVKB)",
+    "tipus": "ulesanyag",
+    "ules_honap": "2025-12",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/tD3g2oJ29tAg3Ed/2025/12.%20December/VVKB/2025-12-08_VVKB%20ules_jegyzokonyv_nyilt_hitelesitett.pdf",
     "van_szoveg": true
   },
   {

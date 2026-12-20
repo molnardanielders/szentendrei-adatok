@@ -190,6 +190,25 @@
     {
       "biztos": false,
       "dok": true,
+      "eredeti": "Bogdáni út",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 521/2011. Kt. határozat – Előterjesztés az Önkormányzat új ügyvédjének kiválasztásáról",
+          "url": "/dokumentum/hatarozat-2011-521"
+        }
+      ],
+      "id": "nev-bogdani-ut",
+      "indok": "elütés (1 betű eltérés); dokumentumban csak javaslat",
+      "jeloltek": [
+        "Bogdányi út"
+      ],
+      "kozep": null,
+      "mod": "elires",
+      "nev": "Bogdányi út"
+    },
+    {
+      "biztos": false,
+      "dok": true,
       "eredeti": "Boldogtanya út",
       "forrasok": [
         {
@@ -943,6 +962,26 @@
     },
     {
       "biztos": false,
+      "dok": true,
+      "eredeti": "Barackvirág út",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 433/2011. Kt. határozat – Előterjesztés Barackvirág úttal kapcsolatos útlejegyzést megelőző adás-vételi ajánlat",
+          "url": "/dokumentum/hatarozat-2011-433"
+        }
+      ],
+      "id": "nev-barackvirag-ut",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Barackvirág köz",
+        "Barackvirág utca"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Barackvirág köz"
+    },
+    {
+      "biztos": false,
       "eredeti": "Berkenye utca teteje",
       "forrasok": [
         {
@@ -1061,6 +1100,14 @@
       "dok": true,
       "eredeti": "Csicserkó dűlő",
       "forrasok": [
+        {
+          "forras": "városi dokumentum: 295/2011. Kt. határozat – Előterjesztés szentendrei ingatlanokra vonatkozó elővásárlási joggal történő rendelkezésről",
+          "url": "/dokumentum/hatarozat-2011-295"
+        },
+        {
+          "forras": "városi dokumentum: 514/2011. Kt. határozat – Előterjesztés a Szentendrei 0281/49 hrsz–ú és a 7960 hrsz-ú ingatlanokra vonatkozó elővásárlási joggal történő rendelkezésről",
+          "url": "/dokumentum/hatarozat-2011-514"
+        },
         {
           "forras": "városi dokumentum: 102/2012. Kt. határozat – Előterjesztés a szentendrei 0281/7 hrsz-ú, természetben a Csicserkó dűlőben, a Vasvári Pál utca mellett lévő nem szabályozott területen található ingatlanra vonatkozó elővásárlási joggal történő rendelkezésről",
           "url": "/dokumentum/hatarozat-2012-102"
@@ -1257,12 +1304,12 @@
           "url": "/dokumentum/hatarozat-2021-159"
         },
         {
-          "forras": "városi dokumentum: 124/2017. Kt. határozat – Előterjesztés Szentendre, Egres utca út- és hídépítési munkálatainak építés-kivitelezése; Szentendre, Fürj utca és környékének I-A. ütem Sztaravodai úttól a Fürj utcán felfelé a 11224/3 hrsz-ú ingatlanig tartó szakasz útépítése és vízelvezetése; Sztaravodai úti áteresz átalakítása; Szentendre Földút program építés-kivitelezése tárgyú közbeszerzési eljárások lezárásáról",
-          "url": "/dokumentum/hatarozat-2017-124"
+          "forras": "városi dokumentum: 438/2011. Kt. határozat – Előterjesztés az Egres utcai lakóövezeti fejlesztéssel kapcsolatos településrendezési szerződés elfogadásáról",
+          "url": "/dokumentum/hatarozat-2011-438"
         },
         {
-          "forras": "városi dokumentum: 131/2019. Kt. határozat – Előterjesztés a magántulajdonban lévő szentendrei Egres utca 3701 hrsz-ú és az önkormányzati tulajdonú 9167 hrsz-ú (Cseresznyés út 185.) ingatlanok cseréjéről",
-          "url": "/dokumentum/hatarozat-2019-131"
+          "forras": "városi dokumentum: 124/2017. Kt. határozat – Előterjesztés Szentendre, Egres utca út- és hídépítési munkálatainak építés-kivitelezése; Szentendre, Fürj utca és környékének I-A. ütem Sztaravodai úttól a Fürj utcán felfelé a 11224/3 hrsz-ú ingatlanig tartó szakasz útépítése és vízelvezetése; Sztaravodai úti áteresz átalakítása; Szentendre Földút program építés-kivitelezése tárgyú közbeszerzési eljárások lezárásáról",
+          "url": "/dokumentum/hatarozat-2017-124"
         }
       ],
       "id": "nev-egres-utca",
@@ -1998,6 +2045,25 @@
     {
       "biztos": false,
       "dok": true,
+      "eredeti": "Pannónia út",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 255/2011. Kt. határozat – Előterjesztés Szentendre Város Óvodai Intézménye alapító okiratának módosításáról",
+          "url": "/dokumentum/hatarozat-2011-255"
+        }
+      ],
+      "id": "nev-pannonia-ut",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Pannónia utca"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Pannónia utca"
+    },
+    {
+      "biztos": false,
+      "dok": true,
       "eredeti": "Papszigeti köz",
       "forrasok": [
         {
@@ -2128,8 +2194,8 @@
           "url": "/dokumentum/rendelet-2010-12"
         },
         {
-          "forras": "városi dokumentum: 225/2012. Kt. határozat – Előterjesztés a Radnóti út alatti – szentendrei 9360/1, 9360/12, 9360/13, 9377/1 hrsz-ú – lakóterületi fejlesztéssel kapcsolatos telekalakítási szerződés elfogadásáról",
-          "url": "/dokumentum/hatarozat-2012-225"
+          "forras": "városi dokumentum: 298/2011. Kt. határozat – Előterjesztés a Radnóti út alatti, tervezett lakóterület (a szentendrei 062/40 063/3, 064/12, 064/13, 064/14, 064/17, 064/19, 064/20, 064/21, 064/22, 064/24, 064/25, 064/26, 064/27, 064/28, 064/29 és 064/30, valamint a 064/8 és 064/9 hrsz-ú ingatlanok) belterületbe csatolásáról",
+          "url": "/dokumentum/hatarozat-2011-298"
         }
       ],
       "id": "nev-radnoti-ut",
@@ -3552,16 +3618,16 @@
           "url": "https://mohubudapest.hu/szentendre"
         },
         {
-          "forras": "városi dokumentum: 336/2013. Kt. határozat – Előterjesztés a Panoráma utca részterülete telek-kiegészítés céljára történő értékesítéséről",
-          "url": "/dokumentum/hatarozat-2013-336"
+          "forras": "városi dokumentum: 384/2011. Kt. határozat – Előterjesztés Szentendre Város Önkormányzat Szabályozási Terve alapján a Panoráma utca folytatásának kialakításáról",
+          "url": "/dokumentum/hatarozat-2011-384"
         },
         {
-          "forras": "városi dokumentum: 128/2019. Kt. határozat – Előterjesztés a szentendrei Pálma köz és Panoráma utca telekalakításáról",
-          "url": "/dokumentum/hatarozat-2019-128"
+          "forras": "városi dokumentum: 385/2011. Kt. határozat – ÜRES",
+          "url": "/dokumentum/hatarozat-2011-385"
         },
         {
-          "forras": "városi dokumentum: 200/2023. Kt. határozat – Előterjesztés telekalakítási eljárásról a Vándor utca 9168-9170, 9172-9174, 9176-9178 helyrajzi számú, Barackos út 6954- 6953/3 helyrajzi számú, Szilfa utca 5890 helyrajzi számú, Panoráma utca 7192, 7196 helyrajzi számú ingatlanok vonatkozásában",
-          "url": "/dokumentum/hatarozat-2023-200"
+          "forras": "városi dokumentum: 553/2011. Kt. határozat – Előterjesztés Szentendre Város Önkormányzatának tulajdonában álló 6980 hrsz-ú és a magántulajdonában álló 6975/3 hrsz-ú ingatlan telekalakítása",
+          "url": "/dokumentum/hatarozat-2011-553"
         }
       ],
       "id": "nev-panorama-utca",
