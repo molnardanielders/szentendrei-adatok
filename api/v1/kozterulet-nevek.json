@@ -448,6 +448,25 @@
     {
       "biztos": false,
       "dok": true,
+      "eredeti": "Rab Rábi tér",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 61/2010. Kt. határozat – Előterjesztés az önkormányzati fenntartású közoktatási intézmények felvételi szabályainak és körzethatárainak felülvizsgálatáról",
+          "url": "/dokumentum/hatarozat-2010-061"
+        }
+      ],
+      "id": "nev-rab-rabi-ter",
+      "indok": "elütés (1 betű eltérés); dokumentumban csak javaslat",
+      "jeloltek": [
+        "Rab Ráby tér"
+      ],
+      "kozep": null,
+      "mod": "elires",
+      "nev": "Rab Ráby tér"
+    },
+    {
+      "biztos": false,
+      "dok": true,
       "eredeti": "Róna utca",
       "forrasok": [
         {
@@ -518,12 +537,12 @@
           "url": "/dokumentum/hatalyos-2017-26"
         },
         {
-          "forras": "városi dokumentum: 315/2013. Kt. határozat – Előterjesztés a Szentendre Sportjáért Közalapítvány és a Szentendréért Közalapítvány új felügyelő bizottsági tagjának megválasztása",
-          "url": "/dokumentum/hatarozat-2013-315"
+          "forras": "városi dokumentum: 360/2010. Kt. határozat – Előterjesztés az utcajegyzék „Szmolnica” utcanévvel kapcsolatos javításáról",
+          "url": "/dokumentum/hatarozat-2010-360"
         },
         {
-          "forras": "városi dokumentum: 136/2016. Kt. határozat – Előterjesztés a Szentendréért Közalapítvány alapító okiratának módosításáról",
-          "url": "/dokumentum/hatarozat-2016-136"
+          "forras": "városi dokumentum: 315/2013. Kt. határozat – Előterjesztés a Szentendre Sportjáért Közalapítvány és a Szentendréért Közalapítvány új felügyelő bizottsági tagjának megválasztása",
+          "url": "/dokumentum/hatarozat-2013-315"
         }
       ],
       "id": "nev-szmolnyica-setany",
@@ -1101,16 +1120,16 @@
       "eredeti": "Csicserkó dűlő",
       "forrasok": [
         {
+          "forras": "városi dokumentum: 114/2010. Kt. határozat – Előterjesztés Szentendrei 0281/59 hrsz. alatti ingatlan elővásárlási jogával kapcsolatos rendelkezésről",
+          "url": "/dokumentum/hatarozat-2010-114"
+        },
+        {
           "forras": "városi dokumentum: 295/2011. Kt. határozat – Előterjesztés szentendrei ingatlanokra vonatkozó elővásárlási joggal történő rendelkezésről",
           "url": "/dokumentum/hatarozat-2011-295"
         },
         {
           "forras": "városi dokumentum: 514/2011. Kt. határozat – Előterjesztés a Szentendrei 0281/49 hrsz–ú és a 7960 hrsz-ú ingatlanokra vonatkozó elővásárlási joggal történő rendelkezésről",
           "url": "/dokumentum/hatarozat-2011-514"
-        },
-        {
-          "forras": "városi dokumentum: 102/2012. Kt. határozat – Előterjesztés a szentendrei 0281/7 hrsz-ú, természetben a Csicserkó dűlőben, a Vasvári Pál utca mellett lévő nem szabályozott területen található ingatlanra vonatkozó elővásárlási joggal történő rendelkezésről",
-          "url": "/dokumentum/hatarozat-2012-102"
         }
       ],
       "id": "nev-csicserko-dulo",
@@ -1541,6 +1560,29 @@
     {
       "biztos": false,
       "dok": true,
+      "eredeti": "Kondor Béla út",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 143/2010. Kt. határozat – Sürgősségi indítvány a Szentendre, Kondor Béla út 13. sz. alatti Társasházról az ÖKO Program (LFP-2008-LA-9-M) tárgyában",
+          "url": "/dokumentum/hatarozat-2010-143"
+        },
+        {
+          "forras": "városi dokumentum: 154/2010. Kt. határozat – Sürgősségi indítvány a Szentendre, Kondor Béla út 3-5-7. sz. alatti Társasházról az ÖKO Program (LFP-2009-LA-9-M) önkormányzati társfinanszírozása tárgyában",
+          "url": "/dokumentum/hatarozat-2010-154"
+        }
+      ],
+      "id": "nev-kondor-bela-ut",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Kondor Béla utca"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Kondor Béla utca"
+    },
+    {
+      "biztos": false,
+      "dok": true,
       "eredeti": "Kopár köz",
       "forrasok": [
         {
@@ -1805,6 +1847,26 @@
       "kozep": null,
       "mod": "jelleg",
       "nev": "Kőris utca"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Kőzúzó út",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 409/2010. Kt. határozat – Előterjesztés együttműködő város kialakításáról a vállalkozókért és a munkavállalókért",
+          "url": "/dokumentum/hatarozat-2010-409"
+        }
+      ],
+      "id": "nev-kozuzo-ut",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Kőzúzó köz",
+        "Kőzúzó utca"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Kőzúzó köz"
     },
     {
       "biztos": false,
@@ -2194,8 +2256,8 @@
           "url": "/dokumentum/rendelet-2010-12"
         },
         {
-          "forras": "városi dokumentum: 298/2011. Kt. határozat – Előterjesztés a Radnóti út alatti, tervezett lakóterület (a szentendrei 062/40 063/3, 064/12, 064/13, 064/14, 064/17, 064/19, 064/20, 064/21, 064/22, 064/24, 064/25, 064/26, 064/27, 064/28, 064/29 és 064/30, valamint a 064/8 és 064/9 hrsz-ú ingatlanok) belterületbe csatolásáról",
-          "url": "/dokumentum/hatarozat-2011-298"
+          "forras": "városi dokumentum: 377/2010. Kt. határozat – Előterjesztés a Baptista Gyülekezet részére történő telek-átadásról",
+          "url": "/dokumentum/hatarozat-2010-377"
         }
       ],
       "id": "nev-radnoti-ut",
@@ -2743,8 +2805,8 @@
           "url": "/dokumentum/hatalyos-2025-25"
         },
         {
-          "forras": "városi dokumentum: 42/2012. Kt. határozat – Előterjesztés Szentendre Város Önkormányzat Képviselő-testületének a város forgalmi és parkolási rendjéről és a parkolási díjakról, a védett és korlátozott övezetekbe történő behajtás rendjéről, valamint a parkoló építés pénzbeli megváltásáról szóló 23/2007. (IV.13.) Önk. sz. rendeletének módosításáról szóló …/2012. (…) önkormányzati rendelet megalkotásáról",
-          "url": "/dokumentum/hatarozat-2012-042"
+          "forras": "városi dokumentum: 293/2010. Kt. határozat – Sürgősségi indítvány a VOLÁNBUSZ Közlekedési Zrt-vel kötendő közszolgáltatási szerződés módosításáról",
+          "url": "/dokumentum/hatarozat-2010-293"
         }
       ],
       "id": "nev-vasvari-lakotelep",

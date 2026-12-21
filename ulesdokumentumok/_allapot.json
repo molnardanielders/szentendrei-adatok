@@ -7638,6 +7638,15 @@
     "sha256": "214d17788635678e18ecbd049d75721c33ca4652f93c307c3eca16c02473cd93",
     "ut": "2026/7. Július/PEB/2026-07-28_PEB rk ules_jegyzokonyv_nyilt_hitelesitett.pdf"
   },
+  "ules-bizottsagi_jkv-021ab9b8367f": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "d4f2fdbeff0f6fb5b7b7ccfe67484c30ec4d8152c06c66a75fa01b818b06e804",
+    "ut": "2024/02. Február/KOCB/2024-02-20_KOCB ules_jegyzokonyv melleklet_17_filmforgatas_3 melleklet_NFI_kerelem.pdf"
+  },
   "ules-bizottsagi_jkv-0222847cce59": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-20",
@@ -7696,6 +7705,28 @@
     "sha256": "b938a5e776902e2a0798f49a636fdae72a204649467104f90f96acdc3788648c",
     "ut": "2025/1. Január/VVKB/2025-01-27_VVKB ules_jegyzokonyv_nyilt_keresheto.pdf"
   },
+  "ules-bizottsagi_jkv-03cd58effd58": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "e166620fa18fedb057e582fa39bf4a15c39ab46f77cd5b2d099afc604ca11cf3",
+    "ut": "2024/01. Január/KOCB/2024-01-30_KOCB ules_jegyzokonyv_nyilt_2_4_6_8_9_mellekletekkel_hitelesitett.pdf"
+  },
+  "ules-bizottsagi_jkv-04ef6a96ec10": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "a1807ea75c81123e821bb8170fd3166fad4f23f1533df349e91f004828867c59",
+    "ut": "2024/04. Április/KOCB/2024-04-23_KOCB ules_jegyzokonyv melleklet_42_1d_FMC beszamolo_4 melleklet_2023 FMC publikacios lista.pdf"
+  },
   "ules-bizottsagi_jkv-04efdcb01422": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-20",
@@ -7722,6 +7753,28 @@
     "ocr_var": {},
     "sha256": "30a622e006a7c2bd13f9754081a2a1ce2d51e0f0f53c26c62a6de48f7b48b267",
     "ut": "2026/9. Szeptember/KJKB/2026-09-22_KJKB ules_jkv melleklet_116_ovodai beszamolo_2025 2026.pdf"
+  },
+  "ules-bizottsagi_jkv-0656597d00ce": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "c4706c4bf8f8327a00a429e726a5b71e4491177e2f267cc242ed8c7cd668e5cd",
+    "ut": "2024/02. Február/KOCB/2024-02-20_KOCB ules_jegyzokonyv melleklet_15_SzNM Kozalapitvany_2023 evi beszamolo_kivonva.pdf"
+  },
+  "ules-bizottsagi_jkv-073339786d33": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "b9050016d13715354f6f7cba62201115543f925da9ab25ac0edaeb232f4f8e97",
+    "ut": "2025/7. Július/PEB_RK/2025_07_21_PEB_rk_jegyzokonyv melleklettel_NYILT_hitelesitett.pdf"
   },
   "ules-bizottsagi_jkv-08888e2b1c0d": {
     "dokumentumok": 1,
@@ -7779,6 +7832,17 @@
     "sha256": "95a90ebe6f6dd4e666472545524faae6b0993a61b8b29ad79ae271772771e653",
     "ut": "2026/11. November/VVKB/2026-11-23_VVKB ules_jegyzokonyv_nyilt_keresheto.pdf"
   },
+  "ules-bizottsagi_jkv-0cd80fbc2a68": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "cc9e03e5a30908e7f14b7e703e95e4da8d9b57e64428241d3f4eeb159ddae57f",
+    "ut": "2025/5. Május/VVKB/2025-05-26_VVKB ules_jegyzokonyv mellekletekkel_nyilt_hitelesitett.pdf"
+  },
   "ules-bizottsagi_jkv-0df1b6268aed": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-20",
@@ -7798,6 +7862,15 @@
     "ocr_var": {},
     "sha256": "a7f0abb9e3b820cba01d4a25fe94e8ab20f90f54b4b76166f241a5c8d70632fd",
     "ut": "2025/11. November/KJKB_rk/2025-11-19_KJKB rk ules_jkv_keresheto.pdf"
+  },
+  "ules-bizottsagi_jkv-0f2f9b2526f8": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "3442a0911840462caf7bcbe2997d6e2928d807f3a308273a18bc98c7c240f9df",
+    "ut": "2024/06. Június/KOCB/2024-06-25_KOCB ules_jegyzokonyv melleklet_54_2024 jul 20_Gyertyausztatas_Program.pdf"
   },
   "ules-bizottsagi_jkv-102250594932": {
     "dokumentumok": 1,
@@ -7821,6 +7894,37 @@
     "sha256": "4c42752ca693c41a4bc62c5c08e094666a33eb09ae8cd10beeb970bebd3fe873",
     "ut": "2026/4. Április/KJKB/2026-04-28_KJKB ules_jkv melleklet_55_2a_FMC munkaterv_online feltoltes.pdf"
   },
+  "ules-bizottsagi_jkv-11e23c425e3d": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "dc86ff2ed8351f10a444286667c87f0f3feecfc00f83d45b469c201865044925",
+    "ut": "2025/6. Június/PEB/2025-06-25_PEB_jegyzokonyv_NYILT_hitelesitett.pdf"
+  },
+  "ules-bizottsagi_jkv-14814415b53c": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "c2e4d3fc243128a664423111b85f09e476ad5a3a7343daef801acd85f97a3526",
+    "ut": "2024/03. Március/KOCB/2024-03-26_KOCB ules_jegyzokonyv_nyilt_keresheto.pdf"
+  },
+  "ules-bizottsagi_jkv-14d840bf14fc": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "4130da2695e42a58ace808f7a84fefde59da56c8af3e1811b5dd1e74b8e4edbb",
+    "ut": "2024/02. Február/KOCB/2024-02-20_KOCB ules_jegyzokonyv melleklet_17_filmforgatas_2 melleklet_terkep_05.pdf"
+  },
   "ules-bizottsagi_jkv-1536169f913d": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-19",
@@ -7840,6 +7944,48 @@
     },
     "sha256": "7aae37f24b43a94f61d22fc16c82d989d1f977104c6a45120579ef7ffdd0b2fa",
     "ut": "2026/2. Február/KJKB/2026-02-24_KJKB ules_jkv melleklet_25_1_SZSZNMK_2025 evi beszam_alairt_kivonva.pdf"
+  },
+  "ules-bizottsagi_jkv-18011c8832d4": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "a8ba3dc561c11f4a88aaac0d068033efaa3f0f46d211dec01da1abb6392fc636",
+    "ut": "2024/03. Március/VKB_rk/2024-03-27_VKB rk ules_jegyzokonyv_nyilt_hitelesitett.pdf"
+  },
+  "ules-bizottsagi_jkv-186601565cf2": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "508a963f5b100ab17c24939c7edac4776c820b6c265d1ffd1772d97caa1bcf3c",
+    "ut": "2025/6. Június/PEB/2025-06-25_PEB_jegyzokonyv_NYILT_melleklet_Szentendreert_Kozalapitvany_beszamolo_kivonva.pdf"
+  },
+  "ules-bizottsagi_jkv-18bdc0267c88": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "1f9b896095ad8f7ca48597a5573eb5d36cfb0d4a9ee2961fcbcfbbcdba22ec61",
+    "ut": "2024/03. Március/KOCB/2024-03-26_KOCB ules_jegyzokonyv_nyilt_hitelesitett.pdf"
+  },
+  "ules-bizottsagi_jkv-18d50c5b4513": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "8b4f5ce399581a3355dba49aed2ce5bcc7f24abc10cd3e5892706524a90a3c85",
+    "ut": "2024/06. Június/JB/2024-06-24_JB_jegyzokonyv_hatkeptelen_keresheto.pdf"
   },
   "ules-bizottsagi_jkv-18e6b96af53b": {
     "dokumentumok": 1,
@@ -7869,6 +8015,39 @@
     "ocr_var": {},
     "sha256": "b19f3b42fd625403341cd5d4f5f6be969b025bd0981ea710f584a7b1992f0e3a",
     "ut": "2026/10. Október/PEB/2026-10-28_PEB_jegyzokonyv_keresheto.pdf"
+  },
+  "ules-bizottsagi_jkv-19a9bb403c30": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "75440b4f8c8ce4a25b7452fbcf7eca960beb617a13d969022d7b2fdd0c39c325",
+    "ut": "2025/5. Május/PEB/2025-05-28_PEB_jegyzokonyv_nyilt_hitelesitett.pdf"
+  },
+  "ules-bizottsagi_jkv-1ce668772033": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "398e0e871b4935c3f9eed3e5a48328feeb56d955f50f0570f82e3318334eed42",
+    "ut": "2024/03. Március/KOCB/2024-03-26_KOCB ules_jegyzokonyv melleklet_23_továbbkepzesi program_2024 2029_alairt_kivonva.pdf"
+  },
+  "ules-bizottsagi_jkv-1d4bd05426eb": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "663453703b9b3094ead9e5abc0327d5c7643b0f112de7e123eeca807c987b47b",
+    "ut": "2024/01. Január/PEB/2024-01-30_PEB_jegyzokonyv_nyilt_melleklettel_hitelesitett.pdf"
   },
   "ules-bizottsagi_jkv-1e5f6f7d4205": {
     "dokumentumok": 1,
@@ -7901,6 +8080,44 @@
     "sha256": "cc8942a6ec7a4b50cc7a8001dbaa40982c3587310d4d4e45022692bec1775e50",
     "ut": "2026/2. Február/KJKB/2026-02-24_KJKB ules_jkv melleklet_21_marcius 15_programterv.pdf"
   },
+  "ules-bizottsagi_jkv-209122049c3d": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "1dc26d16c81da1ea0f2cc59fe5723fbaccc8536dfdf94b97aeb391e7ce3ba51a",
+    "ut": "2025/9. Szeptember/KJKB/2025-09-23_KJKB ules_jegyzokonyv_nyilt_hitelesitett.pdf"
+  },
+  "ules-bizottsagi_jkv-214aebbf39e0": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "ab19d415e89fc32e3c855f163db212bd761763484900092bdecf070cc7debb11",
+    "ut": "2024/04. Április/PEB/2024-04-23_PEB_jegyzokonyv_nyilt_keresheto.pdf"
+  },
+  "ules-bizottsagi_jkv-24a89e1c48f1": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "09625e8b30763373b6968538b03fc20f89342c8653ec2c761b157a622f2a7f12",
+    "ut": "2024/06. Június/KOCB/2024-06-25_KOCB ules_jegyzokonyv melleklet_61_Talentum Osztondij_felhivas.pdf"
+  },
+  "ules-bizottsagi_jkv-24bd405d12c2": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "86dcc93cfc7045f09e6bc12761f557b1de7f008f58ffec4450d2348684d8325d",
+    "ut": "2024/02. Február/JB/2024-02-19_JB_jegyzokonyv_melleklettel_keresheto.pdf"
+  },
   "ules-bizottsagi_jkv-2617bea8f3a5": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-20",
@@ -7923,6 +8140,17 @@
     "sha256": "e9ce436c9ca674080c04891f9e5b9b9528a88e99c178fc3edb0cb7cea2b9eb0d",
     "ut": "2025/11. November/PEB/2025-11-19_PEB_jegyzokonyv_NYILT_hitelesitett.pdf"
   },
+  "ules-bizottsagi_jkv-28d029229362": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "6b79ed844d168428d9a47874ba1208e38e23c165a1e8af16c8d23c332fea4fc1",
+    "ut": "2024/02. Február/VKB/2024-02-19_VKB ules_jegyzokonyv_nyilt_hitelesitett.pdf"
+  },
   "ules-bizottsagi_jkv-2b2a4e57ce6f": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-20",
@@ -7933,6 +8161,24 @@
     },
     "sha256": "2c05e86b1cf8a83d103b3b98eb47ab884de45a8babad3270bd901507628fe292",
     "ut": "2025/10. Október/PEB/2025-10-29_PEB_jegyzokonyv_NYILT_hitelesitett.pdf"
+  },
+  "ules-bizottsagi_jkv-2b371a20b745": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "a71d1513565c02351227dc223e9ef8d2eeeb6331779afdbbeb9b90ee1b3937de",
+    "ut": "2024/01. Január/PEB/2024-01-30_PEB_jegyzokonyv_nyilt_mellekletekkel_keresheto.pdf"
+  },
+  "ules-bizottsagi_jkv-2c342d021220": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "8c2e6256ba676a07a9e2dda7941d95a82a24dbf18e8e9b64511ce6accac4c478",
+    "ut": "2025/6. Június/VVKB/2025-06-23_VVKB ules_jegyzokonyv_nyilt_keresheto.pdf"
   },
   "ules-bizottsagi_jkv-2c51a2eab2d6": {
     "dokumentumok": 1,
@@ -7972,6 +8218,15 @@
     "sha256": "155bf59d529d7aab228636b710c7faf3af308fa60035384de26be65f919fc106",
     "ut": "2026/1. Január/VVKB/2026-01-26_VVKB ules_jegyzokonyv melleklet_11_VVKB beszamolo_2025.pdf"
   },
+  "ules-bizottsagi_jkv-2fc53244c341": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "3e73e828617ab514090bdf5fead3f95c76bf4a4b89f9567b915e9900977cab86",
+    "ut": "2024/01. Január/KOCB/2024-01-30_KOCB ules_nyilt_jegyzokonyv melleklet_8_KOCB beszamolo 2023.pdf"
+  },
   "ules-bizottsagi_jkv-2fdb86c168bb": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-20",
@@ -7992,6 +8247,24 @@
     "sha256": "3f8bbbe35c46d024cc280956553adfab3ee956e0488b23258ca68446521d451a",
     "ut": "2025/10. Október/KJKB/2025-10-28_KJKB ules_jegyzokonyv_nyilt_hitelesitett.pdf"
   },
+  "ules-bizottsagi_jkv-313db785622b": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "add65b6f64595cae20760f51cd9efa1cdbe732e5b4867c4c1358c59e6c734b56",
+    "ut": "2024/04. Április/VKB/2024-04-22_VKB ules_jegyzokonyv melleklet_48_5_melleklet_kozbeszerzesi_dokumentacio.pdf"
+  },
+  "ules-bizottsagi_jkv-320715b365a7": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "2aa06dd328053a647c7a57a67f8a4601ce6b4cf9df849bdbdd86c911addc6787",
+    "ut": "2024/01. Január/KOCB/2024-01-30_KOCB ules_nyilt_jegyzokonyv melleklet_9_KOCB munkaterv_2024_hatarozatszammal.pdf"
+  },
   "ules-bizottsagi_jkv-3212c9aa3e2c": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-19",
@@ -8003,6 +8276,26 @@
     "sha256": "e8d53dff0ea4ab05ed8d362737730686f9c741088fad898ee5a0da0a25351979",
     "ut": "2026/2. Február/KJKB/2026-02-24_KJKB ules_jkv melleklet_20_KULT Kft munkaterv_2026_alairt_kivonva.pdf"
   },
+  "ules-bizottsagi_jkv-32175e3f4e19": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "748667e025ae64efe97aea123988391d42960c776ca77f981e90dc6ab52fed53",
+    "ut": "2025/9. Szeptember/KJKB_rk/2025-09-25_KJKB rk ules_jkv melleklet_107_2025 okt 6 programterv.pdf"
+  },
+  "ules-bizottsagi_jkv-325c30901a7e": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "231476f4d03705007694fdb4bee756af7271abcdf44301f14f34cac0574be11a",
+    "ut": "2024/01. Január/JB/2024-01-29_JB_jegyzokonyv_nyilt_mellekletekkel_hitelesitett.pdf"
+  },
   "ules-bizottsagi_jkv-32fcfe4b9fef": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-20",
@@ -8011,6 +8304,15 @@
     "ocr_var": {},
     "sha256": "358dbe683abb49bf6c5cb7f072f30da67331381b38f87a0ba6c3d4a617b5ee54",
     "ut": "2025/11. November/KJKB/2025-11-18_KJKB ules_jegyzokonyv_nyilt_keresheto.pdf"
+  },
+  "ules-bizottsagi_jkv-336a517a1ca9": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "00b6ab0be9ed218577700e8a6d6ba4b2126bca32d6bc23eaf9e05462a372e6ee",
+    "ut": "2024/05. Május/PEB/2024-05-09_PEB_sk_jegyzokonyv_nyilt_keresheto.pdf"
   },
   "ules-bizottsagi_jkv-33b268baa204": {
     "dokumentumok": 1,
@@ -8090,6 +8392,39 @@
     "sha256": "942baf46bf4c20935195df0480d63dd1890561435c350875bc76c3b02e7b1051",
     "ut": "2026/2. Február/KJKB/2026-02-24_KJKB ules_jkv melleklet_24_TDM_2026 evi munkaterv.pdf"
   },
+  "ules-bizottsagi_jkv-38760df2f0f4": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "615001afaa32ad2f810d34540e06b3687a0f90126a97c815b5ad47257b37901c",
+    "ut": "2025/9. Szeptember/PEB/2025-09-24_PEB_jegyzokonyv_NYILT_hitelesitett.pdf"
+  },
+  "ules-bizottsagi_jkv-38d9729f6e3f": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "b378b7b443e7cc70caf4da6ff739d28b4fcbc6094f4ddfc447207cbdd760511f",
+    "ut": "2024/04. Április/KOCB/2024-04-23_KOCB ules_jegyzokonyv melleklet_42_1g_FMC beszamolo_7 melleklet_allomanyvedelmi terv 2022 2026_kivonva.pdf"
+  },
+  "ules-bizottsagi_jkv-397691e743f4": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "20f5a0da2a437f02ae5db8a72dbe8ebb38735156e597395a8b60b4bd48c56894",
+    "ut": "2024/04. Április/KOCB/2024-04-23_KOCB ules_jegyzokonyv melleklet_44_1 melleklet_beszamolo_2023_HBPMK_alairt_kivonva.pdf"
+  },
   "ules-bizottsagi_jkv-3a61e6430119": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-20",
@@ -8108,6 +8443,17 @@
     "sha256": "029dbcda460010f64218ef97646190c03cebe0e4b8c7e8b862ab17e5c758b157",
     "ut": "2026/1. Január/VVKB_rk/2026-01-22_VVKB rk ules_jegyzokonyv_nyilt_keresheto.pdf"
   },
+  "ules-bizottsagi_jkv-3c3c093fcc9f": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "614664995876f288ef40bcd716e4b47ac66741b4496ef4c97fb5a30d74bebeb1",
+    "ut": "2024/04. Április/VKB/2024-04-22_VKB ules_jegyzokonyv melleklet_45_tuzvedelmi beszamolo_2023_kivonva.pdf"
+  },
   "ules-bizottsagi_jkv-3cfe531fc804": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-19",
@@ -8119,6 +8465,37 @@
     "sha256": "426ee4834bddb550aeb2ee1cb76350045d13bcd0c0c87c75b32f14f1df74451d",
     "ut": "2026/2. Február/KJKB/2026-02-24_KJKB ules_jkv melleklet_19_KULT Kft_2025 evi szakmai beszam_alairt_kivonva.pdf"
   },
+  "ules-bizottsagi_jkv-3d0982f06141": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "5e7597474a270aa3cbbc82289b3d9ad8a366414b44f09cb443f32c3c487cc18d",
+    "ut": "2024/04. Április/KOCB/2024-04-23_KOCB ules_jegyzokonyv melleklet_44_4 melleklet_miniszteriumi velemeny.pdf"
+  },
+  "ules-bizottsagi_jkv-3d71c0c39ffa": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "5fdc9eb8acd8da6617600429685b7c0b4fbc657a0414191227fea0d13913bd04",
+    "ut": "2024/04. Április/KOCB/2024-04-23_KOCB ules_jegyzokonyv melleklet_42_1i_FMC beszamolo_9 melleklet_KIM tajekoztato level_kivonva.pdf"
+  },
+  "ules-bizottsagi_jkv-3faa2d2523dc": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "c7317181d8c6382dcfd79dac9424de728c606c3059bb5c99f537e894c390b990",
+    "ut": "2024/04. Április/KOCB/2024-04-23_KOCB ules_jegyzokonyv melleklet_42_1h_FMC beszamolo_8 melleklet_Digitalizalási strategia 2021 2025_kivonva.pdf"
+  },
   "ules-bizottsagi_jkv-400c4c947e13": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-20",
@@ -8129,6 +8506,24 @@
     },
     "sha256": "01dd4dfaade09799572dc4e838bca30ff5379248cee8b3d4427d56ff47ccb576",
     "ut": "2026/4. Április/KJKB/2026-04-28_KJKB ules_jkv melleklet_65_Gyermeknap_programterv.pdf"
+  },
+  "ules-bizottsagi_jkv-4011a300ed73": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "8a07dbe3ff43f3378103dcedc2d937eb3abcc438e0a81a85a94d683facc8a2b7",
+    "ut": "2025/6. Június/KJK/2025-06-24_KJK_jegyzokonyv_melleklettel_NYILT_hitelesitett.pdf"
+  },
+  "ules-bizottsagi_jkv-409e859b5361": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "964bbfc5130b65f7cb31ccbf57c8bb0a17cfbb53a6a2525e57716ecdc92ed199",
+    "ut": "2024/02. Február/KOCB/2024-02-20_KOCB ules_jegyzokonyv melleklet_17_filmforgatas_1 melleklet_terkep_04.pdf"
   },
   "ules-bizottsagi_jkv-4311b43792d2": {
     "dokumentumok": 1,
@@ -8170,6 +8565,17 @@
     "sha256": "06e5bc89a0e77816b18ca12f4cb82891b13bf32c324efeaf30ce6e661c2da222",
     "ut": "2026/5. Május/PEB-KJKB/2026-05-19_PEB_KJKB_egyuttes ules_jkv_melleklet_KJKB 98_2_kozhaszn jelentes_alairt.pdf"
   },
+  "ules-bizottsagi_jkv-45c186cacf25": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "719dcfe843ba14d85171c1e62796ffcb9cf6c83f8739093015de06eb195b088a",
+    "ut": "2024/01. Január/KOCB/2024-01-30_KOCB ules_nyilt_jegyzokonyv melleklet_2_nepi vallasossag targyai gyujtemeny_revizios jegyzokonyv_kivonva.pdf"
+  },
   "ules-bizottsagi_jkv-45ceebb47997": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-20",
@@ -8202,6 +8608,15 @@
     },
     "sha256": "8781a4f401557e5d75f50611b60a7027819cca0c14e5712738f8f3464c42c843",
     "ut": "2026/1. Január/KJKB/2026-01-27_KJKB ules_jegyzokonyv melleklet_5_Amos Imre revizo_revizios jkv_kivonva.pdf"
+  },
+  "ules-bizottsagi_jkv-493d094364a5": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "00e0f5cd1f3bcf04f13ecde50338f39400b7380197da11f53ae808d7f9b8e35d",
+    "ut": "2025/9. Szeptember/KJKB_rk/2025-09-25_KJKB rk ules_jkv melleklet_109_bolcsode_munkaterv 2025 2026.pdf"
   },
   "ules-bizottsagi_jkv-4973cdb59455": {
     "dokumentumok": 1,
@@ -8274,6 +8689,17 @@
     "sha256": "fbcf708c0c2786dc05262542ec459644ab8936140975a74b8ea5af485bd8522c",
     "ut": "2026/4. Április/PEB/2026-04-29_PEB_jegyzokonyv_NYILT.hitelesitett.pdf"
   },
+  "ules-bizottsagi_jkv-4cb0729a0169": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "8351bb481e1f405bef0ff5b8bfe5db4582b22fedec4918472b16040998cab59e",
+    "ut": "2024/06. Június/KOCB/2024-06-25_KOCB ules_jegyzokonyv melleklet_59_1_kerelem_kivonva.pdf"
+  },
   "ules-bizottsagi_jkv-4cdbf41977e9": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-20",
@@ -8293,6 +8719,15 @@
     },
     "sha256": "5046ec32d398684f3796422f4f5ad36d86753c12f84bb83b4dd44f1cfe3d4df5",
     "ut": "2026/4. Április/KJKB/2026-04-28_KJKB ules_jkv melleklet_56_1a_fedlap.pdf"
+  },
+  "ules-bizottsagi_jkv-4ee17301f558": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "3435d4591882af84e145e068e3b0c46f03d91d7c69658b5589edbedfaa03da8c",
+    "ut": "2024/03. Március/PEB/2024-03-26_PEB_jegyzokonyv_NYILT_keresheto.pdf"
   },
   "ules-bizottsagi_jkv-4ef5dee30030": {
     "dokumentumok": 1,
@@ -8323,6 +8758,15 @@
     "sha256": "4d13b64ddb8b946ae96cb1ede7c0d867bb425ff2d45f0c46ca44a52f78b65957",
     "ut": "2026/5. Május/PEB-KJKB/2026-05-19_PEB_KJKB_egyuttes ules_jkv_melleklet_KJKB 98_3_konyvvizsgaloi jelentes.pdf"
   },
+  "ules-bizottsagi_jkv-525300cb609e": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "8eb78f1f4d50d8d0987c9aef31e80f4b05bfb215eaba3632f0121ae791f03f5c",
+    "ut": "2025/9. Szeptember/KJKB_rk/2025-09-25_KJKB rk ules_jkv melleklet_108_2025 okt 23 programterv.pdf"
+  },
   "ules-bizottsagi_jkv-5256a6b626ba": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-20",
@@ -8331,6 +8775,37 @@
     "ocr_var": {},
     "sha256": "0bb318e6908a116c08e97b384d91f983a38511ef737e4919195921e5f5fd93b3",
     "ut": "2026/9. Szeptember/KJKB/2026-09-22_KJKB ules_jkv melleklet_121_kulugyi beszam.pdf"
+  },
+  "ules-bizottsagi_jkv-527ee34e9e4e": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "ffc38aff876c2a01236a7ef744e08392087c20b6960b1230dc1548ffdd2461cf",
+    "ut": "2025/9. Szeptember/KJKB/2025-09-23_KJKB ules_jegyzokonyv_nyilt_keresheto.pdf"
+  },
+  "ules-bizottsagi_jkv-52c1c4ba4126": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "0d6e32324045203666e3519cef6d05ad3c7ec901c0029aa5139afe0f296b479f",
+    "ut": "2024/03. Március/KOCB/2024-03-26_KOCB ules_jegyzokonyv melleklet_24_KULT Kft 2023 evi beszamolo_alairt_kivonva.pdf"
+  },
+  "ules-bizottsagi_jkv-539ee5dca882": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "25eeb95d367ecb71fb7de1bb7621fd20628065c45c4c28155316b5bfb221c531",
+    "ut": "2024/04. Április/KOCB/2024-04-23_KOCB ules_jegyzokonyv melleklet_42_2a_FMC munkaterv_1 melleklet.pdf"
   },
   "ules-bizottsagi_jkv-53b6d37b8e7b": {
     "dokumentumok": 1,
@@ -8342,6 +8817,26 @@
     },
     "sha256": "f1dbf2ed9523e144c31edafa5f61e79fb7c4748bbd263eb73e61caddf41493b0",
     "ut": "2026/1. Január/VVKB_rk/2026-01-22_VVKB rk ules_jegyzokonyv_nyilt_hitelesitett.pdf"
+  },
+  "ules-bizottsagi_jkv-5934b7fe97d7": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "fdaab0c39462d2779e30b1cac815a9e5dd92fdef61ff75a92171e0f1dcc905c8",
+    "ut": "2025/6. Június/VVKB/2025-06-23_VVKB ules_jegyzokonyv_nyilt_hitelesitett.pdf"
+  },
+  "ules-bizottsagi_jkv-5969faeba787": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "d9851169ed8772a8a0225cf32bea6b11fb3812499a953b1522f3a6da4906c0f3",
+    "ut": "2024/04. Április/VKB/2024-04-22_VKB ules_jegyzokonyv melleklet_48_10_melleklet_9_2024_Kt_hatarozat.pdf"
   },
   "ules-bizottsagi_jkv-59cf191ffef4": {
     "dokumentumok": 1,
@@ -8360,6 +8855,15 @@
     "ocr_var": {},
     "sha256": "17e939cc59424b48ab300ccbf08c906ec32e08da87d9102644e563e1e6a2bec0",
     "ut": "2025/3. Március/PEB/2025-03-26_PEB_jegyzokonyv_nyilt_keresheto.pdf"
+  },
+  "ules-bizottsagi_jkv-5ca17a5dfde0": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "a15b0e14eb6d3e8ead84df3f8356b42abde7e9472a3b0ba39ef67766327237f8",
+    "ut": "2024/01. Január/KOCB/2024-01-30_KOCB ules_nyilt_jegyzokonyv melleklet_6_2_MIBTKESZD_tajekoztato prezentacios anyag.pdf"
   },
   "ules-bizottsagi_jkv-5dfef82068b9": {
     "dokumentumok": 1,
@@ -8383,6 +8887,15 @@
     "sha256": "320d8000b0a3fa64839dbaf4e86b1a454c441b63c1bd7c094dc4ce7f2e3e64a7",
     "ut": "2026/4. Április/KJKB/2026-04-28_KJKB ules_jkv melleklet_55_1g_intezmenyi strategia_kivonva.pdf"
   },
+  "ules-bizottsagi_jkv-5f6236314eef": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "8de190878a9ab0eb9c8fa0ff1d9dffb9d2cac4cf3be584e6e414d394ec2c06e2",
+    "ut": "2025/5. Május/KJK/2025-05-27_KJK_jegyzokonyv_nyilt_melleklettel_keresheto.pdf"
+  },
   "ules-bizottsagi_jkv-6098f54bc9ed": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-20",
@@ -8391,6 +8904,15 @@
     "ocr_var": {},
     "sha256": "aca6dc4ab7392591078825241ec92c5ba11e936875179af1b8c16e9fc0fbafae",
     "ut": "2026/2. Február/PEB/2026-02-25_PEB_jegyzokonyv_NYILT_keresheto.pdf"
+  },
+  "ules-bizottsagi_jkv-6140818da3be": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "efe17c4e0ce776574da639fc1bdcf3450f93f29112daa6f7cadf3643dd8b9503",
+    "ut": "2024/04. Április/VKB/2024-04-22_VKB ules_jegyzokonyv melleklet_48_8_melleklet_tervezesi szerzodes.pdf"
   },
   "ules-bizottsagi_jkv-6300e9d1a727": {
     "dokumentumok": 1,
@@ -8461,6 +8983,24 @@
     "sha256": "afc9d74d609d789d6276c1aa8b91859a7c0475678411a517c996f2fa05fe5284",
     "ut": "2026/1. Január/KJKB/2026-01-27_KJKB ules_jegyzokonyv_nyilt_hitelesitett.pdf"
   },
+  "ules-bizottsagi_jkv-6b0ea73b24a9": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "4165d6b1d0b6a3bf1494f78ba8497e823fdab520fb3bd2566adb58da4bb10472",
+    "ut": "2025/6. Június/KJK/2025-06-24_KJK_jegyzokonyv_melleklettel_NYILT_keresheto.pdf"
+  },
+  "ules-bizottsagi_jkv-6ba1f8b5a57c": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "690af2ccc44de4148ec980ef29f833991e7c495ec64f30e77fc88c2e79a34142",
+    "ut": "2024/02. Február/KOCB/2024-02-20_KOCB ules_jegyzokonyv melleklet_13_Szentendrei Aranykor Kozpont_2023 evi beszamolo.pdf"
+  },
   "ules-bizottsagi_jkv-6f639c477649": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-20",
@@ -8469,6 +9009,17 @@
     "ocr_var": {},
     "sha256": "a1c11b193924f07a5c1c56f8e57ba690c8e613694c24170c37f37731b4755902",
     "ut": "2026/8. Augusztus/PEB/2026 aug 26_PEB rk ules_jegyzokonyv_KERESHETO.pdf"
+  },
+  "ules-bizottsagi_jkv-6f9e1ca09475": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "bb88f9b45dc6d9e34c97a705ab6077514e1a3a2c2fcec8ae4731d98aafb33ba4",
+    "ut": "2024/06. Június/JB/2024-06-25_JB_sk_jegyzokonyv_nyilt_melleklettel_hitelesitett.pdf"
   },
   "ules-bizottsagi_jkv-70c0cbe9cc30": {
     "dokumentumok": 1,
@@ -8496,6 +9047,26 @@
     "ocr_var": {},
     "sha256": "33a1176e7703743b717015effaf75f9e95af8cfe4baf204a7823b59113ef056f",
     "ut": "2026/4. Április/KJKB/2026-04-28_KJKB ules_jegyzokonyv_nyilt_keresheto.pdf"
+  },
+  "ules-bizottsagi_jkv-73d7079682fd": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "4c5cb49324a3e73d61c732658157d89eeb0563fee43a21c3f85f1fbd808fd56f",
+    "ut": "2024/04. Április/VKB/2024-04-22_VKB ules_jegyzokonyv melleklet_46_SZERI 2023 evi beszamolo_kivonva.pdf"
+  },
+  "ules-bizottsagi_jkv-7436020e217f": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "6f3840d4a07d2eb1d0a09ad781ea82dd3a1bdbd06f84acfe39adc632859f3cc0",
+    "ut": "2024/01. Január/VKB/2024-01-29_VKB ules_nyilt_jegyzokonyv melleklet_13_VKB munkaterv_2024.pdf"
   },
   "ules-bizottsagi_jkv-75f792b61d3c": {
     "dokumentumok": 1,
@@ -8537,6 +9108,15 @@
     "sha256": "26e6d5ffe38e065c709adcb5304bd85e82e9c463c32e491ca647a4c882a14afb",
     "ut": "2026/4. Április/VVKB/2026-04-27_VVKB ules_jkv melleklet_49_tuzvedelmi beszamolo.pdf"
   },
+  "ules-bizottsagi_jkv-776c026b7643": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "ee0abd6b75d5393105750d0a10e149d42f2ecc933a3ee818147bd256e1385c26",
+    "ut": "2024/04. Április/KOCB/2024-04-23_KOCB ules_jegyzokonyv melleklet_44_3e melleklet_5_mutatok_MHVK_2024.pdf"
+  },
   "ules-bizottsagi_jkv-77f1d9f9f8d8": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-19",
@@ -8575,6 +9155,26 @@
     "sha256": "1a31671b05e4eb5380a795636114490ff820aaa18036669671dc72e9488d126a",
     "ut": "2026/9. Szeptember/KJKB/2026-09-22_KJKB ules_jegyzokonyv_nyilt_keresheto.pdf"
   },
+  "ules-bizottsagi_jkv-7aecee1785da": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "9d2ef16a4638d912fc677ab7ed742fd709e7f58c1e975ff1907248a1349e4351",
+    "ut": "2025/9. Szeptember/KJKB_rk/2025-09-25_KJKB rk ules_jkv melleklet_113_ovodai beszamolo_2024 2025.pdf"
+  },
+  "ules-bizottsagi_jkv-7b0b44c863dd": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "f6fde0b70d2082806958497837c51b11536fff7135523a57c8cbd03589fa9c81",
+    "ut": "2024/03. Március/VKB/2024-03-25_VKB ules_jegyzokonyv_nyilt_hitelesitett.pdf"
+  },
   "ules-bizottsagi_jkv-7b6d84524954": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-20",
@@ -8583,6 +9183,17 @@
     "ocr_var": {},
     "sha256": "46775d8d8637b654d905b332b806b18e0b49670663866abd207f9f691f75b145",
     "ut": "2025/12. December/PEB/2025-12-10_PEB_jegyzokonyv_NYILT_keresheto.pdf"
+  },
+  "ules-bizottsagi_jkv-7c2d8508e8d5": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "6cd279c6c91487a51cceee5dad68af14af43685749d559e55199741df6a35700",
+    "ut": "2024/04. Április/KOCB/2024-04-23_KOCB ules_jegyzokonyv melleklet_42_1_FMC_2023 evi beszamolo_kivonva.pdf"
   },
   "ules-bizottsagi_jkv-7c7990ea994e": {
     "dokumentumok": 1,
@@ -8603,6 +9214,44 @@
     },
     "sha256": "ba8177155f3b9e93a586a70594f8b182c7ca8282761773aefadaa60c06e60c4f",
     "ut": "2025/3. Március/VVKB/2025-03-24_VVKB_ules_jegyzokonyv_nyilt_hitelesitett.pdf"
+  },
+  "ules-bizottsagi_jkv-7e30dd7e2af3": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "1dfd8411b29b678d473e05ae2bb517e6bafa2f74bbfeaacc03d4bf45c3d168c0",
+    "ut": "2024/01. Január/VKB/2024-01-29_VKB ules_nyilt_jegyzokonyv melleklet_12_VKB beszamolo_2023.pdf"
+  },
+  "ules-bizottsagi_jkv-7ec782717e3b": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "062406c2f66e9ea886bc4f44c0d40868ef0a4069d0869b0de88a25d203c6ba19",
+    "ut": "2024/04. Április/KOCB/2024-04-23_KOCB ules_jegyzokonyv melleklet_49_Szentendrei_Gyermeknap_2024.pdf"
+  },
+  "ules-bizottsagi_jkv-7f6732348e3a": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "21dad5c43dc827b97f105f5002e11d9a371b2d2f96d3822032082c0c3a7378f6",
+    "ut": "2024/05. Május/PEB/2024-05-09_PEB_sk_jegyzokonyv_nyilt_hitelesitett.pdf"
+  },
+  "ules-bizottsagi_jkv-7f6b07c00204": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "9eca04fc442b8a3877f009226e8a44b56736fcd6ed159a397ffaba879a503c35",
+    "ut": "2024/04. Április/KOCB/2024-04-23_KOCB ules_jegyzokonyv melleklet_44_3b melleklet_2_mutatok_MHVK_2024.pdf"
   },
   "ules-bizottsagi_jkv-8019c8efd7db": {
     "dokumentumok": 1,
@@ -8640,6 +9289,17 @@
     "sha256": "6e2380bbaab0d0d2bd1e98c8de92585bfa8650720970c84eff623101af0b70c7",
     "ut": "2026/2. Február/KJKB/2026-02-24_KJKB ules_jkv melleklet_16_1_telj adatok.pdf"
   },
+  "ules-bizottsagi_jkv-81fec0235a0b": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "3b755f9f11b119a8b59781dd4fce1c05e6d81e0cc6c53dfb26872daaa755c93b",
+    "ut": "2024/03. Március/PEB/2024-03-26_PEB_jegyzokonyv_nyilt_hitelesitett.pdf"
+  },
   "ules-bizottsagi_jkv-8279bdcbba2f": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-20",
@@ -8650,6 +9310,17 @@
     },
     "sha256": "76c32c2367a3e46802e2a0c65c619412f842759e228bd6b711516d8befd15f26",
     "ut": "2026/4. Április/KJKB/2026-04-28_KJKB ules_jkv melleklet_55_1f_muzeumi kuldetesnyilatkozat.pdf"
+  },
+  "ules-bizottsagi_jkv-85532e5ef567": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "d03909d02aa30fbd2290a521d28376250b2a2d318ddd762c4daf27781b011c37",
+    "ut": "2024/04. Április/KOCB/2024-04-23_KOCB ules_jegyzokonyv_nyilt_hitelesitett.pdf"
   },
   "ules-bizottsagi_jkv-85b30d083e30": {
     "dokumentumok": 1,
@@ -8682,6 +9353,88 @@
     "sha256": "ac9123a4b89c611a62bf6789e375a7ba1bb67bd89e787c5199e532cd300dabf7",
     "ut": "2025/11. November/VVKB/2025-11-17_VVKB ules_jegyzokonyv_nyilt_hitelesitett.pdf"
   },
+  "ules-bizottsagi_jkv-88f1a31caf3d": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "cea671ce35edab02bc8f9a4cc449863d7780cff26c6b55a9cd37593ff9562dc2",
+    "ut": "2024/01. Január/VKB/2024-01-29_VKB ules_nyilt_jegyzokonyv_keresheto.pdf"
+  },
+  "ules-bizottsagi_jkv-890af4caaae8": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "c4c674dfbb46db66419aeac0cb59837a1dccd2415094821c6b71594b84eacb0a",
+    "ut": "2024/04. Április/VKB/2024-04-22_VKB ules_jegyzokonyv melleklet_47_polgarorseg szentendre egyesulet_beszamolo_2023_kivonva.pdf"
+  },
+  "ules-bizottsagi_jkv-8a1b80e0a635": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "ce4be6a5ed5505e71664e04ca681a55afdd5afcc8750a2fe2e8fa3a843c5c3b7",
+    "ut": "2024/02. Február/KOCB/2024-02-20_KOCB ules_jegyzokonyv melleklet_10_ovodak_szmsz_alairt_kivonva.pdf"
+  },
+  "ules-bizottsagi_jkv-8a6f1bcd087f": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "50851ac824702cd414940eb9523d81fb4a82eff7932b10f3e8512a29f80254ea",
+    "ut": "2025/9. Szeptember/KJKB_rk/2025-09-25_KJKB rk ules_jkv melleklet_110_bolcsode_beszamolo_2025.pdf"
+  },
+  "ules-bizottsagi_jkv-8a7b4a009e9e": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "1f5d1ea8e69427db84935978499f52fbf8d397c8b4f8bf9f35518cc709dc9e6f",
+    "ut": "2025/5. Május/VVKB/2025-05-26_VVKB ules_jegyzokonyv_nyilt_keresheto.pdf"
+  },
+  "ules-bizottsagi_jkv-8ba11d06c1f5": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "3f4e6c6e6feacbfd4cfdee579bc5bf4ea4d3eef86413d7672ad99600570d708e",
+    "ut": "2024/01. Január/VKB/2024-01-29_VKB ules_nyilt_jegyzokonyv mellekletekkel_hitelesitett.pdf"
+  },
+  "ules-bizottsagi_jkv-8d952a708cfc": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "0344deb34ebfde5508dcc64192898151e9228bb1647c8f24ab3b93169b2c5670",
+    "ut": "2024/04. Április/PEB/2024-04-23_PEB_jegyzokonyv_nyilt_hitelesitett.pdf"
+  },
+  "ules-bizottsagi_jkv-8def42b76bfc": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "1318afc18796c451d18de818d198248cd164a22f5537ec78f65d5a7208ba9dd2",
+    "ut": "2024/03. Március/KOCB/2024-03-26_KOCB ules_jegyzokonyv melleklet_35_2_terkep 02.pdf"
+  },
   "ules-bizottsagi_jkv-8eaeb3963bc8": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-20",
@@ -8692,6 +9445,15 @@
     },
     "sha256": "3bd167fd110fa5955d1987fc55be50ce7e85cef72e595973e58a3f952ed41b54",
     "ut": "2026/4. Április/KJKB/2026-04-28_KJKB ules_jkv melleklet_54_2_konyvtar_munkaterv.pdf"
+  },
+  "ules-bizottsagi_jkv-8f38810d4598": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "a041750f4fe41842a30e75c4cb9a799fa1e9cc6d96f7b34dadaa9772e397fbaf",
+    "ut": "2025/9. Szeptember/KJKB_rk/2025 szept 25_KJKB rk ules_jkv_nyilt_keresheto.pdf"
   },
   "ules-bizottsagi_jkv-904d423fb7b8": {
     "dokumentumok": 1,
@@ -8704,6 +9466,26 @@
     "sha256": "2b3027157cca72219ba7495e403f199a6187b7bf3426de9dcbcd2ce3622f3789",
     "ut": "2026/4. Április/KJKB/2026-04-28_KJKB ules_jkv melleklet_55_1e_tudomanyos tevekenyseg.pdf"
   },
+  "ules-bizottsagi_jkv-90a92886de81": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "16cf5820d0b9f5191cb8e36b079e1fd1800b32260c90cdb87ab2009af9c7fcaf",
+    "ut": "2024/02. Február/VKB/2024-02-19_VKB ules_jegyzokonyv_nyilt_keresheto.pdf"
+  },
+  "ules-bizottsagi_jkv-9159f1c94241": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "f0796aa23c70919a69572b8a64e23abad37f19c265d13f157672ee9ae6e5f579",
+    "ut": "2024/01. Január/KOCB/2024-01-30_KOCB ules_nyilt_jegyzokonyv melleklet_1_1_melleklet_terkep.pdf"
+  },
   "ules-bizottsagi_jkv-91f75f579b69": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-20",
@@ -8712,6 +9494,15 @@
     "ocr_var": {},
     "sha256": "d6d3e0df126d55e72a06d2e48d55b9e5c8436d2d3a6add1650c13ac65d118a18",
     "ut": "2026/4. Április/KJKB/2026-04-28_KJKB ules_jkv melleklet_58_Gondozasi Kozpont_2025 evi beszam.pdf"
+  },
+  "ules-bizottsagi_jkv-92deed5f1413": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "5a639f28589af208905d5adf5e9c120d8ecb0df1dfc14ec737df946779e73056",
+    "ut": "2024/04. Április/KOCB/2024-04-23_KOCB ules_jegyzokonyv melleklet_51_Nemzeti Osszetartozas Napja_2024.pdf"
   },
   "ules-bizottsagi_jkv-94ccf5656099": {
     "dokumentumok": 1,
@@ -8724,6 +9515,17 @@
     "sha256": "5068a03335df14c0a05781b797a6149178be4d1844dbb21f25bab6b0c1e408c0",
     "ut": "2025/3. Március/PEB/2025-03-26_PEB_jegyzokonyv_nyilt_hitelesitett.pdf"
   },
+  "ules-bizottsagi_jkv-95e190f85108": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "0597ee7216fa9373b416faa5424259244a2de94f58365d2b936ddcc36a10fb7d",
+    "ut": "2025/9. Szeptember/VVKB/2025-09-22_VVKB ules_jegyzokonyv_nyilt_hitelesitett.pdf"
+  },
   "ules-bizottsagi_jkv-96037a1c58fa": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-19",
@@ -8732,6 +9534,24 @@
     "ocr_var": {},
     "sha256": "dc78df1ea053ded21ba2c5871118dcd328e71f3670441c466af7c2e6a278280e",
     "ut": "2026/1. Január/KJKB/2026-01-27_KJKB ules_jegyzokonyv melleklet_6_kulugyi terv_2026.pdf"
+  },
+  "ules-bizottsagi_jkv-9a422021393e": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "2a6fd411d706aa526bf28e6f06709961afef734e754ffd75b8b993374c5fb73c",
+    "ut": "2024/04. Április/KOCB/2024-04-23_KOCB ules_jegyzokonyv melleklet_44_3c melleklet_3_mutatok_MHVK_2024.pdf"
+  },
+  "ules-bizottsagi_jkv-9a689af59efd": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "b95290809edbc18ddf4ed2b745307eea6b8e711fd31b317bce32ffea39d2b7b5",
+    "ut": "2024/04. Április/VKB/2024-04-22_VKB ules_jegyzokonyv melleklet_48_3_melleklet_elokeszito_iratok.pdf"
   },
   "ules-bizottsagi_jkv-9b9682c586ec": {
     "dokumentumok": 1,
@@ -8753,6 +9573,15 @@
     "sha256": "0089dc2752994da6bbf1f8c833e36603299f86e005e14c978a5b990091599b35",
     "ut": "2026/11. November/VVKB/2026-11-23_VVKB ules_jegyzokonyv_nyilt_hitelesitett.pdf"
   },
+  "ules-bizottsagi_jkv-9d79c643efb8": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "7add2faf10a0030c56cc8ab07139dd05f0461ec2dcf42bc5b3296beabb34e130",
+    "ut": "2024/03. Március/KOCB/2024-03-26_KOCB ules_jegyzokonyv melleklet_35_4_GM Films Kft_kerelem.pdf"
+  },
   "ules-bizottsagi_jkv-9df50c1c7e26": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-20",
@@ -8761,6 +9590,24 @@
     "ocr_var": {},
     "sha256": "438b0c90c49f2473adc09f67e1c49a8503adfda3b398e5a3d216a8c5930274bc",
     "ut": "2026/6. Június/PEB-KJKB_Együttes_Ülés/2026-06-23_PEB KJKB egyuttes ules_jkv melleklet_KJKB_111_SZEN_2026_programja.pdf"
+  },
+  "ules-bizottsagi_jkv-9fb1fc904e24": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "bf57450b721ba5761e60f9fbd6d3b859c589645e9cdbb6f5b859d2ff9bfcf3c5",
+    "ut": "2025/5. Május/VVKB/2025-05-26_VVKB ules_jkv melleklet_51_1_forgtechnikai helyszinrajz.pdf"
+  },
+  "ules-bizottsagi_jkv-a01c7f44325e": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "25c5909a2448b3143977a8a4c521fb474fbf5e31d5c5c42fed2dd845e62d86ad",
+    "ut": "2024/06. Június/KOCB/2024-06-25_KOCB ules_jegyzokonyv melleklet_55_2024 augusztus 20_programterv.pdf"
   },
   "ules-bizottsagi_jkv-a0324d4fc454": {
     "dokumentumok": 1,
@@ -8781,6 +9628,24 @@
     "ocr_var": {},
     "sha256": "cf3a179d31926abc03ffe52eeb644029b39e0e29f5e419721288ea4b4ee531a5",
     "ut": "2026/4. Április/KJKB/2026-04-28_KJKB ules_jkv melleklet_55_1c_FMC beszamolo.pdf"
+  },
+  "ules-bizottsagi_jkv-a0fc1f54434f": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "4c79bafba658464391f2a91b2757e6bfad2282fe2c9c1747efbf03dca0ed32b9",
+    "ut": "2024/01. Január/JB/2024-01-29_JB_jegyzokonyv_nyilt_mellekletekkel_keresheto.pdf"
+  },
+  "ules-bizottsagi_jkv-a1027ed2fd49": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "b3c2899ba68d9edbef0ba3e076595eafc89e17a21c6173bb30236e3e4b4af28a",
+    "ut": "2024/04. Április/KOCB/2024-04-23_KOCB ules_jegyzokonyv melleklet_44_3a melleklet_1_mutatok_MHVK_2024.pdf"
   },
   "ules-bizottsagi_jkv-a1502a3e14d8": {
     "dokumentumok": 1,
@@ -8829,6 +9694,42 @@
     "sha256": "d6a3fb0063bb0d9cbede30cee81a42d3cc4f97713202b7d4d3cfb7197ab6abc6",
     "ut": "2026/9. Szeptember/KJKB/2026-09-22_KJKB ules_jkv melleklet_125_2026 okt 6 programterv.pdf"
   },
+  "ules-bizottsagi_jkv-a3f1cd69d56f": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "ef2d5778ebc4b0856ef22287e3077c9004e4c120db2cac0a1826ebacd8b47bdd",
+    "ut": "2024/04. Április/KOCB/2024-04-23_KOCB ules_jegyzokonyv_nyilt_keresheto.pdf"
+  },
+  "ules-bizottsagi_jkv-a4ac7bec28d0": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "415e41656589fe1eac46e49df3bfd368dc5d6a14f0ba71e33ed1bce924be6281",
+    "ut": "2024/04. Április/KOCB/2024-04-23_KOCB ules_jegyzokonyv melleklet_44_3f melleklet_6_mutatok_MHVK_2024.pdf"
+  },
+  "ules-bizottsagi_jkv-a5afd58f4181": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "5e2bc46cdfedf0a898e93c170b8ea0ca6bbfe868a7fc8caf13ab9202730434a3",
+    "ut": "2024/02. Február/KOCB/2024-02-20_KOCB ules_jegyzokonyv_nyilt_keresheto.pdf"
+  },
+  "ules-bizottsagi_jkv-a6d71744e681": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "4cbb9acf4196d01767227e78f2dd0fa86f7b00478de5ee388bcdc52be222c39e",
+    "ut": "2024/04. Április/JB/2024-04-24_JB_sk_jegyzokonyv_NYILT_mellekletekkel_keresheto.pdf"
+  },
   "ules-bizottsagi_jkv-a6e1e8c4181a": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-20",
@@ -8837,6 +9738,15 @@
     "ocr_var": {},
     "sha256": "939554fcc7f276b64c11e5d85670312400c8bc8e0e5dc19ad629cff9449f91ed",
     "ut": "2026/9. Szeptember/KJKB/2026-09-22_KJKB ules_jkv melleklet_115_ovodai munkaterv_2026 2027.pdf"
+  },
+  "ules-bizottsagi_jkv-a75c294d6484": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "172ac546901285cc63b7d225b866aa2efc41ec7931cb330a6a92ab620fe09432",
+    "ut": "2024/06. Június/KOCB/2024-06-25_KOCB ules_jegyzokonyv melleklet_56_Ejjel Nappal Nyitva Fesztival_2024.pdf"
   },
   "ules-bizottsagi_jkv-a767bb83d502": {
     "dokumentumok": 1,
@@ -8858,6 +9768,15 @@
     "sha256": "5469621f4aa105103775271bb151705884ea9fba04459a0f73e833ba7f6ae5cb",
     "ut": "2025/11. November/KJKB_rk/2025-11-19_KJKB rk ules_jkv_hitelesitett.pdf"
   },
+  "ules-bizottsagi_jkv-a8305c2cfeba": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "815d9268dc8bcd9a484021d32f065eb499abe4f655c4191e4d144877c4271df4",
+    "ut": "2024/06. Június/JB/2024-06-25_JB_sk_jegyzokonyv_nyilt_melleklettel_keresheto.pdf"
+  },
   "ules-bizottsagi_jkv-a8a6a81286d9": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-19",
@@ -8876,6 +9795,15 @@
     "sha256": "a1c949467130ac65c83442009a219e6e5cfa9ef1d7c1bdc78a8d6ec8332bd345",
     "ut": "2025/12. December/KJKB/2025-12-09_KJKB ules_jegyzokonyv melleklet_140_Magyar Kultura Napja.pdf"
   },
+  "ules-bizottsagi_jkv-a97109b9042f": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "e9384aff12a5db16219de3e136732b52ccbbe3cc3f3b1f16a27f7f6d81d62426",
+    "ut": "2024/04. Április/VKB/2024-04-22_VKB ules_jegyzokonyv melleklet_48_4_melleklet_felhivas.pdf"
+  },
   "ules-bizottsagi_jkv-aa0178115f01": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-20",
@@ -8886,6 +9814,37 @@
     },
     "sha256": "0f5a53fc36a11e1b5dc1b89ba97208bceb0849b8d2645d71daec24a99412c439",
     "ut": "2026/4. Április/KJKB/2026-04-28_KJKB ules_jkv melleklet_55_1j_allomanyvedelmi terv.pdf"
+  },
+  "ules-bizottsagi_jkv-aaca13b5b652": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "93e93f8346125716ba09ef71c515db3057a8dd9bb2d6ec694b4500e83f3bec4e",
+    "ut": "2024/01. Január/KOCB/2024-01-30_KOCB ules_nyilt_jegyzokonyv melleklet_1_2_melleklet_terkep.pdf"
+  },
+  "ules-bizottsagi_jkv-ac1e4b80edf0": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "14bcb2ab92d2954da6c7898aa2f05194dc097bc810b7e62b80db54a3267ad977",
+    "ut": "2025/9. Szeptember/VVKB/2025-09-22_VVKB ules_jegyzokonyv_nyilt_keresheto.pdf"
+  },
+  "ules-bizottsagi_jkv-ac4be6ec6c0d": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "2eba328ce49cf1b8fffc37aee30f0d071c410e091dcc46f4a57edc1ade9d44e1",
+    "ut": "2024/04. Április/KOCB/2024-04-23_KOCB ules_jegyzokonyv melleklet_42_1c_FMC beszamolo_3 melleklet_2023 FMC tudomanyos tevekenyseg bemutatasa.pdf"
   },
   "ules-bizottsagi_jkv-ac9a385c006f": {
     "dokumentumok": 1,
@@ -8918,6 +9877,17 @@
     "sha256": "8af892bde8238a2cd48df400f25afcc42286dffc132844357212876e1b6c19be",
     "ut": "2025/11. November/KJKB/2025-11-18_KJKB ules_jegyzokonyv_nyilt_hitelesitett.pdf"
   },
+  "ules-bizottsagi_jkv-b012e0aee3cf": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "e147107031dc90f41a4a278ceb348ed3d76f0dab092b62296682c0884c60673c",
+    "ut": "2025/9. Szeptember/KJKB_rk/2025 szept 25_KJKB rk ules_jkv_nyilt_hitelesitett.pdf"
+  },
   "ules-bizottsagi_jkv-b0ef109dd471": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-20",
@@ -8928,6 +9898,46 @@
     },
     "sha256": "899b9516ec356b432152158f89844c73e550c677256fe1bf608c9b8d63e10a66",
     "ut": "2025/12. December/PEB/2025-12-10_PEB_jegyzokonyv_NYILT_hitelesitett.pdf"
+  },
+  "ules-bizottsagi_jkv-b1cbd6175e00": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "e10cdde897bd3fda24387562585f7186fff47884453e433eb6c4d6671637b675",
+    "ut": "2024/04. Április/KOCB/2024-04-23_KOCB ules_jegyzokonyv melleklet_42_2 melleklet_FMC_2024 evi munkaterv_kivonva.pdf"
+  },
+  "ules-bizottsagi_jkv-b1d55b446a80": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "ce80fe38236cf20406202fba7fce50eaa4357892890225a7136e5b536706efd4",
+    "ut": "2025/5. Május/KJK/2025-05-27_KJK_jegyzokonyv_nyilt_melleklettel_hitelesitett.pdf"
+  },
+  "ules-bizottsagi_jkv-b24e0c705339": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "fd163164f90fd29ff293f4b704454b0b81abec5ce5dd46b137ea666ee51fe981",
+    "ut": "2024/03. Március/JB/2024-03-25_JB_jegyzokonyv_NYILT_hitelesitett_kivonva.pdf"
+  },
+  "ules-bizottsagi_jkv-b2ad6b7a13ca": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "5508bb2309ebfae4a57f133effaf2343bc98b1019ce8f5f4412b633410edfc92",
+    "ut": "2024/03. Március/VKB_rk/2024-03-27_VKB rk ules_jegyzokonyv_nyilt_keresheto.pdf"
   },
   "ules-bizottsagi_jkv-b3921db0ef23": {
     "dokumentumok": 1,
@@ -8971,6 +9981,35 @@
     "sha256": "341403c9e0a216ea585ef95f1847f997f319272bfa64491a23028f3e5a861922",
     "ut": "2025/4. Április/PEB+VVKB/2025-04-23_PEB_VVKB ules_jegyzokonyv_nyilt_hitelesitett.pdf"
   },
+  "ules-bizottsagi_jkv-b5aa21dec00b": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "fa9e8e0c8b25ae220ac3ce09370356eb02f4e886a9405b72e2d2aaaad4a8f15a",
+    "ut": "2024/04. Április/VKB/2024-04-22_VKB ules_jegyzokonyv melleklet_48_9_melleklet_utmutato.pdf"
+  },
+  "ules-bizottsagi_jkv-b708820acf36": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "cc368f0bcb4ca803b2721848abef9c0ee913ceafde0f4d92b2a7904a7afd3a56",
+    "ut": "2024/03. Március/VKB/2024-03-25_VKB ules_jegyzokonyv_nyilt_keresheto.pdf"
+  },
+  "ules-bizottsagi_jkv-b789d1f04f2b": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "a3afd9917916a3318d343e26049af69f38b940dd1ee2d14e9aa774c99174449d",
+    "ut": "2024/02. Február/KOCB/2024-02-20_KOCB ules_jegyzokonyv mellekletekkel_nyilt_hitelesitett.pdf"
+  },
   "ules-bizottsagi_jkv-b9a8c4de3f3c": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-20",
@@ -8979,6 +10018,15 @@
     "ocr_var": {},
     "sha256": "ab148bbd47e1514735d2d3ca07ed702c05dc6e386d8bc4d7c593d57cc959e22d",
     "ut": "2026/5. Május/PEB-KJKB/2026-05-19_PEB_KJKB_egyuttes ules_jkv_nyilt_keresheto.pdf"
+  },
+  "ules-bizottsagi_jkv-ba1c5e4ea9e1": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "b568731837c15682ce76ccce0eb96590174faf1eef5bb9cb3919a749c4ea00a9",
+    "ut": "2025/4. Április/PEB+VVKB/2025-04-23_PEB_VVKB ules_jegyzokonyv_nyilt_keresheto.pdf"
   },
   "ules-bizottsagi_jkv-bae0414bdbf5": {
     "dokumentumok": 1,
@@ -9009,6 +10057,33 @@
     "sha256": "83976b9a9890b83a43326c2686adff7eddc6ef1ce7d10c27a20be2f7482d7d66",
     "ut": "2025/3. Március/KJK/2025-03-25_KJK_jegyzokonyv_nyilt_melleklettel_keresheto.pdf"
   },
+  "ules-bizottsagi_jkv-bd451e5bc92f": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "805db5ff6760e20f39890bd3194ea4f07d1f000a9c5d15ff5892a70b40d3e3f0",
+    "ut": "2024/04. Április/VKB/2024-04-22_VKB ules_jegyzokonyv melleklet_44_rendorkapitanysagi beszamolo_2023.pdf"
+  },
+  "ules-bizottsagi_jkv-be5a062243ad": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "85d5b8962cb59fe49b1e7a77227a92757ec59d01d2ee18c65196b95ad949933d",
+    "ut": "2024/04. Április/VKB/2024-04-22_VKB ules_jegyzokonyv melleklet_48_2_melleklet_eljaras_alapadatai.pdf"
+  },
+  "ules-bizottsagi_jkv-bf12f9d43143": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "6aab010190846442088d7a13c95e19755533e747a9f40d32411b2cfc8a42911a",
+    "ut": "2025/9. Szeptember/KJKB_rk/2025-09-25_KJKB rk ules_jkv melleklet_111_pedagogiai program_2025.pdf"
+  },
   "ules-bizottsagi_jkv-bf4f3f1f0ab5": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-20",
@@ -9037,6 +10112,15 @@
     },
     "sha256": "454589d0dd08b2390e2d9d952cd835509b48fa11db53c014861f599d3368c119",
     "ut": "2026/6. Június/PEB-KJKB_Együttes_Ülés/2026-06-23_PEB KJKB egyuttes ules_jegyzokonyv_nyilt_hitelesitett.pdf"
+  },
+  "ules-bizottsagi_jkv-c3f3835a78af": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "0c7ebb5aa1ce1d9fc5ea282e88c947898b68a30f2a133d94985522a83f74cf96",
+    "ut": "2024/04. Április/VKB/2024-04-22_VKB ules_jegyzokonyv melleklet_48_1_melleklet_eekd.pdf"
   },
   "ules-bizottsagi_jkv-c47fe830f949": {
     "dokumentumok": 1,
@@ -9089,6 +10173,15 @@
     "sha256": "5795747bcd729129cb912f44dc6fc399f07d0a3cb63f652e7cf116511dab2f9f",
     "ut": "2026/11. November/KJKB/2026-11-24_KJKB ules_jkv melleklet_162_1a_adventi programok_2026.pdf"
   },
+  "ules-bizottsagi_jkv-c6daedae4356": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "a2cc81c718212691cbf4f0b2c7b62cda60d2fca1782f978f10f3a3cbd53a1976",
+    "ut": "2024/03. Március/JB/2024-03-25_JB_jegyzokonyv_NYILT_keresheto_kivonva.pdf"
+  },
   "ules-bizottsagi_jkv-c6f619b0168c": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-20",
@@ -9099,6 +10192,26 @@
     },
     "sha256": "1596cee656c70f152a929aedb8bfc39dfe5578e4a13dec30431fc60223c0185f",
     "ut": "2026/4. Április/KJKB/2026-04-28_KJKB ules_jkv melleklet_64_Majalis programterv.pdf"
+  },
+  "ules-bizottsagi_jkv-c796f930fb4a": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "902b43a6caca7d7fb054733a96ea84d99aa92226d8d3cf922d3cecdd6eb35612",
+    "ut": "2024/04. Április/KOCB/2024-04-23_KOCB ules_jegyzokonyv melleklet_44_2 melleklet_munkaterv_2024_HBPMK_alairt_kivonva.pdf"
+  },
+  "ules-bizottsagi_jkv-c80ba95a8115": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "a15d1da854a3123397993c4b9f985ff8485d183120446c53d19d4a15ee501515",
+    "ut": "2025/7. Július/PEB_RK/2025-07-21_PEB_rk_jegyzokonyv melleklettel_NYILT_keresheto.pdf"
   },
   "ules-bizottsagi_jkv-c8c787413c5f": {
     "dokumentumok": 1,
@@ -9111,6 +10224,26 @@
     "sha256": "91ba65343d04873bf7a8f1864b8cf05462c448dd02652519e379e61caba81ba3",
     "ut": "2026/11. November/KJKB/2026-11-24_KJKB ules_jegyzokonyv_nyilt_hitelesitett.pdf"
   },
+  "ules-bizottsagi_jkv-ca10490812a1": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "55ddbe2995368dfbb0146388b6f53fec75f17f9f374a4cf7f0a4ec83e142af89",
+    "ut": "2025/6. Június/PEB/2025-06-25_PEB_jegyzokonyv_NYILT_kereshető.pdf"
+  },
+  "ules-bizottsagi_jkv-ca47869cc348": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "4fecf912d18887148b0543ef4c4e37ecbffb699fa22eb6004b6f2c246afcc977",
+    "ut": "2024/04. Április/KOCB/2024-04-23_KOCB ules_jegyzokonyv melleklet_42_1e_FMC beszamolo_5 melleklet_Intezmenyi strategia_kivonva.pdf"
+  },
   "ules-bizottsagi_jkv-cb614e31ef7e": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-20",
@@ -9119,6 +10252,17 @@
     "ocr_var": {},
     "sha256": "77bd6fd434c319a5c2a4a0d2bf345891b4d86fe5906a93d034b57066ed66f7f9",
     "ut": "2025/10. Október/PEB/2025-10-29_PEB_jegyzokonyv_NYILT_keresheto.pdf"
+  },
+  "ules-bizottsagi_jkv-cc6956f8a1c9": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "75e22615b38c489593266a35959a7fdbd1278b4feacd75f6cef78cbd0ea95a29",
+    "ut": "2024/06. Június/KOCB/2024-06-25_KOCB ules_jegyzokonyv melleklet_59_2_terkep_modosult.pdf"
   },
   "ules-bizottsagi_jkv-ccb0e9ce0fd7": {
     "dokumentumok": 1,
@@ -9158,6 +10302,17 @@
     "sha256": "685dbe3c072ee0c1a44017d10ae9af4bec6f2ed17c5043159b7931fe302125f3",
     "ut": "2025/1. Január/KJK/2025-01-28_KJK_jegyzokonyv_nyilt_hitelesitett.pdf"
   },
+  "ules-bizottsagi_jkv-d0b3efceff26": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "65b26d3a3de356b1488c7a4edd85ca20bfcbd37112af0574d68a8d6cb57933b8",
+    "ut": "2024/04. Április/VKB/2024-04-22_VKB ules_jegyzokonyv_nyilt_hitelesitett.pdf"
+  },
   "ules-bizottsagi_jkv-d1207b49802f": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-20",
@@ -9178,6 +10333,17 @@
     "sha256": "bdb83e176fb5c63a3f14593981477d209d4308efe9372d9453100fccbbc1fe3c",
     "ut": "2026/3. Március/VVKB/2026-03-23_VVKB ules_jegyzokonyv_nyilt_hitelesitett.pdf"
   },
+  "ules-bizottsagi_jkv-d3583dec2733": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "a4c36be9d77da7faeec5b4cea66723d5fd032a1761c2e851124f65f128349961",
+    "ut": "2024/02. Február/JB/2024-02-19_JB_jegyzokonyv_melleklettel_hitelesitett.pdf"
+  },
   "ules-bizottsagi_jkv-d3607697d8f7": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-19",
@@ -9197,6 +10363,26 @@
     },
     "sha256": "818d6fa141400ff0faca98712490da4ca54aa79e5f5cfb0ed27d6e43d8a7cde7",
     "ut": "2026/10. Október/VVKB/2026-10-26_VVKB ules_jegyzokonyv_nyilt_hitelesitett.pdf"
+  },
+  "ules-bizottsagi_jkv-d41766baaad1": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "7479f46477fff8f32ffef9923825cd0336282ae2d493f915f868cf868f764db9",
+    "ut": "2024/04. Április/VKB/2024-04-22_VKB ules_jegyzokonyv_nyilt_keresheto.pdf"
+  },
+  "ules-bizottsagi_jkv-d4f644cae872": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "0303b2fa639cf911f80830d5ddc39ef7a829567aefaa8dd39e47dedf956d3be0",
+    "ut": "2024/02. Február/PEB/2024-02-20_PEB_jegyzokonyv_nyilt_melleklettel_hitelesitett.pdf"
   },
   "ules-bizottsagi_jkv-d53a940febaf": {
     "dokumentumok": 1,
@@ -9258,6 +10444,44 @@
     "sha256": "5681772db0cc9b4d12a3ebd0e629e96d93f95cbbcc50fbb6caef2ee7314217a6",
     "ut": "2026/4. Április/KJKB/2026-04-28_KJKB ules_jkv melleklet_54_4_KIM velemeny.pdf"
   },
+  "ules-bizottsagi_jkv-dcc92ef91c9d": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "f2b2dac62b7b1241ee99ad859d4e3531125433902097df2d19677c822184abc2",
+    "ut": "2024/04. Április/KOCB/2024-04-23_KOCB ules_jegyzokonyv melleklet_48_varosi_majalis_programterv.pdf"
+  },
+  "ules-bizottsagi_jkv-dcddde0fcde4": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "392a484a8268dcb03b72145c744ab71379864e393bc1fbb3af3a0b99543c235a",
+    "ut": "2024/02. Február/PEB/2024-02-20_PEB_jegyzokonyv_nyilt_melleklettel_keresheto.pdf"
+  },
+  "ules-bizottsagi_jkv-dd88114be2fc": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "c5a66200829fb37a5ef3d19f85c3b2a787ac892aa7bf0a0fae398c59ac0a1772",
+    "ut": "2024/04. Április/KOCB/2024-04-23_KOCB ules_jegyzokonyv melleklet_44_3d melleklet_4_mutatok_MHVK_2024.pdf"
+  },
+  "ules-bizottsagi_jkv-df437b571e1c": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "8945febb7d2d5e685569515b4ded2e35268980dc6f8c31f7725b08946a135134",
+    "ut": "2024/04. Április/KOCB/2024-04-23_KOCB ules_jegyzokonyv melleklet_42_1f_FMC beszamolo_6 melleklet_Gyujtemenygyarapitasi es revizios terv_kivonva.pdf"
+  },
   "ules-bizottsagi_jkv-dfa151929c4b": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-20",
@@ -9267,6 +10491,17 @@
     "sha256": "bdde7809a792afdddf029d64454fe8d466c4ec5cbf42974d1f467f490d3f4837",
     "ut": "2026/3. Március/KJKB/2026-03-24_KJKB ules_jegyzokonyv melleklet_51_jo_tanulo_jo_sportolo_2026.pdf"
   },
+  "ules-bizottsagi_jkv-e1ecb11109cb": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "e6a24c79882be16d182f30b512a412f199ec4c8d1ebfa693849840aecdbb4cb1",
+    "ut": "2024/03. Március/KOCB/2024-03-26_KOCB ules_jegyzokonyv melleklet_35_3_terkep 03.pdf"
+  },
   "ules-bizottsagi_jkv-e409861a4e8b": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-19",
@@ -9275,6 +10510,15 @@
     "ocr_var": {},
     "sha256": "4d4dc1746d24e10660638169539820336427886d8a2e69d8734b5f21aae4674d",
     "ut": "2026/2. Február/KJKB/2026-02-24_KJKB ules_jkv melleklet_16_4_SZEI_2025 evi beszam_2026 evi szakmai terv.pdf"
+  },
+  "ules-bizottsagi_jkv-e4b41195aca0": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "fb7241f191ea0449658eea1c5a3f1515531f3e9d29a5e224112894df203c2a5e",
+    "ut": "2024/01. Január/KOCB/2024-01-30_KOCB ules_jegyzokonyv_nyilt_keresheto.pdf"
   },
   "ules-bizottsagi_jkv-e547b0807628": {
     "dokumentumok": 1,
@@ -9297,6 +10541,35 @@
     },
     "sha256": "8e54f46c7b3275a99bb00518e7b6f08ac65b78cc7340fef9f284136aad20f988",
     "ut": "2026/2. Február/KJKB/2026-02-24_KJKB ules_jegyzokonyv_nyilt_hitelesitett.pdf"
+  },
+  "ules-bizottsagi_jkv-e6bc1cdc37bf": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "fdf0638b2482e4ae35acbe1f7f74b2b06bd22470581319ff998757fb4a8ee8fa",
+    "ut": "2025/5. Május/PEB/2025-05-28_PEB_jegyzokonyv_nyilt_keresheto.pdf"
+  },
+  "ules-bizottsagi_jkv-e8636b827d87": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "3d9bd7aa84fd40bb9c381e55274e5cbcc35475f427a497d7c6733949fb57af22",
+    "ut": "2025/9. Szeptember/PEB/2025-09-24_PEB_jegyzokonyv_NYILT_keresheto.pdf"
+  },
+  "ules-bizottsagi_jkv-e88de69cb5e5": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "e42fe978349f61a4c9ad970529a3ce6975c327dbf43c70035c41941e6b2f62b8",
+    "ut": "2024/06. Június/JB/2024-06-24_JB_jegyzokonyv_hatkeptelen_hitelesitett.pdf"
   },
   "ules-bizottsagi_jkv-e9f18ab1a80f": {
     "dokumentumok": 1,
@@ -9325,6 +10598,15 @@
     "sha256": "7c071ffd5371f93f14b25f9604a4f2e351ad550fda9ec7d5fb69804cee50b465",
     "ut": "2026/6. Június/PEB-KJKB_Együttes_Ülés/2026-06-23_PEB KJKB egyuttes ules_jkv melleklet_PEB_127_Szentendreert Kozalapitvany_kivonva.pdf"
   },
+  "ules-bizottsagi_jkv-ea5efba8e41d": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "23d2c1f4b74d2c7e74c4193edd0c8afe448676653edf0ff5834df5f1d93b6eaf",
+    "ut": "2024/04. Április/KOCB/2024-04-23_KOCB ules_jegyzokonyv melleklet_47_KULT Kft_munkaterv_2024.pdf"
+  },
   "ules-bizottsagi_jkv-eabbfca3dfd6": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-19",
@@ -9333,6 +10615,24 @@
     "ocr_var": {},
     "sha256": "ee22fd4159917abe4a0ed34db83e172c341ea2efcca7019cbbf5babb7a26c562",
     "ut": "2026/2. Február/KJKB/2026-02-24_KJKB ules_jkv melleklet_45_2_jelentkezesi lap_2026 2027.pdf"
+  },
+  "ules-bizottsagi_jkv-ebea6592a68d": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "43b210e3110941b6c0e5c5c6c31ee4db60608c94de64ef481685ecc327b424fc",
+    "ut": "2025/4. Április/PEB+VVKB/2025-04-23_PEB_VVKB ules_jegyzokonyv_nyilt_mellekletek.pdf"
+  },
+  "ules-bizottsagi_jkv-ec47657a47d0": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "3c4409bbd9f73bd7c739f6ad3197a6eebe4e88c9c93c55ad61412932c5402d1f",
+    "ut": "2024/04. Április/VKB/2024-04-22_VKB ules_jegyzokonyv melleklet_48_6_melleklet_beruhazasi_uzemeltetesi_szerzodes.pdf"
   },
   "ules-bizottsagi_jkv-ecd25e4b744e": {
     "dokumentumok": 1,
@@ -9365,6 +10665,26 @@
     "sha256": "9803829c60c68c76f9c71f2d7701c47701a9970937a5ea9f0d6997df16725e6c",
     "ut": "2026/6. Június/PEB-KJKB_Együttes_Ülés/2026-06-23_PEB KJKB egyuttes ules_jkv melleklet_KJKB_110_aug 20_programterv.pdf"
   },
+  "ules-bizottsagi_jkv-eddd067f798f": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "3dbd5df0ec81f7687b8638496d4f9c0d120310e27452320909a2a8b7ba4d02da",
+    "ut": "2024/02. Február/KOCB/2024-02-20_KOCB ules_jegyzokonyv melleklet_11_Pedagógiai Program 2024_alairt_kivonva.pdf"
+  },
+  "ules-bizottsagi_jkv-ef1babb82ab0": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "471696b9316436a531b33532857ee58623c9c87ccb2eb3e506d34e4923b00a02",
+    "ut": "2025/9. Szeptember/KJKB_rk/2025-09-25_KJKB rk ules_jkv melleklet_112_ovodai munkaterv_2025.pdf"
+  },
   "ules-bizottsagi_jkv-ef6041c725ef": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-20",
@@ -9383,6 +10703,17 @@
     "sha256": "810ad111eb8ef144dc5dc89157f8339653f6038e0ff9328a1b99e6804525ebf3",
     "ut": "2026/6. Június/PEB-KJKB_Együttes_Ülés/2026-06-23_PEB KJKB egyuttes ules_jkv melleklet_KJKB_109_Gyertyausztatas.pdf"
   },
+  "ules-bizottsagi_jkv-f18f761cad8a": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "0007bf2d8e11c810bfb6476f005bb18b4a889e67c38da220432b836126fb31cd",
+    "ut": "2024/04. Április/JB/2024-04-24_JB_sk_jegyzokonyv_NYILT_mellekletekkel_hitelesitett.pdf"
+  },
   "ules-bizottsagi_jkv-f20032a57472": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-19",
@@ -9391,6 +10722,26 @@
     "ocr_var": {},
     "sha256": "0b0a133b4d73bf145b2fd11c6c1727631aadfa5e7be67d87fb3fa2ea6846456c",
     "ut": "2026/1. Január/KJKB/2026-01-27_KJKB ules_jegyzokonyv melleklet_11_melleklet_2_CSVMCS beszamolo_2025.pdf"
+  },
+  "ules-bizottsagi_jkv-f2571cc2e6e3": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "dbd9e3300f44a732d4825aa1625a24276b96e074d7eb8787f04cfe00635122ab",
+    "ut": "2024/02. Február/KOCB/2024-02-20_KOCB ules_jegyzokonyv melleklet_14_2024 marcius 15_programterv.pdf"
+  },
+  "ules-bizottsagi_jkv-f39a5d27dedd": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "6c9c37b380afcc682395b58ed82eb0ea50f032bd3f7d52afa1f0ef828e2e8e1b",
+    "ut": "2024/04. Április/KOCB/2024-04-23_KOCB ules_jegyzokonyv melleklet_42_1a_FMC beszamolo_1 melleklet.pdf"
   },
   "ules-bizottsagi_jkv-f3c9ae9c6326": {
     "dokumentumok": 1,
@@ -9402,6 +10753,46 @@
     },
     "sha256": "31b47299eaf299df0f8731e5ce479a8a8c8029f23b03e0eda3c9806a651b6a17",
     "ut": "2025/1. Január/PEB/2025-01_29_PEB_jegyzokonyv_nyilt_hitelesitett.pdf"
+  },
+  "ules-bizottsagi_jkv-f4a0c0b6eba4": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "76c32c2367a3e46802e2a0c65c619412f842759e228bd6b711516d8befd15f26",
+    "ut": "2024/04. Április/KOCB/2024-04-23_KOCB ules_jegyzokonyv melleklet_42_1b_FMC beszamolo_2 melleklet_Muzeumi küldetesnyilatkozat 2021.pdf"
+  },
+  "ules-bizottsagi_jkv-f5481c3753f5": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "a8670847b7214bf2e1bcf9de685f5c3766ae818867488522bec46040ae254d98",
+    "ut": "2025/5. Május/VVKB/2025-05-26_VVKB ules_jkv melleklet_51_2_telepitesi mintaterv.pdf"
+  },
+  "ules-bizottsagi_jkv-f6511bd7ba41": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "0cace67e1cd3d2ba0425afa066d2c42f7d335cf92c557108f8c8e6e0c9f23da3",
+    "ut": "2024/03. Március/KOCB/2024-03-26_KOCB ules_jegyzokonyv melleklet_35_1_terkep 01.pdf"
+  },
+  "ules-bizottsagi_jkv-f847d3811230": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "625f46d3aed258607c2d0de856ebbd40fd0df7defd78b62d983f331a0761b8ad",
+    "ut": "2024/04. Április/KOCB/2024-04-23_KOCB ules_jegyzokonyv melleklet_50_Hosok Napja 2024_programterv.pdf"
   },
   "ules-bizottsagi_jkv-f90b081aed6a": {
     "dokumentumok": 1,
@@ -9423,6 +10814,15 @@
     "sha256": "8cb7a164f479550341fc31419dedf1ddbafed19b0a4a57109b59613dba22dd70",
     "ut": "2026/2. Február/PEB_VVKB_KJKB/2026-02-11_PEB_VVKB_KJKB_egyuttes ules_jegyzokonyv_nyilt_keresheto.pdf"
   },
+  "ules-bizottsagi_jkv-fa8f0bbe8cbb": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "9ccd339ba897392ed5bc2a693289bb35a48583874d25c900cc07cd005d2512f0",
+    "ut": "2024/04. Április/VKB/2024-04-22_VKB ules_jegyzokonyv melleklet_48_7_melleklet_kivitelezesi_szerzodes.pdf"
+  },
   "ules-bizottsagi_jkv-fcae15d5221f": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-20",
@@ -9433,6 +10833,15 @@
     },
     "sha256": "8d25c5b9f1e95684a148d1385131ac0f2c026599047242c9787ef5a490b0fcff",
     "ut": "2026/9. Szeptember/KJKB/2026-09-22_KJKB ules_jkv melleklet_114_bolcsodei beszamolo_2025 2026_kivonva.pdf"
+  },
+  "ules-bizottsagi_jkv-fcd3a1a8bddf": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-21",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "c46098b98febfee22d625d82af33bbdca13c9d0fd8e70a00debb4f6670b8643b",
+    "ut": "2024/01. Január/KOCB/2024-01-30_KOCB ules_nyilt_jegyzokonyv melleklet_6_1_MIBTKESZD_beszamolo.pdf"
   },
   "ules-bizottsagi_jkv-fe6933dad937": {
     "dokumentumok": 1,
@@ -16930,14 +18339,10 @@
   },
   "ules-testuleti-6a8cae80e9d9": {
     "dokumentumok": 5,
-    "feldolgozva": "2026-12-12",
+    "feldolgozva": "2026-12-21",
     "hibak": {},
     "kinyero": 2,
-    "ocr_var": {
-      "1_napirendi_ponthoz_melleklet/Kiegeszites konyvvizsgaloi jelenteshez_kivonva.pdf": 1,
-      "1_napirendi_ponthoz_melleklet/konyvvizsgaloi jelentes beszamolo_kivonva.pdf": 1,
-      "1_napirendi_ponthoz_melleklet/konyvvizsgaloi jelentes_kivonva.pdf": 1
-    },
+    "ocr_var": {},
     "sha256": "a39494937c3a15855c65947cd5a3396446adc9dddd23979037a009529e1310d6",
     "ut": "Testületi ülések/2023/05/Testuleti_mellekletek_nyilt.zip"
   },
@@ -17176,13 +18581,10 @@
   },
   "ules-testuleti-6fce14af6139": {
     "dokumentumok": 4,
-    "feldolgozva": "2026-12-12",
+    "feldolgozva": "2026-12-21",
     "hibak": {},
     "kinyero": 2,
-    "ocr_var": {
-      "Paprikabiro_hasznositas/Palyazat_ABS_ROL_kivonva.pdf": 1,
-      "Paprikabiro_hasznositas/Palyazat_Panificio_kivonva.pdf": 1
-    },
+    "ocr_var": {},
     "sha256": "783ffd9cde2183d36f6ea3c33d804f582a622a7b0dd2b5ed6e94e8b6dcfcde10",
     "ut": "Testületi ülések/2023/05/Paprikabiro_hasznositas.zip"
   },
@@ -17232,12 +18634,11 @@
   },
   "ules-testuleti-7281768889a8": {
     "dokumentumok": 85,
-    "feldolgozva": "2026-12-12",
+    "feldolgozva": "2026-12-21",
     "hibak": {},
     "kinyero": 2,
     "ocr_var": {
-      "02_VSz_eredmenybeszamolo/1_melleklet_2022_eves beszamolo_kivonva (1).pdf": 1,
-      "02_VSz_eredmenybeszamolo/2_melleklet_kiegeszites_kivonva.pdf": 1,
+      "02_VSz_eredmenybeszamolo/2_melleklet_kiegeszites_kivonva.pdf": 29,
       "02_VSz_eredmenybeszamolo/3_melleklet_uzleti_jelentes_kivonva.pdf": 1,
       "02_VSz_eredmenybeszamolo/4_melleklet_konyvvizsgaloi_jelentes_kivonva.pdf": 1,
       "02_VSz_eredmenybeszamolo/5_melleklet_FB hatarozat_kivonva.pdf": 1,
@@ -17601,12 +19002,10 @@
   },
   "ules-testuleti-7cacd4fcedd1": {
     "dokumentumok": 4,
-    "feldolgozva": "2026-12-12",
+    "feldolgozva": "2026-12-21",
     "hibak": {},
     "kinyero": 2,
-    "ocr_var": {
-      "22_napirendi_pont_Interpellacio_valasz/Valasz interpellaciora.pdf": 1
-    },
+    "ocr_var": {},
     "sha256": "ee040fc4014635b971da62edd3dc2c0e8f0b7a72f69bfcdaa6e598eccb183de0",
     "ut": "Testületi ülések/2023/04/Testületi_sürgősségi_2023.04.26_nyilt.zip"
   },
@@ -18021,18 +19420,10 @@
   },
   "ules-testuleti-8c5d6dee4ece": {
     "dokumentumok": 51,
-    "feldolgozva": "2026-12-20",
+    "feldolgozva": "2026-12-21",
     "hibak": {},
     "kinyero": 2,
-    "ocr_var": {
-      "07_Bogdanyi_ut_garazs/szentendre_garazsok_2023_javitott_kivonva.pdf": 47,
-      "11_Valtoztatasi tilalom/1_melleklet Megallapodas hrsz_6794_kivonva.pdf": 1,
-      "11_Valtoztatasi tilalom/2_melleklet Megallapodas hrsz_0563_9, 0563_10_kivonva.pdf": 1,
-      "11_Valtoztatasi tilalom/3_melleklet Megallapodas hrsz_10142, hrsz_10199_kivonva.pdf": 1,
-      "13_Dalmatok angyala szobor felallitasa/1_sz_melleklet_Dalmat_szobor_kivonva.pdf": 1,
-      "13_Dalmatok angyala szobor felallitasa/2_sz_melleklet_Dalmat_szobor_kivonva.pdf": 1,
-      "13_Dalmatok angyala szobor felallitasa/3_sz_melleklet_Dalmat_szobor_kivonva.pdf": 1
-    },
+    "ocr_var": {},
     "sha256": "784b7779a641d9ad4857d10cde5dfe09cd7bd7ed2a0576566080018770f9db63",
     "ut": "Testületi ülések/2023/04/Testületi_2023.04.06_nyilt.zip"
   },
@@ -18515,45 +19906,10 @@
   },
   "ules-testuleti-9adecade0674": {
     "dokumentumok": 55,
-    "feldolgozva": "2026-12-12",
+    "feldolgozva": "2026-12-21",
     "hibak": {},
     "kinyero": 2,
-    "ocr_var": {
-      "Kalvaria_ut_felújitasa kozbeszerzes/Gyalogatkelohely tervek/V8 kozvilagit/1 Muszaki leiras.pdf": 1,
-      "Kalvaria_ut_felújitasa kozbeszerzes/Gyalogatkelohely tervek/V8 kozvilagit/11 EEGIS.pdf": 1,
-      "Kalvaria_ut_felújitasa kozbeszerzes/Gyalogatkelohely tervek/V8 kozvilagit/12 Rendszereng.pdf": 1,
-      "Kalvaria_ut_felújitasa kozbeszerzes/Gyalogatkelohely tervek/V8 kozvilagit/13 Rendszereng.pdf": 1,
-      "Kalvaria_ut_felújitasa kozbeszerzes/Gyalogatkelohely tervek/V8 kozvilagit/2 Helyszinrajz.pdf": 1,
-      "Kalvaria_ut_felújitasa kozbeszerzes/Gyalogatkelohely tervek/V8 kozvilagit/3 Kabelarok mintakeres.pdf": 1,
-      "Kalvaria_ut_felújitasa kozbeszerzes/Gyalogatkelohely tervek/V8 kozvilagit/4 Elvi kapcsolasi rajz.pdf": 1,
-      "Kalvaria_ut_felújitasa kozbeszerzes/Gyalogatkelohely tervek/V8 kozvilagit/9 ut m_keresztsz.pdf": 1,
-      "Kalvaria_ut_felújitasa kozbeszerzes/Gyalogatkelohely tervek/V8_zebrak_ut/21_201_1 (1).pdf": 1,
-      "Kalvaria_ut_felújitasa kozbeszerzes/Gyalogatkelohely tervek/V8_zebrak_ut/IN12B8_1.pdf": 1,
-      "Kalvaria_ut_felújitasa kozbeszerzes/Gyalogatkelohely tervek/V8_zebrak_ut/IN5067_1.pdf": 1,
-      "Kalvaria_ut_felújitasa kozbeszerzes/Gyalogatkelohely tervek/V8_zebrak_ut/IN8B2F_1.pdf": 1,
-      "Kalvaria_ut_felújitasa kozbeszerzes/Gyalogatkelohely tervek/V8_zebrak_ut/IN970A_1.pdf": 1,
-      "Kalvaria_ut_felújitasa kozbeszerzes/Gyalogatkelohely tervek/V8_zebrak_ut/INA531_1.pdf": 1,
-      "Kalvaria_ut_felújitasa kozbeszerzes/Gyalogatkelohely tervek/V8_zebrak_ut/INTER-_1.pdf": 1,
-      "Kalvaria_ut_felújitasa kozbeszerzes/Gyalogatkelohely tervek/V8_zebrak_ut/INTER-_2.pdf": 1,
-      "Kalvaria_ut_felújitasa kozbeszerzes/Gyalogatkelohely tervek/V8_zebrak_ut/INTER-_3.pdf": 1,
-      "Kalvaria_ut_felújitasa kozbeszerzes/Gyalogatkelohely tervek/V8_zebrak_ut/INTER-_4 (1).pdf": 1,
-      "Kalvaria_ut_felújitasa kozbeszerzes/Gyalogatkelohely tervek/V8_zebrak_ut/K-01_I_Roda_Szentendre_Kalvaria.pdf": 1,
-      "Kalvaria_ut_felújitasa kozbeszerzes/Gyalogatkelohely tervek/V8_zebrak_ut/UT-1810-1-2018 Falus.pdf": 1,
-      "Kalvaria_ut_felújitasa kozbeszerzes/Gyalogatkelohely tervek/V8_zebrak_ut/e-kozmu_nyilatkozat_hiteles_3841.pdf": 1,
-      "Kalvaria_ut_felújitasa kozbeszerzes/Gyalogatkelohely tervek/V8_zebrak_ut/koltsegvetesi_kiiras_v8_zebra_ut_jo.pdf": 1,
-      "Kalvaria_ut_felújitasa kozbeszerzes/Kalvaria utfelujitas tervek/U-01_Muszaki leiras-tervjegyzek.pdf": 1,
-      "Kalvaria_ut_felújitasa kozbeszerzes/Kalvaria utfelujitas tervek/U-02_Helyszinrajz.pdf": 1,
-      "Kalvaria_ut_felújitasa kozbeszerzes/Kalvaria utfelujitas tervek/U-03_Helyszinrajz III.pdf": 1,
-      "Kalvaria_ut_felújitasa kozbeszerzes/Kalvaria utfelujitas tervek/U-04_Mintakeresztszelv.pdf": 1,
-      "Kalvaria_ut_felújitasa kozbeszerzes/Kalvaria utfelujitas tervek/U-05_Hossz-szelveny.pdf": 1,
-      "Kalvaria_ut_felújitasa kozbeszerzes/Kalvaria utfelujitas tervek/U-07_Keresztszelvenyek.pdf": 1,
-      "Kalvaria_ut_felújitasa kozbeszerzes/Kalvaria utfelujitas tervek/U-08_Keresztszelvenyek.pdf": 1,
-      "Kalvaria_ut_felújitasa kozbeszerzes/Kalvaria utfelujitas tervek/U-09_Keresztszelvenyek.pdf": 1,
-      "Kalvaria_ut_felújitasa kozbeszerzes/Kalvaria utfelujitas tervek/U-10_Keresztszelvenyek.pdf": 1,
-      "Kalvaria_ut_felújitasa kozbeszerzes/jogi dok/EEL_2302210852_eljaras.pdf": 1,
-      "Kalvaria_ut_felújitasa kozbeszerzes/jogi dok/EEL_2302210852_felhivas.pdf": 1,
-      "Mozigep/FB_jegyzokonyv_kivonva.pdf": 1
-    },
+    "ocr_var": {},
     "sha256": "0a9f7912900cd6e6a34b11fc31cdc6fdd535e173a8fafa89b07491b4c1342318",
     "ut": "Testületi ülések/2023/04/Testületi_2023.04.26_nyilt_plusz_anyagok.zip"
   },
@@ -21237,12 +22593,10 @@
   },
   "ules-testuleti-f9bf13403776": {
     "dokumentumok": 1,
-    "feldolgozva": "2026-12-12",
+    "feldolgozva": "2026-12-21",
     "hibak": {},
     "kinyero": 2,
-    "ocr_var": {
-      "": 1
-    },
+    "ocr_var": {},
     "sha256": "d2b2e36b57626ffc5fb89bf3ece0fdeee8e376d6c721deb4b2ecb3ba169570ed",
     "ut": "Testületi ülések/2023/04/testuleti_meghivo.pdf"
   },
