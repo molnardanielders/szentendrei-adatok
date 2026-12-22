@@ -93,6 +93,44 @@
     },
     {
       "biztos": false,
+      "dok": true,
+      "eredeti": "Liliom-Irányi Dániel-Rózsa utca",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 357/2009. Kt. határozat – Előterjesztés a Közép-Magyarországi Regionális Fejlesztési Tanács által támogatásban részesített (KMRFT-TEUT 2009) Liliom-Irányi Dániel-Rózsa utca út-burkolatjavítási munkák kivitelezése és műszaki ellenőrzése tárgyú közbeszerzési eljárás megindítására",
+          "url": "/dokumentum/hatarozat-2009-357"
+        }
+      ],
+      "id": "nev-liliom-iranyi-daniel-rozsa-utca",
+      "indok": "rövid és hosszú alak, de nem csak keresztnévben tér el; ember döntsön",
+      "jeloltek": [
+        "Liliom utca"
+      ],
+      "kozep": null,
+      "mod": "alak",
+      "nev": "Liliom utca"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Pismány Panoráma utca",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 116/2009. Kt. határozat – Előterjesztés Szentendre Város Településrendezési Tervei felülvizsgálatáról véleményezési anyag elfogadása I. forduló",
+          "url": "/dokumentum/hatarozat-2009-116"
+        }
+      ],
+      "id": "nev-pismany-panorama-utca",
+      "indok": "rövid és hosszú alak, de nem csak keresztnévben tér el; ember döntsön",
+      "jeloltek": [
+        "Pismány utca"
+      ],
+      "kozep": null,
+      "mod": "alak",
+      "nev": "Pismány utca"
+    },
+    {
+      "biztos": false,
       "eredeti": "Réti utca/ sétány",
       "forrasok": [
         {
@@ -962,8 +1000,31 @@
     {
       "biztos": false,
       "dok": true,
+      "eredeti": "Bajcsy-Zsilinszky út",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 52/2009. Kt. határozat – Előterjesztés a Bajcsy-Zsilinszky úti konyha felújításáról",
+          "url": "/dokumentum/hatarozat-2009-052"
+        }
+      ],
+      "id": "nev-bajcsy-zsilinszky-ut",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Bajcsy-Zsilinszky utca"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Bajcsy-Zsilinszky utca"
+    },
+    {
+      "biztos": false,
+      "dok": true,
       "eredeti": "Barackos utca",
       "forrasok": [
+        {
+          "forras": "városi dokumentum: 91/2009. Kt. határozat – Előterjesztés a „Szentendre, Egres út I. és II. szakaszának megépítése, valamint a Barackos utca szilárd burkolattal történő ellátása, járda, továbbá buszforduló kiépítése, és a fejlesztett útszakasz fásítása” kialakítására vonatkozó közbeszerzési eljárás megindítására",
+          "url": "/dokumentum/hatarozat-2009-091"
+        },
         {
           "forras": "városi dokumentum: 96/2011. Kt. határozat – Előterjesztés Szentendre településrendezési terve felülvizsgálat véleményezési eljárásáról",
           "url": "/dokumentum/hatarozat-2011-096"
@@ -1100,6 +1161,10 @@
       "dok": true,
       "eredeti": "Cseresznyés utca",
       "forrasok": [
+        {
+          "forras": "városi dokumentum: 117/2009. Kt. határozat – Előterjesztés Szentendre Város Településrendezési Tervei felülvizsgálatáról véleményezési anyag elfogadása I. forduló",
+          "url": "/dokumentum/hatarozat-2009-117"
+        },
         {
           "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 26/2017. (VII.31.) önkormányzati rendelete Szentendre Építési Szabályzatáról",
           "url": "/dokumentum/rendelet-2017-26"
@@ -1418,6 +1483,25 @@
     },
     {
       "biztos": false,
+      "dok": true,
+      "eredeti": "Fehérvíz út",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 247/2009. Kt. határozat – Előterjesztés a Szentendre, Radnóti Miklós utcai Társasházak által benyújtott ÖKO Program (LFP-2008-LA-9-M) pályázatok támogatására",
+          "url": "/dokumentum/hatarozat-2009-247"
+        }
+      ],
+      "id": "nev-feherviz-ut",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Fehérvíz utca"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Fehérvíz utca"
+    },
+    {
+      "biztos": false,
       "eredeti": "Felhő köz",
       "forrasok": [
         {
@@ -1560,8 +1644,31 @@
     {
       "biztos": false,
       "dok": true,
+      "eredeti": "János út",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 295/2009. Kt. határozat – Sürgősségi indítvány az iskolások átszállás nélküli utaztatása feltételeinek megteremtéséről Szentendre város területén",
+          "url": "/dokumentum/hatarozat-2009-295"
+        }
+      ],
+      "id": "nev-janos-ut",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "János utca"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "János utca"
+    },
+    {
+      "biztos": false,
+      "dok": true,
       "eredeti": "Kondor Béla út",
       "forrasok": [
+        {
+          "forras": "városi dokumentum: 269/2009. Kt. határozat – Előterjesztés a Szentendre, Radnóti Miklós utcai Társasházak által benyújtott ÖKO Program (LFP-2008-LA-9-M) pályázatok támogatására",
+          "url": "/dokumentum/hatarozat-2009-269"
+        },
         {
           "forras": "városi dokumentum: 143/2010. Kt. határozat – Sürgősségi indítvány a Szentendre, Kondor Béla út 13. sz. alatti Társasházról az ÖKO Program (LFP-2008-LA-9-M) tárgyában",
           "url": "/dokumentum/hatarozat-2010-143"
@@ -1717,6 +1824,10 @@
         {
           "forras": "2027. évi hulladéknaptár, SZ1/SZ3 körzet",
           "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "városi dokumentum: 305/2009. Kt. határozat – Előterjesztés a 0314/15 hrsz-ú szentendrei ingatlan elővásárlási jogának gyakorlásáról illetve lemondásáról",
+          "url": "/dokumentum/hatarozat-2009-305"
         }
       ],
       "id": "nev-keki-dulo",
@@ -2093,6 +2204,10 @@
         {
           "forras": "2027. évi hulladéknaptár, kommunális, Hétfő",
           "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "városi dokumentum: 343/2009. Kt. határozat – Előterjesztés közterület elnevezésről",
+          "url": "/dokumentum/hatarozat-2009-343"
         }
       ],
       "id": "nev-otello-koz",
@@ -2112,6 +2227,10 @@
         {
           "forras": "városi dokumentum: 255/2011. Kt. határozat – Előterjesztés Szentendre Város Óvodai Intézménye alapító okiratának módosításáról",
           "url": "/dokumentum/hatarozat-2011-255"
+        },
+        {
+          "forras": "városi dokumentum: 128/2009. Kt. határozat – Előterjesztés a szentendrei oktatási intézmények felújításáról, beruházásáról",
+          "url": "/dokumentum/hatarozat-2009-128"
         }
       ],
       "id": "nev-pannonia-ut",
@@ -2225,6 +2344,34 @@
     {
       "biztos": false,
       "dok": true,
+      "eredeti": "Radnóti Miklós út",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 88/2009. Kt. határozat – Előterjesztés Szentendre, Radnóti Miklós úti garázssor emeletráépítésének elidegenítés jogáról történő lemondásról",
+          "url": "/dokumentum/hatarozat-2009-088"
+        },
+        {
+          "forras": "városi dokumentum: 136/2009. Kt. határozat – Előterjesztés a Szentendre, Radnóti u. 6. Társasházi Közösség által benyújtott ÖKO Program (LFP-2008-LA-9-M) pályázatának támogatására",
+          "url": "/dokumentum/hatarozat-2009-136"
+        },
+        {
+          "forras": "városi dokumentum: 137/2009. Kt. határozat – Előterjesztés a Szentendre, Radnóti u. 11. Társasházi Közösség által benyújtott ÖKO Program (LFP-2008-LA-9-M) pályázatának támogatására",
+          "url": "/dokumentum/hatarozat-2009-137"
+        }
+      ],
+      "id": "nev-radnoti-miklos-ut",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Radnóti Miklós utca",
+        "Radnóti sétány"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Radnóti Miklós utca"
+    },
+    {
+      "biztos": false,
+      "dok": true,
       "eredeti": "Radnóti lakótelep",
       "forrasok": [
         {
@@ -2248,16 +2395,16 @@
       "eredeti": "Radnóti út",
       "forrasok": [
         {
-          "forras": "városi dokumentum: 157/2016. Kt. határozat – Előterjesztés a Szentendre, belterület 2730/8 hrsz.-ú, kivett beépítetlen terület megjelölésű (volt Kocsigyár területén található) ingatlanra vonatkozó elővásárlási jogról történő rendelkezésről",
-          "url": "/dokumentum/hatarozat-2016-157"
+          "forras": "városi dokumentum: 307/2009. Kt. határozat – Előterjesztés Radnóti út 3. számú lakóterületi fejlesztés szabályozási terve indításáról",
+          "url": "/dokumentum/hatarozat-2009-307"
         },
         {
-          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 12/2010. (IV. 15.) Önk. sz. rendelete az állattartásról",
-          "url": "/dokumentum/rendelet-2010-12"
+          "forras": "városi dokumentum: 308/2009. Kt. határozat – Előterjesztés Radnóti út 3. számú lakóterületi fejlesztés szabályozási terve indításáról",
+          "url": "/dokumentum/hatarozat-2009-308"
         },
         {
-          "forras": "városi dokumentum: 377/2010. Kt. határozat – Előterjesztés a Baptista Gyülekezet részére történő telek-átadásról",
-          "url": "/dokumentum/hatarozat-2010-377"
+          "forras": "városi dokumentum: 309/2009. Kt. határozat – Előterjesztés Radnóti út 3. számú lakóterületi fejlesztés szabályozási terve indításáról",
+          "url": "/dokumentum/hatarozat-2009-309"
         }
       ],
       "id": "nev-radnoti-ut",
@@ -2298,6 +2445,10 @@
       "dok": true,
       "eredeti": "Rákóczi út",
       "forrasok": [
+        {
+          "forras": "városi dokumentum: 166/2009. Kt. határozat – Előterjesztés az önkormányzati intézmények alapító okiratainak módosításáról",
+          "url": "/dokumentum/hatarozat-2009-166"
+        },
         {
           "forras": "városi dokumentum: 280/2016. Kt. határozat – Előterjesztés Szentendrei Önkormányzat által működtetett iskolák, valamint a Nevelési Tanácsadó által használt vagyonelemek átadása és vagyonkezelésbe adása a KLIK részére",
           "url": "/dokumentum/hatarozat-2016-280"
@@ -2825,16 +2976,16 @@
       "eredeti": "Vasvári út",
       "forrasok": [
         {
+          "forras": "városi dokumentum: 450/2010. Kt. határozat – Előterjesztés maximált létszám túllépésének fenntartói engedélyezésére Szentendre Város Óvodai Intézményében",
+          "url": "/dokumentum/hatarozat-2010-450"
+        },
+        {
           "forras": "városi dokumentum: 36/2011. Kt. határozat – Előterjesztés hatástanulmány készítéséről",
           "url": "/dokumentum/hatarozat-2011-036"
         },
         {
           "forras": "városi dokumentum: 117/2020. Kt. határozat – Sürgősségi indítvány a „Szentendre, Vasvári Pál úti tagóvoda tetőcsere” tárgyú beruházás tárgyában",
           "url": "/dokumentum/hatarozat-2020-117"
-        },
-        {
-          "forras": "városi dokumentum: 137/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés a „Szentendre, Vasvári Pál úti tagóvoda tetőcsere” tárgyú beruházás tárgyában",
-          "url": "/dokumentum/hatarozat-2020-vh-137"
         }
       ],
       "id": "nev-vasvari-ut",
@@ -3684,12 +3835,12 @@
           "url": "/dokumentum/hatarozat-2011-384"
         },
         {
-          "forras": "városi dokumentum: 385/2011. Kt. határozat – ÜRES",
-          "url": "/dokumentum/hatarozat-2011-385"
+          "forras": "városi dokumentum: 116/2009. Kt. határozat – Előterjesztés Szentendre Város Településrendezési Tervei felülvizsgálatáról véleményezési anyag elfogadása I. forduló",
+          "url": "/dokumentum/hatarozat-2009-116"
         },
         {
-          "forras": "városi dokumentum: 553/2011. Kt. határozat – Előterjesztés Szentendre Város Önkormányzatának tulajdonában álló 6980 hrsz-ú és a magántulajdonában álló 6975/3 hrsz-ú ingatlan telekalakítása",
-          "url": "/dokumentum/hatarozat-2011-553"
+          "forras": "városi dokumentum: 385/2011. Kt. határozat – ÜRES",
+          "url": "/dokumentum/hatarozat-2011-385"
         }
       ],
       "id": "nev-panorama-utca",
