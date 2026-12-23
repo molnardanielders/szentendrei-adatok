@@ -7,16 +7,16 @@
       "eredeti": "Bolgár-Kertész utca",
       "forrasok": [
         {
+          "forras": "városi dokumentum: 134/2008. Kt. határozat – Előterjesztés a Bolgár-Kertész utca közötti terület beruházásával kapcsolatos támogatási szerződésről",
+          "url": "/dokumentum/hatarozat-2008-134"
+        },
+        {
           "forras": "városi dokumentum: 16/2013. Kt. határozat – Előterjesztés „Bolgár-Kertész utcai parkolót elválasztó” védősáv kialakításáról",
           "url": "/dokumentum/hatarozat-2013-016"
         },
         {
           "forras": "városi dokumentum: 179/2013. Kt. határozat – Előterjesztés a Bolgár-Kertész utcai parkoló palettán parkoló kialakításáról",
           "url": "/dokumentum/hatarozat-2013-179"
-        },
-        {
-          "forras": "városi dokumentum: 141/2017. Kt. határozat – Előterjesztés a Szentendre 4829 hrsz-ú (Ady Endre út 88. sz.),valamint a 919/1 hrsz-ú (Bolgár-Kertész utcai parkoló) ingatlanok értékesítésére kiírt pályázatok eredményének kihirdetéséről",
-          "url": "/dokumentum/hatarozat-2017-141"
         }
       ],
       "id": "nev-bolgar-kertesz-utca",
@@ -575,12 +575,12 @@
           "url": "/dokumentum/hatalyos-2017-26"
         },
         {
-          "forras": "városi dokumentum: 360/2010. Kt. határozat – Előterjesztés az utcajegyzék „Szmolnica” utcanévvel kapcsolatos javításáról",
-          "url": "/dokumentum/hatarozat-2010-360"
+          "forras": "városi dokumentum: 69/2008. Kt. határozat – Előterjesztés szentendrei ingatlanok elővásárlási jogának gyakorlásáról illetve lemondásáról",
+          "url": "/dokumentum/hatarozat-2008-069"
         },
         {
-          "forras": "városi dokumentum: 315/2013. Kt. határozat – Előterjesztés a Szentendre Sportjáért Közalapítvány és a Szentendréért Közalapítvány új felügyelő bizottsági tagjának megválasztása",
-          "url": "/dokumentum/hatarozat-2013-315"
+          "forras": "városi dokumentum: 360/2010. Kt. határozat – Előterjesztés az utcajegyzék „Szmolnica” utcanévvel kapcsolatos javításáról",
+          "url": "/dokumentum/hatarozat-2010-360"
         }
       ],
       "id": "nev-szmolnyica-setany",
@@ -1000,6 +1000,25 @@
     {
       "biztos": false,
       "dok": true,
+      "eredeti": "Attila út",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 281/2008. Kt. határozat – Előterjesztés Szentendre város víziközmű vagyonának jogi- és műszaki állapotfeltáró, döntés-előkészítő tanulmányáról",
+          "url": "/dokumentum/hatarozat-2008-281"
+        }
+      ],
+      "id": "nev-attila-ut",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Attila utca"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Attila utca"
+    },
+    {
+      "biztos": false,
+      "dok": true,
       "eredeti": "Bajcsy-Zsilinszky út",
       "forrasok": [
         {
@@ -1185,16 +1204,16 @@
       "eredeti": "Csicserkó dűlő",
       "forrasok": [
         {
+          "forras": "városi dokumentum: 414/2009. Kt. határozat – Sürgősségi indítvány szentendrei 052/12 hrsz., valamint a 0281/47 hrsz. alatti ingatlan elővásárlási jogának gyakorlásáról illetve lemondásáról",
+          "url": "/dokumentum/hatarozat-2009-414"
+        },
+        {
           "forras": "városi dokumentum: 114/2010. Kt. határozat – Előterjesztés Szentendrei 0281/59 hrsz. alatti ingatlan elővásárlási jogával kapcsolatos rendelkezésről",
           "url": "/dokumentum/hatarozat-2010-114"
         },
         {
           "forras": "városi dokumentum: 295/2011. Kt. határozat – Előterjesztés szentendrei ingatlanokra vonatkozó elővásárlási joggal történő rendelkezésről",
           "url": "/dokumentum/hatarozat-2011-295"
-        },
-        {
-          "forras": "városi dokumentum: 514/2011. Kt. határozat – Előterjesztés a Szentendrei 0281/49 hrsz–ú és a 7960 hrsz-ú ingatlanokra vonatkozó elővásárlási joggal történő rendelkezésről",
-          "url": "/dokumentum/hatarozat-2011-514"
         }
       ],
       "id": "nev-csicserko-dulo",
@@ -1624,6 +1643,25 @@
     {
       "biztos": false,
       "dok": true,
+      "eredeti": "Határ út",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 258/2008. Kt. határozat – Előterjesztés Szentendre, Radnóti Miklós úti garázssor emeletráépítésének elidegenítés jogáról történő lemondásáról",
+          "url": "/dokumentum/hatarozat-2008-258"
+        }
+      ],
+      "id": "nev-hatar-ut",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Határ utca"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Határ utca"
+    },
+    {
+      "biztos": false,
+      "dok": true,
       "eredeti": "Hunyadi János út",
       "forrasok": [
         {
@@ -1659,6 +1697,25 @@
       "kozep": null,
       "mod": "jelleg",
       "nev": "János utca"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Király utca",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 19/2008. Kt. határozat – Előterjesztés a Szentendrei Közművelődési, Kulturális és Városmarketing Közhasznú Társaság ügyvezetői posztjára szóló pályázat kiírásáról",
+          "url": "/dokumentum/hatarozat-2008-019"
+        }
+      ],
+      "id": "nev-kiraly-utca",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Király-völgyi út"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Király-völgyi út"
     },
     {
       "biztos": false,
@@ -1893,6 +1950,25 @@
     },
     {
       "biztos": false,
+      "dok": true,
+      "eredeti": "Kőfaragó köz",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 49/2008. Kt. határozat – Előterjesztés Szentendre részterületeket érintő szabályozási terv és Helyi Építési Szabályzat módosítás megrendeléséről",
+          "url": "/dokumentum/hatarozat-2008-049"
+        }
+      ],
+      "id": "nev-kofarago-koz",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Kőfaragó utca"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Kőfaragó utca"
+    },
+    {
+      "biztos": false,
       "eredeti": "Kőhegy utca",
       "forrasok": [
         {
@@ -2091,16 +2167,16 @@
       "eredeti": "Móricz Zsigmond út",
       "forrasok": [
         {
+          "forras": "városi dokumentum: 208/2008. Kt. határozat – Előterjesztés Leányfalu Szerkezeti Tervének, Helyi Építési Szabályzatának és Szabályozási Tervének módosításáról szóló testületi vélemény megalkotásáról",
+          "url": "/dokumentum/hatarozat-2008-208"
+        },
+        {
           "forras": "városi dokumentum: 81/2011. Kt. határozat – Előterjesztés az Önkormányzat 2011. évi költségvetéséről szóló …/2011.(…) önkormányzati rendelet megalkotásáról",
           "url": "/dokumentum/hatarozat-2011-081"
         },
         {
           "forras": "városi dokumentum: 125/2013. Kt. határozat – Előterjesztés a gyermekétkeztetés biztosításáról a Móricz Zsigmond Gimnáziumban",
           "url": "/dokumentum/hatarozat-2013-125"
-        },
-        {
-          "forras": "városi dokumentum: 159/2013. Kt. határozat – Előterjesztés a gyermekétkeztetés biztosításáról a Bárczi Gusztáv Általános Iskolában és a Móricz Zsigmond Gimnáziumban",
-          "url": "/dokumentum/hatarozat-2013-159"
         }
       ],
       "id": "nev-moricz-zsigmond-ut",
@@ -2229,6 +2305,10 @@
           "url": "/dokumentum/hatarozat-2011-255"
         },
         {
+          "forras": "városi dokumentum: 226/2008. Kt. határozat – Sürgősségi indítvány Szentendre Város Óvodai Intézménye alapító okiratának módosítására",
+          "url": "/dokumentum/hatarozat-2008-226"
+        },
+        {
           "forras": "városi dokumentum: 128/2009. Kt. határozat – Előterjesztés a szentendrei oktatási intézmények felújításáról, beruházásáról",
           "url": "/dokumentum/hatarozat-2009-128"
         }
@@ -2320,6 +2400,26 @@
     {
       "biztos": false,
       "dok": true,
+      "eredeti": "Petőfi sétány",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 208/2008. Kt. határozat – Előterjesztés Leányfalu Szerkezeti Tervének, Helyi Építési Szabályzatának és Szabályozási Tervének módosításáról szóló testületi vélemény megalkotásáról",
+          "url": "/dokumentum/hatarozat-2008-208"
+        }
+      ],
+      "id": "nev-petofi-setany",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Petőfi Sándor utca",
+        "Petőfi utca"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Petőfi Sándor utca"
+    },
+    {
+      "biztos": false,
+      "dok": true,
       "eredeti": "Pomázi utca",
       "forrasok": [
         {
@@ -2347,16 +2447,16 @@
       "eredeti": "Radnóti Miklós út",
       "forrasok": [
         {
+          "forras": "városi dokumentum: 257/2008. Kt. határozat – Előterjesztés Szentendre, Radnóti Miklós úti garázssor emeletráépítésének elidegenítés jogáról történő lemondásáról",
+          "url": "/dokumentum/hatarozat-2008-257"
+        },
+        {
+          "forras": "városi dokumentum: 258/2008. Kt. határozat – Előterjesztés Szentendre, Radnóti Miklós úti garázssor emeletráépítésének elidegenítés jogáról történő lemondásáról",
+          "url": "/dokumentum/hatarozat-2008-258"
+        },
+        {
           "forras": "városi dokumentum: 88/2009. Kt. határozat – Előterjesztés Szentendre, Radnóti Miklós úti garázssor emeletráépítésének elidegenítés jogáról történő lemondásról",
           "url": "/dokumentum/hatarozat-2009-088"
-        },
-        {
-          "forras": "városi dokumentum: 136/2009. Kt. határozat – Előterjesztés a Szentendre, Radnóti u. 6. Társasházi Közösség által benyújtott ÖKO Program (LFP-2008-LA-9-M) pályázatának támogatására",
-          "url": "/dokumentum/hatarozat-2009-136"
-        },
-        {
-          "forras": "városi dokumentum: 137/2009. Kt. határozat – Előterjesztés a Szentendre, Radnóti u. 11. Társasházi Közösség által benyújtott ÖKO Program (LFP-2008-LA-9-M) pályázatának támogatására",
-          "url": "/dokumentum/hatarozat-2009-137"
         }
       ],
       "id": "nev-radnoti-miklos-ut",
@@ -2395,16 +2495,16 @@
       "eredeti": "Radnóti út",
       "forrasok": [
         {
+          "forras": "városi dokumentum: 252/2008. Kt. határozat – Előterjesztés a 3. ütemű Radnóti út alatti fejlesztési terület szabályozási tervének indításáról",
+          "url": "/dokumentum/hatarozat-2008-252"
+        },
+        {
           "forras": "városi dokumentum: 307/2009. Kt. határozat – Előterjesztés Radnóti út 3. számú lakóterületi fejlesztés szabályozási terve indításáról",
           "url": "/dokumentum/hatarozat-2009-307"
         },
         {
           "forras": "városi dokumentum: 308/2009. Kt. határozat – Előterjesztés Radnóti út 3. számú lakóterületi fejlesztés szabályozási terve indításáról",
           "url": "/dokumentum/hatarozat-2009-308"
-        },
-        {
-          "forras": "városi dokumentum: 309/2009. Kt. határozat – Előterjesztés Radnóti út 3. számú lakóterületi fejlesztés szabályozási terve indításáról",
-          "url": "/dokumentum/hatarozat-2009-309"
         }
       ],
       "id": "nev-radnoti-ut",
@@ -2726,8 +2826,8 @@
           "url": "/dokumentum/rendelet-2017-26"
         },
         {
-          "forras": "városi dokumentum: 335/2013. Kt. határozat – Előterjesztés a Sztaravoda út és a 11-es számú főút közötti 3427/1 hrsz-ú ingatlan törzsvagyonból történő kivonásáról",
-          "url": "/dokumentum/hatarozat-2013-335"
+          "forras": "városi dokumentum: 86/2008. Kt. határozat – Előterjesztés Szentendre város játszóterének építési és felújítási koncepciójáról III.",
+          "url": "/dokumentum/hatarozat-2008-086"
         }
       ],
       "id": "nev-sztaravoda-ut",
@@ -2956,8 +3056,8 @@
           "url": "/dokumentum/hatalyos-2025-25"
         },
         {
-          "forras": "városi dokumentum: 293/2010. Kt. határozat – Sürgősségi indítvány a VOLÁNBUSZ Közlekedési Zrt-vel kötendő közszolgáltatási szerződés módosításáról",
-          "url": "/dokumentum/hatarozat-2010-293"
+          "forras": "városi dokumentum: 204/2008. Kt. határozat – Előterjesztés Szentendre Város Önkormányzata és a Civil Örökbefogadási Munkacsoport által átadásra kerülő, az örökbefogadás tényét igazoló oklevelek elkészíttetéséről",
+          "url": "/dokumentum/hatarozat-2008-204"
         }
       ],
       "id": "nev-vasvari-lakotelep",
