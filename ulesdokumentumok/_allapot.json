@@ -7627,6 +7627,35 @@
     "sha256": "4e2d897bf44a614b4856348db2f6bcae08b77e3b613fa7d74b32f83e39275a14",
     "ut": "2025/11. November/KJKB_rk/2025-11-19_KJKB rk ules_jkv melleklet_134_1b_advent_plakat.pdf"
   },
+  "ules-bizottsagi_jkv-009bfe60c3e4": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "7e37f8df12e4b8fddb8eb4f01624a447e6ef9b08fa2e904e93c83a81248c2146",
+    "ut": "2022/11 november/2022-11-15_KOCB_jegyzokonyv_melleklet_75_TDM_2022 evi szakmai beszamolo_penzugyi jelentes_Esztergom Szakmai nap.pdf"
+  },
+  "ules-bizottsagi_jkv-013608f73ff0": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "30081a065fc4c521c6c5aa788b559a41d3d967fa7959c0f129a95c4a260057a5",
+    "ut": "2021/12 december/2021-12-14_Kulturalis_Oktatasi_es_Civil_Bizottsag_nyilt_jegyzokonyv_keresheto_melleklet_6__Magyar Kultura Napja_programterv koncepcio.pdf"
+  },
+  "ules-bizottsagi_jkv-017ef353521d": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "35fff9b425fbfd320308532118d525e6cb8648d5de007e968a7b67048d293fa0",
+    "ut": "2021/10 október/2021-10-12_Penzugyi_es_Ellenorzo_Bizottsag_nyilt_jegyzokonyv_keresheto.pdf"
+  },
   "ules-bizottsagi_jkv-01e40447b407": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-20",
@@ -7646,6 +7675,15 @@
     "ocr_var": {},
     "sha256": "d4f2fdbeff0f6fb5b7b7ccfe67484c30ec4d8152c06c66a75fa01b818b06e804",
     "ut": "2024/02. Február/KOCB/2024-02-20_KOCB ules_jegyzokonyv melleklet_17_filmforgatas_3 melleklet_NFI_kerelem.pdf"
+  },
+  "ules-bizottsagi_jkv-021feb2a4d28": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "7fb453e5f7776255d0641482d431c2580d419d73ff67c1171240762d0b516087",
+    "ut": "2020/07 július/Jóléti Bizottság 2020. július 28. rendkívüli ülés jegyzőkönyv_kereshető.pdf"
   },
   "ules-bizottsagi_jkv-0222847cce59": {
     "dokumentumok": 1,
@@ -7675,6 +7713,17 @@
     },
     "sha256": "98fe0ac504d4a90c62ccf7a19f3c8700678fbe270dd64c29f3466a8e092eeefa",
     "ut": "2023/05. Május/VKB_2023.05.24_ RK/2023-05-24_VKB rk_jegyzokonyv_nyilt_hitelesitett.pdf"
+  },
+  "ules-bizottsagi_jkv-03036d902340": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "1d700b531cb5e6c5b9f928f753eaac3b60b8aae913ca92bcbae579699cc9b706",
+    "ut": "2022/11 november/2022-11-14_VKB_jegyzokonyv_nyilt_hitelesitett.pdf"
   },
   "ules-bizottsagi_jkv-03252b89b088": {
     "dokumentumok": 1,
@@ -7807,6 +7856,17 @@
     "sha256": "dcca9ec875320205fe216a664c3466829b1302f31e3c9c57c2ae186f89fe73d9",
     "ut": "2026/4. Április/VVKB/2026-04-27_VVKB ules_jkv melleklet_54_SZERI beszam.pdf"
   },
+  "ules-bizottsagi_jkv-05801fb0fd5a": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "438bdc9271989f08fb1daa3985c4c86f54bdb0543adb59188a75fad8992c9050",
+    "ut": "2022/12 december/2022-12-13_KOCB_jegyzokonyv melleklet_93_Bartl Jozsef gyujtemeny_revizio_jkv.pdf"
+  },
   "ules-bizottsagi_jkv-0592643d6d9b": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-23",
@@ -7817,6 +7877,15 @@
     },
     "sha256": "39093e068a243ea97fd31cafde9945b13a2fd882c247e8b3bc82de1a747962f9",
     "ut": "2023/11. November/PEB/2023-11-14_PEB_jegyzokonyv_NYILT_hitelesitett.pdf"
+  },
+  "ules-bizottsagi_jkv-05f53bc50171": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "776a2b800da05322eb2848dfd4b0907328ad3ee046180b2bf57d98afe237c082",
+    "ut": "2021/06 június/Városfejlesztési és Környezetvédelmi Bizottság 2021. június 16. nyílt ülés jkv_1_melleklet 2 b_Szentendre_Kossuth utca forgtechnika_SZ_01_MUSZAKI.pdf"
   },
   "ules-bizottsagi_jkv-05f6dd32359b": {
     "dokumentumok": 1,
@@ -7847,6 +7916,17 @@
     "sha256": "c4706c4bf8f8327a00a429e726a5b71e4491177e2f267cc242ed8c7cd668e5cd",
     "ut": "2024/02. Február/KOCB/2024-02-20_KOCB ules_jegyzokonyv melleklet_15_SzNM Kozalapitvany_2023 evi beszamolo_kivonva.pdf"
   },
+  "ules-bizottsagi_jkv-069232f1aebe": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "580f1ff3b5e0f6363d47904f3178edbf0b8d66c61cc15147d399b4d505937b02",
+    "ut": "2021/12 december/2021-12-14_Kulturalis_Oktatasi_es_Civil_Bizottsag_nyilt_jegyzokonyv_mellekletekkel_hitelesitett.pdf"
+  },
   "ules-bizottsagi_jkv-06abbc1a7dbf": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-22",
@@ -7855,6 +7935,15 @@
     "ocr_var": {},
     "sha256": "a8d4b8db13c30eddf2918a1bc276ce222fb8d7b30266eff172c2afac9346890b",
     "ut": "2024/09. Szeptember/PEB/2024-09-24_PEB_jegyzokonyv_NYILT_keresheto.pdf"
+  },
+  "ules-bizottsagi_jkv-06b51705499a": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "ac922c795848bade999432f23ac642bb1533bb60ac56b0cdd500ab3e23554f6e",
+    "ut": "2021/10 október/2021-10-11_Joleti_Bizottsag_nyilt_jegyzokonyv_keresheto.pdf"
   },
   "ules-bizottsagi_jkv-073339786d33": {
     "dokumentumok": 1,
@@ -7956,6 +8045,17 @@
     "sha256": "6d02d3364a7e77c6c967ca150094d67c1027334f43399d5c8ae0f3aba1b5d514",
     "ut": "2022/03 március/2022-03-18_JB_rk_jegyzokonyv_hitelesitett.pdf"
   },
+  "ules-bizottsagi_jkv-09a0fd2752bc": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "068172c2e6028ec17a435bb62390997d3675e9532b96abd279d4cac5f802b578",
+    "ut": "2021/10 október/2021-10-12_Kulturalis_Oktatasi_es_Civil_Bizottsag_nyilt_jegyzokonyv mellekletekkel_hitelesitett.pdf"
+  },
   "ules-bizottsagi_jkv-09dbe885bd84": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-19",
@@ -8010,6 +8110,20 @@
     "sha256": "432013e96be6d7dd9a330f30b70257b27b10cc6b161dadafc4e7fb533497089c",
     "ut": "2022/09 szeptember/2022-09-13_KOCB_jegyzokonyv melleklet_60_2022 okt 6_programterv.pdf"
   },
+  "ules-bizottsagi_jkv-0c83f45cea0e": {
+    "dokumentumok": 4,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "2021-10-12_Kulturalis_Oktatasi_es_Civil_Bizottsag_nyilt_jegyzokonyv melleklet_1_keresheto.JPG": 1,
+      "2021-10-12_Kulturalis_Oktatasi_es_Civil_Bizottsag_nyilt_jegyzokonyv melleklet_2_keresheto.JPG": 1,
+      "2021-10-12_Kulturalis_Oktatasi_es_Civil_Bizottsag_nyilt_jegyzokonyv melleklet_3_keresheto.JPG": 1,
+      "2021-10-12_Kulturalis_Oktatasi_es_Civil_Bizottsag_nyilt_jegyzokonyv melleklet_4_keresheto.JPG": 1
+    },
+    "sha256": "42d96fd63d71b8a2fbd549b5cc0e81e7be4d6d5a0fe4cb18cb31ba8e3d4abc80",
+    "ut": "2021/10 október/2021-10-12_KOCB melléklet.zip"
+  },
   "ules-bizottsagi_jkv-0c92037074ec": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-22",
@@ -8057,6 +8171,24 @@
     "sha256": "0c4ec31f2cef5ea1dbea14ac00c28c70a72880736da0368422eeeb95c607039d",
     "ut": "2022/02 február/2022-02-22_KOCB_jegyzokonyv melleklet_1_nyilt_keresheto.pdf"
   },
+  "ules-bizottsagi_jkv-0db7b4e96a17": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "62ed4c1c71f7a5e8bfcc73ff49f96b12b4e8293a21fa4ed9a78692a9e024fd8f",
+    "ut": "2021/06 június/Városfejlesztési és Környezetvédelmi Bizottság 2021. június 16. nyílt ülés jegyzőkönyv_kereshető.pdf"
+  },
+  "ules-bizottsagi_jkv-0dbf987b24c9": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "0289cde55ecaf73e1469dd6cfe70619e66af80ed8af3a6e2c4cee34f0c628dfc",
+    "ut": "2022/12 december/2022-12-13_KOCB_jegyzokonyv_nyilt_keresheto.pdf"
+  },
   "ules-bizottsagi_jkv-0df1b6268aed": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-20",
@@ -8076,6 +8208,17 @@
     "ocr_var": {},
     "sha256": "a7f0abb9e3b820cba01d4a25fe94e8ab20f90f54b4b76166f241a5c8d70632fd",
     "ut": "2025/11. November/KJKB_rk/2025-11-19_KJKB rk ules_jkv_keresheto.pdf"
+  },
+  "ules-bizottsagi_jkv-0e6d843c80c7": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "33b68b7c698c5c0ebbd188dd187fbc4e58007d9ab1d17f44f0fba67233d7b83b",
+    "ut": "2022/12 december/2022-12-13_PEB_jegyzokonyv_hitelesitett.pdf"
   },
   "ules-bizottsagi_jkv-0f2f9b2526f8": {
     "dokumentumok": 1,
@@ -8147,6 +8290,26 @@
     },
     "sha256": "dc86ff2ed8351f10a444286667c87f0f3feecfc00f83d45b469c201865044925",
     "ut": "2025/6. Június/PEB/2025-06-25_PEB_jegyzokonyv_NYILT_hitelesitett.pdf"
+  },
+  "ules-bizottsagi_jkv-13a219f2795f": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "39cf550b0d08f62267616a04033452dc8074cf15a7116060ae22dfe8845dbeff",
+    "ut": "2021/09 szeptember/Kulturális, Oktatási és Civil  Bizottság 2021. szeptember 14. nyílt ülés jegyzőkönyv_kereshető.pdf"
+  },
+  "ules-bizottsagi_jkv-14037c5c2f4e": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "2d2c05189ebf4f88ce4fc170fb5bc72b878dca8a21304ecaee75d595624c2030",
+    "ut": "2022/11 november/2022-11-14_JB_jegyzokonyv_nyilt_hitelesitett.pdf"
   },
   "ules-bizottsagi_jkv-1404454199d7": {
     "dokumentumok": 1,
@@ -8312,6 +8475,15 @@
     "sha256": "75440b4f8c8ce4a25b7452fbcf7eca960beb617a13d969022d7b2fdd0c39c325",
     "ut": "2025/5. Május/PEB/2025-05-28_PEB_jegyzokonyv_nyilt_hitelesitett.pdf"
   },
+  "ules-bizottsagi_jkv-19d4b1905c76": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "dd9cb72ef7003d49ad44c7f84f25c607a6c075715b1823908f4cde4c8a3e8f59",
+    "ut": "2020/03 március/Városfejlesztési és Környezetvédelmi Bizottság 2020. március 9. jegyzőkönyv_kereshető.pdf"
+  },
   "ules-bizottsagi_jkv-1a5008900696": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-22",
@@ -8350,6 +8522,15 @@
     "sha256": "8343d2e88688aab44f8decc09998286806dcd7d6d9954297c8e6365f296b447c",
     "ut": "2024/12. December/VVKB/2024-12-09_VVKB ules_jegyzokonyv_nyilt_keresheto.pdf"
   },
+  "ules-bizottsagi_jkv-1b46447c765c": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "21766795486c8b9714ad108d8d0665069551194115b4fc1ce7b7e33856956f46",
+    "ut": "2022/12 december/2022-12-12_VKB_jegyzokonyv_keresheto.pdf"
+  },
   "ules-bizottsagi_jkv-1ce668772033": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-21",
@@ -8371,6 +8552,17 @@
     },
     "sha256": "663453703b9b3094ead9e5abc0327d5c7643b0f112de7e123eeca807c987b47b",
     "ut": "2024/01. Január/PEB/2024-01-30_PEB_jegyzokonyv_nyilt_melleklettel_hitelesitett.pdf"
+  },
+  "ules-bizottsagi_jkv-1dfa7c87a045": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "ace96acc0aaeac07ed4d080bcf64e29eabece146da0788e7359e3c12a9b44a1d",
+    "ut": "2021/06 június/Városfejlesztési és Környezetvédelmi Bizottság 2021. június 16. nyílt ülés jegyzőkönyv mellekletekkel_hitelesített.pdf"
   },
   "ules-bizottsagi_jkv-1e5f6f7d4205": {
     "dokumentumok": 1,
@@ -8435,6 +8627,15 @@
     },
     "sha256": "1dc26d16c81da1ea0f2cc59fe5723fbaccc8536dfdf94b97aeb391e7ce3ba51a",
     "ut": "2025/9. Szeptember/KJKB/2025-09-23_KJKB ules_jegyzokonyv_nyilt_hitelesitett.pdf"
+  },
+  "ules-bizottsagi_jkv-20cbc581205a": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "7f68620a0f598204d4973b3fc53b02881b0f1e49ffa4b829bf2d64819f7e149c",
+    "ut": "2021/10 október/2021-10-18_PEB_VKB_egyuttes_rk_nyilt_jegyzokonyv_keresheto.pdf"
   },
   "ules-bizottsagi_jkv-214aebbf39e0": {
     "dokumentumok": 1,
@@ -8519,6 +8720,17 @@
     "sha256": "86dcc93cfc7045f09e6bc12761f557b1de7f008f58ffec4450d2348684d8325d",
     "ut": "2024/02. Február/JB/2024-02-19_JB_jegyzokonyv_melleklettel_keresheto.pdf"
   },
+  "ules-bizottsagi_jkv-24f6eef68fcb": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "a087ecc68d1b1cfee5c449c0031de98abc22cfd7cc9f18bd7c586e6eb21a2690",
+    "ut": "2022/12 december/2022-12-13_KOCB_jegyzokonyv melleklet_90_Kult Kft_munkaterv 2023.pdf"
+  },
   "ules-bizottsagi_jkv-26172130677d": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-23",
@@ -8561,6 +8773,24 @@
     "sha256": "e9ce436c9ca674080c04891f9e5b9b9528a88e99c178fc3edb0cb7cea2b9eb0d",
     "ut": "2025/11. November/PEB/2025-11-19_PEB_jegyzokonyv_NYILT_hitelesitett.pdf"
   },
+  "ules-bizottsagi_jkv-27d6ed44fb07": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "6a021d07b9913ed239f53e24c883b5efe64c329d427e256b3f30b4301ff0797e",
+    "ut": "2020/01 január/Kulturális, Oktatási és Civil Bizottság 2020. január 21. jegyzőkönyv.pdf"
+  },
+  "ules-bizottsagi_jkv-27dcdec7d98e": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "8250f95ec6c7a4ce3d621cb2b52b118275c96644cdb638defbec2796e00beb05",
+    "ut": "2022/12 december/2022-12-13_KOCB_jegyzokonyv melleklet_95_Magyar Kultura Napja 2023_programterv.pdf"
+  },
   "ules-bizottsagi_jkv-28019e5be6c9": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-22",
@@ -8583,6 +8813,17 @@
     "sha256": "512454f35c29fb88220f70420321967334a3b4e6d93e6eb1022db1d94961c0b7",
     "ut": "2023/11. November/KOCB/2023-11-14_KOCB ules_jegyzokonyv_nyilt_75_melleklet 2_Barcsay Jeno gyujtemeny_revizios jkv melleklet.pdf"
   },
+  "ules-bizottsagi_jkv-289eed82dbde": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "58c7537b2a4dce4ef118832f6ee9da3ad16ecafb93140536f8d75719799e2b68",
+    "ut": "2022/10 október/2022-10-11_KOCB ules_jegyzokonyv_nyilt_70_3 melleklet_Bogdanyi_terkep_jel.pdf"
+  },
   "ules-bizottsagi_jkv-28d029229362": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-21",
@@ -8602,6 +8843,28 @@
     "ocr_var": {},
     "sha256": "03d6f12a582bb20622b0654f47e91ff33cd811877af91df3a4044c209ab68ff7",
     "ut": "2023/09. Szeptember/KOCB/2023-09-12_KOCB ules_jegyzokonyv melleklet_I_54_Szentendre Varosi Ovodak_eves munkaterv_2023 2024.pdf"
+  },
+  "ules-bizottsagi_jkv-2a951d437441": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "052746f10370dfd1fb67d402c7ab9da6d6b88224fccbfa221e10eb20b63c83d9",
+    "ut": "2020/07 július/Kulturális, Oktatási és Civil Bizottság 2020. július 14. rendkívüli ülés jegyzőkönyv_hitelesített.pdf"
+  },
+  "ules-bizottsagi_jkv-2b24afe72a40": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "5ac7172c43ab7bae432165fdb2d910cc4e3287724a8d5cc292a33345b0cafcb1",
+    "ut": "2021/09 szeptember/Városfejlesztési és Környezetvédelmi Bizottság 2021. szeptember 13. nyílt ülés jegyzőkönyv_hitelesített.pdf"
   },
   "ules-bizottsagi_jkv-2b2a4e57ce6f": {
     "dokumentumok": 1,
@@ -8705,6 +8968,15 @@
     "sha256": "954de7170da858f9a5dd2e5c5704ec5519e7bba8c95b7558140514e44c5cbca9",
     "ut": "2022/08 augusztus/2022-08-29_JB_rk_jegyzokonyv_melleklettel_hitelesitett.pdf"
   },
+  "ules-bizottsagi_jkv-2f91040ddca1": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "76dff68f2f368b7443ebf27e79131bef804c7b107f6f786b5d6cf5760652f279",
+    "ut": "2021/12 december/2021-12-14_Kulturalis_Oktatasi_es_Civil_Bizottsag_nyilt_jegyzokonyv_keresheto_melleklet_3_Kult Kft_2022 evi munkaterv.pdf"
+  },
   "ules-bizottsagi_jkv-2f9b8b105a9f": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-19",
@@ -8780,6 +9052,26 @@
     "ocr_var": {},
     "sha256": "748667e025ae64efe97aea123988391d42960c776ca77f981e90dc6ab52fed53",
     "ut": "2025/9. Szeptember/KJKB_rk/2025-09-25_KJKB rk ules_jkv melleklet_107_2025 okt 6 programterv.pdf"
+  },
+  "ules-bizottsagi_jkv-32297a6c0ea5": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "460950ab8ae26c255a2dde630d85d26cec5840017583fc5b72d5256d4568bf6d",
+    "ut": "2022/10 október/2022-10-11_KOCB ules_jegyzokonyv_nyilt_keresheto.pdf"
+  },
+  "ules-bizottsagi_jkv-323eb0a83886": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "b1240294d8b707efb1fcfe4dad3abafc5b28a7026ce3c3173811fa064ec36e64",
+    "ut": "2021/09 szeptember/Kulturális, Oktatási és Civil  Bizottság 2021. szeptember 14. nyílt ülés jkv. melleklet_1_ovodak 2021 2022 eves munkaterve_alairt.pdf"
   },
   "ules-bizottsagi_jkv-325359032040": {
     "dokumentumok": 1,
@@ -8888,6 +9180,15 @@
     "sha256": "c27395575fb52466b078845e1484badddc7a9b9bb2be5f2d293e9c1742238f7b",
     "ut": "2026/4. Április/KJKB/2026-04-28_KJKB ules_jkv melleklet_55_1a_FMC beszamolo_online feltoltes.pdf"
   },
+  "ules-bizottsagi_jkv-35dccb862fcd": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "2e734f8ad423e47f22b5907969f3215e1a04827c1fbdc6abc1298ce32f578247",
+    "ut": "2021/09 szeptember/Kulturális, Oktatási és Civil  Bizottság 2021. szeptember 14. nyílt ülés jkv. melleklet_3_Jazz es Borfesztival_2021_programterv.pdf"
+  },
   "ules-bizottsagi_jkv-35e8ecc2302e": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-22",
@@ -8916,6 +9217,15 @@
     "ocr_var": {},
     "sha256": "3f1508ece17c4e4d3f64c4378a8cb305c414b97560bbe5fe7503c17c23f00540",
     "ut": "2023/01. Január/PEB/2023-01-24_PEB_jegyzokonyv_melleklet_1_keresheto.pdf"
+  },
+  "ules-bizottsagi_jkv-379162ec7674": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "ccc53472dddc8c4a8cb030dc3469ef27af76e157403a257bdedd40cd77bf715f",
+    "ut": "2021/10 október/2021-10-12_Kulturalis_Oktatasi_es_Civil_Bizottsag_nyilt_jegyzokonyv_keresheto.pdf"
   },
   "ules-bizottsagi_jkv-379bb13c272a": {
     "dokumentumok": 1,
@@ -8999,6 +9309,15 @@
     "sha256": "20f5a0da2a437f02ae5db8a72dbe8ebb38735156e597395a8b60b4bd48c56894",
     "ut": "2024/04. Április/KOCB/2024-04-23_KOCB ules_jegyzokonyv melleklet_44_1 melleklet_beszamolo_2023_HBPMK_alairt_kivonva.pdf"
   },
+  "ules-bizottsagi_jkv-399ff8ef60e7": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "ec0651553d93dd57b2136d7b5ddabcaebf9031a30c67851054e4323cf6b17867",
+    "ut": "2021/06 június/Kulturális, Oktatási és Civil  Bizottság 2021. június 15. nyílt ülés jegyzőkönyv_3 melleklet_2021 augusztus 20 program_kereshető.pdf"
+  },
   "ules-bizottsagi_jkv-39e035b7fc20": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-23",
@@ -9017,6 +9336,17 @@
     "sha256": "89956df1dad256d18e658efff91afb0264ab74aa298966860ea4e4f5f2b92b7b",
     "ut": "2025/3. Március/VVKB/2025-03-24_VVKB ules_jegyzokonyv_nyilt_keresheto.pdf"
   },
+  "ules-bizottsagi_jkv-3aa7912eda05": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "f0a9bec0d20ac3cc72710891fe990b155aa6011b41c76fd220af8e3a90401d86",
+    "ut": "2021/06 június/Pénzügyi és Ellenőrző Bizottság jegyzőkönyv_ NYÍLT_2021. június 15_hitelesített.pdf"
+  },
   "ules-bizottsagi_jkv-3aabb8699ad9": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-22",
@@ -9034,6 +9364,15 @@
     "ocr_var": {},
     "sha256": "134a04b874493b70cabf7affde84016285e40fa55861a1f9c5d7c4fdb4720734",
     "ut": "2024/11. November/KJK/2024-11-19_KJKB_jegyzokonyv_NYILT_mellekletekkel_hitelesitett.pdf"
+  },
+  "ules-bizottsagi_jkv-3aea0190e8bc": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "62b1fe24bd74cf70bb9554aebe39173cb7db4d9723ab74a2e9a532fa479ab70b",
+    "ut": "2021/06 június/Városfejlesztési és Környezetvédelmi Bizottság 2021. június 16. nyílt ülés jkv_1_melleklet 2 a_Szentendre Kossuth utca forgtechnika_Tervjegyzék.pdf"
   },
   "ules-bizottsagi_jkv-3b1f2c664c72": {
     "dokumentumok": 1,
@@ -9114,6 +9453,28 @@
     },
     "sha256": "e7a0eb448dcc9aee705547ac72fb1f85fe1f4d824f70864a1d89cff288979859",
     "ut": "2023/06. Június/VKB/2023-06-20_PEB_VKB_egyuttes_jegyzokonyv_NYILT_hitelesitett.pdf"
+  },
+  "ules-bizottsagi_jkv-3f1f368e03f3": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "5d5ee8ebab4600a0850a377c0797493a2bb6bedde7aaa4c3829eb36338f7bed7",
+    "ut": "2021/12 december/2021-12-14_Penzugyi_es_Ellenorzo_Bizottsag_jegyzokonyv_hitelesitett.pdf"
+  },
+  "ules-bizottsagi_jkv-3fa53820c959": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "692c878d6bbb4bf095a64ae56de30fb2325320328eb91179deb6afae9cbd15cb",
+    "ut": "2020/03 március/Városfejlesztési és Környezetvédelmi Bizottság 2020. március 9. jegyzőkönyv_aláírt.pdf"
   },
   "ules-bizottsagi_jkv-3faa2d2523dc": {
     "dokumentumok": 1,
@@ -9206,6 +9567,17 @@
     "sha256": "434cd5952e45c1bc4cc135d68401b4e657f60be2618348cd3da5d9122992df9a",
     "ut": "2023/11. November/KOCB/2023-11-14_KOCB ules_jegyzokonyv_nyilt_75_melleklet 1_Barcsay Jeno gyujtemeny_revizios jkv.pdf"
   },
+  "ules-bizottsagi_jkv-41741f138b0a": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "4cfa48c7e8518954905467b103df9eda01455d9d6ccd2a086a445e40fe49c138",
+    "ut": "2022/12 december/2022-12-13_KOCB_jegyzokonyv melleklet_94_Kerenyi Jeno gyujtemeny_revizio_jkv.pdf"
+  },
   "ules-bizottsagi_jkv-421232174f35": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-22",
@@ -9225,6 +9597,17 @@
     },
     "sha256": "164fa57f17a22e0e5011ac29c686c3eaeda75d8c3d10c2be3876d2ba87fa78d5",
     "ut": "2023/04. Április/KOCB/2023-04-25_KOCB ules_jegyzokonyv_nyilt_hitelesitett.pdf"
+  },
+  "ules-bizottsagi_jkv-428f0226fabc": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "eb21dd220380cee54fee224045f77583a4f00aaeb4341a2b843977dbc3cda408",
+    "ut": "2022/10 október/2022-10-11_KOCB ules_jegyzokonyv_nyilt_70_5 melleklet_Hunyadiu7_terkep_jel 1.pdf"
   },
   "ules-bizottsagi_jkv-42e29d221f59": {
     "dokumentumok": 1,
@@ -9424,6 +9807,24 @@
     "sha256": "4cdd5aee7377bbc632fc55464eb460ea5696cd743f92c30e949b0702f011f491",
     "ut": "2026/8. Augusztus/PEB/2026-08-26_rk_PEB_jegyzokonyv_HITELESITETT.pdf"
   },
+  "ules-bizottsagi_jkv-4a0e9a888074": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "c28d9b397e0f24335a37a6491bb29255bf9a98a0eaa9a5d311a65940cd00f642",
+    "ut": "2021/10 október/2021-10-11_Varosfejlesztesi_es_Kornyezetvedelmi_Bizottsag_nyilt_ules_jegyzokonyv_keresheto.pdf"
+  },
+  "ules-bizottsagi_jkv-4a4d9d117ac9": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "c24479aaa2bd0cb6927a9e7c7e59a01084db6e2e26bea91727c7df34c6c1548d",
+    "ut": "2021/06 június/Kulturális, Oktatási és Civil  Bizottság 2021. június 15. nyílt ülés jegyzőkönyv_kereshető.pdf"
+  },
   "ules-bizottsagi_jkv-4a5d3eb3fef1": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-20",
@@ -9509,6 +9910,15 @@
     "sha256": "aa9549c4a8bf984157e72f50201c71810771a4cc6c8e9e17a5eb377f09e09cb3",
     "ut": "2026/1. Január/VVKB/2026-01-26_VVKB ules_jegyzokonyv_nyilt_hitelesitett.pdf"
   },
+  "ules-bizottsagi_jkv-4c9010418a5a": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "3f13ed0b3f99aac9cce0b0376d3eeda04bb5dbb7e59265999a3cc953e168be5c",
+    "ut": "2020/06 június/Pénzügyi és Ellenőrző Bizottság 2020. június 29. rk jegyzőkönyv.pdf"
+  },
   "ules-bizottsagi_jkv-4c951e9a14f0": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-20",
@@ -9550,6 +9960,28 @@
     "ocr_var": {},
     "sha256": "5cce498cc36609169019866c2466a6af0049802f524867e492b6af9b16645edb",
     "ut": "2025/12. December/KJKB/2025-12-09_KJKB ules_jegyzokonyv melleklet_139_ujevi koncert_programterv.pdf"
+  },
+  "ules-bizottsagi_jkv-4d2b15e7440b": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "bcfab9b25d499660b6d6d42a42ebca29ffd48fa9ccec253ad7c74c874b16d005",
+    "ut": "2021/11 november/2021-11-05_Penzugyi_es_Ellenorzo_Bizottsag_rk_nyilt_jegyzokonyv_hitelesitett.pdf"
+  },
+  "ules-bizottsagi_jkv-4d5ea56b37e8": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "aee66b1590b781d7cb4140104fe108607cb4ea0b15596e88a50917403c69d6cb",
+    "ut": "2020/02 február/Pénzügyi és Ellenőrző Bizottság jegyzokoynv_nyilt_2_2020.pdf"
   },
   "ules-bizottsagi_jkv-4dc0284f9cf3": {
     "dokumentumok": 1,
@@ -9660,6 +10092,15 @@
     "sha256": "f315b2e256ec158da16ab61675fb5e50b4232e9c91fcbe1bd67f02e0c51956dd",
     "ut": "2023/03. Március/VKB/2023-03-20_VKB ules_jegyzokonyv_nyilt_keresheto.pdf"
   },
+  "ules-bizottsagi_jkv-5202789b7231": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "0024d132c25517074fd0d318cc714ae17673083716ef04f33a2fcbd2d8cc0e2f",
+    "ut": "2020/06 június/Kulturális, Oktatási és Civil Bizottság 2020. június 30. rk jegyzőkönyv.pdf"
+  },
   "ules-bizottsagi_jkv-522355ac845f": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-22",
@@ -9727,6 +10168,17 @@
     "sha256": "1f802354ac4b2557ea959192cb8741837b2f66f8426c307abf791c9286e9bd2b",
     "ut": "2023/04. Április/JB/2023-04-24_JB_jegyzokonyv_NYILT_hitelesitett.pdf"
   },
+  "ules-bizottsagi_jkv-533b3da3bc29": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "e4032ebab56775c58c17e61671311b6cf25da0bde859959fdc1590ace8b3c8bb",
+    "ut": "2020/01 január/Városfejlesztési és Környezetvédelmi Bizottság_jegyzokonyv_2020_01_20.pdf"
+  },
   "ules-bizottsagi_jkv-539ee5dca882": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-21",
@@ -9769,6 +10221,15 @@
     "sha256": "f1dbf2ed9523e144c31edafa5f61e79fb7c4748bbd263eb73e61caddf41493b0",
     "ut": "2026/1. Január/VVKB_rk/2026-01-22_VVKB rk ules_jegyzokonyv_nyilt_hitelesitett.pdf"
   },
+  "ules-bizottsagi_jkv-542fa38918b1": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "952c93213e94782340fc8f81563b3560035d1860bc19f6392b9247959fee3667",
+    "ut": "2021/09 szeptember/Jóléti Bizottság jegyzőkönyv_ NYÍLT_2021.szeptember 13_kereshető.pdf"
+  },
   "ules-bizottsagi_jkv-551675f0373c": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-22",
@@ -9788,6 +10249,15 @@
     "ocr_var": {},
     "sha256": "a03003b13dcc357c88a7a9c34eff2cad4bf92e04ec8930f127e940ef590a08ca",
     "ut": "2022/03 március/2022-03-18_JB_rk_jegyzokonyv_keresheto.pdf"
+  },
+  "ules-bizottsagi_jkv-555078fb6905": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "d150ab1724494ad27fe066faabbe110788303f32e5916266fda250c69fb2943a",
+    "ut": "2021/12 december/2021-12-14_Kulturalis_Oktatasi_es_Civil_Bizottsag_nyilt_jegyzokonyv_keresheto_melleklet_4_Ujevi Koncert_forgatokonyv.pdf"
   },
   "ules-bizottsagi_jkv-55dce0b84930": {
     "dokumentumok": 1,
@@ -9819,6 +10289,15 @@
     },
     "sha256": "a6436bab29366dd906a0f756d27dd079f8021c1bf2311ec15ce61e7f0133623b",
     "ut": "2024/06. Június/KOCB/2024-06-25_KOCB ules_jegyzokonyv melleklet_71_Vissza a Vadonba_beszamolo.pdf"
+  },
+  "ules-bizottsagi_jkv-581f305edbf9": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "98d02bfab30b5b48a6d823b4e930e518df6d6f14b47a9a376011d854ea589bb5",
+    "ut": "2020/03 március/Jóléti Bizottság 2020. március 6. jegyzőkönyv_kereshető.pdf"
   },
   "ules-bizottsagi_jkv-5859cde9082c": {
     "dokumentumok": 1,
@@ -9951,6 +10430,26 @@
     "sha256": "63cfa6122b5e03a2ecf9e525e4c59a1b30687ca90ab2daae7e32109a3a91fe9c",
     "ut": "2022/09 szeptember/2022-09-12_VKB_jegyzokonyv_nyilt_keresheto.pdf"
   },
+  "ules-bizottsagi_jkv-5ba0188b01c7": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "f0250f4e28231fcbeb686c363f7d63642a6a34274acf4678b10d4ce477e28de3",
+    "ut": "2020/01 január/Jóléti Bizottság 2020. január 17. jegyzőkönyv.pdf"
+  },
+  "ules-bizottsagi_jkv-5c5c41e3baed": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "48202ed95313c1123912f7dc127aae83ec1f2cafccc2b3104bb273506c99ef5e",
+    "ut": "2021/12 december/2021-12-14_Kulturalis_Oktatasi_es_Civil_Bizottsag_nyilt_jegyzokonyv_keresheto_melleklet_1_FMC torteneti dokumentumgyujtemeny revizioja_revizios jkv.pdf"
+  },
   "ules-bizottsagi_jkv-5ca17a5dfde0": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-21",
@@ -9999,6 +10498,24 @@
     "ocr_var": {},
     "sha256": "8de190878a9ab0eb9c8fa0ff1d9dffb9d2cac4cf3be584e6e414d394ec2c06e2",
     "ut": "2025/5. Május/KJK/2025-05-27_KJK_jegyzokonyv_nyilt_melleklettel_keresheto.pdf"
+  },
+  "ules-bizottsagi_jkv-5f6443821de5": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "e299f6eb3d75fa3b1e34015974de8501a8e2bce2fa289bf9b65b0784b4c80c63",
+    "ut": "2022/11 november/2022-11-14_VKB_jegyzokonyv_nyilt_keresheto.pdf"
+  },
+  "ules-bizottsagi_jkv-5f9393455747": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "158a6f001391943b2465d8c61712874f699bd14f15eb86dd640bd25b475f786e",
+    "ut": "2021/06 június/Városfejlesztési és Környezetvédelmi Bizottság 2021. június 16. nyílt ülés jkv_1_melleklet 2 f_Szentendre_Kossuth utca forgtechnika_F_02_ATNEZETI.pdf"
   },
   "ules-bizottsagi_jkv-604f475a8d63": {
     "dokumentumok": 1,
@@ -10138,6 +10655,26 @@
     "sha256": "37f65699acf527802dd52818254850587313085d766b837f236acd643975345f",
     "ut": "2026/2. Február/PEB_VVKB_KJKB/2026-02-11_PEB_VVKB_KJKB_egyuttes ules_jegyzokonyv_nyilt_hitelesitett.pdf"
   },
+  "ules-bizottsagi_jkv-6875df909f97": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "88870d90c271175973400bd6faca65c7eff4e92e8146612549da456d45f1f7f8",
+    "ut": "2021/10 október/2021-10-18_PEB_VKB_egyuttes_rk_nyilt_jegyzokonyv_hitelesitett.pdf"
+  },
+  "ules-bizottsagi_jkv-696ff8755722": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "ed9dc3061bf034653366f4cb37818be7f8153aa1f6b50792e360e95116ed3e14",
+    "ut": "2021/06 június/Városfejlesztési és Környezetvédelmi Bizottság 2021. június 16. nyílt ülés jkv_1_melleklet 2 i_Szentendre_Kossuth utca forgtechnika_K_01_HRSZ KOZMU.pdf"
+  },
   "ules-bizottsagi_jkv-698f37b75bd2": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-20",
@@ -10166,6 +10703,15 @@
     "ocr_var": {},
     "sha256": "093229deb4407dfef55f065ab720d6ab53c7b91dd256d28fdf27a083ce863b6f",
     "ut": "2023/12. December/KOCB/2023-12-12_KOCB ules_jegyzokonyv_84_melleklet_Kult Kft_munkaterv_2024.pdf"
+  },
+  "ules-bizottsagi_jkv-6a5d91ddcd14": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "2c2ba7eeb47ad61ea61428d58ec62855be1dd7e378995eeb154d4794a9cb1c4a",
+    "ut": "2020/07 július/Jóléti Bizottság 2020. július 10. rendkívüli ülés jegyzőkönyv_kereshető.pdf"
   },
   "ules-bizottsagi_jkv-6ad8512978ee": {
     "dokumentumok": 1,
@@ -10222,6 +10768,17 @@
     "ocr_var": {},
     "sha256": "fc9ce9da455e4977433136461de1e66a40c26363ba102861592fd1a69f822b81",
     "ut": "2023/05. Május/KOCB/2023-05-23_KOCB_jegyzokonyv_nyilt_keresheto.pdf"
+  },
+  "ules-bizottsagi_jkv-6ea3ca0a14c4": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "edafe8e8489359363f82291d93711c359ff2dc68872e85492ef6fd9f0babc8f9",
+    "ut": "2022/10 október/2022-10-11_KOCB ules_jegyzokonyv_nyilt_70_4 melleklet_Dunapart_terkep_jel 1.pdf"
   },
   "ules-bizottsagi_jkv-6f639c477649": {
     "dokumentumok": 1,
@@ -10290,6 +10847,15 @@
     "sha256": "00d117996847c54dbeb09fbbe9c7b8f98e7895a4181b4ae09801280b00b462c0",
     "ut": "2025/1. Január/VVKB/2025-01-27_VVKB ules_jegyzokonyv melleklet_8_VVKB munkaterv_2025.pdf"
   },
+  "ules-bizottsagi_jkv-710876c561f7": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "fb751dc5f956ccd6c8f68c369ca37c507b16cb62a1648ab465d0c8d4650e2174",
+    "ut": "2022/11 november/2022-11-15_KOCB_jegyzokonyv_nyilt_keresheto.pdf"
+  },
   "ules-bizottsagi_jkv-712712dd9ad4": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-20",
@@ -10307,6 +10873,26 @@
     "ocr_var": {},
     "sha256": "a77ac14bd6f5101eb721f35cc011055755091839ddadde44bbc9d2ba7c65a3ec",
     "ut": "2023/05. Május/VKB/2023-05-22_VKB_jegyzokonyv_nyilt_keresheto.pdf"
+  },
+  "ules-bizottsagi_jkv-71bd44c140f3": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "f9e09ab67b14386d826d206cfbac1a322c7ca0553623121b5c450dcc3b79d962",
+    "ut": "2020/03 március/Jóléti Bizottság 2020. március 9. jegyzőkönyv_kereshető.pdf"
+  },
+  "ules-bizottsagi_jkv-72ee03ca1bb3": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "d6830917dd030fd3fee46ff49f8f64ade09e72adb0faa91021f132f11d2ec967",
+    "ut": "2021/09 szeptember/Jóléti Bizottság jegyzőkönyv_ NYÍLT_2021.szeptember 13_hitelesített.pdf"
   },
   "ules-bizottsagi_jkv-734a00a7a458": {
     "dokumentumok": 1,
@@ -10337,6 +10923,17 @@
     "sha256": "ffd516c29ebf6a5ae9d471489cb48e11093bf90e7319c82453358e53156f5d32",
     "ut": "2023/04. Április/JB/2023-04-24_JB_jegyzokonyv_NYILT_keresheto.pdf"
   },
+  "ules-bizottsagi_jkv-73cba251375f": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "f4c69b978f026e9c9e47571a261d93a5528db26ae268840a51058d52bd05f9ba",
+    "ut": "2020/07 július/Kulturális, Oktatási és Civil Bizottság 2020. július 28. rendkívüli ülés jegyzőkönyv_hitelesített.pdf"
+  },
   "ules-bizottsagi_jkv-73d7079682fd": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-21",
@@ -10365,6 +10962,24 @@
     "ocr_var": {},
     "sha256": "3a499277904f379884421a1c93737eeeb8f1537732bfa735780273010899f6a9",
     "ut": "2024/11. November/PEB_RK_2024.11.28/2024-11-28_PEB_rk_jegyzokonyv_melleklettel_keresheto.pdf"
+  },
+  "ules-bizottsagi_jkv-748ee5d119be": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "ea6b9a91a772ef25eb6c6fee160859cab15f9a86f96ff5a771f0556002f429eb",
+    "ut": "2020/02 február/Jóléti Bizottság 2020. február 7. jegyzőkönyv.pdf"
+  },
+  "ules-bizottsagi_jkv-74b1875ae9c4": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "b424b25a612173393f8143a711c4731d0052d19bd74a4d949775d5ec5ce7d2a7",
+    "ut": "2021/12 december/2021-12-14_Kulturalis_Oktatasi_es_Civil_Bizottsag_nyilt_jegyzokonyv_keresheto.pdf"
   },
   "ules-bizottsagi_jkv-74e6228278c7": {
     "dokumentumok": 1,
@@ -10407,6 +11022,17 @@
     },
     "sha256": "b9a8b604bf84de7a039978cb1d22e83ccc598a865174d3ee44d4133f519ff7df",
     "ut": "2022/05 május/2022-05-17_KOCB_jegyzokonyv_mellekletekkel_hitelesitett.pdf"
+  },
+  "ules-bizottsagi_jkv-7632c351a4a7": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "268121b9d6efd50dfc9fc22ff4e6f7add604466f045e8c83a664d2d18d83489a",
+    "ut": "2021/11 november/2021-11-16_Penzugyi_es_Ellenorzo_Bizottsag_nyilt_jegyzokonyv_hitelesitett.pdf"
   },
   "ules-bizottsagi_jkv-7656db352a15": {
     "dokumentumok": 1,
@@ -10502,6 +11128,15 @@
     "sha256": "1a31671b05e4eb5380a795636114490ff820aaa18036669671dc72e9488d126a",
     "ut": "2026/9. Szeptember/KJKB/2026-09-22_KJKB ules_jegyzokonyv_nyilt_keresheto.pdf"
   },
+  "ules-bizottsagi_jkv-79e123f83e3a": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "da03cd2034c577adf6489036b73fa31674070782d84aabbc52b52aab33c0bc1d",
+    "ut": "2022/10 október/2022-10-25_PEB_rk_jegyzokonyv_keresheto.pdf"
+  },
   "ules-bizottsagi_jkv-7a54a95985e6": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-22",
@@ -10570,6 +11205,15 @@
     "ocr_var": {},
     "sha256": "1f56aa574fd83ea1df1cffe455e07473967984d7c518f1430082ea727a711414",
     "ut": "2026/4. Április/KJKB/2026-04-28_KJKB ules_jkv melleklet_54_3_konyvtar_mutatok.pdf"
+  },
+  "ules-bizottsagi_jkv-7c9a04f4f55c": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "6a98686583a8b292abcde618da821f4b62f00dd10bfb90383eba3fba3767d8f5",
+    "ut": "2022/11 november/2022-11-15_PEB_jegyzokonyv_nyilt_keresheto.pdf"
   },
   "ules-bizottsagi_jkv-7dfaf2740f2d": {
     "dokumentumok": 1,
@@ -10666,6 +11310,15 @@
     "ocr_var": {},
     "sha256": "c0fb0fa5cbcdffa0b8d39c18655ea5f147cc29a16428163a8fc30aa491f1a3af",
     "ut": "2023/12. December/PEB_RK_2023.12.19/2023-12-19_PEB_sk_jegyzokonyv_nyilt_hitelesitett.pdf"
+  },
+  "ules-bizottsagi_jkv-800cc20485ac": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "3eeb5173153808c073e03b750d9464778366c188ef365374d5214ca6ee6b5585",
+    "ut": "2021/09 szeptember/Kulturális, Oktatási és Civil  Bizottság 2021. szeptember 14. nyílt ülés jkv. melleklet_4_2021 okt 6_programterv.pdf"
   },
   "ules-bizottsagi_jkv-8019c8efd7db": {
     "dokumentumok": 1,
@@ -10783,6 +11436,17 @@
     "sha256": "b7d663e3bd95b8fb32ef14646f9b48d3c5acf998e7b4aadce4370ec7eb13d9ed",
     "ut": "2023/04. Április/VKB/2023-04-24_VKB ules_jegyzokonyv melleklettel_nyilt_hitelesitett.pdf"
   },
+  "ules-bizottsagi_jkv-83a748fd8e7f": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "f295ee4b4a9ff071f83ae94de728e4b0c74117457fb27b35bdb8dd63884573a7",
+    "ut": "2020/01 január/Pénzügyi és Ellenőrző Bizottság_jegyzokonyv_2020_01_21.pdf"
+  },
   "ules-bizottsagi_jkv-85195305cdc5": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-22",
@@ -10830,6 +11494,17 @@
     "sha256": "3e650497376e72f0fbabce6fe8f39beb7a77eb86b2f69fba5877e55473cd44ca",
     "ut": "2025/12. December/KJKB/2025-12-09_KJKB ules_jegyzokonyv_nyilt_keresheto.pdf"
   },
+  "ules-bizottsagi_jkv-861e9cb38c84": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "46fc9b86c0a3175fe56253c9d98d3a9924756f5c16ff4086ae50267672235b42",
+    "ut": "2020/03 március/Pénzügyi és Ellenőrző valamint a Városfejlesztési és Környezetvédelim Bizottság együttes ülés 2020. március 4._aláírt.pdf"
+  },
   "ules-bizottsagi_jkv-8643059a836b": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-23",
@@ -10849,6 +11524,24 @@
     "ocr_var": {},
     "sha256": "c543777de314bddeddf4812e288f1d5425617fe0faa4dd2339b6901893591b97",
     "ut": "2022/10 október/2022-10-11_KOCB ules_jegyzokonyv_nyilt_70_1 melleklet_Bolond Istok_forg_terv 1.pdf"
+  },
+  "ules-bizottsagi_jkv-868fb48afc60": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "def21dec38fcba6369fcf157a2f6fbda5085f434dfff59c4ff8a25776a1e89de",
+    "ut": "2021/12 december/2021-12-14_Penzugyi_es_Ellenorzo_Bizottsag_jegyzokonyv_keresheto.pdf"
+  },
+  "ules-bizottsagi_jkv-871b6419e45c": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "82c93f26719d6e0a3bb5c0668ba384d1814b5e395f73bb2c3d7f6f69356ae6a3",
+    "ut": "2021/11 november/2021-11-05_Penzugyi_es_Ellenorzo_Bizottsag_rk_nyilt_jegyzokonyv_keresheto.pdf"
   },
   "ules-bizottsagi_jkv-873fa7364cca": {
     "dokumentumok": 1,
@@ -10900,6 +11593,17 @@
     "ocr_var": {},
     "sha256": "2a9013022c78b3cabecc882807ab8f2e2e066d5f05578da939c90517afc5f0e2",
     "ut": "2022/05 május/2022-05-17_KOCB_jegyzokonyv_38_melleklet_Nemzeti Osszetartozas Napja programterv.pdf"
+  },
+  "ules-bizottsagi_jkv-88cada91efdc": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "1330d5dec550921c9af2b9b03390f843c6500e56818f0e9f0400b6c80b1646db",
+    "ut": "2022/11 november/2022-11-15_KOCB_jegyzokonyv_melleklet_88_filmforgatas_helyszin_drotkotel_jelenetek.pdf"
   },
   "ules-bizottsagi_jkv-88f1a31caf3d": {
     "dokumentumok": 1,
@@ -11005,6 +11709,28 @@
     "sha256": "1d7cf7f269dd2ec992b9ea64f439b2699b251862f4b8f72269b7cf67fcfc6e81",
     "ut": "2022/09 szeptember/2022-09-13_KOCB_jegyzokonyv_nyilt_hitelesitett.pdf"
   },
+  "ules-bizottsagi_jkv-8c9a0f389795": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "b4ddb05054f0567ac21a6aaa87b68eed376d09354f70285ae286e7e6ebd2d79e",
+    "ut": "2022/12 december/2022-12-13_KOCB_jegyzokonyv mellekletekkel_nyilt_hitelesitett.pdf"
+  },
+  "ules-bizottsagi_jkv-8d05d37238ac": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "026592b592fa8c7e3d8aa4495082f4e86ae01e39c13695e3bc490e11f667e693",
+    "ut": "2022/11 november/2022-11-15_KOCB_jegyzokonyv_melleklet_76_pogramterv_Szentendre_Advent 2022.pdf"
+  },
   "ules-bizottsagi_jkv-8d952a708cfc": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-21",
@@ -11015,6 +11741,17 @@
     },
     "sha256": "0344deb34ebfde5508dcc64192898151e9228bb1647c8f24ab3b93169b2c5670",
     "ut": "2024/04. Április/PEB/2024-04-23_PEB_jegyzokonyv_nyilt_hitelesitett.pdf"
+  },
+  "ules-bizottsagi_jkv-8d96e5292594": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "7bc215609e43a35f39c1127ce81612dd75fd97da8417177f444b26a57f739e3c",
+    "ut": "2020/07 július/Jóléti Bizottság 2020.  július 10. rendkívüli ülés jegyzőkönyv_hitelesített.pdf"
   },
   "ules-bizottsagi_jkv-8dee2b2d6da3": {
     "dokumentumok": 1,
@@ -11036,6 +11773,26 @@
     "sha256": "1318afc18796c451d18de818d198248cd164a22f5537ec78f65d5a7208ba9dd2",
     "ut": "2024/03. Március/KOCB/2024-03-26_KOCB ules_jegyzokonyv melleklet_35_2_terkep 02.pdf"
   },
+  "ules-bizottsagi_jkv-8dfd38f04893": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "9e4a6c6e0390189885b6323d98a2f2b733b53e15b608b0079b69a56df0bb190c",
+    "ut": "2021/12 december/2021-12-13_Joleti_Bizottsag_nyilt_jegyzokonyv_hitelesitett.pdf"
+  },
+  "ules-bizottsagi_jkv-8e023db1f50c": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "1a38d40e2730ffeee849d199f129394d099c27111e27e26b17c59009e0b27a21",
+    "ut": "2021/06 június/Városfejlesztési és Környezetvédelmi Bizottság 2021. június 16. nyílt ülés jkv_1_melleklet 2 e_Szentendre_Kossuth utca forgtechnika_F_01_ATTEKINTO.pdf"
+  },
   "ules-bizottsagi_jkv-8e11538ede4d": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-23",
@@ -11044,6 +11801,15 @@
     "ocr_var": {},
     "sha256": "a8f856c8209497219e0daffc4a533061cafa2ab051e18139ab7f86fe1125f777",
     "ut": "2022/06 június/2022-06-14_KOCB_jegyzokonyv_melleklet_48_melleklet_gyertyausztatas_program_2022.pdf"
+  },
+  "ules-bizottsagi_jkv-8e4aed94746c": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "1c4fadbc43d1b4e47ea5f2070a383288e1ee4ba6ce42021658bcdcf0b5d8af57",
+    "ut": "2021/06 június/Városfejlesztési és Környezetvédelmi Bizottság 2021. június 16. nyílt ülés jkv_1 melleklet 2 g_Szentendre_Kossuth utca forgtechnika_F_03_HRSZ MEGLEVO.pdf"
   },
   "ules-bizottsagi_jkv-8e6cc768dcee": {
     "dokumentumok": 1,
@@ -11075,6 +11841,17 @@
     },
     "sha256": "48cf01574b8ceec77b095fd92faaf0a869af4db8914c9b365064e2ce89357db5",
     "ut": "2022/04 április/2022-04-26_KOCB jegyzokonyv_nyilt_melleklet_23_3_mutatok_HBPMK_2022.pdf"
+  },
+  "ules-bizottsagi_jkv-8f30f976968d": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "3c12770c7e44cdb00b195e283029e4db19e93ee0a2760dd5c442e3e3293863e5",
+    "ut": "2022/10 október/2022-10-25_PEB_rk_jegyzokonyv_nyilt_mellekletekkel_hitelesitett.pdf"
   },
   "ules-bizottsagi_jkv-8f38810d4598": {
     "dokumentumok": 1,
@@ -11134,6 +11911,24 @@
     "sha256": "d6d3e0df126d55e72a06d2e48d55b9e5c8436d2d3a6add1650c13ac65d118a18",
     "ut": "2026/4. Április/KJKB/2026-04-28_KJKB ules_jkv melleklet_58_Gondozasi Kozpont_2025 evi beszam.pdf"
   },
+  "ules-bizottsagi_jkv-92265ce63cb8": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "7ae409afeeae8a43e0e178590f1047be0e2d39ceee5bab32f38085ca749b9bc5",
+    "ut": "2020/07 július/Kulturális, Oktatási és Civil Bizottság 2020. július 30. rendkívüli ülés jegyzőkönyv_kereshető.pdf"
+  },
+  "ules-bizottsagi_jkv-92d5ed44c0bf": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "b1544d0378ee09cfd74dc19b68de701feab685aaae2840c00f4fb76f48df74cc",
+    "ut": "2021/12 december/2021-12-13_Varosfejlesztesi_es_Kornyezetvedelmi_Bizottsag_nyilt_jegyzokonyv_keresheto.pdf"
+  },
   "ules-bizottsagi_jkv-92d99b008a26": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-23",
@@ -11151,6 +11946,17 @@
     "ocr_var": {},
     "sha256": "5a639f28589af208905d5adf5e9c120d8ecb0df1dfc14ec737df946779e73056",
     "ut": "2024/04. Április/KOCB/2024-04-23_KOCB ules_jegyzokonyv melleklet_51_Nemzeti Osszetartozas Napja_2024.pdf"
+  },
+  "ules-bizottsagi_jkv-9320b949b8db": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "831f1ec9df43492a3c07e2118ccce268bc598d6728fbc6db59b6416e96034927",
+    "ut": "2021/06 június/Jóléti Bizottság jegyzőkönyv_ NYÍLT_2021. június 16_hitelesített.pdf"
   },
   "ules-bizottsagi_jkv-93d49fa515f9": {
     "dokumentumok": 1,
@@ -11203,6 +12009,17 @@
     "sha256": "9a023ce854ac36461cb9cf98fe0b41a7c5c1a0f74a1e2a1469b12501ac4d1e8b",
     "ut": "2023/04. Április/KOCB_RK_2023.04.26/2023-04-26_KOCB rk ules_jegyzokonyv_nyilt_35_1 melleklet_FMC_2022 evi beszamolo.pdf"
   },
+  "ules-bizottsagi_jkv-957ff5de418d": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "4be3602fd1283d3027346a52053fe41c85b8e983f7366b28c2953a6f9ddcd2ba",
+    "ut": "2020/02 február/Városfejlesztési és Környezetvédelmi Bizottság_jegyzokonyv_2020_02_10.pdf"
+  },
   "ules-bizottsagi_jkv-95e190f85108": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-21",
@@ -11213,6 +12030,15 @@
     },
     "sha256": "0597ee7216fa9373b416faa5424259244a2de94f58365d2b936ddcc36a10fb7d",
     "ut": "2025/9. Szeptember/VVKB/2025-09-22_VVKB ules_jegyzokonyv_nyilt_hitelesitett.pdf"
+  },
+  "ules-bizottsagi_jkv-95e8b06cfe62": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "43e1418d224f5c4187806f1ee642db4cb55d786554cb5f0ec2c93efd07c0a2c1",
+    "ut": "2021/06 június/Városfejlesztési és Környezetvédelmi Bizottság 2021. június 16. nyílt ülés jkv_1_melleklet 1_Szentendre Kossuth utca forgtechnika_ktgbecsles_VSZN Zrt.pdf"
   },
   "ules-bizottsagi_jkv-96037a1c58fa": {
     "dokumentumok": 1,
@@ -11282,6 +12108,15 @@
     "ocr_var": {},
     "sha256": "8036487a5bf62ac0c0d2c47c3ec0214933e2fd41375b611b04bb7b37dbf2bb69",
     "ut": "2023/05. Május/VKB_2023.05.24_ RK/2023-05-24_VKB rk_jegyzokonyv_nyilt_keresheto.pdf"
+  },
+  "ules-bizottsagi_jkv-99f13c55dc2d": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "2a6194428a57007c7124cb24addaabdccd93b4543d8776210f8c69e9359811f4",
+    "ut": "2022/11 november/2022-11-14_JB_jegyzokonyv_nyilt_keresheto.pdf"
   },
   "ules-bizottsagi_jkv-9a422021393e": {
     "dokumentumok": 1,
@@ -11383,6 +12218,17 @@
     "ocr_var": {},
     "sha256": "438b0c90c49f2473adc09f67e1c49a8503adfda3b398e5a3d216a8c5930274bc",
     "ut": "2026/6. Június/PEB-KJKB_Együttes_Ülés/2026-06-23_PEB KJKB egyuttes ules_jkv melleklet_KJKB_111_SZEN_2026_programja.pdf"
+  },
+  "ules-bizottsagi_jkv-9e49fec30a38": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "75b026c993f88f2ae4a1e7b3d63d2190c15040a15b7ed1c60033814f84e1896e",
+    "ut": "2022/10 október/2022-10-11_KOCB ules_jegyzokonyv_nyilt_70_6 melleklet_RabRaby_terkep_jel 1.pdf"
   },
   "ules-bizottsagi_jkv-9ebd53bfb869": {
     "dokumentumok": 1,
@@ -11520,6 +12366,17 @@
     "sha256": "b89e1e3030cb6cd0bc6510bd59f05ef2cee5ce5356490f900bc180c5c20aabc9",
     "ut": "2023/02. Február/JB/2023-02-20_JB_jegyzokonyv_NYILT_hitelesitett.pdf"
   },
+  "ules-bizottsagi_jkv-a1e78a966d90": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "e550dcc98fcc78b221c3b576e15e7db12c7b5a2058089ca983d477750462bde1",
+    "ut": "2021/06 június/Pénzügyi és Ellenőrző Bizottság jegyzőkönyv_ rendkívüli_NYÍLT_2021. június 28_hitelesített.pdf"
+  },
   "ules-bizottsagi_jkv-a2176b05dfec": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-20",
@@ -11528,6 +12385,15 @@
     "ocr_var": {},
     "sha256": "692c000a3fe545e4799b93b374b2cdd4803b7af60d024476f129566f71a3c89c",
     "ut": "2026/4. Április/KJKB/2026-04-28_KJKB ules_jkv melleklet_53_nemzetkozi kapcsolatok.pdf"
+  },
+  "ules-bizottsagi_jkv-a22da28c70b5": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "6c18aaf571f5c73ef0d38ab84ba3a368b5e85d338a94727134217e0d486cd51f",
+    "ut": "2021/06 június/Városfejlesztési és Környezetvédelmi Bizottság 2021. június 16. nyílt ülés jkv_1_melleklet 2 c_Szentendre_Kossuth utca forgtechnika_SZ_02_KOLTSEGVETESI KIIRAS.pdf"
   },
   "ules-bizottsagi_jkv-a2b370290837": {
     "dokumentumok": 1,
@@ -11539,6 +12405,17 @@
     },
     "sha256": "5d1b49845c8e33c4196a17a7ba5f22a122cb9a7464c80ae76d829fff430c6ed9",
     "ut": "2026/2. Február/PEB/2026-02-25_PEB_jegyzokonyv_NYILT_hitelesitett_melleklettel.pdf"
+  },
+  "ules-bizottsagi_jkv-a2d139712661": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "48f5e89125420bb3ae4fdb09b21acfa403b7bf9c9a0fa35e7560f3413d942410",
+    "ut": "2022/11 november/2022-11-15_KOCB_jegyzokonyv_melleklet_77_HBPMK_SZMSZ.pdf"
   },
   "ules-bizottsagi_jkv-a31e3aed385a": {
     "dokumentumok": 1,
@@ -11575,6 +12452,17 @@
     "ocr_var": {},
     "sha256": "415e41656589fe1eac46e49df3bfd368dc5d6a14f0ba71e33ed1bce924be6281",
     "ut": "2024/04. Április/KOCB/2024-04-23_KOCB ules_jegyzokonyv melleklet_44_3f melleklet_6_mutatok_MHVK_2024.pdf"
+  },
+  "ules-bizottsagi_jkv-a4fa075b6c80": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "7ccda27942390da10233e9c134f5021ef115d094c8805ea76f294c3931b383ae",
+    "ut": "2022/10 október/2022-10-11_KOCB ules_jegyzokonyv_nyilt_70_7 melleklet_Varoshaz_terkep_jel 1.pdf"
   },
   "ules-bizottsagi_jkv-a514a7788b7f": {
     "dokumentumok": 1,
@@ -11676,6 +12564,15 @@
     "ocr_var": {},
     "sha256": "8d8e99d02f82d238aef52763dc9d31e7f5a45e745d30cca586b584e7f80015d5",
     "ut": "2026/4. Április/KJKB/2026-04-28_KJKB ules_jkv melleklet_66_Hosok Napja_programterv.pdf"
+  },
+  "ules-bizottsagi_jkv-a79bea2e4a62": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "572951ae3aaeacd5001aabdd6e86c6f36036d9679236c2c5e21518a90ae483cb",
+    "ut": "2020/03 március/Kulturális, Oktatási és Civil  Bizottság 2020. március 10. jegyzőkönyv_kereshető változat.pdf"
   },
   "ules-bizottsagi_jkv-a8183346079f": {
     "dokumentumok": 1,
@@ -11888,6 +12785,15 @@
     "sha256": "e147107031dc90f41a4a278ceb348ed3d76f0dab092b62296682c0884c60673c",
     "ut": "2025/9. Szeptember/KJKB_rk/2025 szept 25_KJKB rk ules_jkv_nyilt_hitelesitett.pdf"
   },
+  "ules-bizottsagi_jkv-b0bbc9147603": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "fc2419497d22693cc8b2cc57b31013fb03c07dd0b74b4a51b62708bfcf3241e5",
+    "ut": "2021/06 június/Kulturális, Oktatási és Civil  Bizottság 2021. június 15. nyílt ülés jegyzőkönyv_1 melléklet_Ister napok program_kereshető.pdf"
+  },
   "ules-bizottsagi_jkv-b0ef109dd471": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-20",
@@ -11907,6 +12813,15 @@
     "ocr_var": {},
     "sha256": "d0fe6662f989cccd8c57c9a17c0de3da10db31c8ea2f1bc8de0185a3bec633e0",
     "ut": "2024/10. Október/VVKB/2024-10-28_VVKB ules_jegyzokonyv_nyilt_keresheto.pdf"
+  },
+  "ules-bizottsagi_jkv-b17d8de349ce": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "453dc463eb717d8778269a0e6a7de726c99f3a85eebbddf6d0e938ade1ef3ca9",
+    "ut": "2021/09 szeptember/Kulturális, Oktatási és Civil  Bizottság 2021. szeptember 14. nyílt ülés jkv. melleklet_5_2021 okt 23_programterv.pdf"
   },
   "ules-bizottsagi_jkv-b1cbd6175e00": {
     "dokumentumok": 1,
@@ -11947,6 +12862,17 @@
     "ocr_var": {},
     "sha256": "5508bb2309ebfae4a57f133effaf2343bc98b1019ce8f5f4412b633410edfc92",
     "ut": "2024/03. Március/VKB_rk/2024-03-27_VKB rk ules_jegyzokonyv_nyilt_keresheto.pdf"
+  },
+  "ules-bizottsagi_jkv-b2fafbf65e34": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "1db78663bce22a187a8c9afcc54e60ce339d72c89cf72c879794524e87e115d6",
+    "ut": "2020/07 július/Jóléti bizottság 2020. július 28. rendkívüli ülés jegyzőkönyv_hitelesített.pdf"
   },
   "ules-bizottsagi_jkv-b3921db0ef23": {
     "dokumentumok": 1,
@@ -11990,6 +12916,15 @@
     "sha256": "b5e4e2607e0edf9aa9f716488db244bee9b8ade8cc910c1f0aba41b55fdc5fe7",
     "ut": "2023/04. Április/PEB_RK_2023.04.13/2023-04-13_PEB_sk_jegyzokonyv_melleklettel.pdf"
   },
+  "ules-bizottsagi_jkv-b4b97a1193c7": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "3cf944406ce9ae15573e9033eddb66abd2cfe47a8855b1b1691d0884e42f099e",
+    "ut": "2021/11 november/2021-11-15_Varosfejlesztesi_es _Kornyezetvedelmi_Bizottsag_nyilt_jegyzokonyv_keresheto.pdf"
+  },
   "ules-bizottsagi_jkv-b5271151ecb0": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-20",
@@ -12021,6 +12956,17 @@
     "sha256": "fa9e8e0c8b25ae220ac3ce09370356eb02f4e886a9405b72e2d2aaaad4a8f15a",
     "ut": "2024/04. Április/VKB/2024-04-22_VKB ules_jegyzokonyv melleklet_48_9_melleklet_utmutato.pdf"
   },
+  "ules-bizottsagi_jkv-b5fd5d480078": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "c15eb142c5a93755b8b7b474cdec42b140040aa479dca305f3707ea388245571",
+    "ut": "2022/12 december/2022-12-13_KOCB_jegyzokonyv melleklet_92_neprajzi keramia gyujtemeny_revizio_jkv.pdf"
+  },
   "ules-bizottsagi_jkv-b708820acf36": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-21",
@@ -12029,6 +12975,15 @@
     "ocr_var": {},
     "sha256": "cc368f0bcb4ca803b2721848abef9c0ee913ceafde0f4d92b2a7904a7afd3a56",
     "ut": "2024/03. Március/VKB/2024-03-25_VKB ules_jegyzokonyv_nyilt_keresheto.pdf"
+  },
+  "ules-bizottsagi_jkv-b72ea14bd95f": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "e6e138d99674886eba501f0a40f94aea3a24c9acbc9ccfc591a60c96367ca1b7",
+    "ut": "2022/12 december/2022-12-12_JB_jegyzokonyv_nyilt_keresheto.pdf"
   },
   "ules-bizottsagi_jkv-b789d1f04f2b": {
     "dokumentumok": 1,
@@ -12067,6 +13022,17 @@
     "ocr_var": {},
     "sha256": "510b8725385ecb5e10f08ec4c0754c13ca06ba5255c236e7fed21e49155ca53b",
     "ut": "2022/01 januar/2022-01-25_PEB_jegyzokonyv_nyilt_mellekletekkel_keresheto.pdf"
+  },
+  "ules-bizottsagi_jkv-b9037aac6019": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "a73759e65b227297a54db914757e5dca1f3884dd7123842cbf6434c2170c7e48",
+    "ut": "2022/12 december/2022-12-12_VKB_jegyzokonyv_hitelesitett.pdf"
   },
   "ules-bizottsagi_jkv-b90cc6f51a39": {
     "dokumentumok": 1,
@@ -12211,6 +13177,17 @@
     "sha256": "d5594efbde4adc1f130f9dc78098aae8a9019e9a890151249c04dc82b3395dfc",
     "ut": "2022/04 április/2022-04-26_KOCB jegyzokonyv_nyilt_melleklet_21_1_FMC_beszamolo 2021.pdf"
   },
+  "ules-bizottsagi_jkv-bda49ecafb11": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "2f966410f0536b71ca4b06f9b63d3993d8faf069012e1045ee9e312f9c020edc",
+    "ut": "2022/11 november/2022-11-15_KOCB_jegyzokonyv_melleklet_79_FMC 2023 evi kiallitasi terv.pdf"
+  },
   "ules-bizottsagi_jkv-bde1351b677e": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-22",
@@ -12256,6 +13233,15 @@
     "sha256": "6689c58bf9ab5af00ff2ebc46e5fdacd2997ffae442bdaacbc4eed1f3bbc1700",
     "ut": "2025/2. Február/PEB/2025-02-26_PEB_jegyzokonyv_nyilt_melleklettel_hitelesitett.pdf"
   },
+  "ules-bizottsagi_jkv-bf7a5981a86b": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "d5b12b5863707578c0c3b86823463650516b979e34d2d55ef88334a741b43aca",
+    "ut": "2020/03 március/Pénzügyi és Ellenőrző Bizottság 2020. március 10.  jegyzőkönyv_kereshető.pdf"
+  },
   "ules-bizottsagi_jkv-c14c921a8c3a": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-23",
@@ -12273,6 +13259,24 @@
     "ocr_var": {},
     "sha256": "b692ec188c6e755f7ffd4efbfb67afd4003af60a6dbf58ac0d6c748d80e232b9",
     "ut": "2025/1. Január/VVKB/2025-01-27_VVKB ules_jegyzokonyv melleklet_7_VVKB beszamolo_2024.pdf"
+  },
+  "ules-bizottsagi_jkv-c161a47bb3cf": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "f6a18e99dba416740b8e38c93ec176e2cf9ffdb62b33bdd1f5c182e204ac1530",
+    "ut": "2020/03 március/Pénzügyi és Ellenőrző valamint a Városfejlesztési és Környezetvédelmi Bizottság együttes ülés 2020. március 4._kereshető változat.pdf"
+  },
+  "ules-bizottsagi_jkv-c26d6a0ce01c": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "81784a766f95837e1e14c32d566b24dcee438538f1504862efc8ad76c2bc2c8d",
+    "ut": "2021/06 június/Pénzügyi és Ellenőrző Bizottság jegyzőkönyv_ NYÍLT_2021. június 15_kereshető.pdf"
   },
   "ules-bizottsagi_jkv-c2e1e07d702e": {
     "dokumentumok": 1,
@@ -12322,6 +13326,17 @@
     "ocr_var": {},
     "sha256": "0c7ebb5aa1ce1d9fc5ea282e88c947898b68a30f2a133d94985522a83f74cf96",
     "ut": "2024/04. Április/VKB/2024-04-22_VKB ules_jegyzokonyv melleklet_48_1_melleklet_eekd.pdf"
+  },
+  "ules-bizottsagi_jkv-c47303e5d8f8": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "341c9ac9403f9a8e7709683b99eda40a5f32d4c6d224607371be6eb52f3c6265",
+    "ut": "2022/11 november/2022-11-15_KOCB_jegyzokonyv mellekletekkel_nyilt_hitelesitett.pdf"
   },
   "ules-bizottsagi_jkv-c47fe830f949": {
     "dokumentumok": 1,
@@ -12382,6 +13397,26 @@
     },
     "sha256": "3a5a91cbf6ec39404d070a3263c4a4e3a4b0dc15e602bb8a303ab631efa595d9",
     "ut": "2025/3. Március/KJK/2025-03-25_KJK_jegyzokonyv_nyilt_melleklettel_hitelesitett.pdf"
+  },
+  "ules-bizottsagi_jkv-c5aa9eee4ffa": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "a573358a3e07e93e69557037a9057aefe4bf8466d29f121ab526ff171eee1944",
+    "ut": "2021/06 június/Városfejlesztési és Környezetvédelmi Bizottság 2021. június 16. nyílt ülés jkv_1_melleklet 2 h_Szentendre_Kossuth utca forgtechnika_F_04_HRSZ FORGALOMTECHNIKA.pdf"
+  },
+  "ules-bizottsagi_jkv-c5cec9d3eb86": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "be42f49872442e15be41d52c0b72fbf4263a89bebf81f53798f1e805a8244036",
+    "ut": "2021/10 október/2021-10-11_Joleti_Bizottsag_nyilt_jegyzokonyv_hitelesitett.pdf"
   },
   "ules-bizottsagi_jkv-c5df38ae8848": {
     "dokumentumok": 1,
@@ -12461,6 +13496,15 @@
     "sha256": "a15d1da854a3123397993c4b9f985ff8485d183120446c53d19d4a15ee501515",
     "ut": "2025/7. Július/PEB_RK/2025-07-21_PEB_rk_jegyzokonyv melleklettel_NYILT_keresheto.pdf"
   },
+  "ules-bizottsagi_jkv-c844b8a58e00": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "f41063862699f64f448fab2f084afb971ab7bfdf53515748fe285af62cfaade6",
+    "ut": "2020/07 július/Kulturális, Oktatási és Civil Bizottság 2020. július 14. rendkívüli ülés jegyzőkönyv_kereshető.pdf"
+  },
   "ules-bizottsagi_jkv-c8aefc4167d6": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-22",
@@ -12492,6 +13536,17 @@
     "sha256": "3e35937160a78d46e10f060a4a640627f366675b823acb276f594127123c476f",
     "ut": "2022/06 június/2022-06-13_JB_jegyzokonyv_nyilt_melleklettel_hitelesitett.pdf"
   },
+  "ules-bizottsagi_jkv-c9b3793e23f7": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "ab91b871df746716d0f0464e93b2751cded90dfcb575ded50dc3ad34ec5368f7",
+    "ut": "2021/06 június/Kulturális, Oktatási és Civil  Bizottság 2021. június 15. nyílt ülés jegyzőkönyv mellékletekkel_hitelesített.pdf"
+  },
   "ules-bizottsagi_jkv-ca10490812a1": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-21",
@@ -12520,6 +13575,15 @@
     "ocr_var": {},
     "sha256": "a9a95552c0f1a90dca586a6f54faf34b4aeea4c351e952871b170c4c8499e867",
     "ut": "2023/06. Június/VKB/2023-06-20_PEB_VKB_egyuttes_jegyzokonyv_NYILT_keresheto.pdf"
+  },
+  "ules-bizottsagi_jkv-ca683378b335": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "5303f3d49058570fc63019429b51a1ba79286b55192c868fe1b2005bfb1ee349",
+    "ut": "2020/02 február/Kulturális, Oktatási és Civil Bizottság 2020. február 11. jegyzőkönyv.pdf"
   },
   "ules-bizottsagi_jkv-caeb8532191e": {
     "dokumentumok": 1,
@@ -12610,6 +13674,17 @@
     "sha256": "7ef92d6975da9ea0fced29c65910f63040180577d21d6f55414f7bd6037aee91",
     "ut": "2022/09 szeptember/2022-09-12_VKB_jegyzokonyv_nyilt_ melleklet_keresheto_68_SZERI 2021 evi tevekenysege.pdf"
   },
+  "ules-bizottsagi_jkv-cdbc652975a9": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "8cf23629170b1ce5341b497c7f14152ffd3df51384d32c60b953f92a16fccc59",
+    "ut": "2022/10 október/2022-10-11_PEB_jegyzokonyv_nyilt_hitelesitett.pdf"
+  },
   "ules-bizottsagi_jkv-cdbcc0c0c39f": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-23",
@@ -12620,6 +13695,26 @@
     },
     "sha256": "3fa967eaded0a73614ae5290d84ecfa7ce5bfbb07530cf30740b8df5a2141d88",
     "ut": "2023/11. November/JB/2023-11-13_JB_jegyzokonyv_NYILT_hitelesitett.pdf"
+  },
+  "ules-bizottsagi_jkv-ce1a22469fd8": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "c12ed93aca0c4d5dd17bfc1fb49232a90b5caef766d75bc23b59c84c5988a567",
+    "ut": "2021/09 szeptember/Városfejlesztési és Környezetvédelmi Bizottság 2021. szeptember 13. nyílt ülés jegyzőkönyv_kereshető.pdf"
+  },
+  "ules-bizottsagi_jkv-cf634e35bca3": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "a3e1f304913ee627ba9f6b659248c251bae82ffdd9486a6b505d14b11f62ef9d",
+    "ut": "2020/07 július/Kulturális, Oktatási és Civil Bizottság 2020. július 30. rendkívüli ülés jegyzőkönyv_hitelesített.pdf"
   },
   "ules-bizottsagi_jkv-d009db29ab9e": {
     "dokumentumok": 1,
@@ -12640,6 +13735,15 @@
     },
     "sha256": "685dbe3c072ee0c1a44017d10ae9af4bec6f2ed17c5043159b7931fe302125f3",
     "ut": "2025/1. Január/KJK/2025-01-28_KJK_jegyzokonyv_nyilt_hitelesitett.pdf"
+  },
+  "ules-bizottsagi_jkv-d063652da567": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "e20f4bfafaa7272831c492112def10ae2b2033ce4f513f522c050cb6587b0ffe",
+    "ut": "2021/09 szeptember/Jóléti Bizottság jegyzőkönyv melléklete_ NYÍLT_2021.szeptember 13.pdf"
   },
   "ules-bizottsagi_jkv-d0712bd78844": {
     "dokumentumok": 1,
@@ -12690,6 +13794,15 @@
     "sha256": "f72f0569b80346da3ab8b58bf3bd9ba7df4e27a32211a4bcff2ce9a4e2d54e47",
     "ut": "2022/02 február/2022-02-22_PEB_jegyzokonyv_nyilt_melleklettel_hitelesitett.pdf"
   },
+  "ules-bizottsagi_jkv-d17f51b6ef16": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "2b1462bd081b471d6e759de85ff9c36bd3d6394c422ea8b0de296254e6c08d43",
+    "ut": "2021/12 december/2021-12-13_Joleti_Bizottsag_nyilt_jegyzokonyv_keresheto.pdf"
+  },
   "ules-bizottsagi_jkv-d22ffed9dc6c": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-20",
@@ -12700,6 +13813,26 @@
     },
     "sha256": "bdb83e176fb5c63a3f14593981477d209d4308efe9372d9453100fccbbc1fe3c",
     "ut": "2026/3. Március/VVKB/2026-03-23_VVKB ules_jegyzokonyv_nyilt_hitelesitett.pdf"
+  },
+  "ules-bizottsagi_jkv-d2e3b6bcc6db": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "2b14dd1cdc5eeea221c3da467abdf044ec673317932773f22f4fe3c5771c0c87",
+    "ut": "2021/12 december/2021-12-14_Kulturalis_Oktatasi_es_Civil_Bizottsag_nyilt_jegyzokonyv_keresheto_melleklet_2_FMC neprajzi butor revizioja_revizios jkv.pdf"
+  },
+  "ules-bizottsagi_jkv-d2f323a922bf": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "c40d4d81e710885c674c6a5ad2c93deb9fc13f4bdb4e038049eabcf915444a12",
+    "ut": "2022/12 december/2022-12-13_PEB_jegyzokonyv_keresheto.pdf"
   },
   "ules-bizottsagi_jkv-d3583dec2733": {
     "dokumentumok": 1,
@@ -12770,6 +13903,15 @@
     "sha256": "cd40e428e51ed0aec1f77cf0874a60998c3c41a4868691c50d89f295332955ff",
     "ut": "2026/1. Január/PEB/2026-01-28_PEB_jegyzokonyv_NYILT_keresheto.pdf"
   },
+  "ules-bizottsagi_jkv-d5d41ad0e447": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "e703dfff30a6253f2ff31792c4113564facb893ece1ab0c5884879fb2a12e1fe",
+    "ut": "2021/06 június/Városfejlesztési és Környezetvédelmi Bizottság 2021. június 16. nyílt ülés jkv_1_melleklet 2 d_Szentendre_Kossuth utca forgtechnika_SZ_03_TERVEZOI KTGBECSLES.pdf"
+  },
   "ules-bizottsagi_jkv-d6810c0dacab": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-22",
@@ -12808,6 +13950,15 @@
     "sha256": "2bd139ea57b36038a2019af97c0ba9012bf642cf1efec830fc3689e57b40fb42",
     "ut": "2022/06 június/2022-06-14_KOCB_jegyzokonyv_melleklet_50_program_Szentendre Ejjel Nappal Nyitva Fesztival_2022.pdf"
   },
+  "ules-bizottsagi_jkv-d6d1875404ba": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "4ec9062fbdd5e1319919c620db916834dd85670a548c680125b41458e65c4a8c",
+    "ut": "2020/07 július/Kulturális, Oktatási és Civil Bizottság 2020. július 28. rendkívüli ülés jegyzőkönyv_kereshető.pdf"
+  },
   "ules-bizottsagi_jkv-d71f882039cf": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-22",
@@ -12839,6 +13990,39 @@
     "sha256": "9ae5be13739d26438f6d9d0ca3c30ad8f209a9ce5f6e522f94eec7e670ed4fe1",
     "ut": "2023/03. Március/VKB/2023-03-20_VKB ules_jegyzokonyv_nyilt_hitelesitett.pdf"
   },
+  "ules-bizottsagi_jkv-d7d60da123b7": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "a1e5d5e710897652cb78a3783899eb2aec87c34864a85ac71e008503ab10ca82",
+    "ut": "2022/12 december/2022-12-12_JB_jegyzokonyv_nyilt_hitelesitett.pdf"
+  },
+  "ules-bizottsagi_jkv-d7dc6c0838cb": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "8a2db098e0a5f09d089a4b04c9af9cb625a17af79bcf4fecf03031a2e1549b2d",
+    "ut": "2020/03 március/Jóléti Bizottság 2020. március 9. jegyzőkönyv_aláírt.pdf"
+  },
+  "ules-bizottsagi_jkv-d80e46c06bc7": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "5afc144ed2b1907f881c253405df0c99a0867ea918951f3b720654b47a695022",
+    "ut": "2021/09 szeptember/Kulturális, Oktatási és Civil  Bizottság 2021. szeptember 14. nyílt ülés jkv. melleklet_2_ovodak 2020 2021 nevelesi ev beszamoloja_alairt.pdf"
+  },
   "ules-bizottsagi_jkv-d8245834ab86": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-19",
@@ -12861,6 +14045,17 @@
     "sha256": "5681772db0cc9b4d12a3ebd0e629e96d93f95cbbcc50fbb6caef2ee7314217a6",
     "ut": "2026/4. Április/KJKB/2026-04-28_KJKB ules_jkv melleklet_54_4_KIM velemeny.pdf"
   },
+  "ules-bizottsagi_jkv-d9311df382e5": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "5761340160e21bbc84d2ed9399f8993e2624a946014cc57b8b94de33c6bd23c7",
+    "ut": "2020/03 március/Kulturális, Oktatási és Civil  Bizottság 2020. március 10. jegyzőkönyv_aláírt.pdf"
+  },
   "ules-bizottsagi_jkv-d9a54cdd11f5": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-23",
@@ -12871,6 +14066,15 @@
     },
     "sha256": "1aeead5f0967110a342b59d2d4e768b504f786ac68b09a5b511541b500a044f8",
     "ut": "2022/09 szeptember/2022-09-12_VKB_jegyzokonyv melleklettel_nyilt_hitelesitett.pdf"
+  },
+  "ules-bizottsagi_jkv-da2427f78584": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "9e2a9778ad0028d50d8ab3fd2db66df48faf37f5782e98542b5d3e7d151d825c",
+    "ut": "2021/06 június/Pénzügyi és Ellenőrző Bizottság jegyzőkönyv_ rendkívüli_NYÍLT_2021. június 28_kereshető.pdf"
   },
   "ules-bizottsagi_jkv-da57c11db61e": {
     "dokumentumok": 1,
@@ -12914,6 +14118,46 @@
     "sha256": "2e7bc9bb09fd12ff287cd05c96d60faf30e726c394911073f5810f3ac363edac",
     "ut": "2022/10 október/2022-10-11_KOCB ules_jegyzokonyv mellekletekkel_nyilt_hitelesitett.pdf"
   },
+  "ules-bizottsagi_jkv-dba8d25a4563": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "f94af074bd24fd76e3634c26c2e43c9c90679ebaaa56f75aed2aa75fdbdbb6b6",
+    "ut": "2021/09 szeptember/Pénzügyi és Ellenőrző Bizottság jegyzőkönyv_ NYÍLT_2021.szeptember 14_kereshető.pdf"
+  },
+  "ules-bizottsagi_jkv-dbc7f12ae462": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "49de8fd04e679ef2825347ce8cffbf5c5fd46e523c2ef654d150917c38d4cb5a",
+    "ut": "2021/10 október/2021-10-11_Varosfejlesztesi_es_Kornyezetvedelmi_Bizottsag_nyilt_ules_jegyzokonyv_hitelesitett.pdf"
+  },
+  "ules-bizottsagi_jkv-dbe01146a580": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "a79d6825a93e1798233812d301cee367ac51a8a1ca69e44462d75c0acdae01de",
+    "ut": "2022/10 október/2022-10-11_KOCB ules_jegyzokonyv_nyilt_70_2 melleklet_Bolond Istok_szinopszis 1.pdf"
+  },
+  "ules-bizottsagi_jkv-dbf17b8fb284": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "bbf2069710add6277e2a033a05819d544595388399d5153d07fe26d7b0939d6f",
+    "ut": "2022/11 november/2022-11-15_KOCB_jegyzokonyv_melleklet_78_FMC SZMSZ_2022.pdf"
+  },
   "ules-bizottsagi_jkv-dcc92ef91c9d": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-21",
@@ -12931,6 +14175,17 @@
     "ocr_var": {},
     "sha256": "392a484a8268dcb03b72145c744ab71379864e393bc1fbb3af3a0b99543c235a",
     "ut": "2024/02. Február/PEB/2024-02-20_PEB_jegyzokonyv_nyilt_melleklettel_keresheto.pdf"
+  },
+  "ules-bizottsagi_jkv-dd0a3b7676c5": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "de321e7286a890320744d84aed24634e37a20bf3cd3b1e4dbc38d96a6cf1e246",
+    "ut": "2021/10 október/2021-10-12_Penzugyi_es_Ellenorzo_Bizottsag_nyilt_jegyzokonyv_hitelesitett.pdf"
   },
   "ules-bizottsagi_jkv-dd88114be2fc": {
     "dokumentumok": 1,
@@ -12951,6 +14206,15 @@
     },
     "sha256": "316a6931aac0f43079c90fd025af94799d062678a35e1dd59222d5ec02c9dcb6",
     "ut": "2023/04. Április/KOCB_RK_2023.04.26/2023-04-26_KOCB rk ules_jegyzokonyv_nyilt_27_2 melleklet_HBPMK_2023 evi munkaterv.pdf"
+  },
+  "ules-bizottsagi_jkv-de85b0957cab": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "b046ea7330b205e81f10fc94d6902e4272c50f28fd20fa3cb7ebcc3cb88ec0d9",
+    "ut": "2021/06 június/Kulturális, Oktatási és Civil  Bizottság 2021. június 15. nyílt ülés jegyzőkönyv_2 melleklet_Szentendre Ejjel Nappal Nyitva Fesztival program_kereshető.pdf"
   },
   "ules-bizottsagi_jkv-df0a55b38662": {
     "dokumentumok": 1,
@@ -12992,6 +14256,17 @@
     "sha256": "bdde7809a792afdddf029d64454fe8d466c4ec5cbf42974d1f467f490d3f4837",
     "ut": "2026/3. Március/KJKB/2026-03-24_KJKB ules_jegyzokonyv melleklet_51_jo_tanulo_jo_sportolo_2026.pdf"
   },
+  "ules-bizottsagi_jkv-dfc61a4fc0bf": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "a2b12d8ae20baf2d66b7d2a45ec6800930306a5dc6d3473f1fc57f625f61f9e1",
+    "ut": "2021/11 november/2021-11-15_Varosfejlesztesi_es _Kornyezetvedelmi_Bizottsag_nyilt_jegyzokonyv_hitelesitett.pdf"
+  },
   "ules-bizottsagi_jkv-e0b2d6677c87": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-22",
@@ -13010,6 +14285,15 @@
     "sha256": "68883ced87ff2146a0b3350c074c566e4fdb6d79b8e5f93dbaa4dfd132472ff4",
     "ut": "2023/02. Február/KOCB/2023-02-21_KOCB_jegyzokonyv melleklet_11_március 15_programterv.pdf"
   },
+  "ules-bizottsagi_jkv-e0e3d592064f": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "07dfeeb7bc9aa68241d6f848b72eb8ee55c901377f237bdafa9a9297d3ced940",
+    "ut": "2022/10 október/2022-10-11_PEB_jegyzokonyv_nyilt_keresheto.pdf"
+  },
   "ules-bizottsagi_jkv-e1ab51b0dd82": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-23",
@@ -13020,6 +14304,15 @@
     },
     "sha256": "c7bb1940d8150c64815ae0c907aaa80008c693a0054a0ba6e8965b99ca9d77ea",
     "ut": "2022/06 június/2022-06-28_PEB_rk_jegyzokonyv_hitelesitett.pdf"
+  },
+  "ules-bizottsagi_jkv-e1e5d7cd7b76": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "1ad90e6203c806e6f6cee573a2098f9a52256b192b24fc7420f6030266aaf66c",
+    "ut": "2021/06 június/Városfejlesztési és Környezetvédelmi Bizottság 2021. június 16. nyílt ülés jkv_2_melleklet_Szentendre HTP beszamolo 2020.pdf"
   },
   "ules-bizottsagi_jkv-e1ecb11109cb": {
     "dokumentumok": 1,
@@ -13154,6 +14447,17 @@
     "sha256": "3a8960376db3f8875a5b88d080045ebe5210b58cc07a4facb50d8b617c9e49be",
     "ut": "2022/04 április/2022-04-26_KOCB jegyzokonyv_nyilt_melleklet_21_2_FMC_munkaterv 2022.pdf"
   },
+  "ules-bizottsagi_jkv-e7f3328bf971": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "69f300843fbc00a36ba26b87316bfcd9f9823ec6c98ccecbbcc5427888acf1fc",
+    "ut": "2020/03 március/Jóléti Bizottság 2020. március 6. jegyzőkönyv_aláírt.pdf"
+  },
   "ules-bizottsagi_jkv-e8636b827d87": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-21",
@@ -13246,6 +14550,15 @@
     "sha256": "ee22fd4159917abe4a0ed34db83e172c341ea2efcca7019cbbf5babb7a26c562",
     "ut": "2026/2. Február/KJKB/2026-02-24_KJKB ules_jkv melleklet_45_2_jelentkezesi lap_2026 2027.pdf"
   },
+  "ules-bizottsagi_jkv-eb6c858305e9": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "7f7fa9321b8fffe9e8eb2d4cb43a8b98cd9e6ab494d4641ee087db18fe8819f3",
+    "ut": "2021/06 június/Jóléti Bizottság jegyzőkönyv_ NYÍLT_2021. június 16_kereshető.pdf"
+  },
   "ules-bizottsagi_jkv-ebd8fcb04ada": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-23",
@@ -13263,6 +14576,15 @@
     "ocr_var": {},
     "sha256": "43b210e3110941b6c0e5c5c6c31ee4db60608c94de64ef481685ecc327b424fc",
     "ut": "2025/4. Április/PEB+VVKB/2025-04-23_PEB_VVKB ules_jegyzokonyv_nyilt_mellekletek.pdf"
+  },
+  "ules-bizottsagi_jkv-ec43ad904289": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "b6f83549f0cf6b2afc3e48ef85adb695b84f9b27e3ced93ebd88b8769d1cf14a",
+    "ut": "2021/11 november/2021-11-16_Penzugyi_es_Ellenorzo_Bizottsag_nyilt_jegyzokonyv_keresheto.pdf"
   },
   "ules-bizottsagi_jkv-ec47657a47d0": {
     "dokumentumok": 1,
@@ -13346,6 +14668,17 @@
     "sha256": "5117324bd309ef8cb785d6d017c7a03c36fc2be3453e04cc35ad9721031551ad",
     "ut": "2023/09. Szeptember/VKB/2023-09-11_VKB ules_jegyzokonyv melleklettel_nyilt_hitelesitett.pdf"
   },
+  "ules-bizottsagi_jkv-ee227ec50031": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "3085d31efa10b0e0b92416bfbaf48f6d70c32c8db2f0cb0d1ca41795824ce567",
+    "ut": "2021/09 szeptember/Kulturális, Oktatási és Civil  Bizottság 2021. szeptember 14. nyílt ülés jegyzőkönyv_hitelesített.pdf"
+  },
   "ules-bizottsagi_jkv-ef1babb82ab0": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-21",
@@ -13381,6 +14714,17 @@
     "ocr_var": {},
     "sha256": "73e295d7c01baaa47f1d9c2b353d50c9f74629a91fe865119b7514b3ca73be33",
     "ut": "2024/06. Június/VKB/2024-06-24_VKB ules_jegyzokonyv_nyilt_keresheto.pdf"
+  },
+  "ules-bizottsagi_jkv-efc4027ea302": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "8fc1b8fa4f864c092a3e9b988b000e848c9eebf1db2ab5fe070c622dd913ff3c",
+    "ut": "2022/10 október/2022-10-11_KOCB ules_jegyzokonyv_nyilt_70_8 melleklet_Vastagh_terkep_jel 1.pdf"
   },
   "ules-bizottsagi_jkv-f0acb680be35": {
     "dokumentumok": 1,
@@ -13419,6 +14763,17 @@
     "ocr_var": {},
     "sha256": "dbd9e3300f44a732d4825aa1625a24276b96e074d7eb8787f04cfe00635122ab",
     "ut": "2024/02. Február/KOCB/2024-02-20_KOCB ules_jegyzokonyv melleklet_14_2024 marcius 15_programterv.pdf"
+  },
+  "ules-bizottsagi_jkv-f2bda0d058ce": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "fe9fe910e6dbeb0c96d69c434f5664486836bc04dd432b5a2159e84fff5efd1e",
+    "ut": "2021/12 december/2021-12-13_Varosfejlesztesi_es_Kornyezetvedelmi_Bizottsag_nyilt_jegyzokonyv_hitelesitett.pdf"
   },
   "ules-bizottsagi_jkv-f381c28ab651": {
     "dokumentumok": 1,
@@ -13517,6 +14872,15 @@
     "sha256": "eee95e454fefaa51a14c9c726eb9d50b2a5fc2e877d6fa3cd93605cacef82763",
     "ut": "2022/02 február/2022-02-21_VKB_jegyzokonyv_nyilt_hitelesitett.pdf"
   },
+  "ules-bizottsagi_jkv-f81d4b93f87a": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "b6ca5d2e5c6708fadf630b1a3e2ddca4d493f78e608acb6c07f221ed949244b1",
+    "ut": "2021/12 december/2021-12-14_Kulturalis_Oktatasi_es_Civil_Bizottsag_nyilt_jegyzokonyv_keresheto_melleklet_5_HBPMK SZMSZ.pdf"
+  },
   "ules-bizottsagi_jkv-f82051413af8": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-22",
@@ -13564,6 +14928,17 @@
     "sha256": "a65d78224b348357d81f9247cbc988667d90c44fa76a8b1cd0186cb039fc1c59",
     "ut": "2026/4. Április/VVKB/2026-04-27_VVKB ules_jegyzokonyv_nyilt_hitelesitett.pdf"
   },
+  "ules-bizottsagi_jkv-f95b50eda0b1": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "451097accbc29ad74756f9e4ebdf400acc8575247c591bc8d3d39d200c68d2d9",
+    "ut": "2022/11 november/2022-11-15_KOCB_jegyzokonyv_melleklet_80_Kovacs Margit keramiagyujtemeny revizios jegyzőkönyv_tablazat.pdf"
+  },
   "ules-bizottsagi_jkv-f96d82056336": {
     "dokumentumok": 1,
     "feldolgozva": "2026-12-20",
@@ -13572,6 +14947,17 @@
     "ocr_var": {},
     "sha256": "8cb7a164f479550341fc31419dedf1ddbafed19b0a4a57109b59613dba22dd70",
     "ut": "2026/2. Február/PEB_VVKB_KJKB/2026-02-11_PEB_VVKB_KJKB_egyuttes ules_jegyzokonyv_nyilt_keresheto.pdf"
+  },
+  "ules-bizottsagi_jkv-f9bd6e8d98af": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "709ecdd436a0369400a646c1bd289a2ae40b3335da1b3993db790a17a22a4a1a",
+    "ut": "2022/11 november/2022-11-15_PEB_jegyzokonyv_nyilt_melleklettel_hitelesitett.pdf"
   },
   "ules-bizottsagi_jkv-fa8f0bbe8cbb": {
     "dokumentumok": 1,
@@ -13601,6 +14987,17 @@
     "ocr_var": {},
     "sha256": "98a083b30954ad4c4e2c92cb840bfe521c62d5c2a64a3ccd1684c0495d0be5bc",
     "ut": "2023/09. Szeptember/PEB/2023-09-12_PEB_jegyzokonyv_NYILT_melleklettel_keresheto.pdf"
+  },
+  "ules-bizottsagi_jkv-fb12970418de": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {
+      "": 1
+    },
+    "sha256": "83af8eedc5d2f86be2b4b6590126084c04bb777a65935209e7b4a0d07eebf902",
+    "ut": "2021/09 szeptember/Pénzügyi és Ellenőrző Bizottság jegyzőkönyv_ NYÍLT_2021.szeptember 14_hitelesített.pdf"
   },
   "ules-bizottsagi_jkv-fc0a33b59b04": {
     "dokumentumok": 1,
@@ -13659,6 +15056,15 @@
     },
     "sha256": "4a922826f3161a308a0f68eaf5fe5e5e7c2ea67f43b08dbdfd1002d559ddd82e",
     "ut": "2023/01. Január/VKB/2023-01-23_VKB ules_nyilt_jegyzokonyv mellekletekkel_hitelesitett.pdf"
+  },
+  "ules-bizottsagi_jkv-fe61f5b0dc42": {
+    "dokumentumok": 1,
+    "feldolgozva": "2026-12-24",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "fe4422335a8ccc284c93617048edb58f7afa4b47ccd70f15751c7e3e130603ad",
+    "ut": "2020/03 március/Jóléti Bizottság 2020. március 9. jegyzőkönyv_melléklet.pdf"
   },
   "ules-bizottsagi_jkv-fe6933dad937": {
     "dokumentumok": 1,
@@ -18588,12 +19994,10 @@
   },
   "ules-testuleti-1d81bdbe9703": {
     "dokumentumok": 2,
-    "feldolgozva": "2026-12-12",
+    "feldolgozva": "2026-12-24",
     "hibak": {},
     "kinyero": 2,
-    "ocr_var": {
-      "9_napirendi_ponthoz_melleklet/torv_felhivas_temeto_kivonva.pdf": 1
-    },
+    "ocr_var": {},
     "sha256": "5055291fb69cd13009d5ed2311748cdf1edc18a6d19b1f6c84d3246f5113486c",
     "ut": "Testületi ülések/2023/10/Testuleti_anyag_kiegeszites.zip"
   },
@@ -20931,12 +22335,10 @@
   },
   "ules-testuleti-654045891409": {
     "dokumentumok": 5,
-    "feldolgozva": "2026-12-12",
+    "feldolgozva": "2026-12-24",
     "hibak": {},
     "kinyero": 2,
-    "ocr_var": {
-      "06_Pannonia to vedette nyilvanitas/2_melleklet_vedendo_teruletek.pdf": 1
-    },
+    "ocr_var": {},
     "sha256": "1600177010de63d1ad041ed13d3c142cb3f9f37ded9b22376d848ca1039f6ff6",
     "ut": "Testületi ülések/2023/07/Testületi_plusz_anyagok_nyilt.zip"
   },
@@ -21124,24 +22526,10 @@
   },
   "ules-testuleti-6a67757e5983": {
     "dokumentumok": 79,
-    "feldolgozva": "2026-12-12",
+    "feldolgozva": "2026-12-24",
     "hibak": {},
     "kinyero": 2,
-    "ocr_var": {
-      "02_Aquapalace_uzleti_terv modositas/2_melleklet_Aquapalace_fb_jkv_kivonva.pdf": 1,
-      "02_Aquapalace_uzleti_terv modositas/3_melleklet Eredmenybeszamolo_kivonva.pdf": 1,
-      "11_Paprikabiro 22 berbeszamitas többletktgek/3_sz_melleklet_Paprikabiro_22_palyazati_kiiras_berbeszamitas_muszaki_tartalom_kivonva.pdf": 1,
-      "11_Paprikabiro 22 berbeszamitas többletktgek/4_sz_melleklet_Paprikabiro_22_Panificio_Kft_berbeszamitas_szerzodeses_kivonva.pdf": 1,
-      "12_Domorkapu ertekesites/1_melleklet_ertekbecsles_kivonva.pdf": 1,
-      "12_Domorkapu ertekesites/2_melleklet_ertektanusitvany_kivonva.pdf": 1,
-      "13_Alkony koz hrsz 7472 ertekesitesre kijeloles/melleklet_ertekbecsles_hrsz_7472_1_2_kivonva.pdf": 1,
-      "14_Kedves_Kavezo_hb_szerzodes/1. Kedves levél_20230830_kivonva.pdf": 1,
-      "17_TKR modositas/1. melleklet Hatosagi_velemenyek_osszes_kivonva.pdf": 1,
-      "19_FAOT/1_Pomaz_kivalas.pdf": 1,
-      "19_FAOT/2_Erd_csatlakozas.pdf": 1,
-      "35_interpellacio_kerdes_juniusi/Interpellacio_kerdes/Alpolgarmester interpellacio_valasz/valasz_interpallaciora.pdf": 1,
-      "35_interpellacio_kerdes_juniusi/Interpellacio_kerdes/Polgarmester interpellacio_valasz/Válasz interpellációra 2023.06.21..pdf": 1
-    },
+    "ocr_var": {},
     "sha256": "f0a811815afc97d6d03a027ace5df715dfbe944ed31715be0020124270855c88",
     "ut": "Testületi ülések/2023/09/testületi_2023_09_13_nyilt.zip"
   },
@@ -23631,25 +25019,11 @@
   },
   "ules-testuleti-c416a7d7737e": {
     "dokumentumok": 53,
-    "feldolgozva": "2026-12-12",
+    "feldolgozva": "2026-12-24",
     "hibak": {},
     "kinyero": 2,
     "ocr_var": {
-      "03_TDM_sajat_toke_rend/1_sz_melleklet_Taggyulesi_jegyzokonyv_kivonva.pdf": 1,
-      "03_TDM_sajat_toke_rend/2_sz_melleklet_egyszerusitett_eves_beszamolo_kivonva.pdf": 1,
-      "11_Kozterulet_rendelet_modositas/torv.felh.kozter_kivonva.pdf": 1,
-      "12_1_plusz_1 program_Csalogany_ utca/Adatlap_Csalogany_utca_kivonva.pdf": 1,
-      "12_1_plusz_1 program_Csalogany_ utca/Arajanlat_1_kivonva.pdf": 1,
-      "12_1_plusz_1 program_Csalogany_ utca/Arajanlat_2_kivonva.pdf": 1,
-      "12_1_plusz_1 program_Csalogany_ utca/Arajanlat_3_kivonva.pdf": 1,
-      "12_1_plusz_1 program_Csalogany_ utca/Muszaki_adatlap_Csalogany_utca.pdf": 1,
-      "12_1_plusz_1 program_Csalogany_ utca/Rajz.pdf": 1,
-      "13_telekalakitasokrol/1_Szentendre_9168,9170_vazrajz_kivonva.pdf": 1,
-      "13_telekalakitasokrol/2_Szentendre_9172,9174_vazrajz_kivonva.pdf": 1,
-      "13_telekalakitasokrol/3_Szentendre_9176,9178_vazrajz_kivonva.pdf": 1,
-      "13_telekalakitasokrol/4_Szentendre_6964_vazrajz_kivonva.pdf": 1,
-      "13_telekalakitasokrol/5_Szentendre_5890_vazrajz_kivonva.pdf": 1,
-      "14_Dunak_4_Bogdanyi_17_ertekesites/1_melleklet_duna_korzo_4_hrsz_1886_kivonva.pdf": 1,
+      "14_Dunak_4_Bogdanyi_17_ertekesites/1_melleklet_duna_korzo_4_hrsz_1886_kivonva.pdf": 56,
       "14_Dunak_4_Bogdanyi_17_ertekesites/2 _melleklet_bogdanyi_ut_17_hrsz_1885_kivonva.pdf": 1,
       "14_Dunak_4_Bogdanyi_17_ertekesites/3_melleklet_duna_korzo_4_kivonva.pdf": 1,
       "14_Dunak_4_Bogdanyi_17_ertekesites/4_melleklet_szentendre_bogdanyi_17_kivonva.pdf": 1,
@@ -23688,12 +25062,10 @@
   },
   "ules-testuleti-c601198fa158": {
     "dokumentumok": 2,
-    "feldolgozva": "2026-12-12",
+    "feldolgozva": "2026-12-24",
     "hibak": {},
     "kinyero": 2,
-    "ocr_var": {
-      "06_Torvenyessegi_eszrevetel/1_Kormanyhivatal_levele_kivonva.pdf": 1
-    },
+    "ocr_var": {},
     "sha256": "17804367e3c107d1851ed7121420e0cc9dc4130c68e666c3d70e9d0507a00a93",
     "ut": "Testületi ülések/2023/09/testületi_2023.09.07_nyilt/Testületi_plusz_anyag_2023.09.07_nyilt.zip"
   },
@@ -24051,21 +25423,10 @@
   },
   "ules-testuleti-cf1316ab8ae5": {
     "dokumentumok": 23,
-    "feldolgozva": "2026-12-12",
+    "feldolgozva": "2026-12-24",
     "hibak": {},
     "kinyero": 2,
-    "ocr_var": {
-      "03_TDM_gazdalkodasarol/FB_jelentes_kivonva.pdf": 1,
-      "03_TDM_gazdalkodasarol/FB_melleklet_2_atadas_atveteli_jegyzokonyvek_targyi_eszkozok_kivonva.pdf": 1,
-      "03_TDM_gazdalkodasarol/FB_melleklet_3_leltar_keszletek_kivonva.pdf": 1,
-      "03_TDM_gazdalkodasarol/FB_melleklet_4_rovancs_jegyzokonyvek_kivonva.pdf": 1,
-      "03_TDM_gazdalkodasarol/FB_melleklet_5_ules_jegyzokonyv_2023-09-04_kivonva.pdf": 1,
-      "03_TDM_gazdalkodasarol/FB_melleklet_6_fopenztari_jegyzzokonyv_2020-01-31_kivonva.pdf": 1,
-      "03_TDM_gazdalkodasarol/FB_melleklet_8_fokonyvi_kivonat_2020-01-31.pdf": 1,
-      "03_TDM_gazdalkodasarol/TDM_penzugyi_jelentes_kivonva.pdf": 1,
-      "03_TDM_gazdalkodasarol/TDM_szallito_kivonva.pdf": 1,
-      "03_TDM_gazdalkodasarol/TDM_vevo_kivonva.pdf": 1
-    },
+    "ocr_var": {},
     "sha256": "aba50d9d8fcc94868b97e2ab3ca0e6bd401b6c0fffcd7bdcb7be1e64e2a61101",
     "ut": "Testületi ülések/2023/09/testületi_2023.09.07_nyilt/03_TDM_gazdalkodasarol.zip"
   },
@@ -24941,18 +26302,10 @@
   },
   "ules-testuleti-f09ed1032b5d": {
     "dokumentumok": 18,
-    "feldolgozva": "2026-12-23",
+    "feldolgozva": "2026-12-24",
     "hibak": {},
     "kinyero": 2,
-    "ocr_var": {
-      "01_Szekelykapu/2sz melleklet 20230612_Bontasi jegyzokonyv_kivonva.pdf": 2,
-      "04_DMRV/1_melleklet_DRMV_megallapodas.pdf": 1,
-      "04_DMRV/2_melleklethez_vazrajz_kivonva.pdf": 1,
-      "05_Pap sziget vizbazis vedoterulete/1 melleklet 2023-07-14 DMRV level_kivonva.pdf": 1,
-      "05_Pap sziget vizbazis vedoterulete/2 melléklet - térkép.pdf": 1,
-      "05_Pap sziget vizbazis vedoterulete/3 melleklet Katasztrofavedelem vízbázis védőterület kijelölő határozata_2022_kivonva.pdf": 1,
-      "06_Pannonia to vedette nyilvanitas/2_melleklet_vedendo_teruletek.pdf": 1
-    },
+    "ocr_var": {},
     "sha256": "552734938e43ec816c5f673dd8ea31db93e1e03e3b454a0d2bb7ff45df41081e",
     "ut": "Testületi ülések/2023/07/Testületi_anyagok_2023.07.26_nyilt.zip"
   },
@@ -25072,12 +26425,10 @@
   },
   "ules-testuleti-f3c388ba7d85": {
     "dokumentumok": 1,
-    "feldolgozva": "2026-12-12",
+    "feldolgozva": "2026-12-24",
     "hibak": {},
     "kinyero": 2,
-    "ocr_var": {
-      "": 1
-    },
+    "ocr_var": {},
     "sha256": "430cba1740fad22359b6a01ca0f0c18ea3472fd83e675e2aeb111944111888a9",
     "ut": "Testületi ülések/2023/07/testuleti_meghivo.pdf"
   },
@@ -25090,13 +26441,10 @@
   },
   "ules-testuleti-f45190a501bb": {
     "dokumentumok": 5,
-    "feldolgozva": "2026-12-12",
+    "feldolgozva": "2026-12-24",
     "hibak": {},
     "kinyero": 2,
-    "ocr_var": {
-      "10_Varoshaz ter 4 hasznositasa SZEI/Melleklet_Felujitasi kalkulacio_kivonva.pdf": 1,
-      "35_napirendi_pont_interpellacio_szeptemberi/interpellacio_valasz_szeptemberi.pdf": 1
-    },
+    "ocr_var": {},
     "sha256": "0a8f574728ec072079e1ee6e62070eced322ead44d94948c3f3dd4034f489b08",
     "ut": "Testületi ülések/2023/09/Testuleti_potlas_2023.09.13_nyilt.zip"
   },
