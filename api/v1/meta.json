@@ -60,11 +60,11 @@
     "https://szentendre.hu/varoshaza/varosi-intezmenyek/koltsegvetesi-szervek",
     "vszzrt.hu"
   ],
-  "frissitve": "2026-12-24T05:14:33+00:00",
+  "frissitve": "2026-12-25T05:11:42+00:00",
   "hatalyos": 63,
   "hatalyos_szoveggel": 63,
   "hatarozatok": 8504,
-  "hatarozatok_szoveggel": 6328,
+  "hatarozatok_szoveggel": 6728,
   "licenc": "Az adattár adatai CC BY 4.0 licenccel, a forrás megjelölésével szabadon felhasználhatók; a kód licence EUPL-1.2.",
   "licenc_adat": "CC-BY-4.0",
   "licenc_kod": "EUPL-1.2",
@@ -72,7 +72,7 @@
   "rendeletek": 989,
   "teljes_szoveggel": 953,
   "tervezetek": 2,
-  "ulesanyagok": 17040,
-  "ulesanyagok_szoveggel": 17040,
+  "ulesanyagok": 17163,
+  "ulesanyagok_szoveggel": 17163,
   "verzio": "0.3.0"
 }
