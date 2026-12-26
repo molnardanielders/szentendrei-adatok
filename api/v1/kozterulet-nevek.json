@@ -571,16 +571,16 @@
       "eredeti": "Szmolnyica sétány",
       "forrasok": [
         {
+          "forras": "városi dokumentum: 21/2006. Kt. határozat – Előterjesztés Szentendre Szabadtéri Néprajzi Múzeum Közalapítvány, valamint a Szentendréért Közalapítvány Alapító Okiratának módosításáról",
+          "url": "/dokumentum/hatarozat-2006-021"
+        },
+        {
           "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 26/2017. (VII.31.) önkormányzati rendelete Szentendre Építési Szabályzatáról",
           "url": "/dokumentum/hatalyos-2017-26"
         },
         {
           "forras": "városi dokumentum: 69/2008. Kt. határozat – Előterjesztés szentendrei ingatlanok elővásárlási jogának gyakorlásáról illetve lemondásáról",
           "url": "/dokumentum/hatarozat-2008-069"
-        },
-        {
-          "forras": "városi dokumentum: 360/2010. Kt. határozat – Előterjesztés az utcajegyzék „Szmolnica” utcanévvel kapcsolatos javításáról",
-          "url": "/dokumentum/hatarozat-2010-360"
         }
       ],
       "id": "nev-szmolnyica-setany",
@@ -1411,12 +1411,12 @@
           "url": "/dokumentum/hatarozat-2021-159"
         },
         {
-          "forras": "városi dokumentum: 438/2011. Kt. határozat – Előterjesztés az Egres utcai lakóövezeti fejlesztéssel kapcsolatos településrendezési szerződés elfogadásáról",
-          "url": "/dokumentum/hatarozat-2011-438"
+          "forras": "városi dokumentum: 6/2006. Kt. határozat – Sürgősségi indítvány a Pest Megyei Területfejlesztési Tanács által kiírásra kerülő, a „Helyi önkormányzatok fejlesztési és vis maior feladatainak támogatására” című pályázaton történő indulásról I.",
+          "url": "/dokumentum/hatarozat-2006-006"
         },
         {
-          "forras": "városi dokumentum: 124/2017. Kt. határozat – Előterjesztés Szentendre, Egres utca út- és hídépítési munkálatainak építés-kivitelezése; Szentendre, Fürj utca és környékének I-A. ütem Sztaravodai úttól a Fürj utcán felfelé a 11224/3 hrsz-ú ingatlanig tartó szakasz útépítése és vízelvezetése; Sztaravodai úti áteresz átalakítása; Szentendre Földút program építés-kivitelezése tárgyú közbeszerzési eljárások lezárásáról",
-          "url": "/dokumentum/hatarozat-2017-124"
+          "forras": "városi dokumentum: 438/2011. Kt. határozat – Előterjesztés az Egres utcai lakóövezeti fejlesztéssel kapcsolatos településrendezési szerződés elfogadásáról",
+          "url": "/dokumentum/hatarozat-2011-438"
         }
       ],
       "id": "nev-egres-utca",
@@ -2503,12 +2503,12 @@
           "url": "/dokumentum/hatarozat-2008-252"
         },
         {
-          "forras": "városi dokumentum: 348/2008. Kt. határozat – Előterjesztés a 3. ütemű Radnóti út alatti fejlesztési terület szabályozási tervének indításáról",
-          "url": "/dokumentum/hatarozat-2008-348"
+          "forras": "városi dokumentum: 74/2006. Kt. határozat – Előterjesztés a Rózsa utca, Vasúti villasor, Szatmári utca, Pomázi út, Radnóti út, Lehel utca és a Tegez utca útburkolati felújításának kivitelezésének közbeszerzési eljárásokat lezáró döntés átruházásáról",
+          "url": "/dokumentum/hatarozat-2006-074"
         },
         {
-          "forras": "városi dokumentum: 307/2009. Kt. határozat – Előterjesztés Radnóti út 3. számú lakóterületi fejlesztés szabályozási terve indításáról",
-          "url": "/dokumentum/hatarozat-2009-307"
+          "forras": "városi dokumentum: 348/2008. Kt. határozat – Előterjesztés a 3. ütemű Radnóti út alatti fejlesztési terület szabályozási tervének indításáról",
+          "url": "/dokumentum/hatarozat-2008-348"
         }
       ],
       "id": "nev-radnoti-ut",
@@ -2558,8 +2558,8 @@
           "url": "/dokumentum/hatarozat-2007-095"
         },
         {
-          "forras": "városi dokumentum: 280/2016. Kt. határozat – Előterjesztés Szentendrei Önkormányzat által működtetett iskolák, valamint a Nevelési Tanácsadó által használt vagyonelemek átadása és vagyonkezelésbe adása a KLIK részére",
-          "url": "/dokumentum/hatarozat-2016-280"
+          "forras": "városi dokumentum: 241/2007. Kt. határozat – Előterjesztés az önkormányzat tulajdonában álló lakások és nem lakás céljára szolgáló helyiségek hasznosításáról",
+          "url": "/dokumentum/hatarozat-2007-241"
         }
       ],
       "id": "nev-rakoczi-ut",
@@ -2657,6 +2657,10 @@
         {
           "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 26/2017. (VII.31.) önkormányzati rendelete Szentendre Építési Szabályzatáról",
           "url": "/dokumentum/hatalyos-2017-26"
+        },
+        {
+          "forras": "városi dokumentum: 222/2007. Kt. határozat – Előterjesztés az iparosított technológiával épült lakóépületek energiatakarékos korszerűsítése, felújítása és a lakóépületek környezete felújításának támogatásáról szóló 145/2006. (VI.13.) Képviselő-testület. sz. határozat módosításáról, valamint a nyertes társasházakkal való megállapodás megkötéséről",
+          "url": "/dokumentum/hatarozat-2007-222"
         },
         {
           "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 26/2017. (VII.31.) önkormányzati rendelete Szentendre Építési Szabályzatáról",

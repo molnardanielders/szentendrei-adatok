@@ -20438,12 +20438,10 @@
   },
   "ules-testuleti-0bd6db94d2ef": {
     "dokumentumok": 1,
-    "feldolgozva": "2026-12-12",
+    "feldolgozva": "2026-12-26",
     "hibak": {},
     "kinyero": 2,
-    "ocr_var": {
-      "": 1
-    },
+    "ocr_var": {},
     "sha256": "9e78eb02801a90084eb68ce7b91b0a4b918f17087db600fd715ccbe51a24318c",
     "ut": "Testületi ülések/2023/12/Interpellacio_valasz_Zakar_Agnes/interpellacio_valasz_Zakar_Agnes.pdf"
   },
@@ -21387,12 +21385,10 @@
   },
   "ules-testuleti-290dea93117d": {
     "dokumentumok": 3,
-    "feldolgozva": "2026-12-13",
+    "feldolgozva": "2026-12-26",
     "hibak": {},
     "kinyero": 2,
-    "ocr_var": {
-      "melleklet-Szentendre_HESZmod_Ovoda_tervezoi-valasz.pdf": 1
-    },
+    "ocr_var": {},
     "sha256": "7316198e62b5cb2ae20390c4d94cba1f0b26e14649d7821e88b05525af0e3cb4",
     "ut": "Testületi ülések/2022/01/kieg.zip"
   },
@@ -21718,25 +21714,20 @@
   },
   "ules-testuleti-35adb1a646ef": {
     "dokumentumok": 22,
-    "feldolgozva": "2026-12-13",
-    "hibak": {},
-    "kinyero": 2,
-    "ocr_var": {
-      "Surgossegi_katolikus_ovi_HONLAPRA_2022_01_31/3_melleklet_partneri_velemenyek/2_partneri_velemeny/DSC05481.JPG": 1,
-      "Surgossegi_katolikus_ovi_HONLAPRA_2022_01_31/3_melleklet_partneri_velemenyek/2_partneri_velemeny/DSC05482.JPG": 1,
-      "Surgossegi_katolikus_ovi_HONLAPRA_2022_01_31/3_melleklet_partneri_velemenyek/2_partneri_velemeny/DSC05483.JPG": 1,
-      "Surgossegi_katolikus_ovi_HONLAPRA_2022_01_31/3_melleklet_partneri_velemenyek/2_partneri_velemeny/DSC05485.JPG": 1,
-      "Surgossegi_katolikus_ovi_HONLAPRA_2022_01_31/3_melleklet_partneri_velemenyek/2_partneri_velemeny/IMG-5be7bf3114ef0b4742eb8d79e783d799-V.jpg": 1,
-      "Surgossegi_katolikus_ovi_HONLAPRA_2022_01_31/3_melleklet_partneri_velemenyek/2_partneri_velemeny/IMG-c2ee9f65ffeb15213e04bccfc7558c85-V.jpg": 1,
-      "Surgossegi_katolikus_ovi_HONLAPRA_2022_01_31/3_melleklet_partneri_velemenyek/2_partneri_velemeny/IMG-e26d2d72202351ae37566b6f560ca830-V.jpg": 1,
-      "Surgossegi_katolikus_ovi_HONLAPRA_2022_01_31/3_melleklet_partneri_velemenyek/2_partneri_velemeny/Észrevétel-a-tervezethez_kivonva.pdf": 1,
-      "Surgossegi_katolikus_ovi_HONLAPRA_2022_01_31/3_melleklet_partneri_velemenyek/3_partneri_velemeny/2022.01.17 bejövő e-mail - Új óvoda_kivonva.pdf": 1,
-      "Surgossegi_katolikus_ovi_HONLAPRA_2022_01_31/3_melleklet_partneri_velemenyek/3_partneri_velemeny/Screenshot_20220117-061618_Gallery.jpg": 1,
-      "Surgossegi_katolikus_ovi_HONLAPRA_2022_01_31/3_melleklet_partneri_velemenyek/3_partneri_velemeny/Screenshot_20220117-061703_Gallery.jpg": 1,
-      "Surgossegi_katolikus_ovi_HONLAPRA_2022_01_31/3_melleklet_partneri_velemenyek/3_partneri_velemeny/Screenshot_20220117-061712_Gallery.jpg": 1,
-      "Surgossegi_katolikus_ovi_HONLAPRA_2022_01_31/3_melleklet_partneri_velemenyek/3_partneri_velemeny/Screenshot_20220117-061732_Gallery.jpg": 1,
-      "Surgossegi_katolikus_ovi_HONLAPRA_2022_01_31/3_melleklet_partneri_velemenyek/Valaszok/Szentendre_HESZmód_Óvoda_tervezői válasz.pdf": 1
+    "feldolgozva": "2026-12-26",
+    "hibak": {
+      "Surgossegi_katolikus_ovi_HONLAPRA_2022_01_31/3_melleklet_partneri_velemenyek/2_partneri_velemeny/DSC05482.JPG": "üres: a fájlban nincs kinyerhető szöveg (szövegfelismeréssel sem)",
+      "Surgossegi_katolikus_ovi_HONLAPRA_2022_01_31/3_melleklet_partneri_velemenyek/2_partneri_velemeny/DSC05483.JPG": "üres: a fájlban nincs kinyerhető szöveg (szövegfelismeréssel sem)",
+      "Surgossegi_katolikus_ovi_HONLAPRA_2022_01_31/3_melleklet_partneri_velemenyek/2_partneri_velemeny/DSC05485.JPG": "üres: a fájlban nincs kinyerhető szöveg (szövegfelismeréssel sem)",
+      "Surgossegi_katolikus_ovi_HONLAPRA_2022_01_31/3_melleklet_partneri_velemenyek/2_partneri_velemeny/IMG-5be7bf3114ef0b4742eb8d79e783d799-V.jpg": "üres: a fájlban nincs kinyerhető szöveg (szövegfelismeréssel sem)",
+      "Surgossegi_katolikus_ovi_HONLAPRA_2022_01_31/3_melleklet_partneri_velemenyek/2_partneri_velemeny/IMG-c2ee9f65ffeb15213e04bccfc7558c85-V.jpg": "üres: a fájlban nincs kinyerhető szöveg (szövegfelismeréssel sem)",
+      "Surgossegi_katolikus_ovi_HONLAPRA_2022_01_31/3_melleklet_partneri_velemenyek/2_partneri_velemeny/IMG-e26d2d72202351ae37566b6f560ca830-V.jpg": "üres: a fájlban nincs kinyerhető szöveg (szövegfelismeréssel sem)",
+      "Surgossegi_katolikus_ovi_HONLAPRA_2022_01_31/3_melleklet_partneri_velemenyek/3_partneri_velemeny/Screenshot_20220117-061618_Gallery.jpg": "üres: a fájlban nincs kinyerhető szöveg (szövegfelismeréssel sem)",
+      "Surgossegi_katolikus_ovi_HONLAPRA_2022_01_31/3_melleklet_partneri_velemenyek/3_partneri_velemeny/Screenshot_20220117-061712_Gallery.jpg": "üres: a fájlban nincs kinyerhető szöveg (szövegfelismeréssel sem)",
+      "Surgossegi_katolikus_ovi_HONLAPRA_2022_01_31/3_melleklet_partneri_velemenyek/3_partneri_velemeny/Screenshot_20220117-061732_Gallery.jpg": "üres: a fájlban nincs kinyerhető szöveg (szövegfelismeréssel sem)"
     },
+    "kinyero": 2,
+    "ocr_var": {},
     "sha256": "681895e139a05ef7baa28a3047af6144d81c86eb5ec5f624db1bfad006c9ec7f",
     "ut": "Testületi ülések/2022/01/Surgossegi_katolikus_ovi_2022_01_31.zip"
   },
@@ -21814,17 +21805,10 @@
   },
   "ules-testuleti-38e7c0fe2d22": {
     "dokumentumok": 43,
-    "feldolgozva": "2026-12-12",
+    "feldolgozva": "2026-12-26",
     "hibak": {},
     "kinyero": 2,
-    "ocr_var": {
-      "01_belso_ellenorzesi_terv_2024/1_sz_strategiai_terv_2024_2027_kivonva.pdf": 1,
-      "01_belso_ellenorzesi_terv_2024/2_sz_belso_ellenorzesi_terv_kivonva.pdf": 1,
-      "04_Furj_utca_halozatkivaltas/Magyar_Telekom_Nyrt_arajanlat_kivonva.pdf": 1,
-      "04_Furj_utca_halozatkivaltas/NMHH_engedely_kivonva.pdf": 1,
-      "06_Duna_korzo_25_palyazat_eredmenye/2asz_melleklet_ jkv_palyazat-bontas_kivonva.pdf": 1,
-      "06_Duna_korzo_25_palyazat_eredmenye/2bsz_melleklet_ palyazati_adatlap_kivonva.pdf": 1
-    },
+    "ocr_var": {},
     "sha256": "abd7b027ddbed740174ac416a4db73533edf56fc7d3f985d6623522387ae9441",
     "ut": "Testületi ülések/2023/12/testuleti_2023.11.13_nyilt.zip"
   },
@@ -22862,22 +22846,20 @@
   },
   "ules-testuleti-5210243f0dd9": {
     "dokumentumok": 22,
-    "feldolgozva": "2026-12-13",
-    "hibak": {},
-    "kinyero": 2,
-    "ocr_var": {
-      "hétfőn kerül kiküldésre/3. melléklet Partneri vélemények+válaszok/2. Miser Beatrice/DSC05481.JPG": 1,
-      "hétfőn kerül kiküldésre/3. melléklet Partneri vélemények+válaszok/2. Miser Beatrice/DSC05482.JPG": 1,
-      "hétfőn kerül kiküldésre/3. melléklet Partneri vélemények+válaszok/2. Miser Beatrice/DSC05483.JPG": 1,
-      "hétfőn kerül kiküldésre/3. melléklet Partneri vélemények+válaszok/2. Miser Beatrice/DSC05485.JPG": 1,
-      "hétfőn kerül kiküldésre/3. melléklet Partneri vélemények+válaszok/2. Miser Beatrice/IMG-5be7bf3114ef0b4742eb8d79e783d799-V.jpg": 1,
-      "hétfőn kerül kiküldésre/3. melléklet Partneri vélemények+válaszok/2. Miser Beatrice/IMG-c2ee9f65ffeb15213e04bccfc7558c85-V.jpg": 1,
-      "hétfőn kerül kiküldésre/3. melléklet Partneri vélemények+válaszok/2. Miser Beatrice/IMG-e26d2d72202351ae37566b6f560ca830-V.jpg": 1,
-      "hétfőn kerül kiküldésre/3. melléklet Partneri vélemények+válaszok/3. Andrasev Szonja/Screenshot_20220117-061618_Gallery.jpg": 1,
-      "hétfőn kerül kiküldésre/3. melléklet Partneri vélemények+válaszok/3. Andrasev Szonja/Screenshot_20220117-061703_Gallery.jpg": 1,
-      "hétfőn kerül kiküldésre/3. melléklet Partneri vélemények+válaszok/3. Andrasev Szonja/Screenshot_20220117-061712_Gallery.jpg": 1,
-      "hétfőn kerül kiküldésre/3. melléklet Partneri vélemények+válaszok/3. Andrasev Szonja/Screenshot_20220117-061732_Gallery.jpg": 1
+    "feldolgozva": "2026-12-26",
+    "hibak": {
+      "hétfőn kerül kiküldésre/3. melléklet Partneri vélemények+válaszok/2. Miser Beatrice/DSC05482.JPG": "üres: a fájlban nincs kinyerhető szöveg (szövegfelismeréssel sem)",
+      "hétfőn kerül kiküldésre/3. melléklet Partneri vélemények+válaszok/2. Miser Beatrice/DSC05483.JPG": "üres: a fájlban nincs kinyerhető szöveg (szövegfelismeréssel sem)",
+      "hétfőn kerül kiküldésre/3. melléklet Partneri vélemények+válaszok/2. Miser Beatrice/DSC05485.JPG": "üres: a fájlban nincs kinyerhető szöveg (szövegfelismeréssel sem)",
+      "hétfőn kerül kiküldésre/3. melléklet Partneri vélemények+válaszok/2. Miser Beatrice/IMG-5be7bf3114ef0b4742eb8d79e783d799-V.jpg": "üres: a fájlban nincs kinyerhető szöveg (szövegfelismeréssel sem)",
+      "hétfőn kerül kiküldésre/3. melléklet Partneri vélemények+válaszok/2. Miser Beatrice/IMG-c2ee9f65ffeb15213e04bccfc7558c85-V.jpg": "üres: a fájlban nincs kinyerhető szöveg (szövegfelismeréssel sem)",
+      "hétfőn kerül kiküldésre/3. melléklet Partneri vélemények+válaszok/2. Miser Beatrice/IMG-e26d2d72202351ae37566b6f560ca830-V.jpg": "üres: a fájlban nincs kinyerhető szöveg (szövegfelismeréssel sem)",
+      "hétfőn kerül kiküldésre/3. melléklet Partneri vélemények+válaszok/3. Andrasev Szonja/Screenshot_20220117-061618_Gallery.jpg": "üres: a fájlban nincs kinyerhető szöveg (szövegfelismeréssel sem)",
+      "hétfőn kerül kiküldésre/3. melléklet Partneri vélemények+válaszok/3. Andrasev Szonja/Screenshot_20220117-061712_Gallery.jpg": "üres: a fájlban nincs kinyerhető szöveg (szövegfelismeréssel sem)",
+      "hétfőn kerül kiküldésre/3. melléklet Partneri vélemények+válaszok/3. Andrasev Szonja/Screenshot_20220117-061732_Gallery.jpg": "üres: a fájlban nincs kinyerhető szöveg (szövegfelismeréssel sem)"
     },
+    "kinyero": 2,
+    "ocr_var": {},
     "sha256": "4e0f500e8c31a38e8baea06494fcfdce85ff8221d66a7f5bfaa6e7c14eab3326",
     "ut": "Testületi ülések/2022/01/hetfonkerulkikuldesre.zip"
   },
@@ -23733,12 +23715,10 @@
   },
   "ules-testuleti-6ccf170c481b": {
     "dokumentumok": 1,
-    "feldolgozva": "2026-12-12",
+    "feldolgozva": "2026-12-26",
     "hibak": {},
     "kinyero": 2,
-    "ocr_var": {
-      "": 1
-    },
+    "ocr_var": {},
     "sha256": "40a83d5427467aebd709812419cc2c960b5a57f78b5fd54e01b04b6ed1874778",
     "ut": "Testületi ülések/2023/12/Interpellacio_valasz_Lne/interpellacio_valasz_Lne.pdf"
   },
@@ -23786,12 +23766,10 @@
   },
   "ules-testuleti-6e4823b921f8": {
     "dokumentumok": 1,
-    "feldolgozva": "2026-12-12",
+    "feldolgozva": "2026-12-26",
     "hibak": {},
     "kinyero": 2,
-    "ocr_var": {
-      "": 1
-    },
+    "ocr_var": {},
     "sha256": "d7ee4da4e259ce613190edf9b87d7c82fb63b5373cf386f784c901f0c5e3e6fe",
     "ut": "Testületi ülések/2023/12/testuleti_meghivo.pdf"
   },
@@ -25406,24 +25384,11 @@
   },
   "ules-testuleti-a34e31821dc0": {
     "dokumentumok": 140,
-    "feldolgozva": "2026-12-13",
+    "feldolgozva": "2026-12-26",
     "hibak": {},
     "kinyero": 2,
     "ocr_var": {
-      "202202_nyilt/05_tajekoztato_Bizottsagi munkatervek 2022/4_melleklet_VKB munkaterv_2022_7_2022 I 24_VKB sz hatarozatrol szolo kivonat melleklettel.pdf": 1,
-      "202202_nyilt/10_VSZ_NZrt_kompenzácios beszamolo/FB hatarozat_VSZ NZrt.pdf": 1,
-      "202202_nyilt/11_VSZ_NZrt_uzleti_terv/FB_hatarozat.pdf": 1,
-      "202202_nyilt/12_VSZ_NZrt_vagyonkezelesi_beszamolo/FB 2025. sz. melléklet_FB határozat.pdf": 1,
-      "202202_nyilt/15_Aquapalace_uzleti_terv/Aquapalace Kft 220220127 FB határozat.pdf": 1,
-      "202202_nyilt/16_Kult_Kft_uzleti_terv/FB_jegyzokonyv.pdf": 1,
-      "202202_nyilt/16_Kult_Kft_uzleti_terv/FB_jegyzokonyv_kivonat.pdf": 1,
-      "202202_nyilt/16_Kult_Kft_uzleti_terv/Szentendrei Kulturalis Kozpont_uzleti terv 2022.pdf": 1,
-      "202202_nyilt/17_Kult_Kft_SZMSZ/SZMSZ_20220126.pdf": 1,
-      "202202_nyilt/22_változtatási tilalom módosítása/1_sz_melleklet_Megállapodás_Szentirmai_hrsz 5568.pdf": 1,
-      "202202_nyilt/22_változtatási tilalom módosítása/2_sz_melleklet_Megállapodás_Király_hrsz 7014_3.pdf": 1,
-      "202202_nyilt/JB/09_Voroskereszt_beszamolo/1_sz_melleklet_Voroskeresz_beszamolo.pdf": 1,
-      "202202_nyilt/KOCB/9_eloterjesztes_FMC Kondor Bela gyujtemeny revizioja/melleklet_jegyzokonyv.pdf": 1,
-      "202202_nyilt/PEB/02_Temeto_beszamolo/Interwork_2021_beszamolo.pdf": 1,
+      "202202_nyilt/PEB/02_Temeto_beszamolo/Interwork_2021_beszamolo.pdf": 9,
       "202202_nyilt/PEB/27_Uzleti_terv_megvalosulasarol_Aquapalace/1_sz_melleklet_Aquapalace_uzleti_terv_teljesuleserol.pdf": 1,
       "202202_nyilt/PEB/27_Uzleti_terv_megvalosulasarol_Aquapalace/2_sz_melleklet_1_2022_FB_hatarozat_Aquapalace.pdf": 1,
       "202202_nyilt/PEB/27_Uzleti_terv_megvalosulasarol_Aquapalace/3_sz_melleklet_1_2022_FB_hatarozat_Aquapalace.pdf": 1,
@@ -26747,26 +26712,19 @@
   },
   "ules-testuleti-da23cc9e6c29": {
     "dokumentumok": 2,
-    "feldolgozva": "2026-12-25",
+    "feldolgozva": "2026-12-26",
     "hibak": {},
     "kinyero": 2,
-    "ocr_var": {
-      "Furj_u_melleklet2.pdf": 28
-    },
+    "ocr_var": {},
     "sha256": "0bdd25ea3ec2c3e8dde41a49ca117ee8854475ad5f866f62d6d5651bc0c40e7d",
     "ut": "Testületi ülések/2023/12/4_Furj_u_mellekletek.zip"
   },
   "ules-testuleti-da6aa3e4c412": {
     "dokumentumok": 70,
-    "feldolgozva": "2026-12-13",
+    "feldolgozva": "2026-12-26",
     "hibak": {},
     "kinyero": 2,
-    "ocr_var": {
-      "struktura_nyilt_202201/11_szennyvíz_rendelet_törvényességi/1_mell_törvényességi_felhívás.pdf": 1,
-      "struktura_nyilt_202201/11_szennyvíz_rendelet_törvényességi/2_mell_szakmai_segítségnyújtás_szennyvíz.pdf": 1,
-      "struktura_nyilt_202201/PEB/05_Kulturalis_Kozpont_penzugyi_jelentes/Kulturalis_Kozpont_kiegeszites.pdf": 1,
-      "struktura_nyilt_202201/PEB/05_Kulturalis_Kozpont_penzugyi_jelentes/Kulturalis_Kozpont_penzugyi jelentes.pdf": 1
-    },
+    "ocr_var": {},
     "sha256": "72ce2d315f158d72cc01b550aa330e5a87a24b230641344d925ae837c586eb76",
     "ut": "Testületi ülések/2022/01/struktura_nyilt_202201.zip"
   },
@@ -27019,12 +26977,10 @@
   },
   "ules-testuleti-e40063dae86a": {
     "dokumentumok": 1,
-    "feldolgozva": "2026-12-12",
+    "feldolgozva": "2026-12-26",
     "hibak": {},
     "kinyero": 2,
-    "ocr_var": {
-      "": 1
-    },
+    "ocr_var": {},
     "sha256": "aaced16dbc97b35dae16502aef460cb223010490b93958d39ed067a91819ad16",
     "ut": "Testületi ülések/2023/12/kerdes_valasz_Lne/kerdes_valasz_Lne.pdf"
   },
