@@ -277,6 +277,10 @@
       "eredeti": "Derecske utca",
       "forrasok": [
         {
+          "forras": "városi dokumentum: 133/2005. Kt. határozat – Előterjesztés Jeges utcai, Fürj utcai, Derecske utcai ingatlanok pályázat útján történő hasznosításáról",
+          "url": "/dokumentum/hatarozat-2005-133"
+        },
+        {
           "forras": "városi dokumentum: 187/2024. Kt. határozat – Előterjesztés a Dunán 2024. szeptemberében levonuló árhullám miatti árvízi helyreállítási munkáira vonatkozó Vis maior pályázat benyújtása tárgyában",
           "url": "/dokumentum/hatarozat-2024-187"
         }
@@ -571,16 +575,16 @@
       "eredeti": "Szmolnyica sétány",
       "forrasok": [
         {
+          "forras": "városi dokumentum: 118/2005. Kt. határozat – Előterjesztés az önkormányzat tulajdonában lévő 8634/35 hrsz-ú (természetben, Szmolnyica sétány 1-2.) ingatlan 4/8 rész értékesítésre történő kijelöléséről",
+          "url": "/dokumentum/hatarozat-2005-118"
+        },
+        {
           "forras": "városi dokumentum: 21/2006. Kt. határozat – Előterjesztés Szentendre Szabadtéri Néprajzi Múzeum Közalapítvány, valamint a Szentendréért Közalapítvány Alapító Okiratának módosításáról",
           "url": "/dokumentum/hatarozat-2006-021"
         },
         {
           "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 26/2017. (VII.31.) önkormányzati rendelete Szentendre Építési Szabályzatáról",
           "url": "/dokumentum/hatalyos-2017-26"
-        },
-        {
-          "forras": "városi dokumentum: 69/2008. Kt. határozat – Előterjesztés szentendrei ingatlanok elővásárlási jogának gyakorlásáról illetve lemondásáról",
-          "url": "/dokumentum/hatarozat-2008-069"
         }
       ],
       "id": "nev-szmolnyica-setany",
@@ -949,6 +953,29 @@
     },
     {
       "biztos": false,
+      "dok": true,
+      "eredeti": "Alkotmány út",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 144/2006. Kt. határozat – Sürgősségi indítvány Vis maior pályázat benyújtására az Alkotmány utcai pince beszakadás hatástalanítására",
+          "url": "/dokumentum/hatarozat-2006-144"
+        },
+        {
+          "forras": "városi dokumentum: 263/2006. Kt. határozat – Előterjesztés a 144/2006. (VI.13.) Képviselő-testület. sz. határozat módosításáról",
+          "url": "/dokumentum/hatarozat-2006-263"
+        }
+      ],
+      "id": "nev-alkotmany-ut",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Alkotmány utca"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Alkotmány utca"
+    },
+    {
+      "biztos": false,
       "eredeti": "Annavölgyi lovastanya",
       "forrasok": [
         {
@@ -1116,12 +1143,12 @@
           "url": "/dokumentum/hatarozat-2014-258"
         },
         {
-          "forras": "városi dokumentum: 259/2014. Kt. határozat – Előterjesztés a Concerto program kapcsán a VSZN Zrt. által kötött tervezési szerződések átruházásáról, a Püspökmajori és Bimbó úti óvodák energetikai korszerűsítéséről, és a Hamvas Béla 2-10. társasház energetikai korszerűsítésével kapcsolatos pótmunkákról II.",
-          "url": "/dokumentum/hatarozat-2014-259"
+          "forras": "városi dokumentum: 125/2005. Kt. határozat – Előterjesztés intézményi alapító okiratok módosításáról",
+          "url": "/dokumentum/hatarozat-2005-125"
         },
         {
-          "forras": "városi dokumentum: 260/2014. Kt. határozat – Előterjesztés a Concerto program kapcsán a VSZN Zrt. által kötött tervezési szerződések átruházásáról, a Püspökmajori és Bimbó úti óvodák energetikai korszerűsítéséről, és a Hamvas Béla 2-10. társasház energetikai korszerűsítésével kapcsolatos pótmunkákról III.",
-          "url": "/dokumentum/hatarozat-2014-260"
+          "forras": "városi dokumentum: 259/2014. Kt. határozat – Előterjesztés a Concerto program kapcsán a VSZN Zrt. által kötött tervezési szerződések átruházásáról, a Püspökmajori és Bimbó úti óvodák energetikai korszerűsítéséről, és a Hamvas Béla 2-10. társasház energetikai korszerűsítésével kapcsolatos pótmunkákról II.",
+          "url": "/dokumentum/hatarozat-2014-259"
         }
       ],
       "id": "nev-bimbo-ut",
@@ -1411,12 +1438,12 @@
           "url": "/dokumentum/hatarozat-2021-159"
         },
         {
-          "forras": "városi dokumentum: 6/2006. Kt. határozat – Sürgősségi indítvány a Pest Megyei Területfejlesztési Tanács által kiírásra kerülő, a „Helyi önkormányzatok fejlesztési és vis maior feladatainak támogatására” című pályázaton történő indulásról I.",
-          "url": "/dokumentum/hatarozat-2006-006"
+          "forras": "városi dokumentum: 75/2005. Kt. határozat – Előterjesztés a költségvetési rendeletben biztosított 65 millió forintos hitelfelvétel terhére készítendő tervezési munkákról",
+          "url": "/dokumentum/hatarozat-2005-075"
         },
         {
-          "forras": "városi dokumentum: 438/2011. Kt. határozat – Előterjesztés az Egres utcai lakóövezeti fejlesztéssel kapcsolatos településrendezési szerződés elfogadásáról",
-          "url": "/dokumentum/hatarozat-2011-438"
+          "forras": "városi dokumentum: 6/2006. Kt. határozat – Sürgősségi indítvány a Pest Megyei Területfejlesztési Tanács által kiírásra kerülő, a „Helyi önkormányzatok fejlesztési és vis maior feladatainak támogatására” című pályázaton történő indulásról I.",
+          "url": "/dokumentum/hatarozat-2006-006"
         }
       ],
       "id": "nev-egres-utca",
@@ -1630,6 +1657,10 @@
       "dok": true,
       "eredeti": "Hamvas Béla út",
       "forrasok": [
+        {
+          "forras": "városi dokumentum: 189/2005. Kt. határozat – Önálló képviselői előterjesztés a Hamvas Béla úti játszótér felújításáról",
+          "url": "/dokumentum/hatarozat-2005-189"
+        },
         {
           "forras": "városi dokumentum: 67/2014. Kt. határozat – Sürgősségi indítvány a CONCERTO program keretén belül megvalósuló Hamvas Béla út 2-10. szám alatti társasház energetikai korszerűsítés fejlesztés kivitelezés megkezdéséről",
           "url": "/dokumentum/hatarozat-2014-067"
@@ -2309,12 +2340,12 @@
           "url": "/dokumentum/hatarozat-2011-255"
         },
         {
-          "forras": "városi dokumentum: 226/2008. Kt. határozat – Sürgősségi indítvány Szentendre Város Óvodai Intézménye alapító okiratának módosítására",
-          "url": "/dokumentum/hatarozat-2008-226"
+          "forras": "városi dokumentum: 125/2005. Kt. határozat – Előterjesztés intézményi alapító okiratok módosításáról",
+          "url": "/dokumentum/hatarozat-2005-125"
         },
         {
-          "forras": "városi dokumentum: 128/2009. Kt. határozat – Előterjesztés a szentendrei oktatási intézmények felújításáról, beruházásáról",
-          "url": "/dokumentum/hatarozat-2009-128"
+          "forras": "városi dokumentum: 226/2008. Kt. határozat – Sürgősségi indítvány Szentendre Város Óvodai Intézménye alapító okiratának módosítására",
+          "url": "/dokumentum/hatarozat-2008-226"
         }
       ],
       "id": "nev-pannonia-ut",
@@ -2554,12 +2585,12 @@
           "url": "/dokumentum/hatarozat-2009-166"
         },
         {
-          "forras": "városi dokumentum: 95/2007. Kt. határozat – Előterjesztés a hévízkút fúrás és kútkiképzés tárgyú közbeszerzési eljárást lezáró döntés meghozataláról",
-          "url": "/dokumentum/hatarozat-2007-095"
+          "forras": "városi dokumentum: 236/2006. Kt. határozat – Előterjesztés a Szentendre, Római sánc köz 3. szám alatti 1061 hrsz-ú ingatlan elővásárlási jogának lemondásáról",
+          "url": "/dokumentum/hatarozat-2006-236"
         },
         {
-          "forras": "városi dokumentum: 241/2007. Kt. határozat – Előterjesztés az önkormányzat tulajdonában álló lakások és nem lakás céljára szolgáló helyiségek hasznosításáról",
-          "url": "/dokumentum/hatarozat-2007-241"
+          "forras": "városi dokumentum: 95/2007. Kt. határozat – Előterjesztés a hévízkút fúrás és kútkiképzés tárgyú közbeszerzési eljárást lezáró döntés meghozataláról",
+          "url": "/dokumentum/hatarozat-2007-095"
         }
       ],
       "id": "nev-rakoczi-ut",
@@ -2707,12 +2738,12 @@
           "url": "/dokumentum/hatarozat-2013-157"
         },
         {
-          "forras": "városi dokumentum: 43/2017. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. tulajdonában álló, Szentendre Város Önkormányzata által használt ingatlanok tulajdonjogi helyzetének rendezéséről",
-          "url": "/dokumentum/hatarozat-2017-043"
+          "forras": "városi dokumentum: 156/2005. Kt. határozat – Előterjesztés a Városi Szolgáltató Rt. központi telephelyének hasznosítási lehetőségéről",
+          "url": "/dokumentum/hatarozat-2005-156"
         },
         {
-          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 17/2023. (V.3.) önkormányzati rendelete a pénzbeli és természetbeni szociális és gyermekvédelmi ellátásokról",
-          "url": "/dokumentum/hatalyos-2023-17"
+          "forras": "városi dokumentum: 43/2017. Kt. határozat – Előterjesztés a Városi Szolgáltató Nonprofit Zrt. tulajdonában álló, Szentendre Város Önkormányzata által használt ingatlanok tulajdonjogi helyzetének rendezéséről",
+          "url": "/dokumentum/hatarozat-2017-043"
         }
       ],
       "id": "nev-szabadkai-ut",
@@ -2723,6 +2754,25 @@
       "kozep": null,
       "mod": "jelleg",
       "nev": "Szabadkai utca"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Szentlászlói utca",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 327/2006. Kt. határozat – Előterjesztés az Oktán Kft-vel kötendő terület-hasznosítási szerződésről",
+          "url": "/dokumentum/hatarozat-2006-327"
+        }
+      ],
+      "id": "nev-szentlaszloi-utca",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Szentlászlói út"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Szentlászlói út"
     },
     {
       "biztos": false,

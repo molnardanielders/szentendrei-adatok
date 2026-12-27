@@ -20904,22 +20904,11 @@
   },
   "ules-testuleti-180b7a5aca6d": {
     "dokumentumok": 112,
-    "feldolgozva": "2026-12-14",
+    "feldolgozva": "2026-12-27",
     "hibak": {},
     "kinyero": 2,
     "ocr_var": {
-      "202205 struktura_nyilt/09_2021. évi költségvetés beszámoló és zárszámadás/14 Vagyonkimutatás 2021.pdf": 1,
-      "202205 struktura_nyilt/09_2021. évi költségvetés beszámoló és zárszámadás/19 Vezetői nyilatkozatok a belső konrollrendszer működéséről 2021.pdf": 1,
-      "202205 struktura_nyilt/09_2021. évi költségvetés beszámoló és zárszámadás/Független könyvvizsgálói jelentés 2021 - zárszámadás - Szentendre.pdf": 1,
-      "202205 struktura_nyilt/09_2021. évi költségvetés beszámoló és zárszámadás/Független könyvvizsgálói jelentés beszámoló 2021 - EÜ intézményi - SZEI.PDF": 1,
-      "202205 struktura_nyilt/09_2021. évi költségvetés beszámoló és zárszámadás/Független könyvvizsgálói jelentés beszámoló 2021 - Önkormányzat konszoli....pdf": 1,
-      "202205 struktura_nyilt/09_2021. évi költségvetés beszámoló és zárszámadás/Kiegészítés a független könyvvizsgálói jelentéshez 2021. - Önk konszolid....pdf": 1,
-      "202205 struktura_nyilt/10_VSZ_NZrt_eredmenybeszamolo_2021/FB_jelentes.pdf": 1,
-      "202205 struktura_nyilt/10_VSZ_NZrt_eredmenybeszamolo_2021/FB_jkv.pdf": 1,
-      "202205 struktura_nyilt/10_VSZ_NZrt_eredmenybeszamolo_2021/VSZ NZrt_Üzleti jelentés_2021.pdf": 1,
-      "202205 struktura_nyilt/10_VSZ_NZrt_eredmenybeszamolo_2021/VSZ Nzrt_Kiegészítő melléklet_2021.pdf": 1,
-      "202205 struktura_nyilt/10_VSZ_NZrt_eredmenybeszamolo_2021/VSZ Nzrt_Könyvvizsgálói jelentés_2021.pdf": 1,
-      "202205 struktura_nyilt/10_VSZ_NZrt_eredmenybeszamolo_2021/VSZ Nzrt_Mérleg és eredménykimutatás_2021.pdf": 1,
+      "202205 struktura_nyilt/10_VSZ_NZrt_eredmenybeszamolo_2021/VSZ NZrt_Üzleti jelentés_2021.pdf": 40,
       "202205 struktura_nyilt/11_Kult_Kft_eredmenybeszamolo_2021/2021_konyvvizsgaloi_jel.pdf": 1,
       "202205 struktura_nyilt/11_Kult_Kft_eredmenybeszamolo_2021/2021evi_besz_kiegmelleklete_alairt.pdf": 1,
       "202205 struktura_nyilt/11_Kult_Kft_eredmenybeszamolo_2021/2021evi_besz_kozhasznusagi_alairt.pdf": 1,
@@ -21946,12 +21935,10 @@
   },
   "ules-testuleti-3f85da515876": {
     "dokumentumok": 5,
-    "feldolgozva": "2026-12-13",
+    "feldolgozva": "2026-12-27",
     "hibak": {},
     "kinyero": 2,
-    "ocr_var": {
-      "TESTULETI STRUKTURA nyilt/14_napirendi_ponthoz_melleklet_FB_hatarozat+jkv/FB jegyzokonyv+hatarozat.pdf": 1
-    },
+    "ocr_var": {},
     "sha256": "2a6ba7d29cf754dd45b583ac8cebe7451b0062989f97b6a75513910108dd6a35",
     "ut": "Testületi ülések/2022/02/TESTULETI KIEG 202202.zip"
   },
@@ -22651,13 +22638,10 @@
   },
   "ules-testuleti-4af4ab0a7606": {
     "dokumentumok": 31,
-    "feldolgozva": "2026-12-13",
+    "feldolgozva": "2026-12-27",
     "hibak": {},
     "kinyero": 2,
-    "ocr_var": {
-      "TESTULETI STRUKTURA nyilt/Surgossegi Vasuti villasor es kornyeke felulvizsgalat mellekletek/melleklet_22_arajanlat_Bola 95 Kft.pdf": 1,
-      "TESTULETI STRUKTURA nyilt/Surgossegi Vasuti villasor es kornyeke felulvizsgalat mellekletek/melleklet_23-24.pdf": 1
-    },
+    "ocr_var": {},
     "sha256": "eb36db0e1ef97b75f65901b57d6135459ae6d0cc93204fc2f1480d0d65140f23",
     "ut": "Testületi ülések/2022/03/TESTULETI STRUKTURA nyilt kieg 202203 RK.zip"
   },
@@ -23628,12 +23612,10 @@
   },
   "ules-testuleti-6b0c40c7393b": {
     "dokumentumok": 7,
-    "feldolgozva": "2026-12-13",
+    "feldolgozva": "2026-12-27",
     "hibak": {},
     "kinyero": 2,
-    "ocr_var": {
-      "SURGOSSEGI Elovasarlasi jog 1888_1_G_ZART/1. szamu melleklet 1888-1-G hrsz_kivonva.pdf": 1
-    },
+    "ocr_var": {},
     "sha256": "c9f7fc663d56b3804e67e5cc26db13818967dbd9e5108d8aab11b062e3f0ffe2",
     "ut": "Testületi ülések/2022/02/kedd/TESTULETI STRUKTURA nyilt+zart.ZIP"
   },
@@ -24076,15 +24058,10 @@
   },
   "ules-testuleti-76cf9a6c851b": {
     "dokumentumok": 12,
-    "feldolgozva": "2026-12-13",
+    "feldolgozva": "2026-12-27",
     "hibak": {},
     "kinyero": 2,
-    "ocr_var": {
-      "TESTULETI STRUKTURA nyilt+zart/25_napirendi_ponthoz_kiegeszites/25_melleklet.pdf": 1,
-      "TESTULETI STRUKTURA nyilt+zart/9_napirendi_ponthoz_kiegeszites/9_napirendi_ponthoz_kiegeszites.pdf": 1,
-      "TESTULETI STRUKTURA nyilt+zart/Interpellaciok/interpellacio+valasz_Laarne_Szaniszlo_Eva20220224.pdf": 1,
-      "TESTULETI STRUKTURA nyilt+zart/Interpellaciok/interpellacio+valasz_Zakar_Agnes20220224.pdf": 1
-    },
+    "ocr_var": {},
     "sha256": "8c9cd4a8ba9c4227b87b396d76a1d3d4c7509c4c9503be289ddb802f5a5a4f16",
     "ut": "Testületi ülések/2022/02/csüt/TESTULETI STRUKTURA nyilt+zart.ZIP"
   },
@@ -24456,19 +24433,10 @@
   },
   "ules-testuleti-82499e149633": {
     "dokumentumok": 60,
-    "feldolgozva": "2026-12-13",
+    "feldolgozva": "2026-12-27",
     "hibak": {},
     "kinyero": 2,
-    "ocr_var": {
-      "202204_nyilt/16_Deim Pál tér elnevezése/2. számú melléklet.pdf": 1,
-      "202204_nyilt/20_SZÉSZ módosítás Katolikus ovi/2. melléklet Állami Főépítészi eljárás, jkv+záró vélemény/24-11_ITM_HHF__HHF_21982_1_2022-ITM_Szentendre.pdf": 1,
-      "202204_nyilt/20_SZÉSZ módosítás Katolikus ovi/2. melléklet Állami Főépítészi eljárás, jkv+záró vélemény/24-14_PMKH_Örökségvédelem_787-4_Szentendre_281-77_281-79_hrsz_uj_ovoda_TRE-modositas.pdf": 1,
-      "202204_nyilt/20_SZÉSZ módosítás Katolikus ovi/2. melléklet Állami Főépítészi eljárás, jkv+záró vélemény/24-15_PMKH_Útügy_PE_UT_0074-6_2022_Szentendre.pdf": 1,
-      "202204_nyilt/20_SZÉSZ módosítás Katolikus ovi/2. melléklet Állami Főépítészi eljárás, jkv+záró vélemény/24-18_PMKH_Földügy_Szentendre_24.pdf": 1,
-      "202204_nyilt/20_SZÉSZ módosítás Katolikus ovi/2. melléklet Állami Főépítészi eljárás, jkv+záró vélemény/24-19_PM_Főépítész_Szentendre_óvoda.pdf": 1,
-      "202204_nyilt/20_SZÉSZ módosítás Katolikus ovi/2. melléklet Állami Főépítészi eljárás, jkv+záró vélemény/24-20_Jelenléti_Szentendre_24.pdf": 1,
-      "202204_nyilt/20_SZÉSZ módosítás Katolikus ovi/2. melléklet Állami Főépítészi eljárás, jkv+záró vélemény/24-8_DINPI_dinpi_4-2_2022_Szentendre.pdf": 1
-    },
+    "ocr_var": {},
     "sha256": "fd5fb612f3300f55a081ba1de5922b53b4d7b4b0645be546869c541c5d8f9636",
     "ut": "Testületi ülések/2022/04/202204_nyilt.zip"
   },
@@ -25384,16 +25352,10 @@
   },
   "ules-testuleti-a34e31821dc0": {
     "dokumentumok": 140,
-    "feldolgozva": "2026-12-26",
+    "feldolgozva": "2026-12-27",
     "hibak": {},
     "kinyero": 2,
-    "ocr_var": {
-      "202202_nyilt/PEB/02_Temeto_beszamolo/Interwork_2021_beszamolo.pdf": 9,
-      "202202_nyilt/PEB/27_Uzleti_terv_megvalosulasarol_Aquapalace/1_sz_melleklet_Aquapalace_uzleti_terv_teljesuleserol.pdf": 1,
-      "202202_nyilt/PEB/27_Uzleti_terv_megvalosulasarol_Aquapalace/2_sz_melleklet_1_2022_FB_hatarozat_Aquapalace.pdf": 1,
-      "202202_nyilt/PEB/27_Uzleti_terv_megvalosulasarol_Aquapalace/3_sz_melleklet_1_2022_FB_hatarozat_Aquapalace.pdf": 1,
-      "202202_nyilt/VKB/15_tajekoztato_koztemeto uzemeltetojenek 2021 evi beszamoloja/melleklet_Interwork Temetkezesi Kft_2021 evi beszamolo.pdf": 1
-    },
+    "ocr_var": {},
     "sha256": "8b2a712cb342ae0af4dcd02025d94990d21cb2e8d8ff6215bffa1ab1feed9b6b",
     "ut": "Testületi ülések/2022/02/202202_nyilt.zip"
   },
@@ -26378,15 +26340,10 @@
   },
   "ules-testuleti-cd4ebd9df4a6": {
     "dokumentumok": 9,
-    "feldolgozva": "2026-12-13",
+    "feldolgozva": "2026-12-27",
     "hibak": {},
     "kinyero": 2,
-    "ocr_var": {
-      "TESTULETI STRUKTURA nyilt/25_napirendi_ponthoz_kiegeszites/25_melleklet.pdf": 1,
-      "TESTULETI STRUKTURA nyilt/9_napirendi_ponthoz_kiegeszites/9_napirendi_ponthoz_kiegeszites.pdf": 1,
-      "TESTULETI STRUKTURA nyilt/Interpellaciok/interpellacio+valasz_Laarne_Szaniszlo_Eva20220224.pdf": 1,
-      "TESTULETI STRUKTURA nyilt/Interpellaciok/interpellacio+valasz_Zakar_Agnes20220224.pdf": 1
-    },
+    "ocr_var": {},
     "sha256": "07cf391caefda046b6dfc071c0d02f99f7ba50586b7ed235fac90fdd3c9833da",
     "ut": "Testületi ülések/2022/02/csüt/TESTULETI STRUKTURA nyilt.ZIP"
   },
@@ -27232,15 +27189,10 @@
   },
   "ules-testuleti-edbb2dd85654": {
     "dokumentumok": 16,
-    "feldolgozva": "2026-12-13",
+    "feldolgozva": "2026-12-27",
     "hibak": {},
     "kinyero": 2,
-    "ocr_var": {
-      "TESTULETI STRUKTURA nyilt/02_Sportpalyak jelzalog/2. sz. melleklet _ Tulajdonosi_hozzajarulas_dunakanyar_se_kozuzo u. sporttelp_TAO_2022.pdf": 1,
-      "TESTULETI STRUKTURA nyilt/02_Sportpalyak jelzalog/3. sz. melleklet _ Tulajdonosi_hozzajarulas_dunakanyar_se_izbégi sportpalya_tao_2022.pdf": 1,
-      "TESTULETI STRUKTURA nyilt/02_Sportpalyak jelzalog/4. sz. melleklet _ Kepviselo-testületi dontesrol szandeknyilatkozat_kozuzo u. sporttelep_tao_2022.pdf": 1,
-      "TESTULETI STRUKTURA nyilt/02_Sportpalyak jelzalog/5. sz. melleklet _ Kepviselo-testuleti dontesrol szandeknyilatkozat_izbégi sporttelep_tao_2022.pdf": 1
-    },
+    "ocr_var": {},
     "sha256": "5db9a0fe60f6258967e022a8847e4e432eeb5a925c545f1b553d2331f634271b",
     "ut": "Testületi ülések/2022/03/TESTULETI 202203 RK nyilt.zip"
   },
@@ -27824,12 +27776,10 @@
   },
   "ules-testuleti-fc8a60ad9339": {
     "dokumentumok": 1,
-    "feldolgozva": "2026-12-13",
+    "feldolgozva": "2026-12-27",
     "hibak": {},
     "kinyero": 2,
-    "ocr_var": {
-      "": 1
-    },
+    "ocr_var": {},
     "sha256": "1a16929da97aff4ffcc5027573a068174a69a493b93b359f8ae47650572eafba",
     "ut": "Testületi ülések/2022/03/meghivo_rk.pdf"
   },
