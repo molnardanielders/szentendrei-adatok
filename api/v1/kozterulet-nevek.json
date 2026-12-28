@@ -7,16 +7,16 @@
       "eredeti": "Bolgár-Kertész utca",
       "forrasok": [
         {
+          "forras": "városi dokumentum: 328/2005. Kt. határozat – Előterjesztői módosítás Bolgár-Kertész utcák közötti lakóterületi fejlesztés szabályozása",
+          "url": "/dokumentum/hatarozat-2005-328"
+        },
+        {
           "forras": "városi dokumentum: 134/2008. Kt. határozat – Előterjesztés a Bolgár-Kertész utca közötti terület beruházásával kapcsolatos támogatási szerződésről",
           "url": "/dokumentum/hatarozat-2008-134"
         },
         {
           "forras": "városi dokumentum: 16/2013. Kt. határozat – Előterjesztés „Bolgár-Kertész utcai parkolót elválasztó” védősáv kialakításáról",
           "url": "/dokumentum/hatarozat-2013-016"
-        },
-        {
-          "forras": "városi dokumentum: 179/2013. Kt. határozat – Előterjesztés a Bolgár-Kertész utcai parkoló palettán parkoló kialakításáról",
-          "url": "/dokumentum/hatarozat-2013-179"
         }
       ],
       "id": "nev-bolgar-kertesz-utca",
@@ -1091,6 +1091,10 @@
       "dok": true,
       "eredeti": "Barackvirág út",
       "forrasok": [
+        {
+          "forras": "városi dokumentum: 409/2005. Kt. határozat – Előterjesztés a Barackvirág úti 7689 hrsz-on kialakítandó pihenőparkhoz elvi tulajdonosi hozzájárulásról",
+          "url": "/dokumentum/hatarozat-2005-409"
+        },
         {
           "forras": "városi dokumentum: 91/2007. Kt. határozat – Előterjesztés a Városi Szolgáltató Zártkörűen Működő Részvénytársaság Alapító Okiratának módosításáról",
           "url": "/dokumentum/hatarozat-2007-091"
@@ -2263,6 +2267,25 @@
     {
       "biztos": false,
       "dok": true,
+      "eredeti": "Nefelejcs út",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 350/2005. Kt. határozat – Összegezés Szentendre Város Önkormányzata Szentendre Város Önkormányzatának tulajdonában és fenntartásában lévőkockakőés aszfalt burkolatú utak javítása tárgyú egyszerűközbeszerzési eljárásában az ajánlatok elbírálásáról",
+          "url": "/dokumentum/hatarozat-2005-350"
+        }
+      ],
+      "id": "nev-nefelejcs-ut",
+      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Nefelejcs utca"
+      ],
+      "kozep": null,
+      "mod": "jelleg",
+      "nev": "Nefelejcs utca"
+    },
+    {
+      "biztos": false,
+      "dok": true,
       "eredeti": "Névtelen út",
       "forrasok": [
         {
@@ -3082,16 +3105,16 @@
       "eredeti": "Vasvári Pál út",
       "forrasok": [
         {
+          "forras": "városi dokumentum: 374/2005. Kt. határozat – Előterjesztés a maximális csoport és osztálylétszámok túllépésének engedélyezéséről",
+          "url": "/dokumentum/hatarozat-2005-374"
+        },
+        {
           "forras": "városi dokumentum: 49/2013. Kt. határozat – Előterjesztés a Szentendre Város Óvodai Intézménye alapító okiratának módosításáról",
           "url": "/dokumentum/hatarozat-2013-049"
         },
         {
           "forras": "városi dokumentum: 117/2020. Kt. határozat – Sürgősségi indítvány a „Szentendre, Vasvári Pál úti tagóvoda tetőcsere” tárgyú beruházás tárgyában",
           "url": "/dokumentum/hatarozat-2020-117"
-        },
-        {
-          "forras": "városi dokumentum: 137/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés a „Szentendre, Vasvári Pál úti tagóvoda tetőcsere” tárgyú beruházás tárgyában",
-          "url": "/dokumentum/hatarozat-2020-vh-137"
         }
       ],
       "id": "nev-vasvari-pal-ut",
@@ -3829,6 +3852,10 @@
         {
           "forras": "2027. évi hulladéknaptár, K1/K3 körzet",
           "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "városi dokumentum: 460/2005. Kt. határozat – Előterjesztés az önkormányzati utak új burkolatainak megépítéséhez 2006. évi állami támogatások elnyerésére kiírásra kerülő pályázatokon való indulásról",
+          "url": "/dokumentum/hatarozat-2005-460"
         }
       ],
       "id": "nev-ungvar-utca",
