@@ -53,6 +53,7 @@
     },
     {
       "biztos": false,
+      "emberi": 0,
       "eredeti": "Fürj Galamb utca",
       "forrasok": [
         {
@@ -60,6 +61,15 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "rövid és hosszú alak, de nem csak keresztnévben tér el; ember döntsön"
+      },
       "id": "nev-furj-galamb-utca",
       "indok": "rövid és hosszú alak, de nem csak keresztnévben tér el; ember döntsön",
       "jeloltek": [
@@ -131,6 +141,7 @@
     },
     {
       "biztos": false,
+      "emberi": 0,
       "eredeti": "Réti utca/ sétány",
       "forrasok": [
         {
@@ -138,6 +149,14 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista"
+        ],
+        "szabaly": "rövid és hosszú alak, de nem csak keresztnévben tér el; ember döntsön"
+      },
       "id": "nev-reti-utca-setany",
       "indok": "rövid és hosszú alak, de nem csak keresztnévben tér el; ember döntsön",
       "jeloltek": [
@@ -312,6 +331,27 @@
       "kozep": null,
       "mod": "elires",
       "nev": "Búzavirág utca"
+    },
+    {
+      "biztos": false,
+      "dok": true,
+      "eredeti": "Dévai utca",
+      "forrasok": [
+        {
+          "forras": "városi dokumentum: 371/2004. Kt. határozat – Előterjesztés a belváros új forgalmi rendjének és parkolási rendszerének megvalósításáról",
+          "url": "/dokumentum/hatarozat-2004-371"
+        }
+      ],
+      "id": "nev-devai-utca",
+      "indok": "elütés (1 betű eltérés); nem egyértelmű, ember döntsön",
+      "jeloltek": [
+        "Lévai utca",
+        "Dera utca",
+        "Lévay utca"
+      ],
+      "kozep": null,
+      "mod": "elires",
+      "nev": "Lévai utca"
     },
     {
       "biztos": false,
@@ -599,29 +639,6 @@
     {
       "biztos": false,
       "dok": true,
-      "eredeti": "Tavirózsa utca",
-      "forrasok": [
-        {
-          "forras": "városi dokumentum: 55/2020. polgármesteri döntés (veszélyhelyzet) – a 7353 hrsz-ú névtelen közterület, a 017/17, a 05/19 hrsz-ú névtelen utak, valamint a 016/9 és a 07/18 hrsz-ú névtelen közutak elnevezéséről",
-          "url": "/dokumentum/hatarozat-2020-vh-055"
-        },
-        {
-          "forras": "városi dokumentum: 198/2023. Kt. határozat – Előterjesztés az általános iskolák felvételi körzethatárai kijelölésének véleményezéséről",
-          "url": "/dokumentum/hatarozat-2023-198"
-        }
-      ],
-      "id": "nev-tavirozsa-utca",
-      "indok": "elütés (2 betű eltérés); nem egyértelmű, ember döntsön",
-      "jeloltek": [
-        "Kövirózsa utca"
-      ],
-      "kozep": null,
-      "mod": "elires",
-      "nev": "Kövirózsa utca"
-    },
-    {
-      "biztos": false,
-      "dok": true,
       "eredeti": "Toldy köz",
       "forrasok": [
         {
@@ -640,6 +657,7 @@
     },
     {
       "biztos": false,
+      "emberi": 0,
       "eredeti": "Vadzsa utca",
       "forrasok": [
         {
@@ -651,6 +669,15 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "elütés (2 betű eltérés); nem egyértelmű, ember döntsön"
+      },
       "id": "nev-vadzsa-utca",
       "indok": "elütés (2 betű eltérés); nem egyértelmű, ember döntsön",
       "jeloltek": [
@@ -731,29 +758,7 @@
     },
     {
       "biztos": false,
-      "eredeti": "Annavölgy",
-      "forrasok": [
-        {
-          "forras": "2026. évi hulladéknaptár, SZ1/SZ3 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
-        {
-          "forras": "2027. évi hulladéknaptár, SZ1/SZ3 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        }
-      ],
-      "id": "nev-annavolgy",
-      "indok": "nincs hasonló név a listákban (legfeljebb 2 betű eltéréssel)",
-      "jeloltek": [],
-      "kozep": [
-        47.68324,
-        19.06086
-      ],
-      "mod": "ismeretlen",
-      "nev": null
-    },
-    {
-      "biztos": false,
+      "emberi": 0,
       "eredeti": "Füzespark lakótelep",
       "forrasok": [
         {
@@ -761,6 +766,10 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [],
+        "szabaly": "nincs hasonló név a listákban (legfeljebb 2 betű eltéréssel)"
+      },
       "id": "nev-fuzespark-lakotelep",
       "indok": "nincs hasonló név a listákban (legfeljebb 2 betű eltéréssel)",
       "jeloltek": [],
@@ -770,6 +779,7 @@
     },
     {
       "biztos": false,
+      "emberi": 0,
       "eredeti": "Kadacsúcs",
       "forrasok": [
         {
@@ -781,6 +791,10 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [],
+        "szabaly": "nincs hasonló név a listákban (legfeljebb 2 betű eltéréssel)"
+      },
       "id": "nev-kadacsucs",
       "indok": "nincs hasonló név a listákban (legfeljebb 2 betű eltéréssel)",
       "jeloltek": [],
@@ -793,29 +807,7 @@
     },
     {
       "biztos": false,
-      "eredeti": "Külterület (Kőhegy)",
-      "forrasok": [
-        {
-          "forras": "2026. évi hulladéknaptár, SZ2/SZ4 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
-        {
-          "forras": "2027. évi hulladéknaptár, SZ2/SZ4 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        }
-      ],
-      "id": "nev-kulterulet-kohegy",
-      "indok": "nincs hasonló név a listákban (legfeljebb 2 betű eltéréssel)",
-      "jeloltek": [],
-      "kozep": [
-        47.69372,
-        19.0606
-      ],
-      "mod": "ismeretlen",
-      "nev": null
-    },
-    {
-      "biztos": false,
+      "emberi": 0,
       "eredeti": "Marx Károly tér",
       "forrasok": [
         {
@@ -827,6 +819,10 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [],
+        "szabaly": "nincs hasonló név a listákban (legfeljebb 2 betű eltéréssel)"
+      },
       "id": "nev-marx-karoly-ter",
       "indok": "nincs hasonló név a listákban (legfeljebb 2 betű eltéréssel)",
       "jeloltek": [],
@@ -839,6 +835,7 @@
     },
     {
       "biztos": false,
+      "emberi": 0,
       "eredeti": "Papsziget",
       "forrasok": [
         {
@@ -850,6 +847,10 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [],
+        "szabaly": "nincs hasonló név a listákban (legfeljebb 2 betű eltéréssel)"
+      },
       "id": "nev-papsziget",
       "indok": "nincs hasonló név a listákban (legfeljebb 2 betű eltéréssel)",
       "jeloltek": [],
@@ -862,6 +863,7 @@
     },
     {
       "biztos": false,
+      "emberi": 0,
       "eredeti": "Püspöksor utca",
       "forrasok": [
         {
@@ -873,6 +875,10 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [],
+        "szabaly": "nincs hasonló név a listákban (legfeljebb 2 betű eltéréssel)"
+      },
       "id": "nev-puspoksor-utca",
       "indok": "nincs hasonló név a listákban (legfeljebb 2 betű eltéréssel)",
       "jeloltek": [],
@@ -882,6 +888,7 @@
     },
     {
       "biztos": false,
+      "emberi": 0,
       "eredeti": "Acél",
       "forrasok": [
         {
@@ -889,6 +896,15 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "hiányzó jelleg; nem egyértelmű, ember döntsön"
+      },
       "id": "nev-acel",
       "indok": "hiányzó jelleg; nem egyértelmű, ember döntsön",
       "jeloltek": [
@@ -976,6 +992,7 @@
     },
     {
       "biztos": false,
+      "emberi": 0,
       "eredeti": "Annavölgyi lovastanya",
       "forrasok": [
         {
@@ -987,6 +1004,15 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "elnevező határozat",
+          "NVI címjegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "hiányzó jelleg; nem egyértelmű, ember döntsön"
+      },
       "id": "nev-annavolgyi-lovastanya",
       "indok": "hiányzó jelleg; nem egyértelmű, ember döntsön",
       "jeloltek": [
@@ -1001,6 +1027,7 @@
     },
     {
       "biztos": false,
+      "emberi": 0,
       "eredeti": "Attila",
       "forrasok": [
         {
@@ -1012,6 +1039,15 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "hiányzó jelleg; nem egyértelmű, ember döntsön"
+      },
       "id": "nev-attila",
       "indok": "hiányzó jelleg; nem egyértelmű, ember döntsön",
       "jeloltek": [
@@ -1116,6 +1152,7 @@
     },
     {
       "biztos": false,
+      "emberi": 0,
       "eredeti": "Berkenye utca teteje",
       "forrasok": [
         {
@@ -1127,6 +1164,13 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "városi jegyzék",
+          "OpenStreetMap"
+        ],
+        "szabaly": "hiányzó jelleg; nem egyértelmű, ember döntsön"
+      },
       "id": "nev-berkenye-utca-teteje",
       "indok": "hiányzó jelleg; nem egyértelmű, ember döntsön",
       "jeloltek": [
@@ -1166,6 +1210,7 @@
     },
     {
       "biztos": false,
+      "emberi": 0,
       "eredeti": "Bükkös patak",
       "forrasok": [
         {
@@ -1177,6 +1222,15 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "hiányzó jelleg; nem egyértelmű, ember döntsön"
+      },
       "id": "nev-bukkos-patak",
       "indok": "hiányzó jelleg; nem egyértelmű, ember döntsön",
       "jeloltek": [
@@ -1190,6 +1244,7 @@
     },
     {
       "biztos": false,
+      "emberi": 0,
       "eredeti": "Cinke köz",
       "forrasok": [
         {
@@ -1201,6 +1256,15 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön"
+      },
       "id": "nev-cinke-koz",
       "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
       "jeloltek": [
@@ -1285,6 +1349,7 @@
     },
     {
       "biztos": false,
+      "emberi": 0,
       "eredeti": "Daru piac",
       "forrasok": [
         {
@@ -1296,6 +1361,16 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "elnevező határozat",
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "hiányzó jelleg; nem egyértelmű, ember döntsön"
+      },
       "id": "nev-daru-piac",
       "indok": "hiányzó jelleg; nem egyértelmű, ember döntsön",
       "jeloltek": [
@@ -1311,6 +1386,7 @@
     },
     {
       "biztos": false,
+      "emberi": 0,
       "eredeti": "Dr. Nagy Lajos sétány",
       "forrasok": [
         {
@@ -1318,6 +1394,15 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön"
+      },
       "id": "nev-dr-nagy-lajos-setany",
       "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
       "jeloltek": [
@@ -1397,6 +1482,7 @@
     },
     {
       "biztos": false,
+      "emberi": 0,
       "eredeti": "Dömörkapu",
       "forrasok": [
         {
@@ -1408,6 +1494,16 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "elnevező határozat",
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "hiányzó jelleg; nem egyértelmű, ember döntsön"
+      },
       "id": "nev-domorkapu",
       "indok": "hiányzó jelleg; nem egyértelmű, ember döntsön",
       "jeloltek": [
@@ -1419,6 +1515,7 @@
     },
     {
       "biztos": false,
+      "emberi": 0,
       "eredeti": "Egres utca",
       "forrasok": [
         {
@@ -1450,6 +1547,15 @@
           "url": "/dokumentum/hatarozat-2006-006"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön"
+      },
       "id": "nev-egres-utca",
       "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
       "jeloltek": [
@@ -1462,6 +1568,7 @@
     },
     {
       "biztos": false,
+      "emberi": 0,
       "eredeti": "Egres utca (belváros)",
       "forrasok": [
         {
@@ -1473,6 +1580,15 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön"
+      },
       "id": "nev-egres-utca-belvaros",
       "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
       "jeloltek": [
@@ -1485,6 +1601,7 @@
     },
     {
       "biztos": false,
+      "emberi": 0,
       "eredeti": "Egres utca (belvárosi szakasz)",
       "forrasok": [
         {
@@ -1496,6 +1613,15 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön"
+      },
       "id": "nev-egres-utca-belvarosi-szakasz",
       "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
       "jeloltek": [
@@ -1511,6 +1637,7 @@
     },
     {
       "biztos": false,
+      "emberi": 0,
       "eredeti": "Egres utca (pismányi szakasz)",
       "forrasok": [
         {
@@ -1522,6 +1649,15 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön"
+      },
       "id": "nev-egres-utca-pismanyi-szakasz",
       "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
       "jeloltek": [
@@ -1556,6 +1692,7 @@
     },
     {
       "biztos": false,
+      "emberi": 0,
       "eredeti": "Felhő köz",
       "forrasok": [
         {
@@ -1567,6 +1704,15 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön"
+      },
       "id": "nev-felho-koz",
       "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
       "jeloltek": [
@@ -1597,6 +1743,7 @@
     },
     {
       "biztos": false,
+      "emberi": 0,
       "eredeti": "Fácán köz",
       "forrasok": [
         {
@@ -1608,6 +1755,15 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön"
+      },
       "id": "nev-facan-koz",
       "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
       "jeloltek": [
@@ -1622,6 +1778,7 @@
     },
     {
       "biztos": false,
+      "emberi": 0,
       "eredeti": "Hamvas Béla Lakótelep",
       "forrasok": [
         {
@@ -1629,6 +1786,15 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön"
+      },
       "id": "nev-hamvas-bela-lakotelep",
       "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
       "jeloltek": [
@@ -1640,6 +1806,7 @@
     },
     {
       "biztos": false,
+      "emberi": 0,
       "eredeti": "Hamvas Béla lakótelep(előfizetés szerint)",
       "forrasok": [
         {
@@ -1647,6 +1814,15 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön"
+      },
       "id": "nev-hamvas-bela-lakotelep-elofizetes-szerint",
       "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
       "jeloltek": [
@@ -1854,6 +2030,7 @@
     },
     {
       "biztos": false,
+      "emberi": 0,
       "eredeti": "Kálvária utca",
       "forrasok": [
         {
@@ -1877,6 +2054,15 @@
           "url": "/dokumentum/hatarozat-2020-vh-149"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön"
+      },
       "id": "nev-kalvaria-utca",
       "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
       "jeloltek": [
@@ -1911,6 +2097,7 @@
     },
     {
       "biztos": false,
+      "emberi": 0,
       "eredeti": "Kéki dűlő",
       "forrasok": [
         {
@@ -1926,6 +2113,15 @@
           "url": "/dokumentum/hatarozat-2009-305"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön"
+      },
       "id": "nev-keki-dulo",
       "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
       "jeloltek": [
@@ -1940,6 +2136,7 @@
     },
     {
       "biztos": false,
+      "emberi": 0,
       "eredeti": "Kölcsey Ferenc",
       "forrasok": [
         {
@@ -1951,6 +2148,15 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "hiányzó jelleg; nem egyértelmű, ember döntsön"
+      },
       "id": "nev-kolcsey-ferenc",
       "indok": "hiányzó jelleg; nem egyértelmű, ember döntsön",
       "jeloltek": [
@@ -2008,6 +2214,7 @@
     },
     {
       "biztos": false,
+      "emberi": 0,
       "eredeti": "Kőhegy utca",
       "forrasok": [
         {
@@ -2023,6 +2230,12 @@
           "url": "/dokumentum/hatarozat-2019-173"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék"
+        ],
+        "szabaly": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön"
+      },
       "id": "nev-kohegy-utca",
       "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
       "jeloltek": [
@@ -2038,6 +2251,7 @@
     },
     {
       "biztos": false,
+      "emberi": 0,
       "eredeti": "Kőris köz",
       "forrasok": [
         {
@@ -2065,6 +2279,15 @@
           "url": "/dokumentum/rendelet-2017-41"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön"
+      },
       "id": "nev-koris-koz",
       "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
       "jeloltek": [
@@ -2123,6 +2346,7 @@
     },
     {
       "biztos": false,
+      "emberi": 0,
       "eredeti": "Meggy utca",
       "forrasok": [
         {
@@ -2134,6 +2358,15 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön"
+      },
       "id": "nev-meggy-utca",
       "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
       "jeloltek": [
@@ -2148,6 +2381,7 @@
     },
     {
       "biztos": false,
+      "emberi": 0,
       "eredeti": "Moha köz",
       "forrasok": [
         {
@@ -2167,6 +2401,15 @@
           "url": "/dokumentum/rendelet-2017-41"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön"
+      },
       "id": "nev-moha-koz",
       "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
       "jeloltek": [
@@ -2181,6 +2424,7 @@
     },
     {
       "biztos": false,
+      "emberi": 0,
       "eredeti": "Mária",
       "forrasok": [
         {
@@ -2188,6 +2432,16 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "elnevező határozat",
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "hiányzó jelleg; nem egyértelmű, ember döntsön"
+      },
       "id": "nev-maria",
       "indok": "hiányzó jelleg; nem egyértelmű, ember döntsön",
       "jeloltek": [
@@ -2229,6 +2483,7 @@
     },
     {
       "biztos": false,
+      "emberi": 0,
       "eredeti": "Napraforgó köz",
       "forrasok": [
         {
@@ -2252,6 +2507,15 @@
           "url": "/dokumentum/rendelet-2017-41"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön"
+      },
       "id": "nev-napraforgo-koz",
       "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
       "jeloltek": [
@@ -2304,6 +2568,7 @@
     },
     {
       "biztos": false,
+      "emberi": 0,
       "eredeti": "Otello köz",
       "forrasok": [
         {
@@ -2315,6 +2580,13 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön"
+      },
       "id": "nev-otello-koz",
       "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
       "jeloltek": [
@@ -2329,6 +2601,7 @@
     },
     {
       "biztos": false,
+      "emberi": 0,
       "eredeti": "Otelló köz",
       "forrasok": [
         {
@@ -2344,6 +2617,13 @@
           "url": "/dokumentum/hatarozat-2009-343"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön"
+      },
       "id": "nev-otello-koz",
       "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
       "jeloltek": [
@@ -2406,35 +2686,6 @@
       "kozep": null,
       "mod": "jelleg",
       "nev": "Papszigeti út"
-    },
-    {
-      "biztos": false,
-      "dok": true,
-      "eredeti": "Patak sor",
-      "forrasok": [
-        {
-          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 2/2021. (II.01.) önkormányzati rendelete a Szentendre védett és korlátozott forgalmú övezeteibe történő behajtás rendjéről szóló 2/2019. (I.22.) önkormányzati rendelet módosításáról",
-          "url": "/dokumentum/rendelet-2021-02"
-        },
-        {
-          "forras": "városi dokumentum: Szentendre Város Önkormányzat Képviselő-testületének 2/2019. (I.22.) önkormányzati rendelete Szentendre védett és korlátozott forgalmú övezeteibe történő behajtás rendjéről",
-          "url": "/dokumentum/hatalyos-2019-02"
-        },
-        {
-          "forras": "városi dokumentum: 173/2019. Kt. határozat – Előterjesztés az általános iskolák felvételi körzethatárai kijelölésének véleményezéséről",
-          "url": "/dokumentum/hatarozat-2019-173"
-        }
-      ],
-      "id": "nev-patak-sor",
-      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
-      "jeloltek": [
-        "Patak köz",
-        "Patak sor utca",
-        "Patak utca"
-      ],
-      "kozep": null,
-      "mod": "jelleg",
-      "nev": "Patak köz"
     },
     {
       "biztos": false,
@@ -2505,16 +2756,16 @@
       "eredeti": "Radnóti Miklós út",
       "forrasok": [
         {
+          "forras": "városi dokumentum: 134/2004. Kt. határozat – Előterjesztés Szentendre, Radnóti Miklós úti garázssor emeletráépítésének elidegenítési jogáról történő lemondásáról",
+          "url": "/dokumentum/hatarozat-2004-134"
+        },
+        {
+          "forras": "városi dokumentum: 147/2004. Kt. határozat – Előterjesztés Szentendre, Radnóti Miklós úti garázssor emeletráépítésének elidegenítési jogáról történő lemondásáról",
+          "url": "/dokumentum/hatarozat-2004-147"
+        },
+        {
           "forras": "városi dokumentum: 257/2008. Kt. határozat – Előterjesztés Szentendre, Radnóti Miklós úti garázssor emeletráépítésének elidegenítés jogáról történő lemondásáról",
           "url": "/dokumentum/hatarozat-2008-257"
-        },
-        {
-          "forras": "városi dokumentum: 258/2008. Kt. határozat – Előterjesztés Szentendre, Radnóti Miklós úti garázssor emeletráépítésének elidegenítés jogáról történő lemondásáról",
-          "url": "/dokumentum/hatarozat-2008-258"
-        },
-        {
-          "forras": "városi dokumentum: 88/2009. Kt. határozat – Előterjesztés Szentendre, Radnóti Miklós úti garázssor emeletráépítésének elidegenítés jogáról történő lemondásról",
-          "url": "/dokumentum/hatarozat-2009-088"
         }
       ],
       "id": "nev-radnoti-miklos-ut",
@@ -2553,16 +2804,16 @@
       "eredeti": "Radnóti út",
       "forrasok": [
         {
+          "forras": "városi dokumentum: 296/2004. Kt. határozat – Előterjesztés a 143/2002. (VIII.07.) Kt. sz. határozattal elfogadott Szentendre Város Településszerkezeti Tervének módosításáról",
+          "url": "/dokumentum/hatarozat-2004-296"
+        },
+        {
           "forras": "városi dokumentum: 252/2008. Kt. határozat – Előterjesztés a 3. ütemű Radnóti út alatti fejlesztési terület szabályozási tervének indításáról",
           "url": "/dokumentum/hatarozat-2008-252"
         },
         {
           "forras": "városi dokumentum: 74/2006. Kt. határozat – Előterjesztés a Rózsa utca, Vasúti villasor, Szatmári utca, Pomázi út, Radnóti út, Lehel utca és a Tegez utca útburkolati felújításának kivitelezésének közbeszerzési eljárásokat lezáró döntés átruházásáról",
           "url": "/dokumentum/hatarozat-2006-074"
-        },
-        {
-          "forras": "városi dokumentum: 348/2008. Kt. határozat – Előterjesztés a 3. ütemű Radnóti út alatti fejlesztési terület szabályozási tervének indításáról",
-          "url": "/dokumentum/hatarozat-2008-348"
         }
       ],
       "id": "nev-radnoti-ut",
@@ -2627,6 +2878,7 @@
     },
     {
       "biztos": false,
+      "emberi": 0,
       "eredeti": "Réti u./sétány",
       "forrasok": [
         {
@@ -2634,6 +2886,14 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista"
+        ],
+        "szabaly": "hiányzó jelleg; nem egyértelmű, ember döntsön"
+      },
       "id": "nev-reti-u-setany",
       "indok": "hiányzó jelleg; nem egyértelmű, ember döntsön",
       "jeloltek": [
@@ -2646,6 +2906,7 @@
     },
     {
       "biztos": false,
+      "emberi": 0,
       "eredeti": "Római Sánc út",
       "forrasok": [
         {
@@ -2661,6 +2922,15 @@
           "url": "/dokumentum/rendelet-2010-12"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön"
+      },
       "id": "nev-romai-sanc-ut",
       "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
       "jeloltek": [
@@ -2826,6 +3096,7 @@
     },
     {
       "biztos": false,
+      "emberi": 0,
       "eredeti": "Szilva fasor",
       "forrasok": [
         {
@@ -2849,6 +3120,15 @@
           "url": "/dokumentum/rendelet-2017-41"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön"
+      },
       "id": "nev-szilva-fasor",
       "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
       "jeloltek": [
@@ -2863,6 +3143,7 @@
     },
     {
       "biztos": false,
+      "emberi": 0,
       "eredeti": "Szilvafa so r",
       "forrasok": [
         {
@@ -2870,6 +3151,15 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "elnevező határozat",
+          "NVI címjegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön"
+      },
       "id": "nev-szilvafa-so-r",
       "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
       "jeloltek": [
@@ -2881,6 +3171,7 @@
     },
     {
       "biztos": false,
+      "emberi": 0,
       "eredeti": "Szilvafa sor",
       "forrasok": [
         {
@@ -2888,6 +3179,15 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "elnevező határozat",
+          "NVI címjegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön"
+      },
       "id": "nev-szilvafa-sor",
       "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
       "jeloltek": [
@@ -3006,6 +3306,7 @@
     },
     {
       "biztos": false,
+      "emberi": 0,
       "eredeti": "Törökvölgyi utca",
       "forrasok": [
         {
@@ -3017,6 +3318,12 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "OpenStreetMap"
+        ],
+        "szabaly": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön"
+      },
       "id": "nev-torokvolgyi-utca",
       "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
       "jeloltek": [
@@ -3051,6 +3358,7 @@
     },
     {
       "biztos": false,
+      "emberi": 0,
       "eredeti": "Vak Bottyán köz",
       "forrasok": [
         {
@@ -3062,6 +3370,15 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön"
+      },
       "id": "nev-vak-bottyan-koz",
       "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
       "jeloltek": [
@@ -3076,6 +3393,7 @@
     },
     {
       "biztos": false,
+      "emberi": 0,
       "eredeti": "Varjú utca",
       "forrasok": [
         {
@@ -3087,6 +3405,15 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön"
+      },
       "id": "nev-varju-utca",
       "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
       "jeloltek": [
@@ -3246,6 +3573,7 @@
     },
     {
       "biztos": false,
+      "emberi": 0,
       "eredeti": "Áfonya köz",
       "forrasok": [
         {
@@ -3257,6 +3585,15 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön"
+      },
       "id": "nev-afonya-koz",
       "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
       "jeloltek": [
@@ -3271,6 +3608,7 @@
     },
     {
       "biztos": true,
+      "emberi": 0,
       "eredeti": "Bem József utca",
       "forrasok": [
         {
@@ -3282,6 +3620,15 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "rövid és hosszú alak"
+      },
       "id": "nev-bem-jozsef-utca",
       "indok": "rövid és hosszú alak",
       "jeloltek": [],
@@ -3294,6 +3641,7 @@
     },
     {
       "biztos": true,
+      "emberi": 0,
       "eredeti": "Bessenyei György utca",
       "forrasok": [
         {
@@ -3305,6 +3653,13 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "tankerületi körzetlista"
+        ],
+        "szabaly": "rövid és hosszú alak"
+      },
       "id": "nev-bessenyei-gyorgy-utca",
       "indok": "rövid és hosszú alak",
       "jeloltek": [],
@@ -3317,6 +3672,7 @@
     },
     {
       "biztos": true,
+      "emberi": 0,
       "eredeti": "Cséby Antal utca",
       "forrasok": [
         {
@@ -3328,6 +3684,16 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "elnevező határozat",
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "rövid és hosszú alak"
+      },
       "id": "nev-cseby-antal-utca",
       "indok": "rövid és hosszú alak",
       "jeloltek": [],
@@ -3337,6 +3703,7 @@
     },
     {
       "biztos": true,
+      "emberi": 0,
       "eredeti": "Hunyadi János utca",
       "forrasok": [
         {
@@ -3348,6 +3715,15 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "rövid és hosszú alak"
+      },
       "id": "nev-hunyadi-janos-utca",
       "indok": "rövid és hosszú alak",
       "jeloltek": [],
@@ -3360,6 +3736,7 @@
     },
     {
       "biztos": true,
+      "emberi": 0,
       "eredeti": "Ilosvai Varga I. utca",
       "forrasok": [
         {
@@ -3371,6 +3748,14 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "rövidítés kiírva"
+      },
       "id": "nev-ilosvai-varga-i-utca",
       "indok": "rövidítés kiírva",
       "jeloltek": [],
@@ -3383,6 +3768,7 @@
     },
     {
       "biztos": true,
+      "emberi": 0,
       "eredeti": "Klapka György utca",
       "forrasok": [
         {
@@ -3394,6 +3780,15 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "rövid és hosszú alak"
+      },
       "id": "nev-klapka-gyorgy-utca",
       "indok": "rövid és hosszú alak",
       "jeloltek": [],
@@ -3406,6 +3801,7 @@
     },
     {
       "biztos": true,
+      "emberi": 0,
       "eredeti": "Kölcsey Ferenc utca",
       "forrasok": [
         {
@@ -3417,6 +3813,15 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "rövid és hosszú alak"
+      },
       "id": "nev-kolcsey-ferenc-utca",
       "indok": "rövid és hosszú alak",
       "jeloltek": [],
@@ -3426,6 +3831,7 @@
     },
     {
       "biztos": true,
+      "emberi": 0,
       "eredeti": "Ljubojevics utca",
       "forrasok": [
         {
@@ -3437,6 +3843,13 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "rövid és hosszú alak"
+      },
       "id": "nev-ljubojevics-utca",
       "indok": "rövid és hosszú alak",
       "jeloltek": [],
@@ -3449,6 +3862,7 @@
     },
     {
       "biztos": true,
+      "emberi": 0,
       "eredeti": "Martinovics Ignác utca",
       "forrasok": [
         {
@@ -3460,6 +3874,15 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "rövid és hosszú alak"
+      },
       "id": "nev-martinovics-ignac-utca",
       "indok": "rövid és hosszú alak",
       "jeloltek": [],
@@ -3472,6 +3895,7 @@
     },
     {
       "biztos": true,
+      "emberi": 0,
       "eredeti": "Radnóti Miklós sétány",
       "forrasok": [
         {
@@ -3483,6 +3907,15 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "rövid és hosszú alak"
+      },
       "id": "nev-radnoti-miklos-setany",
       "indok": "rövid és hosszú alak",
       "jeloltek": [],
@@ -3495,6 +3928,7 @@
     },
     {
       "biztos": true,
+      "emberi": 0,
       "eredeti": "Toldi Miklós utca",
       "forrasok": [
         {
@@ -3506,6 +3940,15 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "rövid és hosszú alak"
+      },
       "id": "nev-toldi-miklos-utca",
       "indok": "rövid és hosszú alak",
       "jeloltek": [],
@@ -3518,6 +3961,7 @@
     },
     {
       "biztos": true,
+      "emberi": 0,
       "eredeti": "Barackis köz",
       "forrasok": [
         {
@@ -3529,6 +3973,15 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "elütés (1 betű eltérés)"
+      },
       "id": "nev-barackis-koz",
       "indok": "elütés (1 betű eltérés)",
       "jeloltek": [
@@ -3543,6 +3996,7 @@
     },
     {
       "biztos": true,
+      "emberi": 0,
       "eredeti": "Batthyányi utca",
       "forrasok": [
         {
@@ -3554,6 +4008,15 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "elütés (1 betű eltérés)"
+      },
       "id": "nev-batthyanyi-utca",
       "indok": "elütés (1 betű eltérés)",
       "jeloltek": [
@@ -3565,6 +4028,7 @@
     },
     {
       "biztos": true,
+      "emberi": 0,
       "eredeti": "Bokréte utca",
       "forrasok": [
         {
@@ -3576,6 +4040,15 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "elütés (1 betű eltérés)"
+      },
       "id": "nev-bokrete-utca",
       "indok": "elütés (1 betű eltérés)",
       "jeloltek": [
@@ -3590,6 +4063,7 @@
     },
     {
       "biztos": true,
+      "emberi": 0,
       "eredeti": "Debreczeni utca",
       "forrasok": [
         {
@@ -3601,6 +4075,15 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "elütés (1 betű eltérés)"
+      },
       "id": "nev-debreczeni-utca",
       "indok": "elütés (1 betű eltérés)",
       "jeloltek": [
@@ -3615,6 +4098,7 @@
     },
     {
       "biztos": true,
+      "emberi": 0,
       "eredeti": "Forgács utca",
       "forrasok": [
         {
@@ -3626,6 +4110,15 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "elütés (1 betű eltérés)"
+      },
       "id": "nev-forgacs-utca",
       "indok": "elütés (1 betű eltérés)",
       "jeloltek": [
@@ -3641,6 +4134,7 @@
     },
     {
       "biztos": true,
+      "emberi": 0,
       "eredeti": "Margeréta utca",
       "forrasok": [
         {
@@ -3652,6 +4146,15 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "elütés (1 betű eltérés)"
+      },
       "id": "nev-margereta-utca",
       "indok": "elütés (1 betű eltérés)",
       "jeloltek": [
@@ -3666,6 +4169,7 @@
     },
     {
       "biztos": true,
+      "emberi": 0,
       "eredeti": "Mukotály utca",
       "forrasok": [
         {
@@ -3677,6 +4181,15 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "elütés (1 betű eltérés)"
+      },
       "id": "nev-mukotaly-utca",
       "indok": "elütés (1 betű eltérés)",
       "jeloltek": [
@@ -3691,6 +4204,7 @@
     },
     {
       "biztos": true,
+      "emberi": 0,
       "eredeti": "Móricz Zsigmnd utca",
       "forrasok": [
         {
@@ -3702,6 +4216,15 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "elütés (1 betű eltérés)"
+      },
       "id": "nev-moricz-zsigmnd-utca",
       "indok": "elütés (1 betű eltérés)",
       "jeloltek": [
@@ -3716,6 +4239,7 @@
     },
     {
       "biztos": true,
+      "emberi": 0,
       "eredeti": "Percel Mór utca",
       "forrasok": [
         {
@@ -3727,6 +4251,15 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "elütés (1 betű eltérés)"
+      },
       "id": "nev-percel-mor-utca",
       "indok": "elütés (1 betű eltérés)",
       "jeloltek": [
@@ -3741,6 +4274,7 @@
     },
     {
       "biztos": true,
+      "emberi": 0,
       "eredeti": "Piapcs utca",
       "forrasok": [
         {
@@ -3752,6 +4286,15 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "elütés (1 betű eltérés)"
+      },
       "id": "nev-piapcs-utca",
       "indok": "elütés (1 betű eltérés)",
       "jeloltek": [
@@ -3766,6 +4309,7 @@
     },
     {
       "biztos": true,
+      "emberi": 0,
       "eredeti": "Rálóczi Ferenc utca",
       "forrasok": [
         {
@@ -3777,6 +4321,15 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "elütés (1 betű eltérés)"
+      },
       "id": "nev-raloczi-ferenc-utca",
       "indok": "elütés (1 betű eltérés)",
       "jeloltek": [
@@ -3791,6 +4344,7 @@
     },
     {
       "biztos": true,
+      "emberi": 0,
       "eredeti": "Szavas utca",
       "forrasok": [
         {
@@ -3802,6 +4356,15 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "elütés (1 betű eltérés)"
+      },
       "id": "nev-szavas-utca",
       "indok": "elütés (1 betű eltérés)",
       "jeloltek": [
@@ -3814,6 +4377,7 @@
     },
     {
       "biztos": true,
+      "emberi": 0,
       "eredeti": "Sztravodai út",
       "forrasok": [
         {
@@ -3829,6 +4393,14 @@
           "url": "/dokumentum/hatarozat-2025-085"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "elütés (1 betű eltérés)"
+      },
       "id": "nev-sztravodai-ut",
       "indok": "elütés (1 betű eltérés)",
       "jeloltek": [
@@ -3843,6 +4415,7 @@
     },
     {
       "biztos": true,
+      "emberi": 0,
       "eredeti": "Ungvár utca",
       "forrasok": [
         {
@@ -3858,6 +4431,15 @@
           "url": "/dokumentum/hatarozat-2005-460"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "elütés (1 betű eltérés)"
+      },
       "id": "nev-ungvar-utca",
       "indok": "elütés (1 betű eltérés)",
       "jeloltek": [
@@ -3872,6 +4454,7 @@
     },
     {
       "biztos": true,
+      "emberi": 0,
       "eredeti": "Ábrány Emil utca",
       "forrasok": [
         {
@@ -3883,6 +4466,14 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "elütés (1 betű eltérés)"
+      },
       "id": "nev-abrany-emil-utca",
       "indok": "elütés (1 betű eltérés)",
       "jeloltek": [
@@ -3897,6 +4488,7 @@
     },
     {
       "biztos": true,
+      "emberi": 0,
       "eredeti": "Östökös utca",
       "forrasok": [
         {
@@ -3908,6 +4500,15 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "elütés (1 betű eltérés)"
+      },
       "id": "nev-ostokos-utca",
       "indok": "elütés (1 betű eltérés)",
       "jeloltek": [
@@ -3922,6 +4523,7 @@
     },
     {
       "biztos": true,
+      "emberi": 0,
       "eredeti": "Balázs Árpád út",
       "forrasok": [
         {
@@ -3933,6 +4535,15 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "más jelleg (utca, út, köz…)"
+      },
       "id": "nev-balazs-arpad-ut",
       "indok": "más jelleg (utca, út, köz…)",
       "jeloltek": [
@@ -3947,6 +4558,7 @@
     },
     {
       "biztos": true,
+      "emberi": 0,
       "eredeti": "Dombtető utca",
       "forrasok": [
         {
@@ -3970,6 +4582,15 @@
           "url": "/dokumentum/hatarozat-2019-122"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "más jelleg (utca, út, köz…)"
+      },
       "id": "nev-dombteto-utca",
       "indok": "más jelleg (utca, út, köz…)",
       "jeloltek": [
@@ -3984,6 +4605,7 @@
     },
     {
       "biztos": true,
+      "emberi": 0,
       "eredeti": "Dózsa György utca",
       "forrasok": [
         {
@@ -3995,6 +4617,15 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "elnevező határozat",
+          "NVI címjegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "más jelleg (utca, út, köz…)"
+      },
       "id": "nev-dozsa-gyorgy-utca",
       "indok": "más jelleg (utca, út, köz…)",
       "jeloltek": [
@@ -4009,6 +4640,7 @@
     },
     {
       "biztos": true,
+      "emberi": 0,
       "eredeti": "Panoráma utca",
       "forrasok": [
         {
@@ -4032,6 +4664,15 @@
           "url": "/dokumentum/hatarozat-2011-385"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "más jelleg (utca, út, köz…)"
+      },
       "id": "nev-panorama-utca",
       "indok": "más jelleg (utca, út, köz…)",
       "jeloltek": [
@@ -4046,6 +4687,7 @@
     },
     {
       "biztos": true,
+      "emberi": 0,
       "eredeti": "Páfrány út",
       "forrasok": [
         {
@@ -4057,6 +4699,15 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "más jelleg (utca, út, köz…)"
+      },
       "id": "nev-pafrany-ut",
       "indok": "más jelleg (utca, út, köz…)",
       "jeloltek": [
@@ -4071,6 +4722,7 @@
     },
     {
       "biztos": true,
+      "emberi": 0,
       "eredeti": "Toboz út",
       "forrasok": [
         {
@@ -4082,6 +4734,15 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": "más jelleg (utca, út, köz…)"
+      },
       "id": "nev-toboz-ut",
       "indok": "más jelleg (utca, út, köz…)",
       "jeloltek": [
@@ -4096,6 +4757,7 @@
     },
     {
       "biztos": true,
+      "emberi": 1,
       "eredeti": "Apáti Abrakovics utca",
       "forrasok": [
         {
@@ -4107,8 +4769,17 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": null
+      },
       "id": "nev-apati-abrakovics-utca",
-      "indok": "elírás (Molnár Dániel Ders döntése)",
+      "indok": "elírás (1 emberi javítás)",
       "jeloltek": [],
       "kozep": [
         47.69372,
@@ -4119,6 +4790,7 @@
     },
     {
       "biztos": true,
+      "emberi": 1,
       "eredeti": "Fürk köz",
       "forrasok": [
         {
@@ -4126,8 +4798,17 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": null
+      },
       "id": "nev-furk-koz",
-      "indok": "elírás (Molnár Dániel Ders döntése)",
+      "indok": "elírás (1 emberi javítás)",
       "jeloltek": [],
       "kozep": [
         47.66523,
@@ -4138,6 +4819,7 @@
     },
     {
       "biztos": true,
+      "emberi": 1,
       "eredeti": "Füves köz",
       "forrasok": [
         {
@@ -4145,8 +4827,17 @@
           "url": "https://mohubudapest.hu/szentendre"
         }
       ],
+      "gepi": {
+        "forrasok": [
+          "NVI címjegyzék",
+          "városi jegyzék",
+          "tankerületi körzetlista",
+          "OpenStreetMap"
+        ],
+        "szabaly": null
+      },
       "id": "nev-fuves-koz",
-      "indok": "elírás (Molnár Dániel Ders döntése)",
+      "indok": "elírás (1 emberi javítás)",
       "jeloltek": [],
       "kozep": [
         47.69363,
@@ -4154,6 +4845,62 @@
       ],
       "mod": "kezi",
       "nev": "Füzes köz"
+    },
+    {
+      "biztos": true,
+      "emberi": 0,
+      "eredeti": "Annavölgy",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, SZ1/SZ3 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, SZ1/SZ3 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "gepi": {
+        "forrasok": [],
+        "szabaly": "településrész (Annavölgy) a KSH helységnévtára szerint; nem közterület"
+      },
+      "id": "nev-annavolgy",
+      "indok": "településrész (Annavölgy) a KSH helységnévtára szerint; nem közterület",
+      "jeloltek": [],
+      "kozep": [
+        47.68324,
+        19.06086
+      ],
+      "mod": "telepulesresz",
+      "nev": null
+    },
+    {
+      "biztos": true,
+      "emberi": 0,
+      "eredeti": "Külterület (Kőhegy)",
+      "forrasok": [
+        {
+          "forras": "2026. évi hulladéknaptár, SZ2/SZ4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        },
+        {
+          "forras": "2027. évi hulladéknaptár, SZ2/SZ4 körzet",
+          "url": "https://mohubudapest.hu/szentendre"
+        }
+      ],
+      "gepi": {
+        "forrasok": [],
+        "szabaly": "településrész (Kőhegy) a KSH helységnévtára szerint; nem közterület"
+      },
+      "id": "nev-kulterulet-kohegy",
+      "indok": "településrész (Kőhegy) a KSH helységnévtára szerint; nem közterület",
+      "jeloltek": [],
+      "kozep": [
+        47.69372,
+        19.0606
+      ],
+      "mod": "telepulesresz",
+      "nev": null
     }
   ]
 }

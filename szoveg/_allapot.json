@@ -3242,6 +3242,482 @@
     "karakter": 840,
     "sha256": "3628db547f92ebd580ec224e2c22e2500fb819b85fbbd36c93cf6bf47262e2b2"
   },
+  "hatarozat-2003-001": {
+    "karakter": 5740,
+    "sha256": "75a593946340e0c4222749737574a4b610963c8b8326f63e903e0c05d40a76b1"
+  },
+  "hatarozat-2003-002": {
+    "karakter": 1932,
+    "sha256": "35ba9fe25a8d50582560c40cf031053a54630391d45d6010b467cd02a70b458a"
+  },
+  "hatarozat-2003-003": {
+    "karakter": 1924,
+    "sha256": "730be89728f7f51d1dbc2909cdd26695cfed82a68c99c845403711f1c929e652"
+  },
+  "hatarozat-2003-004": {
+    "karakter": 6416,
+    "sha256": "440ae1c023bb1c73b5e12359376c903ca71f17e0d63feb09dcccc7bce097ab09"
+  },
+  "hatarozat-2003-005": {
+    "karakter": 0,
+    "sha256": "73433026cac25970ffd5f4e372fe3e203621b4096aafbb5013f10378547c5ee1"
+  },
+  "hatarozat-2003-006": {
+    "karakter": 4640,
+    "sha256": "9069e217a0d0772341d4e2d3b78e668a2d5b1a26ac78ce6c52239774bf846ed0"
+  },
+  "hatarozat-2003-007": {
+    "karakter": 0,
+    "sha256": "39b96980dd38eddba480bf63001cb641bc4e91eab68c0d9982021612d5b3cdaa"
+  },
+  "hatarozat-2003-008": {
+    "karakter": 0,
+    "sha256": "817058d1ede76b38f6686c1439845c345923d0d44a91a232a3d7b4b258c071f6"
+  },
+  "hatarozat-2003-009": {
+    "karakter": 2835,
+    "sha256": "52b7e390decc652a0af9e7612b68d44678895e93c628d3bc92f59e417ca5205c"
+  },
+  "hatarozat-2003-010": {
+    "karakter": 0,
+    "sha256": "c156c4566463f050fe9b9d36f96248fb54bbd52fe60328bbd503db60bb4e386c"
+  },
+  "hatarozat-2003-011": {
+    "karakter": 1621,
+    "sha256": "f329f42c00f95b8e37d749384c6160846c08fcdeaa80d17adff6f9d8b327ef25"
+  },
+  "hatarozat-2003-012": {
+    "karakter": 0,
+    "sha256": "0fdc02df74303ef9d1fbe69c639cbea8a974f9c6fce854db8db5ecb3a076d4d6"
+  },
+  "hatarozat-2003-013": {
+    "karakter": 0,
+    "sha256": "67efc862f4a7483e1097854602467a480069ed3a4c58b53ee052d3b868a586fc"
+  },
+  "hatarozat-2003-014": {
+    "karakter": 2160,
+    "sha256": "3fb400525c401ddfc3913c81e4e5a6726ec560e1eb0017771efe71ec6b2f8cde"
+  },
+  "hatarozat-2003-015": {
+    "karakter": 1424,
+    "sha256": "67f440a5d4d681fc1b4a1a74d7068b4261f9db86bc93e815433b2dba31aa5436"
+  },
+  "hatarozat-2003-016": {
+    "karakter": 0,
+    "sha256": "c4165d5feec62ebcb238bbe194ad6f5f83b8f8d8a7ac5cbb2766ec4e296bcc2e"
+  },
+  "hatarozat-2003-017": {
+    "karakter": 0,
+    "sha256": "093b6a034e33d9de2960e641c23d496183828ea3b0558fca008950e8ffd49b1e"
+  },
+  "hatarozat-2003-018": {
+    "karakter": 0,
+    "sha256": "bb234763470fd5aebd3b736edf6eaebf75cca4db022ed7339ae0273e2159aa63"
+  },
+  "hatarozat-2003-019": {
+    "karakter": 0,
+    "sha256": "7ae456ceae74c1078e976eba7edd91321ef24cf61d9a925b1e7f79a8685fb0cb"
+  },
+  "hatarozat-2003-020": {
+    "karakter": 0,
+    "sha256": "993fbd9c9eac595f79c85d90bf53abd8f1d770f543b0ab95cc5f8409391dab7d"
+  },
+  "hatarozat-2003-021": {
+    "karakter": 0,
+    "sha256": "e4edb49db69b815972257e59c5aa4878f7978741c6cef6aede584201517c4460"
+  },
+  "hatarozat-2003-022": {
+    "karakter": 2390,
+    "sha256": "2e6706eb296226b5aec128a0d32e18b96ca1cfac5bca9dca048e956ac8f6fc6c"
+  },
+  "hatarozat-2003-023": {
+    "karakter": 2131,
+    "sha256": "398139e9dad7578fd96549725000f87f469dbc8e0b93b64a09998bf6d4c56303"
+  },
+  "hatarozat-2003-024": {
+    "karakter": 2118,
+    "sha256": "6006f1a0dcdda539cecd7c7ca403d8fd7cebce3be68deadb45d10da7bb743cd2"
+  },
+  "hatarozat-2003-025": {
+    "karakter": 2900,
+    "sha256": "19bee692a5bed9d906d9e2157b77f4ad6cb2c16c88acfbe3a931139ed0583415"
+  },
+  "hatarozat-2003-026": {
+    "karakter": 0,
+    "sha256": "65a61a98b8994671416c97efbbc6396337b5c9bc81b95bc332f755e91e9843ac"
+  },
+  "hatarozat-2003-027": {
+    "karakter": 0,
+    "sha256": "9c2e8a5cbb1c3cf2bd8097b7e93d611d5b9bf2a8322f5a68376f07d1914be942"
+  },
+  "hatarozat-2003-028": {
+    "karakter": 0,
+    "sha256": "e3d21ee66aab705adcaeb0f050816a1164059266fd26b988231977a5a9e572a8"
+  },
+  "hatarozat-2003-029": {
+    "karakter": 4145,
+    "sha256": "cbcdd9f91d601d35c5f9cb764bd7131201e43c3b319869035b8918f3eb3d12d7"
+  },
+  "hatarozat-2003-030": {
+    "karakter": 2600,
+    "sha256": "9fd3f9db10c5fb46f0095d1244187f4df1bb60ab8fa4c082a60c3e5ff3bb5eaf"
+  },
+  "hatarozat-2003-031": {
+    "karakter": 1990,
+    "sha256": "109974064aa663430da02fd485f952cdd4b0a9c7f4789ae46ea4e098f0deb9f2"
+  },
+  "hatarozat-2003-032": {
+    "karakter": 2069,
+    "sha256": "4db41eaa912cdf51402cee205296fe805c82b1e7b740def1b8fdf7b81cb1eb00"
+  },
+  "hatarozat-2003-033": {
+    "karakter": 1966,
+    "sha256": "ef4a2f24c6abf9e82ab71aa246946f4667746b8dcbb06822151f60574bfeb16f"
+  },
+  "hatarozat-2003-034": {
+    "karakter": 2427,
+    "sha256": "b49b73f9f047b5df021927e73b233cb93232b43285dfda66432a25221ecbc1df"
+  },
+  "hatarozat-2003-035": {
+    "karakter": 0,
+    "sha256": "d978b45818702b950cb5dd13f5d7880097188d0d07624bd04804f88b255c18a3"
+  },
+  "hatarozat-2003-037": {
+    "karakter": 3337,
+    "sha256": "3b755090d98dff92cec8fac8e239f18864bde61a08dc4b945cf84e2b4dcdbb82"
+  },
+  "hatarozat-2003-038": {
+    "karakter": 0,
+    "sha256": "a1a54e7b9353851c095eb4373557086180616cccd08bb1201cac850fa1dd661a"
+  },
+  "hatarozat-2003-039": {
+    "karakter": 0,
+    "sha256": "68dd083fa3d2cd9fbddc003d873004e4e40d62f4844260f605f9ec8ca6bd272c"
+  },
+  "hatarozat-2003-040": {
+    "karakter": 0,
+    "sha256": "d216e5b4b9370708ae75dc67c279cc82b410333b315fad0e4199dd7a6cc873cb"
+  },
+  "hatarozat-2003-041": {
+    "karakter": 1494,
+    "sha256": "01c1e1ba0ba1a98400edf0c91ab9870c533e66397a597df10722ac9ea090e878"
+  },
+  "hatarozat-2003-042": {
+    "karakter": 2658,
+    "sha256": "23f22ae0501e7a0141cd611b6f6127d25430b474092de559d1b20acb7b4dd839"
+  },
+  "hatarozat-2003-043": {
+    "karakter": 1798,
+    "sha256": "9fe986f653e146e515129fa1c476c6807199822db9439ee8fca59af14ff239d2"
+  },
+  "hatarozat-2003-044": {
+    "karakter": 1517,
+    "sha256": "bbaf0b28653c7a46bef68fb9806b0137ae4f0b1c87a8a05cf4cb17b0610108b4"
+  },
+  "hatarozat-2003-045": {
+    "karakter": 0,
+    "sha256": "8905e19e4753cc1f6e9b307f821d8fdf90e41eb756ae3be7bdca21be0f32a50b"
+  },
+  "hatarozat-2003-046": {
+    "karakter": 0,
+    "sha256": "5c4b19824c4208827fe7f273b3c7d3e8dd565251991fff43c10f535ca640ccbb"
+  },
+  "hatarozat-2003-047": {
+    "karakter": 0,
+    "sha256": "9ace9e7d6119400a4ed7c039e46d5f9a346a2a1993f7558cbe1f515d7a83434e"
+  },
+  "hatarozat-2003-048": {
+    "karakter": 0,
+    "sha256": "8d52b3b805155041e9705ed302976e78b6ce2dc9da804679807734cbdcb9cc03"
+  },
+  "hatarozat-2003-049": {
+    "karakter": 4947,
+    "sha256": "0ed2a8128e6f2c3cf8605d611432f32ce74c9d7fef0ef43fda9c63ec51e642e9"
+  },
+  "hatarozat-2003-050": {
+    "karakter": 1524,
+    "sha256": "62fdc93187fd8cd901f02df51f52cbcb8dba60f9598f753fad76e2274fed589a"
+  },
+  "hatarozat-2003-051": {
+    "karakter": 2058,
+    "sha256": "53f5f4a6c1ae83d573f29f6a484c437b1ac69d17fc1070c68151bb3ac8c97e9b"
+  },
+  "hatarozat-2003-052": {
+    "karakter": 3696,
+    "sha256": "cd4183cdd6df7fd98e07a4002266eec7ea9bc2d7b776c23bc75e8a06fe44b507"
+  },
+  "hatarozat-2003-053": {
+    "karakter": 2369,
+    "sha256": "dd99b43db2f21a94d90fa0d77a5e4d591749bf61b2567373dc0eb7a65dcfd02c"
+  },
+  "hatarozat-2003-054": {
+    "karakter": 2058,
+    "sha256": "61aacd34e21f63f1a56c78aae1521849dd107f1720f81238786a2b7614f92499"
+  },
+  "hatarozat-2003-055": {
+    "karakter": 1966,
+    "sha256": "2834608c4534f631cfc5bf220c71d023821606f8587f276611386ae7e6d0052d"
+  },
+  "hatarozat-2003-056": {
+    "karakter": 1987,
+    "sha256": "3426050d1ffd3d73b18114dc7d092fb824ea12f7fafdc683901fad942972922c"
+  },
+  "hatarozat-2003-057": {
+    "karakter": 1969,
+    "sha256": "105f50c7b4e2633ee3b1937d13c1bc0bfed31ffd576222e9a57bac39567114af"
+  },
+  "hatarozat-2003-058": {
+    "karakter": 3433,
+    "sha256": "75a9e70251e31ec07e7e36f279ab32cc6a1ef5bb7297d90c631879da753c137f"
+  },
+  "hatarozat-2003-059": {
+    "karakter": 2553,
+    "sha256": "4ae9fb1a61a151bbde2ce06e75400dd58bf222d7ed826f40b2f4e68e18ea289a"
+  },
+  "hatarozat-2003-060": {
+    "karakter": 2554,
+    "sha256": "c6f1f46c20e1c6663b31be10826ae165db8c03be0e46ded7a9f175bf2e288077"
+  },
+  "hatarozat-2003-061": {
+    "karakter": 1907,
+    "sha256": "f11fbf01cebe8fe6f08a0ac830a21e1b6ccee1c8bd12863eb735430827cc1452"
+  },
+  "hatarozat-2003-062": {
+    "karakter": 3563,
+    "sha256": "34817409f657ef84d6a437bc5cafc8a30a1620270533b3c31f3234133f07ab67"
+  },
+  "hatarozat-2003-063": {
+    "karakter": 2996,
+    "sha256": "7865f47ec8af825c62e08f23e5e0258b2e7348b22e991cc7cf816693aee1850b"
+  },
+  "hatarozat-2003-064": {
+    "karakter": 3742,
+    "sha256": "5c7435bbba76ee4999883f3c3e3f729a1b841f1fd3375877cb8147facdcfca68"
+  },
+  "hatarozat-2003-065": {
+    "karakter": 2132,
+    "sha256": "94aa22c9d4a8503a97fd8ef9e54d7d0b747a53a6e4b6f1038fbccb834715f69e"
+  },
+  "hatarozat-2003-066": {
+    "karakter": 1836,
+    "sha256": "a77892ec5662372d63a72cab7dc68323a9c725dac76c7be780a42bc1878882fe"
+  },
+  "hatarozat-2003-067": {
+    "karakter": 1678,
+    "sha256": "d21a1fd5534b7a6e3254f6bcd2cb4dfdcf4afd9a1984de34a33f48a324777ab9"
+  },
+  "hatarozat-2003-068": {
+    "karakter": 7947,
+    "sha256": "9926164da1ce9b8263a57624194081a2a2e7391f7c568863d2531d3aec0978b9"
+  },
+  "hatarozat-2003-069": {
+    "karakter": 7443,
+    "sha256": "ffa7779fada5b044693542b278ee5da01d458eb3bd52f52432a12e695b1efc6f"
+  },
+  "hatarozat-2003-070": {
+    "karakter": 1453,
+    "sha256": "8e87ef2f5b328625dd362810d7a6284ae443a424294c800425bd3a51ae66bb03"
+  },
+  "hatarozat-2003-071": {
+    "karakter": 2827,
+    "sha256": "61b6407976867bf3c18c277dbd96c1d757090609ae284f51b4ef6db35d94e1c3"
+  },
+  "hatarozat-2003-072": {
+    "karakter": 1615,
+    "sha256": "691ba785e9988405d8710e995ed96270a0698a3cc5db7394f49ed97688b45ac2"
+  },
+  "hatarozat-2003-073": {
+    "karakter": 0,
+    "sha256": "dcf1b923d5378be58316ed7cb3a5847d2a9ac7866a83184f8234bb5601927397"
+  },
+  "hatarozat-2003-074": {
+    "karakter": 2983,
+    "sha256": "9efbeccc9c38ccaf272d1b2184b982e97425715574db8e7a8669a36aec0c0551"
+  },
+  "hatarozat-2003-075": {
+    "karakter": 2270,
+    "sha256": "d23ff02823244c7759c70be782f44dd9e605d91c3a2eda326bb556b0c5ddf6f9"
+  },
+  "hatarozat-2003-076": {
+    "karakter": 1887,
+    "sha256": "80db6bee0482df048ade9074b6125e3bb2bdaf003b032f67f886e2b0e810b666"
+  },
+  "hatarozat-2003-077": {
+    "karakter": 3277,
+    "sha256": "7336124299e654ac715441558fd6e7fc43ea72fc9342e8f4a5a2ea92b2cadc74"
+  },
+  "hatarozat-2003-078": {
+    "karakter": 3530,
+    "sha256": "58fa2681334a01ded80fc55a3e75872f625140f0dd26df77590eb832fc5dc915"
+  },
+  "hatarozat-2003-079": {
+    "karakter": 1747,
+    "sha256": "30c8560ce2a1bcfdbaca4c3e497479e30b154aec7228a289e7418d378f5af0cd"
+  },
+  "hatarozat-2003-080": {
+    "karakter": 0,
+    "sha256": "ef338dc6d1c8bb48c122f645dd107d9479c814e41d31677cf5bdb315c92c3d36"
+  },
+  "hatarozat-2003-081": {
+    "karakter": 2066,
+    "sha256": "56bdf1a0576eea018b1bd65e25e1304813a3d15b98117933def4ef07de38c540"
+  },
+  "hatarozat-2003-082": {
+    "karakter": 2393,
+    "sha256": "d8789a2f28ec60f6bfe9daf48c2b4f31d154c80522f7ca3935f988423bc5bc24"
+  },
+  "hatarozat-2003-083": {
+    "karakter": 2287,
+    "sha256": "a29525828f51dea25a6eabbfeb46c2f4a818dc78343a27eb3bae0d01a1a93203"
+  },
+  "hatarozat-2003-084": {
+    "karakter": 2032,
+    "sha256": "19e26081f286c6216391a69c73abf7e19264b12343b547dbbd3423ad27315c4b"
+  },
+  "hatarozat-2003-085": {
+    "karakter": 1948,
+    "sha256": "9a30a2292dc76c71b9694f00fe446429a8835c4ea4d8ff7fd9ee8adb1a8c1af6"
+  },
+  "hatarozat-2003-086": {
+    "karakter": 2640,
+    "sha256": "c922b108bea692d12f1d14db6a25de0ebca07bbf3bdba183229971b907955dee"
+  },
+  "hatarozat-2003-087": {
+    "karakter": 1542,
+    "sha256": "a24d28a1cca67fb5d80adc6aefa06aa8425bf5211b120142c85ef50e14797a05"
+  },
+  "hatarozat-2003-088": {
+    "karakter": 1403,
+    "sha256": "b59cfd2647ed7958886340dc73723449c53cb37380f9cb4719e70f6c874ec3e1"
+  },
+  "hatarozat-2003-089": {
+    "karakter": 2047,
+    "sha256": "941389629cbac5547479c5abc8009264e65b10b7de8d1e93bd4d24d77bf836c8"
+  },
+  "hatarozat-2003-090": {
+    "karakter": 3021,
+    "sha256": "8740cfc435899efd3796e879927884aeddaa75e4f8e5db5982ac76213a9265ca"
+  },
+  "hatarozat-2003-091": {
+    "karakter": 1962,
+    "sha256": "e9007cfe40d6200fdac21fc4bf4e859e3522869e1731a882ab4696f3b34a7c3b"
+  },
+  "hatarozat-2003-092": {
+    "karakter": 1273,
+    "sha256": "1653fb63748dfa2c0ae7697b262c002588a058a625f8a2cf836efcb0b93a96bd"
+  },
+  "hatarozat-2003-093": {
+    "karakter": 2013,
+    "sha256": "b3bc7eb39acf21c4b83c2911ac255a6ddb10c0505287bd3f28603233f9030ccd"
+  },
+  "hatarozat-2003-094": {
+    "karakter": 0,
+    "sha256": "386f47b56faa7f5b3635c10f3874661b08c9b1208379004e629c9b077114a3c1"
+  },
+  "hatarozat-2003-095": {
+    "karakter": 2151,
+    "sha256": "38cc24ddba4395541c8a3ed51045f588b9707d6eca0493e58a490e5973971a04"
+  },
+  "hatarozat-2003-096": {
+    "karakter": 1557,
+    "sha256": "cb5008f80c99b8c789bd533ad2b2febd2bf4be2f452436797730dc5c6ddee3cd"
+  },
+  "hatarozat-2003-097": {
+    "karakter": 1955,
+    "sha256": "342c571f63a38e2c220d5a77c3c28eddbbf447829bc4f101436acb70b9de3db4"
+  },
+  "hatarozat-2003-098": {
+    "karakter": 3338,
+    "sha256": "0a41cd58393924c4e02c39a7d765343d9d64b54376a246c30a321fbfc4c2a655"
+  },
+  "hatarozat-2003-099": {
+    "karakter": 0,
+    "sha256": "1a1d26eba340e125321dea6f46c25d54313ab757ba306edc92f8ec758901dc3d"
+  },
+  "hatarozat-2003-100": {
+    "karakter": 2511,
+    "sha256": "1f265ff2933c5eb90ac6e0eb11dcca5c831b4e7ff0c5d3cba26b5f4ed2ca9bb3"
+  },
+  "hatarozat-2003-101": {
+    "karakter": 2298,
+    "sha256": "e59d8afcb6f5868aa8f608d3ec5d8dde2bb11cf1149d7cf09910729716f7691f"
+  },
+  "hatarozat-2003-102": {
+    "karakter": 0,
+    "sha256": "17d749d7428e8bb0651f97c768c67bbdf4d205aa6e1334a8d8c1cfa83a41abaf"
+  },
+  "hatarozat-2003-103": {
+    "karakter": 2732,
+    "sha256": "b30d72008dcb776ad53e1d8796f654960ae91686a0371c23f23675bca0eaff02"
+  },
+  "hatarozat-2003-104": {
+    "karakter": 3661,
+    "sha256": "858bc75cca1687dae83454c67f576d9c1b71225047da18bcde5dd87a2e45ec80"
+  },
+  "hatarozat-2003-105": {
+    "karakter": 2401,
+    "sha256": "753f55c1f1bfabace2fbdf30f29abbb35ad4a1797242e4e63b14ab9927658782"
+  },
+  "hatarozat-2003-106": {
+    "karakter": 1950,
+    "sha256": "2bb773e0ae398ce1a87028cb1e0751f02aa75ac512470e2eaa42963fdb622047"
+  },
+  "hatarozat-2003-107": {
+    "karakter": 1646,
+    "sha256": "de7a590aa99a2006d30d8d68b22e78f740127010c36ef3f3afac8bbb468179cc"
+  },
+  "hatarozat-2003-108": {
+    "karakter": 2251,
+    "sha256": "bfcb6987335b25aff8ad1312badffcf8fdbf084d61431c19e24fcb51ba7ca8fe"
+  },
+  "hatarozat-2003-109": {
+    "karakter": 1973,
+    "sha256": "95ad5470e01553d25cac90b41f031f0646ee61e6992c9bccce24b7c43f4ef9a2"
+  },
+  "hatarozat-2003-110": {
+    "karakter": 2060,
+    "sha256": "42b533814783f2f2f73832afe4353aa808bdf1bf1d639c8928ec097c70579168"
+  },
+  "hatarozat-2003-111": {
+    "karakter": 0,
+    "sha256": "8917fbd9cc3768ac79bda604841506dd58e8b60bf92ab618aa8e6981da199bbe"
+  },
+  "hatarozat-2003-112": {
+    "karakter": 3802,
+    "sha256": "8b152a09010227238d448eaafb2181469926d289338b200ceee150442bc88df1"
+  },
+  "hatarozat-2003-113": {
+    "karakter": 2625,
+    "sha256": "dd6cf20c7b5e3d81a65b8a578f694a181101f8a62be7c3715ab399339da474cf"
+  },
+  "hatarozat-2003-114": {
+    "karakter": 2220,
+    "sha256": "82260c5a996d26747f6681682bdb490de2343a9a98f101ef5cd33808e441a2b1"
+  },
+  "hatarozat-2003-115": {
+    "karakter": 0,
+    "sha256": "c5096bf1006a3e0d307f2d3d209a36712b530f0d9d9aee1f10c6681e3fe1be55"
+  },
+  "hatarozat-2003-116": {
+    "karakter": 4373,
+    "sha256": "a288078c850fbba965be83c2b76358e15d11b80f23bcda650dc6a93dafb1c926"
+  },
+  "hatarozat-2003-117": {
+    "karakter": 0,
+    "sha256": "9c435d8276dbcffbd90339d28a9cf2d30c553952b449c5dd2ea3c2156af3db01"
+  },
+  "hatarozat-2003-118": {
+    "karakter": 3720,
+    "sha256": "134af1a5111e76400675ecd8ea3e5e0c8a7ed45dcf2aea72226f2fd49fc45b58"
+  },
+  "hatarozat-2003-119": {
+    "karakter": 2845,
+    "sha256": "33977b1e4a9e0bcc8422994902f7245574d6cdc715b2715aee11535dcc200d09"
+  },
+  "hatarozat-2003-120": {
+    "karakter": 7365,
+    "sha256": "1a769b9b354692bb72c77e8ddb90ca3214deb02f6e8034efcaa7ee239e7881c5"
+  },
   "hatarozat-2004-001": {
     "karakter": 3058,
     "sha256": "321d71ab33c80eb7eb8ecff90b56ee11a6d4117014669edbd4eefc55ae820dd3"
@@ -3737,6 +4213,1130 @@
   "hatarozat-2004-124": {
     "karakter": 0,
     "sha256": "bd651cf9be6c811e34f10622783ac01c231f37e5a3674581c9fffd0b66c4d3fc"
+  },
+  "hatarozat-2004-125": {
+    "karakter": 0,
+    "sha256": "303ef6188a1fe8095c7e68789e24c25d7f4b3930685811af65ff4e461342b55c"
+  },
+  "hatarozat-2004-126": {
+    "karakter": 0,
+    "sha256": "478379cab997b024681b48b0498c29e0a212b3889cf8d7a37d419fcf596c5a02"
+  },
+  "hatarozat-2004-127": {
+    "karakter": 0,
+    "sha256": "34c11d6810fe928e121e68cd40857de8c26a680d3f2ab7bfbe9b5a2d8965ce39"
+  },
+  "hatarozat-2004-128": {
+    "karakter": 0,
+    "sha256": "f74683d33c621188a444da5c34e189eee4aeabd7d8ad7d4dfeba28070bff1d9f"
+  },
+  "hatarozat-2004-129": {
+    "karakter": 0,
+    "sha256": "bd74a817e17e242fb236633411df0adfab86a98461f812a133f17751d93d82df"
+  },
+  "hatarozat-2004-130": {
+    "karakter": 2690,
+    "sha256": "44565825a46b1a3cd197b04aedafbe0e50926dbc35b1c9c43fa59db6f2fe12b7"
+  },
+  "hatarozat-2004-131": {
+    "karakter": 2229,
+    "sha256": "510fa449bc567629047de511b6b076876c0ef6927c723fc0f2585b6b0a9c95c7"
+  },
+  "hatarozat-2004-132": {
+    "karakter": 1118,
+    "sha256": "85e394c40b3fd71aaaa888ee557f52886915a8f13ae70fceebd9d1dc18211c00"
+  },
+  "hatarozat-2004-133": {
+    "karakter": 1857,
+    "sha256": "5cbd0e75dc5c047320170b4ebf7c277617c1ca7a03436fd1e7e3ee0c0318e7f1"
+  },
+  "hatarozat-2004-134": {
+    "karakter": 1259,
+    "sha256": "283d1abb17c0bba6f911a43ef1caaf4befcfa867f7c7d6fe176f1bbedf6a9111"
+  },
+  "hatarozat-2004-135": {
+    "karakter": 2006,
+    "sha256": "79036f6586ed57e4a2fbcf5e066ef3ad7d0fd8cb3a813f4bd7d439c0eb1ab1fe"
+  },
+  "hatarozat-2004-136": {
+    "karakter": 1815,
+    "sha256": "e304db27a575a1e2dbae04c64b51ae7d664f2b3514ea1b8002a463ff193f54b2"
+  },
+  "hatarozat-2004-137": {
+    "karakter": 2176,
+    "sha256": "919f52a2604e9fe5f73f298ec5b527561350f7db891ab35c3eeedf68cb06a631"
+  },
+  "hatarozat-2004-138": {
+    "karakter": 2080,
+    "sha256": "72e54b5f1fc50eb4f853ff07c266b3ffafcf87b59790a398a69a6b7427eca923"
+  },
+  "hatarozat-2004-139": {
+    "karakter": 2538,
+    "sha256": "9e66319b450158983485ca20e106309cc7e3881fe7af0c6db19c2da389e767c0"
+  },
+  "hatarozat-2004-140": {
+    "karakter": 1351,
+    "sha256": "2b0a7919f35389666e8fe2e66a6973a3b521dfadcfce170e537548770f8b0d97"
+  },
+  "hatarozat-2004-141": {
+    "karakter": 1028,
+    "sha256": "2fdc0af19e5ed0649b04cb2737dc4f7e3fcecf790dff96c989acb7c6809bacf3"
+  },
+  "hatarozat-2004-142": {
+    "karakter": 1057,
+    "sha256": "d2316762704fccde97084962d1b505bdf4de9ccc7c520543dc1ce0c8ef11b976"
+  },
+  "hatarozat-2004-143": {
+    "karakter": 1643,
+    "sha256": "5900176383a216b6e54198e6c1846bb13f79a4dcb13452a5f99253253ecb3689"
+  },
+  "hatarozat-2004-144": {
+    "karakter": 1073,
+    "sha256": "5345c1790a89fc4aa1d4069cf045dca8816333cf164cebfc46cdf892343b3239"
+  },
+  "hatarozat-2004-145": {
+    "karakter": 1587,
+    "sha256": "a12e72e49a7b0ba0c1a7ce13ff1fdf5ac937327d8c1d63f8465ad15e5b290f4b"
+  },
+  "hatarozat-2004-146": {
+    "karakter": 1928,
+    "sha256": "13892cc93d4c4dc0a98c72878f1189e2257c9b31c0e882de08fcd3f992cc6822"
+  },
+  "hatarozat-2004-147": {
+    "karakter": 1598,
+    "sha256": "cbb84fd25fda52d3281c8361168a92cdfb525d13c7255d3aea183f75369bfa4b"
+  },
+  "hatarozat-2004-148": {
+    "karakter": 1812,
+    "sha256": "6060a4a5c62c7cdd3943538e28645dd4a89b670ac9e46cda306d18a5e9f769e6"
+  },
+  "hatarozat-2004-149": {
+    "karakter": 1214,
+    "sha256": "e1fb3b605885f0155045f6f9eeb3ed4d88c545d467ec270bdcc561385a6067b3"
+  },
+  "hatarozat-2004-150": {
+    "karakter": 1245,
+    "sha256": "96540102ac393ba75874611791e67dff142b97ee43756cd94fd02cdb775ba72e"
+  },
+  "hatarozat-2004-151": {
+    "karakter": 1637,
+    "sha256": "3558641a20c2069fddd727270aff44601b6f876b155215ae4c4d9b59cbd03a7b"
+  },
+  "hatarozat-2004-152": {
+    "karakter": 1053,
+    "sha256": "558abf0767310b809ce8753eab91a490ad99265c30ad3c64a015203da1e32bc7"
+  },
+  "hatarozat-2004-153": {
+    "karakter": 4402,
+    "sha256": "d34d6ef4f7406df635970223be5f51f6559918080e82f08e461c0e9abf61bec3"
+  },
+  "hatarozat-2004-154": {
+    "karakter": 1344,
+    "sha256": "2f8f0c5e3d9d59c4a41494151211026deca2e51bbedbdd264af6b01ef12ad0e0"
+  },
+  "hatarozat-2004-155": {
+    "karakter": 2053,
+    "sha256": "ee58d5ad70e8b8de83b645af47ca1d3174dffc0310bacd88fec4324de866aff0"
+  },
+  "hatarozat-2004-156": {
+    "karakter": 1945,
+    "sha256": "a839b0248364cb07a051ed11e4713f92c5c6dc169b0213e942acfeff05f5a771"
+  },
+  "hatarozat-2004-157": {
+    "karakter": 919,
+    "sha256": "73387f88fb64de3aa22ff9ad1f6d2ea6de7d0ee9049e00d33a2ca6abfc70beef"
+  },
+  "hatarozat-2004-158": {
+    "karakter": 1897,
+    "sha256": "3e3527ec5ceb38743ea4771e94ee98272654f49ce385aa253f59eea4146d99b6"
+  },
+  "hatarozat-2004-159": {
+    "karakter": 2003,
+    "sha256": "3819e5d467ee909871ddd8dec65775012a968efc8ab55404b04ff15523a89c9a"
+  },
+  "hatarozat-2004-160": {
+    "karakter": 2376,
+    "sha256": "84e193f120e19518b6f99ffa3cf3fb60deab8981a9bd2bebd2270ef379e5107b"
+  },
+  "hatarozat-2004-161": {
+    "karakter": 2368,
+    "sha256": "26639fc850204ba7e07664b835283204b698a7bc6359f84da031364859bebca3"
+  },
+  "hatarozat-2004-162": {
+    "karakter": 2352,
+    "sha256": "43d884a5bd6f6b060d5af8f2756ea6681f576bf5d21f97d757fe2bec6a4f29a9"
+  },
+  "hatarozat-2004-163": {
+    "karakter": 2355,
+    "sha256": "d3e80047962f7eaf9fe24eab43788dc20df79afcb1fcae0b4f6f6ab71b0bb7da"
+  },
+  "hatarozat-2004-164": {
+    "karakter": 2429,
+    "sha256": "027b0aa58f363c5f207090a85c43d459b645e8ab93348445d1588a1a7b15345a"
+  },
+  "hatarozat-2004-165": {
+    "karakter": 2340,
+    "sha256": "6af06f5caa775a386c39c74a403f59b8f69aec752993a49ed3f8ebbb7d4373a7"
+  },
+  "hatarozat-2004-166": {
+    "karakter": 2408,
+    "sha256": "bda8b5e18a0c4b7313246842016e3bdf728a32566bf875e46e8b6bc8d9b4a694"
+  },
+  "hatarozat-2004-167": {
+    "karakter": 2400,
+    "sha256": "e199ff4211b4df511e248ad22c48497e167071a74e950cbb82c9e4bd837a88dc"
+  },
+  "hatarozat-2004-168": {
+    "karakter": 2449,
+    "sha256": "3c1f58f471f022fea1171f9c34d15168663f70915ae7232bb541628870fe5cef"
+  },
+  "hatarozat-2004-169": {
+    "karakter": 2499,
+    "sha256": "a652dbd939e997a4ba5228b6847a827c0062ae3e0c5c08fbddf5bb6038745ca8"
+  },
+  "hatarozat-2004-170": {
+    "karakter": 2499,
+    "sha256": "390c85ef26bf65f763f5a76998ee505874350f030de99f00154d96a2add14cdf"
+  },
+  "hatarozat-2004-171": {
+    "karakter": 1519,
+    "sha256": "24ff2be5d3fe27d641de8367279ed37b6aa9bebdf37b9a3f9a977ce82d73011b"
+  },
+  "hatarozat-2004-172": {
+    "karakter": 950,
+    "sha256": "0c05e177faee303a45a300383f1c4da2617c17220a0052450a07e4a1b277ef7f"
+  },
+  "hatarozat-2004-173": {
+    "karakter": 1420,
+    "sha256": "37f9424231b0c8a9881f7b834024d934d7a5b7a100192433a170ac90d9923542"
+  },
+  "hatarozat-2004-174": {
+    "karakter": 1464,
+    "sha256": "290609b44a4481395522e9dbadb4cdd873d73c50288db4dbd2cea4cb1ea2290f"
+  },
+  "hatarozat-2004-175": {
+    "karakter": 1202,
+    "sha256": "b3479229ac818ace16d4302f5745719bf7db1019fb2e8aba5c8912ebab2b2d12"
+  },
+  "hatarozat-2004-176": {
+    "karakter": 1497,
+    "sha256": "30f27abdec99f654e964a647f791194d10f5ecd6ead32921d337fa0fbf1bafec"
+  },
+  "hatarozat-2004-177": {
+    "karakter": 1869,
+    "sha256": "b6b6c8ab058501a9b6f31a20cc4e71ba7706a606bd58005b28f8c992b3afe668"
+  },
+  "hatarozat-2004-178": {
+    "karakter": 1691,
+    "sha256": "16a2cc1b53817dbc5bdbeae0a2ea84e1d2f97e1a1a0b12791a8fc58ac379ef3b"
+  },
+  "hatarozat-2004-179": {
+    "karakter": 1173,
+    "sha256": "fe5c12dc28025e5829ce081c857cbf503cf3958c01cd7e38297c04e06533d2af"
+  },
+  "hatarozat-2004-180": {
+    "karakter": 1018,
+    "sha256": "6abea04db21ee3c539e558cec63143e8678dd9a650fb785e23dd831567ce8ed2"
+  },
+  "hatarozat-2004-181": {
+    "karakter": 2482,
+    "sha256": "98f2c56ed32dc96736ff74741d1a326afb1c02080d24b1912934ace2d218e69d"
+  },
+  "hatarozat-2004-182": {
+    "karakter": 2595,
+    "sha256": "62e41ea4eee5e6eac631a277cc2788481fc0c25b7310641d6388c6cf9ee992b3"
+  },
+  "hatarozat-2004-183": {
+    "karakter": 2513,
+    "sha256": "0114131927330b84df8dab846f80f84383c3b5bf020a3ba5d1af116da2fba541"
+  },
+  "hatarozat-2004-184": {
+    "karakter": 2528,
+    "sha256": "b869727038b4d5b426c7de9b9dfd0d36e2fc8f70c1d87a6613351e71f1c73787"
+  },
+  "hatarozat-2004-185": {
+    "karakter": 2527,
+    "sha256": "24d9a52bd521eb1a7b5f0a22b312123b749d1994c64c08a7881dc5ffa0357117"
+  },
+  "hatarozat-2004-186": {
+    "karakter": 2481,
+    "sha256": "8c6102cf1fb3f26c827d3a8a607898e20a2c57d1a9e275597c429c66500a05ba"
+  },
+  "hatarozat-2004-187": {
+    "karakter": 2502,
+    "sha256": "db4ea15cb44593454da4eeaf9c94ec17caac1823866e49b99f5a8c2574f726ea"
+  },
+  "hatarozat-2004-188": {
+    "karakter": 2506,
+    "sha256": "8bb87b15159fa41757b67159dee4efedcc6f4a1b075a6b4e5eef803500f925b9"
+  },
+  "hatarozat-2004-189": {
+    "karakter": 2526,
+    "sha256": "7b966060074ff43f6a8d7d4a2cdd6c86ec0c994e85c2f6afa998c2d3ae9652fa"
+  },
+  "hatarozat-2004-190": {
+    "karakter": 2478,
+    "sha256": "b146d445df6028a26087309a6fb749480b57b0bcb502935bca5c4efe871c4510"
+  },
+  "hatarozat-2004-191": {
+    "karakter": 2476,
+    "sha256": "24b52903393888d84dbf5d00d420d33c9176b53575a4a215006d4121fe8da166"
+  },
+  "hatarozat-2004-192": {
+    "karakter": 2522,
+    "sha256": "ebc1dfad3b4eacb903431dd313ac3e0b7462bd8eca70fb67c28a01902772a6a7"
+  },
+  "hatarozat-2004-193": {
+    "karakter": 2527,
+    "sha256": "0990b454a364d390065fdccab847996ca824b898891b684d8c4485f6561d6c04"
+  },
+  "hatarozat-2004-194": {
+    "karakter": 2527,
+    "sha256": "050b9aa6cdb6371b86320cf330dbf1ce5c60d9824cce662cd959de8dd47cc2ad"
+  },
+  "hatarozat-2004-195": {
+    "karakter": 2522,
+    "sha256": "6ea4619d6471ca17b3cb156e875416f7e6f14ff7702ea6e33e042d2fb7409ce6"
+  },
+  "hatarozat-2004-196": {
+    "karakter": 2512,
+    "sha256": "e6571f3aadbe3489006bae945e830b38c3671b8259a2a65bd156262ae3c5a678"
+  },
+  "hatarozat-2004-197": {
+    "karakter": 2492,
+    "sha256": "e86329ca98dcadc22ef6dc71986610cd7ca5c9bd6e368108991a0f503304ff54"
+  },
+  "hatarozat-2004-198": {
+    "karakter": 2492,
+    "sha256": "27cc36e34ae71414f7ba4ebf036ba4d9dd4671c9b42520082318840a86fa2a21"
+  },
+  "hatarozat-2004-199": {
+    "karakter": 2469,
+    "sha256": "18b5a838ae87c09f48b8bed62045620c4bc418fa847aa3ecc7b30ca914293e75"
+  },
+  "hatarozat-2004-200": {
+    "karakter": 2472,
+    "sha256": "7c46c894197fbcc2e33b0e7bcaa3bfd5dec862c46a3048388c62416a547a861b"
+  },
+  "hatarozat-2004-201": {
+    "karakter": 2539,
+    "sha256": "3bc550f2b74a7597e09e408cd3510e59da1dbff654bcb50a63a57fcbcb8176eb"
+  },
+  "hatarozat-2004-202": {
+    "karakter": 2462,
+    "sha256": "c95dad4c874d92ab885203acb184964a55af7815c7c7bb2d190ce97d226acd77"
+  },
+  "hatarozat-2004-203": {
+    "karakter": 2513,
+    "sha256": "ea2be61868668e7aa22b380fbb2c2aab7d3b975327f2108616e2998d696d2662"
+  },
+  "hatarozat-2004-204": {
+    "karakter": 2539,
+    "sha256": "0cae53344dce66d5e632acc8e1403f535e82c7d3064ce2d157e4317c249fe862"
+  },
+  "hatarozat-2004-205": {
+    "karakter": 2490,
+    "sha256": "11e01593aa9ed8c747cc56ea09d0b1cda47977dcbaa49b3573322c7f778112c4"
+  },
+  "hatarozat-2004-206": {
+    "karakter": 2493,
+    "sha256": "29ccacda958a2234f5116d36ce5acd3a1a6ae90d37033223e9479f4345c360bb"
+  },
+  "hatarozat-2004-207": {
+    "karakter": 2491,
+    "sha256": "7a49b45846bc63d60f4f6777458024798b0af6b4a9d099cddcb9c178508e2197"
+  },
+  "hatarozat-2004-208": {
+    "karakter": 2483,
+    "sha256": "418d88097592db40febe09d27a9ca3919457c67bf80032b79168b5613a8d780e"
+  },
+  "hatarozat-2004-209": {
+    "karakter": 2455,
+    "sha256": "11876c7a881210b100a1ad48a56079b562f57d02142955e1a9bc510798344ac2"
+  },
+  "hatarozat-2004-210": {
+    "karakter": 2566,
+    "sha256": "b04c13aa05f23aa87001536eab3b57b5736fd09f544d27a4a733f81cbf984718"
+  },
+  "hatarozat-2004-211": {
+    "karakter": 2532,
+    "sha256": "43d516f580bf607a79a6c84db9bafb8fa88fa413b4856ba47260a9307f9adb3b"
+  },
+  "hatarozat-2004-212": {
+    "karakter": 2535,
+    "sha256": "ab574cceac76e21212d5982bd2bb6f0850f8eab6fe82d0043b1f579cc3fd8e62"
+  },
+  "hatarozat-2004-213": {
+    "karakter": 2494,
+    "sha256": "398645c2456ea0b4b40878cbf8d09be2c0372b965b8141c072423744eb1340a8"
+  },
+  "hatarozat-2004-214": {
+    "karakter": 2518,
+    "sha256": "dc636803dfcb07bc314b0fef9f926f43a39709a5a36fedcdc964ac9e8db6ba3c"
+  },
+  "hatarozat-2004-215": {
+    "karakter": 2518,
+    "sha256": "b5d36cc6b93751aec63afef8f05efce465b15a50f9f66cbca279c2ef21a2c05b"
+  },
+  "hatarozat-2004-216": {
+    "karakter": 2519,
+    "sha256": "1595f6fa9c163c82cd03221a5a2d7d32f03e291918851a8a66591273c7dcf78a"
+  },
+  "hatarozat-2004-217": {
+    "karakter": 2521,
+    "sha256": "41328cd9f17c0271a1d92613bd59910d24b2099d76c62a132a3bafa288759e6d"
+  },
+  "hatarozat-2004-218": {
+    "karakter": 2519,
+    "sha256": "2c2efa44596e834edcdbd41fe5dec25b540004e95e15323179f7951f944303ca"
+  },
+  "hatarozat-2004-219": {
+    "karakter": 2519,
+    "sha256": "0c439a90aef4bab0e9fb760aa2327bddf7a8687f04760597692858cbbab81444"
+  },
+  "hatarozat-2004-220": {
+    "karakter": 2518,
+    "sha256": "6e447b2b72f599b9712771035773c5888e2e20d3d2a550e21b7e3c93e245faf9"
+  },
+  "hatarozat-2004-221": {
+    "karakter": 2518,
+    "sha256": "f60b119fad3f7b3814ed67161e36e6384b83506cbb3b98e569f2014cc946fa6e"
+  },
+  "hatarozat-2004-222": {
+    "karakter": 2518,
+    "sha256": "88135f90c01ec369968d78e97ef1baf7bd33a10518a10a3f9f2940de3b7fb15e"
+  },
+  "hatarozat-2004-223": {
+    "karakter": 2517,
+    "sha256": "c06f6e537d53cdec06bb5ffbb17f87a9538b71e35a1827b15b27b7247586e1bd"
+  },
+  "hatarozat-2004-224": {
+    "karakter": 2518,
+    "sha256": "8a594be22e7b8b7bb28acfb7acb1e7ed036df3eb8f6ae97a120ae720e1ea92c5"
+  },
+  "hatarozat-2004-225": {
+    "karakter": 2503,
+    "sha256": "e826b0d03f7e36c1d334e9a8a6e01598daaf0e5c4750965ebf1508b5759a4661"
+  },
+  "hatarozat-2004-226": {
+    "karakter": 2518,
+    "sha256": "7ecfdfb8a3470953e4a56e799ba147edf336be735cd711639a51bf9e7dec821e"
+  },
+  "hatarozat-2004-227": {
+    "karakter": 2518,
+    "sha256": "0476ac8bf0746015dec08fba9c4f3160b0a1d8c8e86a1769403ff55b9d8a1ded"
+  },
+  "hatarozat-2004-228": {
+    "karakter": 2519,
+    "sha256": "18652768cd1605cca9e49d53e4e113299da9ab0a378b4960459b5924557209b3"
+  },
+  "hatarozat-2004-229": {
+    "karakter": 2516,
+    "sha256": "d07c914f1e375f75f54e3dae1d57340335c1520ef96813d49105719bbc2c8d2c"
+  },
+  "hatarozat-2004-230": {
+    "karakter": 2519,
+    "sha256": "c64452bb46a01eaca69162b07ef5f021c46a777f1ab74d19fac6d0de3d0aaa23"
+  },
+  "hatarozat-2004-231": {
+    "karakter": 2519,
+    "sha256": "4eea2423e9db78770a3aad24c7b1ebf209d7e56410610279d74378249694e747"
+  },
+  "hatarozat-2004-232": {
+    "karakter": 2515,
+    "sha256": "3186b66f9a63694ad21dc815dc38fec5df70aab742199fd710a20309e8376a08"
+  },
+  "hatarozat-2004-233": {
+    "karakter": 2517,
+    "sha256": "5f638d40a0a2499b2db88fd6d135464a74619cae7ca942570c5d8e7e6fd9deb4"
+  },
+  "hatarozat-2004-234": {
+    "karakter": 2514,
+    "sha256": "7df36dda254b8c148d28bae3a75da09ff0ce42b46d6f4f88c73ef2d72d32dc5b"
+  },
+  "hatarozat-2004-235": {
+    "karakter": 2517,
+    "sha256": "db4d1deed7f2e25ca37bce2a715a3b68e5b34b314cf8326a7f4f6aec925bc52a"
+  },
+  "hatarozat-2004-236": {
+    "karakter": 2517,
+    "sha256": "92d021886f28f43f67671615544cafb3da58af9d35ea0a82fe0a3a66d4c1a07b"
+  },
+  "hatarozat-2004-237": {
+    "karakter": 2517,
+    "sha256": "b8b8cbc93b615261994b01efb5e362a33504c768f93505283e1fb3f2e0382ee5"
+  },
+  "hatarozat-2004-238": {
+    "karakter": 2517,
+    "sha256": "cf078dc5d096cd933c140db11884d190a23298f2a69bab0a5676213aadd25448"
+  },
+  "hatarozat-2004-239": {
+    "karakter": 2517,
+    "sha256": "675966540bc9a48433d42f6f2a47aea2526d9e40089e275f1c28ca2be169b0d2"
+  },
+  "hatarozat-2004-240": {
+    "karakter": 2517,
+    "sha256": "91db97a26719d7bd41090c53e88e1d212d8c390badcc94adaa1a4d31b363aba9"
+  },
+  "hatarozat-2004-241": {
+    "karakter": 2517,
+    "sha256": "1e8f50aaac4229300ee4efc606752f4d0e061c67b09d69ff85908def6b4e9184"
+  },
+  "hatarozat-2004-242": {
+    "karakter": 2514,
+    "sha256": "a0977c13edcb4c644451e8fcc0e81f5a88222748574f47fb75259fe63aad2220"
+  },
+  "hatarozat-2004-243": {
+    "karakter": 2513,
+    "sha256": "1797659a40fb53e0422590368893f03de9e922c2b8c09dd3f235fd0f6d2ea538"
+  },
+  "hatarozat-2004-244": {
+    "karakter": 2513,
+    "sha256": "e8fdec5d0226919463980d16586bb2098b1790a78cb623c6a6839ef27da5c1a6"
+  },
+  "hatarozat-2004-245": {
+    "karakter": 2514,
+    "sha256": "ee15f361641d2368fbd3a326806532db4d59a493493fe15a5a33502355756b4f"
+  },
+  "hatarozat-2004-246": {
+    "karakter": 2515,
+    "sha256": "034626121e7c694e7e600e5f2731f9873fe7046ecddade8afb233c6d0d77633a"
+  },
+  "hatarozat-2004-247": {
+    "karakter": 2513,
+    "sha256": "5b334c601f6a813a72ca086d3fdd87bc1419126e426928e3b6351ebb97608e6c"
+  },
+  "hatarozat-2004-248": {
+    "karakter": 2513,
+    "sha256": "ecb88ea5bef7ba89b66548e3b54cb88705f81202778aacb75a6463aad509a34f"
+  },
+  "hatarozat-2004-249": {
+    "karakter": 2513,
+    "sha256": "6794db7d0694ceff1881104e9ef3fcbdc3f86d2a0c50fb09b0a44608d04b6369"
+  },
+  "hatarozat-2004-250": {
+    "karakter": 2513,
+    "sha256": "474cfd56577cb1a391e0327dfa815391e562ad6bfa3019ce53d8c4e0fb6157da"
+  },
+  "hatarozat-2004-251": {
+    "karakter": 2512,
+    "sha256": "fdb733594411f603d80db5fa75d6ea45ed8f40398588df6aeaefead9be7741f5"
+  },
+  "hatarozat-2004-252": {
+    "karakter": 2519,
+    "sha256": "e60bea62ba2de28af524a879929e1fd4daf0c8757f14128c69a27d81454cd06e"
+  },
+  "hatarozat-2004-253": {
+    "karakter": 2518,
+    "sha256": "f5a29afb6257481c389f00aa376a8b74fbd7ca5d483fdb972ecf6a937a452f5c"
+  },
+  "hatarozat-2004-254": {
+    "karakter": 2534,
+    "sha256": "3e1f06ad7a2f7a145e1dedd7900537766aa4d54e15693faf0603733a0cc9bfb4"
+  },
+  "hatarozat-2004-255": {
+    "karakter": 2518,
+    "sha256": "783ad4c904517bb6c9ae7426375c8ad2253402676956f0999ca13559bc63d98c"
+  },
+  "hatarozat-2004-256": {
+    "karakter": 2518,
+    "sha256": "1a4cf158aeff8754eb8fd916cbcdda3c95aa26faeda7aa89ad720618e81a0cb3"
+  },
+  "hatarozat-2004-257": {
+    "karakter": 2518,
+    "sha256": "d631e0cb4ed6c6c7760b86b4fe388c5b50e92fd04f78e51ade996c1db8a387c2"
+  },
+  "hatarozat-2004-258": {
+    "karakter": 2512,
+    "sha256": "84d53bab2d298fa1e0835dba649229a76c54e4e025a1559ed18b6ae1c7c752ae"
+  },
+  "hatarozat-2004-259": {
+    "karakter": 4302,
+    "sha256": "4fb9164f92e7b1349d8f11efb10230ae6839b77f87b24e1df929579d3efea4f5"
+  },
+  "hatarozat-2004-260": {
+    "karakter": 0,
+    "sha256": "eba0c09095ceb72db03f5c2541b0a2affe9a0f39a63aab8fb01d5c6258d37bcf"
+  },
+  "hatarozat-2004-261": {
+    "karakter": 0,
+    "sha256": "e9c6d9212bbdc74b84ee17f1c2aa5ed088bd49781ad631ed491ca792f582b90f"
+  },
+  "hatarozat-2004-262": {
+    "karakter": 0,
+    "sha256": "36b11f8276d636d94fa0ae17c45c5cd042ffd8807d3dba6db64f4e240ab4eda4"
+  },
+  "hatarozat-2004-263": {
+    "karakter": 2266,
+    "sha256": "3c76d1c26f3053cf7bec5bc3294c79892dd7af27481489f757ca0688336b01a3"
+  },
+  "hatarozat-2004-264": {
+    "karakter": 2535,
+    "sha256": "901919334bef135abf59d9495b65cccfa68ff551970db81d38b14a801087d8d6"
+  },
+  "hatarozat-2004-265": {
+    "karakter": 0,
+    "sha256": "fe6d32f017d327ced4b2d495278043f6ff71c89ecf4b132af8787294b956e4cf"
+  },
+  "hatarozat-2004-266": {
+    "karakter": 0,
+    "sha256": "98b2db667430f8d03bf680f637be57ab326883a4027010727a1877365591d141"
+  },
+  "hatarozat-2004-267": {
+    "karakter": 0,
+    "sha256": "aca830b20b86384f495fe9adcbec23fd9641f85accc23694167741f929251e79"
+  },
+  "hatarozat-2004-268": {
+    "karakter": 0,
+    "sha256": "0b10f7d4b6027beb3b36c6e29128560de7b5c96fab11b0b20b8f8cd36dfce6dc"
+  },
+  "hatarozat-2004-269": {
+    "karakter": 0,
+    "sha256": "ddf94b8e61cf1cd5d5f262ea9e40a3c529391051fc306203095ce709b7ffd445"
+  },
+  "hatarozat-2004-270": {
+    "karakter": 0,
+    "sha256": "ddd0d1824c6ec5bc63dfea01519e2b80b86bbcb91552f96ccefbb34390305129"
+  },
+  "hatarozat-2004-271": {
+    "karakter": 0,
+    "sha256": "891785add97e13b76cd62b1c5b2451aaa4dc6c71cd0b8b8f419a7e9e10ea00e3"
+  },
+  "hatarozat-2004-272": {
+    "karakter": 2712,
+    "sha256": "0c6e4e805f0204d6c2b89ee35dc2f1f4d8a052df6db050eb1f661f1a094103ea"
+  },
+  "hatarozat-2004-273": {
+    "karakter": 1256,
+    "sha256": "7abdbcbc7add8e5cc796a60c42b0ef7605779728d8c07241c96879ed12394e8b"
+  },
+  "hatarozat-2004-274": {
+    "karakter": 1302,
+    "sha256": "bfe2faff72e7b3793ffd32c10687e5831325590011589d5f7d0067d35c54020d"
+  },
+  "hatarozat-2004-275": {
+    "karakter": 1275,
+    "sha256": "33513e36caf11c180e59c1208ecc528195b86a16cec840f51e733d24cf68b073"
+  },
+  "hatarozat-2004-276": {
+    "karakter": 1566,
+    "sha256": "947b1860c7f562af4de45ce3455eaafb208fbc687675cdf92e5ce1883908609f"
+  },
+  "hatarozat-2004-277": {
+    "karakter": 1389,
+    "sha256": "fe7fe3d0d113f8582c274dd9465c2d4d6a21dc333bcb3b33639a9a5c59f45c84"
+  },
+  "hatarozat-2004-278": {
+    "karakter": 1962,
+    "sha256": "9ae6ff0ac716a6096108afdecc056639a9bfe36b1d8eaf9c589fb4925bbf6e63"
+  },
+  "hatarozat-2004-279": {
+    "karakter": 1477,
+    "sha256": "b20655db24095c01610c18bcf76801e6ecaf4e761763db43572b033d97f586b3"
+  },
+  "hatarozat-2004-280": {
+    "karakter": 1488,
+    "sha256": "81b768f8dc568a7b3cbf661e20c8237e19b44000a52dca08564d5243d0b3f91b"
+  },
+  "hatarozat-2004-281": {
+    "karakter": 1640,
+    "sha256": "ec6af7ccb5e6a172f6fa38b8719c5b002296b5d1948491cbe28514a936a57cd9"
+  },
+  "hatarozat-2004-282": {
+    "karakter": 1486,
+    "sha256": "d55e12e6a528e3cb7cd5407c1b192a4b36fc4633afd4414c359032dd9e0e4ada"
+  },
+  "hatarozat-2004-283": {
+    "karakter": 1580,
+    "sha256": "cc8ffa64f10a9ad8816cac5bd7a5716b5e650151fd918189ef514f8e2a417d8a"
+  },
+  "hatarozat-2004-284": {
+    "karakter": 1517,
+    "sha256": "5c8ec55e0c17a90ab7ba523572a1102961dd3e33b2f09700d8d2a432b19ab56c"
+  },
+  "hatarozat-2004-285": {
+    "karakter": 1516,
+    "sha256": "8289a4d418eac60764b0bf5cca4200eeeeae6a112cd7c65c90317ce0d66ca302"
+  },
+  "hatarozat-2004-286": {
+    "karakter": 1176,
+    "sha256": "62b334552f3dc8a84fe4f4e9cee8099aa9b759b1335f5ae7ec8417e5595895fc"
+  },
+  "hatarozat-2004-287": {
+    "karakter": 873,
+    "sha256": "92107ec71ff946dd68b0fde2d69de635b33b5b1317715cbf35ec4ca8ff27ffda"
+  },
+  "hatarozat-2004-288": {
+    "karakter": 1517,
+    "sha256": "69f1ea6714ad9a46dc42254de76e81c1225871fe7c1ee3e2f0cab7d84df98721"
+  },
+  "hatarozat-2004-289": {
+    "karakter": 0,
+    "sha256": "98e964b0dd8e7c270ac5a05e31d8dcd0960bf60680ff94a5f64cd9ade535022f"
+  },
+  "hatarozat-2004-290": {
+    "karakter": 1028,
+    "sha256": "580ac9987eaeb684fec11f59998c77c2358731d74286523afa73c9ab5072c7a0"
+  },
+  "hatarozat-2004-291": {
+    "karakter": 953,
+    "sha256": "46945f4d4297e57e1bdf3cf20e290c7af8f03cf51cf075d790d3d0f708b701bd"
+  },
+  "hatarozat-2004-292": {
+    "karakter": 0,
+    "sha256": "3c4af5b1e6f5fe3004d80f52697b013c168bfdd927f59a9fe45373c29f6b57e0"
+  },
+  "hatarozat-2004-293": {
+    "karakter": 1535,
+    "sha256": "394a2b612df08c1438790cfd9a21b24beed291bac97842a436402579ef7c84ef"
+  },
+  "hatarozat-2004-294": {
+    "karakter": 1991,
+    "sha256": "b7ee55eb74b9d0c308006cb5d7ea65b36f8e5d7fc764659bfca999387b99dc3f"
+  },
+  "hatarozat-2004-295": {
+    "karakter": 850,
+    "sha256": "a4d8c3ee7cea8865cc312a1a332d3f08bdae4ec7095c07f2c73c450393d5dd7b"
+  },
+  "hatarozat-2004-296": {
+    "karakter": 2451,
+    "sha256": "2fa29c8d4e1ebb8742b11628219420112dd075e9062ec3ef47f57aa1092d1787"
+  },
+  "hatarozat-2004-297": {
+    "karakter": 2068,
+    "sha256": "db9ccc988d4f79e0a29f32917ca02694f188d7e405bd0e1d022e62c887c4b64f"
+  },
+  "hatarozat-2004-298": {
+    "karakter": 1549,
+    "sha256": "1132506c8c58daa7178b3e2b645b55ed5c580b1f248d9a0e4243b00839c54e44"
+  },
+  "hatarozat-2004-299": {
+    "karakter": 1659,
+    "sha256": "339d2af9ae6e066211cc6b59199adafca77e2629e1bc16f4a4738ed44266a086"
+  },
+  "hatarozat-2004-300": {
+    "karakter": 1617,
+    "sha256": "68956a0b8faf1e92dbc1a98ddb3d1aa7cbd5bb1620350f21c9ddeec177d0e123"
+  },
+  "hatarozat-2004-301": {
+    "karakter": 1126,
+    "sha256": "2d98516d4f38eed96942a9bdc1f7bdf0af68c678c40e3bb940bbef364079f0a4"
+  },
+  "hatarozat-2004-302": {
+    "karakter": 1540,
+    "sha256": "156a66f8409d39fff5daf98e7ed19b774f65de50e58c1bb05b54cf2f4958faae"
+  },
+  "hatarozat-2004-303": {
+    "karakter": 2547,
+    "sha256": "d2f94688dff09b9ec37360384eb1e9faf68643f3605af85593bf53681eb7e5d1"
+  },
+  "hatarozat-2004-304": {
+    "karakter": 1278,
+    "sha256": "babf885db2f8214cb6020823f1955d8a3f950cac8f35b06a6d5b25795b5d5042"
+  },
+  "hatarozat-2004-305": {
+    "karakter": 1417,
+    "sha256": "2f60b566bb30c26e56b6dc2593344ea8b69c8adb614f15fc1f55c09475633b52"
+  },
+  "hatarozat-2004-306": {
+    "karakter": 1769,
+    "sha256": "b2dc46f31a302acd144e7402deacecdbae150881eced75bba0b11ab62195929c"
+  },
+  "hatarozat-2004-307": {
+    "karakter": 1574,
+    "sha256": "ef8beb3385585552426f4aa6f450c4c1391bd21e2aafb5f5c9ff6d9d54005379"
+  },
+  "hatarozat-2004-308": {
+    "karakter": 2431,
+    "sha256": "55559ee62e2226eca52118ec028eed85f2ed20a1bab44b2ac73e014ce6b9d95e"
+  },
+  "hatarozat-2004-310": {
+    "karakter": 1223,
+    "sha256": "1ee404e5321afa54e3496ddd6be9eeb549d310548c410f51a05d854dce991004"
+  },
+  "hatarozat-2004-311": {
+    "karakter": 4407,
+    "sha256": "35960abf239ac2e69b75268136faa2eacb7adc43ba0ef5391dc23f9a31e616ac"
+  },
+  "hatarozat-2004-312": {
+    "karakter": 1995,
+    "sha256": "9fc32f30361fcdebf9c0632ee7a74fb526602d51b7ccae3df80269ea03f72f95"
+  },
+  "hatarozat-2004-313": {
+    "karakter": 2359,
+    "sha256": "0338c01a9cf439f03007af022fa00760dd3ff78d149b5556b5605f35cbae1567"
+  },
+  "hatarozat-2004-314": {
+    "karakter": 1315,
+    "sha256": "6119a4079f2b61133ee76c5ee5c5592a9693661f8b86304876d19ee57080a48a"
+  },
+  "hatarozat-2004-315": {
+    "karakter": 1772,
+    "sha256": "d2ea4d248cd9f896183f4b459ad75622a5987c1e9a9e11692848bd67fd4c0ce4"
+  },
+  "hatarozat-2004-316": {
+    "karakter": 1818,
+    "sha256": "bfcf20ceec7c70eef4cbf9c5fad0cbd23436a53f1d0f96df44075eefccdad0aa"
+  },
+  "hatarozat-2004-317": {
+    "karakter": 1844,
+    "sha256": "3f6e0da5a86365b8ec0338540b419dcb45fcc800e066307e143c2b82e7863432"
+  },
+  "hatarozat-2004-318": {
+    "karakter": 1760,
+    "sha256": "33fed5792d6f61b905548a353ccc874b650269932e389a195d5f0659a5de6976"
+  },
+  "hatarozat-2004-319": {
+    "karakter": 1290,
+    "sha256": "34d22c084cbeb930eccc027eeaa5445a55601f4326bc094c2d9fc78df30bbdaf"
+  },
+  "hatarozat-2004-320": {
+    "karakter": 1544,
+    "sha256": "d07210848acde8756a30f02b49c66095c40a9a33fadd4861c4fb2b2496391d35"
+  },
+  "hatarozat-2004-321": {
+    "karakter": 1413,
+    "sha256": "9573a2d083d0a1da702039ada423aca034d66677ddcf99a68c2c63bb510e8435"
+  },
+  "hatarozat-2004-322": {
+    "karakter": 1419,
+    "sha256": "45f689a9d0ccc50eab10ecebdfe822f0ee608c7cb1b1a218dca60f90541620af"
+  },
+  "hatarozat-2004-323": {
+    "karakter": 1816,
+    "sha256": "7f80f4d7dc148fb8bd25b27267bc8e31b4c688131ce04d01f512030dc2e18923"
+  },
+  "hatarozat-2004-324": {
+    "karakter": 1095,
+    "sha256": "5224fe2ffba0b533f85dc747c55b1411306ad1f7eae7a451586cfd7f5720450a"
+  },
+  "hatarozat-2004-325": {
+    "karakter": 1477,
+    "sha256": "1702a687d314540eae1e67f55f5134e3ce8a8baf8334acdf5a9a8638f05cefea"
+  },
+  "hatarozat-2004-326": {
+    "karakter": 1222,
+    "sha256": "16a4c8237baee0237a311ddee494e3b8e163b9d9f11e5c56bb32981d07835a89"
+  },
+  "hatarozat-2004-327": {
+    "karakter": 2725,
+    "sha256": "afcf93ae621c256c07a8e6538d562ad7a4362c5a750f959309e6c2099a5d9609"
+  },
+  "hatarozat-2004-328": {
+    "karakter": 1338,
+    "sha256": "71b98f741f9bb8ff2ed961bd47e9d139d11179cd127b1737c90e0db26e3ab38b"
+  },
+  "hatarozat-2004-329": {
+    "karakter": 2180,
+    "sha256": "d124c7c0c66c7504c1d7f283d32352cf9da725f9b532454dc99becb11a5499fb"
+  },
+  "hatarozat-2004-330": {
+    "karakter": 0,
+    "sha256": "285e0f28c510ef99fa8a37f69a601cac81e9ea73f667afec150f5bf275512a53"
+  },
+  "hatarozat-2004-331": {
+    "karakter": 1505,
+    "sha256": "182752d6b3d11e5afbc59fe0d0aab433a094f975576dadbe70e74eba3a41e000"
+  },
+  "hatarozat-2004-332": {
+    "karakter": 1196,
+    "sha256": "6a1ec4f61c9eed0ffa186a6fd8869b7dd9245435fe489fa4dd5cfe9308228f2f"
+  },
+  "hatarozat-2004-333": {
+    "karakter": 938,
+    "sha256": "a6777994becc89300e8b29c9c81316e3e4996c0941d06daea2500e1b2b3c4d31"
+  },
+  "hatarozat-2004-334": {
+    "karakter": 0,
+    "sha256": "0d4ab6b234208f7c466346264e00fb0040413485abfbb5e7cc8d4bf4f1acc976"
+  },
+  "hatarozat-2004-335": {
+    "karakter": 1702,
+    "sha256": "0cdb68fbe85228c3318187aa0c6a91427a9117d9ae46567d56f0aade6d88b76b"
+  },
+  "hatarozat-2004-336": {
+    "karakter": 2093,
+    "sha256": "b327c7cf5330e26a7231721520ca3342bfc6ce7840c4604485553ca5d4019b2b"
+  },
+  "hatarozat-2004-337": {
+    "karakter": 1372,
+    "sha256": "2c79b88739df5149c4f4ff2e59378ec783b152abaf1af72d185dd44dc671c287"
+  },
+  "hatarozat-2004-338": {
+    "karakter": 1674,
+    "sha256": "bb92f38d6c38066ac1b3160c1dfb36825822a87d719d8e33ceb02e4016b4fcac"
+  },
+  "hatarozat-2004-339": {
+    "karakter": 1401,
+    "sha256": "9b65ada64e913c77a48104c8f6053eb3efc02ae9f643541db8d05cd35b185561"
+  },
+  "hatarozat-2004-340": {
+    "karakter": 1093,
+    "sha256": "ad1970d3fb8cb23f8c7efdb5be5ded268879c4e65c206bb98613aae9fab0da02"
+  },
+  "hatarozat-2004-341": {
+    "karakter": 929,
+    "sha256": "0e75fcb711bbebe21105073e0232a4f57f37dbb627e19d36bc4dffa1aa7c81f6"
+  },
+  "hatarozat-2004-342": {
+    "karakter": 2079,
+    "sha256": "ab7bcd296aea8047e31c5b2d9026a196c9e14566b52f6edc6fd165c063cb89ed"
+  },
+  "hatarozat-2004-343": {
+    "karakter": 1185,
+    "sha256": "9120181bce2f66a756ebc9180b9186ff8b13fec84479348399680d0966ca21d7"
+  },
+  "hatarozat-2004-344": {
+    "karakter": 1396,
+    "sha256": "a864838feee58b326610de302e5e31db0eb2930bac06c47aa2e06baf4fb5317a"
+  },
+  "hatarozat-2004-345": {
+    "karakter": 1481,
+    "sha256": "786da64d712c2e6e840b644cdc6c6823b654c56c0cde588c044ae05fa76317ab"
+  },
+  "hatarozat-2004-346": {
+    "karakter": 4250,
+    "sha256": "b4444c83a3ac0472464b52d48375727140be89c1e9d0396da4661f0ee657eecf"
+  },
+  "hatarozat-2004-347": {
+    "karakter": 1619,
+    "sha256": "9fba03bb83e4a503aff93e757ee5d0a37ca3bf9edf92e006b882b225dc6330ab"
+  },
+  "hatarozat-2004-348": {
+    "karakter": 1381,
+    "sha256": "06438e0d24f8d883e37d25e71eb04f148e445a6425ba7e828563fd49e19a51e0"
+  },
+  "hatarozat-2004-349": {
+    "karakter": 1351,
+    "sha256": "c1f164f9dfdfb44186bf646a6a904e03982f679bb7bd2d0c8e94d38a963b3111"
+  },
+  "hatarozat-2004-350": {
+    "karakter": 1713,
+    "sha256": "79f0836f875454746bbbfcea1e5c7e84bf73b87e61a212de1a6e4a05800a92fb"
+  },
+  "hatarozat-2004-351": {
+    "karakter": 980,
+    "sha256": "5ba4d153eb3f7193847a4c59c2791098e0789d3b5900a151ec96c2523d963db3"
+  },
+  "hatarozat-2004-352": {
+    "karakter": 2624,
+    "sha256": "94062a92a8c57641e22b4536d93fbc623bb6947d5c9bdb8cdb0f61a698731165"
+  },
+  "hatarozat-2004-353": {
+    "karakter": 2824,
+    "sha256": "dfa2f84994865dc51c3b3cceefe32251f6f76aa3d137bf78fa5fbe1135333bf5"
+  },
+  "hatarozat-2004-354": {
+    "karakter": 1708,
+    "sha256": "736d670300492259ea46edafc8e56e00fe13bf86ff2a9dfc8e360d978ff0befd"
+  },
+  "hatarozat-2004-355": {
+    "karakter": 3223,
+    "sha256": "133d9c514054c9823d184aac65a4ffbe51477cd0dc0ce31b36993a0cd89686d6"
+  },
+  "hatarozat-2004-356": {
+    "karakter": 1976,
+    "sha256": "083a73d54234a5a0ad6a5d73dc5bdede57d6e2c7d36bdaea0992006e8bef7717"
+  },
+  "hatarozat-2004-357": {
+    "karakter": 1412,
+    "sha256": "822ea295871498d5f17a0de28a7c0699eaa2b168b35ab8d7a79afab17d13c184"
+  },
+  "hatarozat-2004-358": {
+    "karakter": 1305,
+    "sha256": "e3fd6eb83ccd3197b219ec663b7a094cfe13cb24443e951c9b4556a22e98bcc7"
+  },
+  "hatarozat-2004-359": {
+    "karakter": 1016,
+    "sha256": "c58d7994bebf3b5b015f03acb1ee49c3e8ddcfda217113a9cee68ebefc5bd12f"
+  },
+  "hatarozat-2004-360": {
+    "karakter": 2315,
+    "sha256": "e04133627416def85a2db2489d4f659621e92b7312e86034dc42997b28ca93f4"
+  },
+  "hatarozat-2004-361": {
+    "karakter": 2250,
+    "sha256": "8acfdce60c3a489d9155c0f5f7a792e3648bf804cca12e9c494a003a5ec080f2"
+  },
+  "hatarozat-2004-362": {
+    "karakter": 1768,
+    "sha256": "73843aba5402d6075155b2a1bc257c8eee1e41b59e990c3b44ba2f29052d4c56"
+  },
+  "hatarozat-2004-363": {
+    "karakter": 962,
+    "sha256": "150f75f15c2ccc6350f8ffec03f92e6737aa964da1509652f36ee43476368c64"
+  },
+  "hatarozat-2004-364": {
+    "karakter": 0,
+    "sha256": "fa5357c3986ad1dd5a991eee9ec4e91c7a5c123b89d88d97eb854e66fe4ce6cc"
+  },
+  "hatarozat-2004-365": {
+    "karakter": 1364,
+    "sha256": "c01c325ce2e2bbe133a69050bceb1212d08e1a2cfd065163f2a8a1d568a958b3"
+  },
+  "hatarozat-2004-366": {
+    "karakter": 1158,
+    "sha256": "d4a319f89b1c9201eb3412044e3cfaa81760c6fe24b4f486c533e2936158f2f3"
+  },
+  "hatarozat-2004-367": {
+    "karakter": 1025,
+    "sha256": "b639e7fa5e5ae518b8aa94e1f216137c5c74658fed0dceb6c35891bde3b51a38"
+  },
+  "hatarozat-2004-368": {
+    "karakter": 0,
+    "sha256": "040b66c3deb6fde79d75cd19f929437af4c524528dab014d199dde9380efbf4d"
+  },
+  "hatarozat-2004-369": {
+    "karakter": 1777,
+    "sha256": "8ce49585285028bd5b54c0c8dddde421e5f5061238989bf60610782b3bd6e92f"
+  },
+  "hatarozat-2004-370": {
+    "karakter": 1721,
+    "sha256": "02d07edb462134e06c4ae272831391301c0b6f3e4acffd71acaccb03cbb6ce6e"
+  },
+  "hatarozat-2004-371": {
+    "karakter": 1733,
+    "sha256": "b1c77cd2cc1521221339ef0a8484b77d4bc33e585c4fe0adddb663bba6bf9ab3"
+  },
+  "hatarozat-2004-372": {
+    "karakter": 1957,
+    "sha256": "d99099a8f85566b06a4829870a1c3e45f43a7f6b0cad1056d0792321e24bb2c0"
+  },
+  "hatarozat-2004-373": {
+    "karakter": 3012,
+    "sha256": "3b05ee438dda183deb1d294a468003b0d0ebcd272a76bbd8b9ec7b54447f54c9"
+  },
+  "hatarozat-2004-374": {
+    "karakter": 1380,
+    "sha256": "85a2c0a24c4cef4c1fe52ba6dc27804291139ff30b55666a1b1562039a527b9b"
+  },
+  "hatarozat-2004-375": {
+    "karakter": 3285,
+    "sha256": "4d39b377f1a06a1c85c29bed6a88ccc9301df1e8693b42fbc92290db6914a930"
+  },
+  "hatarozat-2004-376": {
+    "karakter": 1283,
+    "sha256": "6310b4e0195c4dd3f710e7b6a4ffa4f63222abbd0d7d3d3b8c018ff0b0e1f2d8"
+  },
+  "hatarozat-2004-377": {
+    "karakter": 1288,
+    "sha256": "88b7da22bf3b935b3d798ac0cd4daaba566176e74d3234aa074a169adb09a981"
+  },
+  "hatarozat-2004-378": {
+    "karakter": 1472,
+    "sha256": "df9d9c1f8591b0c607825d9903e21f59f9fa46f771ed7b9151a7bbc4ffccbbfa"
+  },
+  "hatarozat-2004-379": {
+    "karakter": 1432,
+    "sha256": "483d8b5e1d233f6a460ea7cc321a43e938b2e55e3f343c3ef56c2c9407c5b20e"
+  },
+  "hatarozat-2004-380": {
+    "karakter": 1252,
+    "sha256": "befe7269f55b29a32f8112e1a8c2e7fa0365d169019493eeee96b38f84806aa9"
+  },
+  "hatarozat-2004-381": {
+    "karakter": 2015,
+    "sha256": "ffe3b48e822ac1cbab4bc1e4bbb2f2f18a537b48b1a437870113b1725b4c0120"
+  },
+  "hatarozat-2004-382": {
+    "karakter": 1198,
+    "sha256": "b5810bf836a4a02151f3f47c0eb41e6b5d6adc64d253faa7bd6d1370940e62ce"
+  },
+  "hatarozat-2004-383": {
+    "karakter": 7466,
+    "sha256": "c3546d83d82ee4fedd3ae4cabfb47c382c9df1d2ee92d706c2e29edd4c62981f"
+  },
+  "hatarozat-2004-384": {
+    "karakter": 0,
+    "sha256": "267f7c3a04b82c446e40748051f434cbbca16e58443b174592e54ac6d6dd0679"
+  },
+  "hatarozat-2004-385": {
+    "karakter": 1407,
+    "sha256": "4830ed2e3b02775d6376d7efdb299b5e45da48fab08aa2aead06d1eaa45765c7"
+  },
+  "hatarozat-2004-386": {
+    "karakter": 1105,
+    "sha256": "0357cbf49200b0b33689ac97ed20d1a55e4ee7c055d8e3621c1a6d97c3aae973"
+  },
+  "hatarozat-2004-387": {
+    "karakter": 1044,
+    "sha256": "a65773104ca39240944be031845f79a62a85527d9e8ade129a05f44b257f2980"
+  },
+  "hatarozat-2004-388": {
+    "karakter": 0,
+    "sha256": "80002322d943fbe913b50d97527ceacc3ac9a4b4b7fedf31313e4ea30eebea22"
+  },
+  "hatarozat-2004-389": {
+    "karakter": 864,
+    "sha256": "db0a7f4c4af672a113947c8144bf332871b4f1bd4576fa45b2138a1f43f52ed8"
+  },
+  "hatarozat-2004-390": {
+    "karakter": 1823,
+    "sha256": "91735e8dda1771e47e46dc20c53946dbd499c29fb87ace12b4067cfd23e02abc"
+  },
+  "hatarozat-2004-391": {
+    "karakter": 3633,
+    "sha256": "9eb312b9d2cf0a94d631051631d71d14c2442893bec9172c32b86cf53c765fd5"
+  },
+  "hatarozat-2004-392": {
+    "karakter": 2665,
+    "sha256": "54fedd4f5de9f0235a495c599dbd904449fa7262fc4b84dcde893774cb8055c7"
+  },
+  "hatarozat-2004-393": {
+    "karakter": 1543,
+    "sha256": "0b80d2347ac2ad778e832ed33d257fb60be4a536457c1dc99220ff3c64278a85"
+  },
+  "hatarozat-2004-394": {
+    "karakter": 0,
+    "sha256": "852ef49139e39f82ef4cef73192fbd0730c1bf01d8eda5cdf8efce1965160122"
+  },
+  "hatarozat-2004-395": {
+    "karakter": 0,
+    "sha256": "00c2a45f3e05dedf5c9b657d12d88ffea8168d08e7db9e34d839e7b41b9013b3"
+  },
+  "hatarozat-2004-396": {
+    "karakter": 0,
+    "sha256": "ba5c9592613e74556fdeba9601749b9d77934e6f807f5cdd6d5eac944b6a501a"
+  },
+  "hatarozat-2004-397": {
+    "karakter": 5939,
+    "sha256": "2764cec6d41d169bdc84c3bdc1bf3536c4c365e3e71edfdf57e4849ec866329e"
+  },
+  "hatarozat-2004-398": {
+    "karakter": 1764,
+    "sha256": "7d0241579800ce048b4f06e65faeb8ee363e489cef3533451108b42620b63096"
+  },
+  "hatarozat-2004-399": {
+    "karakter": 10630,
+    "sha256": "eb1aaa70fe6f6f93fd462998182946e692410e330b082ba7f31692028c84f53d"
+  },
+  "hatarozat-2004-400": {
+    "karakter": 1561,
+    "sha256": "f523badeaadd47e2390527ea27696b999f02292f51cf5c72ac98deb8ebb127e8"
+  },
+  "hatarozat-2004-401": {
+    "karakter": 1472,
+    "sha256": "c1e7482ca8e0c68221b117196de6be1e0351ae29d1a73da02cb181afd9e5c9ab"
+  },
+  "hatarozat-2004-402": {
+    "karakter": 1602,
+    "sha256": "d6ace4a84232ae7afd17b38d6401cb8e0553da9beda44d1a16c31bd21e9d86b5"
+  },
+  "hatarozat-2004-403": {
+    "karakter": 0,
+    "sha256": "918d3ef685426440ebadfa46a9a6606448a11699a01360a8a61cc399e717b8f5"
+  },
+  "hatarozat-2004-404": {
+    "karakter": 0,
+    "sha256": "8701fb3ddef316d2eeeeb6fb041227061470fabb3b9e1e6b78327b387cdad0a4"
+  },
+  "hatarozat-2004-405": {
+    "karakter": 1851,
+    "sha256": "b21a95e6cc60e7699e8fd036192c12c62f8f47184f11fe1fd0141cc1fdc2217a"
+  },
+  "hatarozat-2004-406": {
+    "karakter": 0,
+    "sha256": "ea3d332fac7c9295c6acd13f7148322b1864f195e8207f4f906aa40dc25e42c7"
   },
   "hatarozat-2005-001": {
     "karakter": 3526,

@@ -1,0 +1,844 @@
+{
+  "darab": 80,
+  "elnevezesek": [
+    {
+      "cim": "179/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés a 0269 és a 0196 hrsz-ú névtelen közutak elnevezéséről",
+      "datum": "",
+      "hatarozat": "hatarozat-2020-vh-179",
+      "hrsz": [
+        "0269"
+      ],
+      "nev": "Parlag utca",
+      "url": "/dokumentum/hatarozat-2020-vh-179"
+    },
+    {
+      "cim": "180/2020. polgármesteri döntés (veszélyhelyzet) – Előterjesztés a 0269 és a 0196 hrsz-ú névtelen közutak elnevezéséről",
+      "datum": "",
+      "hatarozat": "hatarozat-2020-vh-180",
+      "hrsz": [
+        "0196"
+      ],
+      "nev": "Tompa utca",
+      "url": "/dokumentum/hatarozat-2020-vh-180"
+    },
+    {
+      "cim": "14/2005. Kt. határozat – Előterjesztés a 4367/6 hrsz-ú közterület elnevezéséről",
+      "datum": "2005-01-18",
+      "hatarozat": "hatarozat-2005-014",
+      "hrsz": [
+        "4367/6"
+      ],
+      "nev": "Turul köz",
+      "url": "/dokumentum/hatarozat-2005-014"
+    },
+    {
+      "cim": "332/2006. Kt. határozat – Előterjesztés közterületek – névtelen utcák elnevezéséről",
+      "datum": "2006-12-12",
+      "hatarozat": "hatarozat-2006-332",
+      "hrsz": [
+        "1547/1",
+        "1546/3",
+        "1546/5"
+      ],
+      "nev": "Patak köz",
+      "url": "/dokumentum/hatarozat-2006-332"
+    },
+    {
+      "cim": "215/2007. Kt. határozat – Előterjesztés közterületek – névtelen utcák elnevezéséről",
+      "datum": "2007-06-12",
+      "hatarozat": "hatarozat-2007-215",
+      "hrsz": [
+        "2363"
+      ],
+      "nev": "Árpádházi Szent Erzsébet tér",
+      "url": "/dokumentum/hatarozat-2007-215"
+    },
+    {
+      "cim": "342/2009. Kt. határozat – Előterjesztés közterület elnevezésről",
+      "datum": "2009-10-08",
+      "hatarozat": "hatarozat-2009-342",
+      "hrsz": [
+        "2942/2"
+      ],
+      "nev": "Modok Mária tér",
+      "url": "/dokumentum/hatarozat-2009-342"
+    },
+    {
+      "cim": "453/2010. Kt. határozat – Előterjesztés közterület elnevezésekről",
+      "datum": "2010-12-09",
+      "hatarozat": "hatarozat-2010-453",
+      "hrsz": [
+        "7021"
+      ],
+      "nev": "Pálma utca",
+      "url": "/dokumentum/hatarozat-2010-453"
+    },
+    {
+      "cim": "454/2010. Kt. határozat – Előterjesztés közterület elnevezésekről",
+      "datum": "2010-12-09",
+      "hatarozat": "hatarozat-2010-454",
+      "hrsz": [
+        "5462"
+      ],
+      "nev": "Szirom köz",
+      "url": "/dokumentum/hatarozat-2010-454"
+    },
+    {
+      "cim": "454/2011. Kt. határozat – Előterjesztés Közterület elnevezésekről",
+      "datum": "2011-10-13",
+      "hatarozat": "hatarozat-2011-454",
+      "hrsz": [
+        "5492/1"
+      ],
+      "nev": "Berek utca",
+      "url": "/dokumentum/hatarozat-2011-454"
+    },
+    {
+      "cim": "22/2013. Kt. határozat – Előterjesztés közterület elnevezésekről",
+      "datum": "2013-01-24",
+      "hatarozat": "hatarozat-2013-022",
+      "hrsz": [
+        "0360/4"
+      ],
+      "nev": "Gulyás utca",
+      "url": "/dokumentum/hatarozat-2013-022"
+    },
+    {
+      "cim": "23/2013. Kt. határozat – Előterjesztés közterület elnevezésekről",
+      "datum": "2013-01-24",
+      "hatarozat": "hatarozat-2013-023",
+      "hrsz": [
+        "9360/13"
+      ],
+      "nev": "Korona utca",
+      "url": "/dokumentum/hatarozat-2013-023"
+    },
+    {
+      "cim": "24/2013. Kt. határozat – Előterjesztés közterület elnevezésekről",
+      "datum": "2013-01-24",
+      "hatarozat": "hatarozat-2013-024",
+      "hrsz": [
+        "9360/12"
+      ],
+      "nev": "Ászok utca",
+      "url": "/dokumentum/hatarozat-2013-024"
+    },
+    {
+      "cim": "372/2013. Kt. határozat – Sürgősségi indítvány közterület elnevezéséről",
+      "datum": "2013-12-12",
+      "hatarozat": "hatarozat-2013-372",
+      "hrsz": [
+        "2467/3"
+      ],
+      "nev": "Szkíta köz",
+      "url": "/dokumentum/hatarozat-2013-372"
+    },
+    {
+      "cim": "373/2013. Kt. határozat – Sürgősségi indítvány közterület elnevezéséről",
+      "datum": "2013-12-12",
+      "hatarozat": "hatarozat-2013-373",
+      "hrsz": [
+        "4/4",
+        "4/6",
+        "8909/2"
+      ],
+      "nev": "Városkapu utca",
+      "url": "/dokumentum/hatarozat-2013-373"
+    },
+    {
+      "cim": "119/2014. Kt. határozat – Előterjesztés közterület elnevezéséről",
+      "datum": "2014-05-15",
+      "hatarozat": "hatarozat-2014-119",
+      "hrsz": [
+        "1652"
+      ],
+      "nev": "Bubán tér",
+      "url": "/dokumentum/hatarozat-2014-119"
+    },
+    {
+      "cim": "140/2014. Kt. határozat – Előterjesztés közterület elnevezéséről",
+      "datum": "2014-06-12",
+      "hatarozat": "hatarozat-2014-140",
+      "hrsz": [
+        "0289"
+      ],
+      "nev": "Alma utca",
+      "url": "/dokumentum/hatarozat-2014-140"
+    },
+    {
+      "cim": "240/2014. Kt. határozat – Előterjesztés közterület elnevezéséről",
+      "datum": "2014-11-13",
+      "hatarozat": "hatarozat-2014-240",
+      "hrsz": [
+        "7275/10",
+        "7275/18",
+        "7275/17"
+      ],
+      "nev": "Bíbor utca",
+      "url": "/dokumentum/hatarozat-2014-240"
+    },
+    {
+      "cim": "241/2014. Kt. határozat – Előterjesztés közterület elnevezéséről",
+      "datum": "2014-11-13",
+      "hatarozat": "hatarozat-2014-241",
+      "hrsz": [
+        "073/8"
+      ],
+      "nev": "Nyárfa dűlő",
+      "url": "/dokumentum/hatarozat-2014-241"
+    },
+    {
+      "cim": "276/2015. Kt. határozat – Előterjesztés közterületek elnevezéséről (Dömörkapu út)",
+      "datum": "2015-10-08",
+      "hatarozat": "hatarozat-2015-276",
+      "hrsz": [
+        "0578"
+      ],
+      "nev": "Dömörkapu út",
+      "url": "/dokumentum/hatarozat-2015-276"
+    },
+    {
+      "cim": "277/2015. Kt. határozat – Előterjesztés közterületek elnevezéséről (Annavölgyi út)",
+      "datum": "2015-10-08",
+      "hatarozat": "hatarozat-2015-277",
+      "hrsz": [
+        "0225"
+      ],
+      "nev": "Annavölgyi út",
+      "url": "/dokumentum/hatarozat-2015-277"
+    },
+    {
+      "cim": "168/2016. Kt. határozat – Előterjesztés a 3462/2 hrsz-ú közterület elnevezéséről",
+      "datum": "2016-06-16",
+      "hatarozat": "hatarozat-2016-168",
+      "hrsz": [
+        "3462/2"
+      ],
+      "nev": "Dr. Cséby Antal utca",
+      "url": "/dokumentum/hatarozat-2016-168"
+    },
+    {
+      "cim": "87/2017. Kt. határozat – Előterjesztés a 0576/26, 3704, 2109, 393/1 és 392, valamint a 4492 hrsz-ú közterületek elnevezéséről",
+      "datum": "2017-04-13",
+      "hatarozat": "hatarozat-2017-087",
+      "hrsz": [
+        "0576/26"
+      ],
+      "nev": "Szárazpatak utca",
+      "url": "/dokumentum/hatarozat-2017-087"
+    },
+    {
+      "cim": "88/2017. Kt. határozat – Előterjesztés a 0576/26, 3704, 2109, 393/1 és 392, valamint a 4492 hrsz-ú közterületek elnevezéséről",
+      "datum": "2017-04-13",
+      "hatarozat": "hatarozat-2017-088",
+      "hrsz": [
+        "3704"
+      ],
+      "nev": "Daru-piac tér",
+      "url": "/dokumentum/hatarozat-2017-088"
+    },
+    {
+      "cim": "89/2017. Kt. határozat – Előterjesztés a 0576/26, 3704, 2109, 393/1 és 392, valamint a 4492 hrsz-ú közterületek elnevezéséről",
+      "datum": "2017-04-13",
+      "hatarozat": "hatarozat-2017-089",
+      "hrsz": [
+        "2109"
+      ],
+      "nev": "Püspök sor",
+      "url": "/dokumentum/hatarozat-2017-089"
+    },
+    {
+      "cim": "108/2017. Kt. határozat – Előterjesztés az 5493/1, 5492/1, 7433, 4492, 2730/7, 9597 és a 0101/2, 9342/25, valamint a 4158/3 hrsz-ú közterületek elnevezéséről – Tyúkosdűlő utca",
+      "datum": "2017-05-11",
+      "hatarozat": "hatarozat-2017-108",
+      "hrsz": [
+        "5493/1",
+        "5492/1",
+        "7607",
+        "7433"
+      ],
+      "nev": "Tyúkosdűlő utca",
+      "url": "/dokumentum/hatarozat-2017-108"
+    },
+    {
+      "cim": "109/2017. Kt. határozat – Előterjesztés az 5493/1, 5492/1, 7433, 4492, 2730/7, 9597 és a 0101/2, 9342/25, valamint a 4158/3 hrsz-ú közterületek elnevezéséről – Hullám utca",
+      "datum": "2017-05-11",
+      "hatarozat": "hatarozat-2017-109",
+      "hrsz": [
+        "4492"
+      ],
+      "nev": "Hullám utca",
+      "url": "/dokumentum/hatarozat-2017-109"
+    },
+    {
+      "cim": "110/2017. Kt. határozat – Előterjesztés az 5493/1, 5492/1, 7433, 4492, 2730/7, 9597 és a 0101/2, 9342/25, valamint a 4158/3 hrsz-ú közterületek elnevezéséről – Berek utca",
+      "datum": "2017-05-11",
+      "hatarozat": "hatarozat-2017-110",
+      "hrsz": [
+        "5492/1",
+        "7433",
+        "7432"
+      ],
+      "nev": "Berek utca",
+      "url": "/dokumentum/hatarozat-2017-110"
+    },
+    {
+      "cim": "111/2017. Kt. határozat – Előterjesztés az 5493/1, 5492/1, 7433, 4492, 2730/7, 9597 és a 0101/2, 9342/25, valamint a 4158/3 hrsz-ú közterületek elnevezéséről – Mária utca",
+      "datum": "2017-05-11",
+      "hatarozat": "hatarozat-2017-111",
+      "hrsz": [
+        "2730/7"
+      ],
+      "nev": "Mária utca",
+      "url": "/dokumentum/hatarozat-2017-111"
+    },
+    {
+      "cim": "112/2017. Kt. határozat – Előterjesztés az 5493/1, 5492/1, 7433, 4492, 2730/7, 9597 és a 0101/2, 9342/25, valamint a 4158/3 hrsz-ú közterületek elnevezéséről – Hérics utca",
+      "datum": "2017-05-11",
+      "hatarozat": "hatarozat-2017-112",
+      "hrsz": [
+        "9597",
+        "0101/2"
+      ],
+      "nev": "Hérics utca",
+      "url": "/dokumentum/hatarozat-2017-112"
+    },
+    {
+      "cim": "113/2017. Kt. határozat – Előterjesztés az 5493/1, 5492/1, 7433, 4492, 2730/7, 9597 és a 0101/2, 9342/25, valamint a 4158/3 hrsz-ú közterületek elnevezéséről – Fafaragó utca",
+      "datum": "2017-05-11",
+      "hatarozat": "hatarozat-2017-113",
+      "hrsz": [
+        "9342/25"
+      ],
+      "nev": "Fafaragó utca",
+      "url": "/dokumentum/hatarozat-2017-113"
+    },
+    {
+      "cim": "114/2017. Kt. határozat – Előterjesztés az 5493/1, 5492/1, 7433, 4492, 2730/7, 9597 és a 0101/2, 9342/25, valamint a 4158/3 hrsz-ú közterületek elnevezéséről – Csipkebogyó utca",
+      "datum": "2017-05-11",
+      "hatarozat": "hatarozat-2017-114",
+      "hrsz": [
+        "4158/3"
+      ],
+      "nev": "Csipkebogyó utca",
+      "url": "/dokumentum/hatarozat-2017-114"
+    },
+    {
+      "cim": "160/2017. Kt. határozat – Előterjesztés a 1517/2, 1525/6, 1525/3, 1521, a 1531/1 hrsz-ú magánút, a 4166 és 4176, valamint a 3885, 6211, 6338, és a 893, 898 hrsz-ú közterületek elnevezéséről – Bükkös patak köz",
+      "datum": "2017-06-15",
+      "hatarozat": "hatarozat-2017-160",
+      "hrsz": [
+        "1517/2",
+        "1525/6",
+        "1525/3",
+        "1521"
+      ],
+      "nev": "Bükkös patak köz",
+      "url": "/dokumentum/hatarozat-2017-160"
+    },
+    {
+      "cim": "161/2017. Kt. határozat – Előterjesztés a 1517/2, 1525/6, 1525/3, 1521, a 1531/1 hrsz-ú magánút, a 4166 és 4176, valamint a 3885, 6211, 6338, és a 893, 898 hrsz-ú közterületek elnevezéséről – Patakpart utca",
+      "datum": "2017-06-15",
+      "hatarozat": "hatarozat-2017-161",
+      "hrsz": [
+        "1531/1"
+      ],
+      "nev": "Patakpart utca",
+      "url": "/dokumentum/hatarozat-2017-161"
+    },
+    {
+      "cim": "162/2017. Kt. határozat – Előterjesztés a 1517/2, 1525/6, 1525/3, 1521, a 1531/1 hrsz-ú magánút, a 4166 és 4176, valamint a 3885, 6211, 6338, és a 893, 898 hrsz-ú közterületek elnevezéséről – Fenyő utca",
+      "datum": "2017-06-15",
+      "hatarozat": "hatarozat-2017-162",
+      "hrsz": [
+        "4166",
+        "4176"
+      ],
+      "nev": "Fenyő utca",
+      "url": "/dokumentum/hatarozat-2017-162"
+    },
+    {
+      "cim": "163/2017. Kt. határozat – Előterjesztés a 1517/2, 1525/6, 1525/3, 1521, a 1531/1 hrsz-ú magánút, a 4166 és 4176, valamint a 3885, 6211, 6338, és a 893, 898 hrsz-ú közterületek elnevezéséről – Barackos út",
+      "datum": "2017-06-15",
+      "hatarozat": "hatarozat-2017-163",
+      "hrsz": [
+        "3885",
+        "6211",
+        "6338"
+      ],
+      "nev": "Barackos út",
+      "url": "/dokumentum/hatarozat-2017-163"
+    },
+    {
+      "cim": "195/2017. Kt. határozat – Előterjesztés a 2365/2, 2955, 3825/4, 2722/2 és a 3984/3 közterületek, a 4098/9 és a 42/1 magánutak, a 0173/30 és a 0173/31, valamint a 0153/41, 0153/8, 0115/2, 2721/2 és a 9703 hrsz-ú közutak elnevezéséről (Luther tér)",
+      "datum": "2017-09-14",
+      "hatarozat": "hatarozat-2017-195",
+      "hrsz": [
+        "2365/2"
+      ],
+      "nev": "Luther tér",
+      "regi_nev": "Szabadság tér",
+      "url": "/dokumentum/hatarozat-2017-195"
+    },
+    {
+      "cim": "196/2017. Kt. határozat – Előterjesztés a 2365/2, 2955, 3825/4, 2722/2 és a 3984/3 közterületek, a 4098/9 és a 42/1 magánutak, a 0173/30 és a 0173/31, valamint a 0153/41, 0153/8, 0115/2, 2721/2 és a 9703 hrsz-ú közutak elnevezéséről (Hold utca)",
+      "datum": "2017-09-14",
+      "hatarozat": "hatarozat-2017-196",
+      "hrsz": [
+        "2955"
+      ],
+      "nev": "Hold utca",
+      "url": "/dokumentum/hatarozat-2017-196"
+    },
+    {
+      "cim": "197/2017. Kt. határozat – Előterjesztés a 2365/2, 2955, 3825/4, 2722/2 és a 3984/3 közterületek, a 4098/9 és a 42/1 magánutak, a 0173/30 és a 0173/31, valamint a 0153/41, 0153/8, 0115/2, 2721/2 és a 9703 hrsz-ú közutak elnevezéséről (Zefir köz)",
+      "datum": "2017-09-14",
+      "hatarozat": "hatarozat-2017-197",
+      "hrsz": [
+        "3825/4"
+      ],
+      "nev": "Zefír köz",
+      "url": "/dokumentum/hatarozat-2017-197"
+    },
+    {
+      "cim": "198/2017. Kt. határozat – Előterjesztés a 2365/2, 2955, 3825/4, 2722/2 és a 3984/3 közterületek, a 4098/9 és a 42/1 magánutak, a 0173/30 és a 0173/31, valamint a 0153/41, 0153/8, 0115/2, 2721/2 és a 9703 hrsz-ú közutak elnevezéséről (Hárslevelű köz)",
+      "datum": "2017-09-14",
+      "hatarozat": "hatarozat-2017-198",
+      "hrsz": [
+        "3984/3"
+      ],
+      "nev": "Hárslevelű köz",
+      "url": "/dokumentum/hatarozat-2017-198"
+    },
+    {
+      "cim": "199/2017. Kt. határozat – Előterjesztés a 2365/2, 2955, 3825/4, 2722/2 és a 3984/3 közterületek, a 4098/9 és a 42/1 magánutak, a 0173/30 és a 0173/31, valamint a 0153/41, 0153/8, 0115/2, 2721/2 és a 9703 hrsz-ú közutak elnevezéséről (Ribizke köz)",
+      "datum": "2017-09-14",
+      "hatarozat": "hatarozat-2017-199",
+      "hrsz": [
+        "4098/9"
+      ],
+      "nev": "Ribizke köz",
+      "url": "/dokumentum/hatarozat-2017-199"
+    },
+    {
+      "cim": "200/2017. Kt. határozat – Előterjesztés a 2365/2, 2955, 3825/4, 2722/2 és a 3984/3 közterületek, a 4098/9 és a 42/1 magánutak, a 0173/30 és a 0173/31, valamint a 0153/41, 0153/8, 0115/2, 2721/2 és a 9703 hrsz-ú közutak elnevezéséről (Horgász utca)",
+      "datum": "2017-09-14",
+      "hatarozat": "hatarozat-2017-200",
+      "hrsz": [
+        "42/1"
+      ],
+      "nev": "Horgász utca",
+      "url": "/dokumentum/hatarozat-2017-200"
+    },
+    {
+      "cim": "201/2017. Kt. határozat – Előterjesztés a 2365/2, 2955, 3825/4, 2722/2 és a 3984/3 közterületek, a 4098/9 és a 42/1 magánutak, a 0173/30 és a 0173/31, valamint a 0153/41, 0153/8, 0115/2, 2721/2 és a 9703 hrsz-ú közutak elnevezéséről (Zergevirág utca)",
+      "datum": "2017-09-14",
+      "hatarozat": "hatarozat-2017-201",
+      "hrsz": [
+        "0173/30",
+        "0173/31"
+      ],
+      "nev": "Zergevirág utca",
+      "url": "/dokumentum/hatarozat-2017-201"
+    },
+    {
+      "cim": "202/2017. Kt. határozat – Előterjesztés a 2365/2, 2955, 3825/4, 2722/2 és a 3984/3 közterületek, a 4098/9 és a 42/1 magánutak, a 0173/30 és a 0173/31, valamint a 0153/41, 0153/8, 0115/2, 2721/2 és a 9703 hrsz-ú közutak elnevezéséről (Kőhegyi út)",
+      "datum": "2017-09-14",
+      "hatarozat": "hatarozat-2017-202",
+      "hrsz": [
+        "0153/41",
+        "0153/8",
+        "0115/2",
+        "9703"
+      ],
+      "nev": "Kőhegyi út",
+      "url": "/dokumentum/hatarozat-2017-202"
+    },
+    {
+      "cim": "254/2017. Kt. határozat – Előterjesztés a 2721/2, 2722/2 és a 2722/1 út/közterület, a 2714/4, 2714/2 út/közterület valamint a 3081 hrsz-ú közterület elnevezéséről",
+      "datum": "2017-10-12",
+      "hatarozat": "hatarozat-2017-254",
+      "hrsz": [
+        "2721/2"
+      ],
+      "nev": "Bükkös part",
+      "url": "/dokumentum/hatarozat-2017-254"
+    },
+    {
+      "cim": "255/2017. Kt. határozat – Előterjesztés a 2721/2, 2722/2 és a 2722/1 út/közterület, a 2714/4, 2714/2 út/közterület valamint a 3081 hrsz-ú közterület elnevezéséről",
+      "datum": "2017-10-12",
+      "hatarozat": "hatarozat-2017-255",
+      "hrsz": [
+        "2714/2",
+        "2714/4"
+      ],
+      "nev": "Szentlászlói út",
+      "url": "/dokumentum/hatarozat-2017-255"
+    },
+    {
+      "cim": "256/2017. Kt. határozat – Előterjesztés a 2721/2, 2722/2 és a 2722/1 út/közterület, a 2714/4, 2714/2 út/közterület valamint a 3081 hrsz-ú közterület elnevezéséről",
+      "datum": "2017-10-12",
+      "hatarozat": "hatarozat-2017-256",
+      "hrsz": [
+        "3081"
+      ],
+      "nev": "József utca",
+      "url": "/dokumentum/hatarozat-2017-256"
+    },
+    {
+      "cim": "295/2017. Kt. határozat – Előterjesztés a 83/2, a 390, a 1075/6, 1075/7, 1075/8, a 4441 hrsz-ú, valamint az 5709/6 hrsz-ú területek elnevezéséről – Dózsa György út",
+      "datum": "2017-12-07",
+      "hatarozat": "hatarozat-2017-295",
+      "hrsz": [
+        "83/2"
+      ],
+      "nev": "Dózsa György út",
+      "url": "/dokumentum/hatarozat-2017-295"
+    },
+    {
+      "cim": "296/2017. Kt. határozat – Előterjesztés a 83/2, a 390, a 1075/6, 1075/7, 1075/8, a 4441 hrsz-ú, valamint az 5709/6 hrsz-ú területek elnevezéséről – Állomás tér",
+      "datum": "2017-12-07",
+      "hatarozat": "hatarozat-2017-296",
+      "hrsz": [
+        "390"
+      ],
+      "nev": "Állomás tér",
+      "url": "/dokumentum/hatarozat-2017-296"
+    },
+    {
+      "cim": "297/2017. Kt. határozat – Előterjesztés a 83/2, a 390, a 1075/6, 1075/7, 1075/8, a 4441 hrsz-ú, valamint az 5709/6 hrsz-ú területek elnevezéséről – Dunakanyar körút",
+      "datum": "2017-12-07",
+      "hatarozat": "hatarozat-2017-297",
+      "hrsz": [
+        "1075/6",
+        "1075/7",
+        "1075/8"
+      ],
+      "nev": "Dunakanyar körút",
+      "url": "/dokumentum/hatarozat-2017-297"
+    },
+    {
+      "cim": "298/2017. Kt. határozat – Előterjesztés a 83/2, a 390, a 1075/6, 1075/7, 1075/8, a 4441 hrsz-ú, valamint az 5709/6 hrsz-ú területek elnevezéséről – Sziget utca",
+      "datum": "2017-12-07",
+      "hatarozat": "hatarozat-2017-298",
+      "hrsz": [
+        "4441"
+      ],
+      "nev": "Sziget utca",
+      "url": "/dokumentum/hatarozat-2017-298"
+    },
+    {
+      "cim": "299/2017. Kt. határozat – Előterjesztés a 83/2, a 390, a 1075/6, 1075/7, 1075/8, a 4441 hrsz-ú, valamint az 5709/6 hrsz-ú területek elnevezéséről – Ady Endre út",
+      "datum": "2017-12-07",
+      "hatarozat": "hatarozat-2017-299",
+      "hrsz": [
+        "5709/6"
+      ],
+      "nev": "Ady Endre út",
+      "url": "/dokumentum/hatarozat-2017-299"
+    },
+    {
+      "cim": "67/2018. Kt. határozat – Előterjesztés a 402/23 hrsz-ú közforgalom elől el nem zárt magánút elnevezéséről",
+      "datum": "2018-03-22",
+      "hatarozat": "hatarozat-2018-067",
+      "hrsz": [
+        "402/23"
+      ],
+      "nev": "Villasor köz",
+      "url": "/dokumentum/hatarozat-2018-067"
+    },
+    {
+      "cim": "126/2018. Kt. határozat – Előterjesztés az 1484 és az 5583 hrsz-ú névtelen közterületek elnevezéséről",
+      "datum": "2018-06-14",
+      "hatarozat": "hatarozat-2018-126",
+      "hrsz": [
+        "1484"
+      ],
+      "nev": "Huba utca",
+      "url": "/dokumentum/hatarozat-2018-126"
+    },
+    {
+      "cim": "127/2018. Kt. határozat – Előterjesztés az 1484 és az 5583 hrsz-ú névtelen közterületek elnevezéséről",
+      "datum": "2018-06-14",
+      "hatarozat": "hatarozat-2018-127",
+      "hrsz": [
+        "5583"
+      ],
+      "nev": "Csóka utca",
+      "url": "/dokumentum/hatarozat-2018-127"
+    },
+    {
+      "cim": "170/2018. Kt. határozat – Előterjesztés a 7791 hrsz-ú közterület elnevezéséről",
+      "datum": "2018-09-13",
+      "hatarozat": "hatarozat-2018-170",
+      "hrsz": [
+        "7791"
+      ],
+      "nev": "Bodza utca",
+      "regi_nev": "Szivárvány utca",
+      "url": "/dokumentum/hatarozat-2018-170"
+    },
+    {
+      "cim": "203/2018. Kt. határozat – Előterjesztés az Egres útból nyíló 0363/133 hrsz-ú közút elnevezéséről",
+      "datum": "2018-11-15",
+      "hatarozat": "hatarozat-2018-203",
+      "hrsz": [
+        "0363/133"
+      ],
+      "nev": "Homoktövis utca",
+      "url": "/dokumentum/hatarozat-2018-203"
+    },
+    {
+      "cim": "229/2018. Kt. határozat – Előterjesztés a kőhegyi 9658 hrsz-ú, valamint a Radnóti Miklós utcáról nyíló 0170/1 hrsz-ú, 0172 hrsz-ú valamint 0171/18 hrsz-ú utak elnevezéséről",
+      "datum": "2018-12-13",
+      "hatarozat": "hatarozat-2018-229",
+      "hrsz": [
+        "9658"
+      ],
+      "nev": "Kövirózsa utca",
+      "url": "/dokumentum/hatarozat-2018-229"
+    },
+    {
+      "cim": "230/2018. Kt. határozat – Előterjesztés a kőhegyi 9658 hrsz-ú, valamint a Radnóti Miklós utcáról nyíló 0170/1 hrsz-ú, 0172 hrsz-ú valamint 0171/18 hrsz-ú utak elnevezéséről",
+      "datum": "2018-12-13",
+      "hatarozat": "hatarozat-2018-230",
+      "hrsz": [
+        "0170/1",
+        "0171/18",
+        "0172"
+      ],
+      "nev": "Kökörcsin utca",
+      "url": "/dokumentum/hatarozat-2018-230"
+    },
+    {
+      "cim": "109/2019. Kt. határozat – Előterjesztés a 1794/4, a 11230 hrsz-ú közterületek valamint a 0187 hrsz-ú közút elnevezéséről",
+      "datum": "2019-06-13",
+      "hatarozat": "hatarozat-2019-109",
+      "hrsz": [
+        "1794/4"
+      ],
+      "nev": "Ligeti Erika tér",
+      "url": "/dokumentum/hatarozat-2019-109"
+    },
+    {
+      "cim": "110/2019. Kt. határozat – Előterjesztés a 1794/4, a 11230 hrsz-ú közterületek valamint a 0187 hrsz-ú közút elnevezéséről",
+      "datum": "2019-06-13",
+      "hatarozat": "hatarozat-2019-110",
+      "hrsz": [
+        "11230"
+      ],
+      "nev": "Erdőszél utca",
+      "url": "/dokumentum/hatarozat-2019-110"
+    },
+    {
+      "cim": "111/2019. Kt. határozat – Előterjesztés a 1794/4, a 11230 hrsz-ú közterületek valamint a 0187 hrsz-ú közút elnevezéséről",
+      "datum": "2019-06-13",
+      "hatarozat": "hatarozat-2019-111",
+      "hrsz": [
+        "0187"
+      ],
+      "nev": "Szántó utca",
+      "url": "/dokumentum/hatarozat-2019-111"
+    },
+    {
+      "cim": "136/2019. Kt. határozat – Előterjesztés a 7967 hrsz-ú névtelen közterület elnevezéséről",
+      "datum": "2019-09-12",
+      "hatarozat": "hatarozat-2019-136",
+      "hrsz": [
+        "7967"
+      ],
+      "nev": "Ilona köz",
+      "url": "/dokumentum/hatarozat-2019-136"
+    },
+    {
+      "cim": "52/2020. polgármesteri döntés (veszélyhelyzet) – a 7353 hrsz-ú névtelen közterület, a 017/17, a 05/19 hrsz-ú névtelen utak, valamint a 016/9 és a 07/18 hrsz-ú névtelen közutak elnevezéséről",
+      "datum": "2020-06-10",
+      "hatarozat": "hatarozat-2020-vh-052",
+      "hrsz": [
+        "7353"
+      ],
+      "nev": "Verbéna köz",
+      "url": "/dokumentum/hatarozat-2020-vh-052"
+    },
+    {
+      "cim": "53/2020. polgármesteri döntés (veszélyhelyzet) – a 7353 hrsz-ú névtelen közterület, a 017/17, a 05/19 hrsz-ú névtelen utak, valamint a 016/9 és a 07/18 hrsz-ú névtelen közutak elnevezéséről",
+      "datum": "2020-06-10",
+      "hatarozat": "hatarozat-2020-vh-053",
+      "hrsz": [
+        "017/17"
+      ],
+      "nev": "Vitorla utca",
+      "url": "/dokumentum/hatarozat-2020-vh-053"
+    },
+    {
+      "cim": "54/2020. polgármesteri döntés (veszélyhelyzet) – a 7353 hrsz-ú névtelen közterület, a 017/17, a 05/19 hrsz-ú névtelen utak, valamint a 016/9 és a 07/18 hrsz-ú névtelen közutak elnevezéséről",
+      "datum": "2020-06-10",
+      "hatarozat": "hatarozat-2020-vh-054",
+      "hrsz": [
+        "05/19"
+      ],
+      "nev": "Matróz utca",
+      "url": "/dokumentum/hatarozat-2020-vh-054"
+    },
+    {
+      "cim": "55/2020. polgármesteri döntés (veszélyhelyzet) – a 7353 hrsz-ú névtelen közterület, a 017/17, a 05/19 hrsz-ú névtelen utak, valamint a 016/9 és a 07/18 hrsz-ú névtelen közutak elnevezéséről",
+      "datum": "2020-06-10",
+      "hatarozat": "hatarozat-2020-vh-055",
+      "hrsz": [
+        "016/9"
+      ],
+      "nev": "Tavirózsa utca",
+      "url": "/dokumentum/hatarozat-2020-vh-055"
+    },
+    {
+      "cim": "56/2020. polgármesteri döntés (veszélyhelyzet) – a 7353 hrsz-ú névtelen közterület, a 017/17, a 05/19 hrsz-ú névtelen utak, valamint a 016/9 és a 07/18 hrsz-ú névtelen közutak elnevezéséről",
+      "datum": "2020-06-10",
+      "hatarozat": "hatarozat-2020-vh-056",
+      "hrsz": [
+        "07/18"
+      ],
+      "nev": "Tutaj utca",
+      "url": "/dokumentum/hatarozat-2020-vh-056"
+    },
+    {
+      "cim": "129/2020. Kt. határozat – Előterjesztés az 5852 hrsz-ú névtelen közterület elnevezéséről",
+      "datum": "2020-10-14",
+      "hatarozat": "hatarozat-2020-129",
+      "hrsz": [
+        "5852"
+      ],
+      "nev": "Borostyán utca",
+      "url": "/dokumentum/hatarozat-2020-129"
+    },
+    {
+      "cim": "1/2021. polgármesteri döntés (veszélyhelyzet) – Előterjesztés közterület elnevezésekről – Liget utca",
+      "datum": "2021-01-11",
+      "hatarozat": "hatarozat-2021-vh-001",
+      "hrsz": [
+        "9377/1",
+        "11185/1",
+        "9360/1",
+        "9360/10",
+        "9360/11",
+        "9360/13",
+        "9360/23",
+        "9360/27"
+      ],
+      "nev": "Liget utca",
+      "url": "/dokumentum/hatarozat-2021-vh-001"
+    },
+    {
+      "cim": "2/2021. polgármesteri döntés (veszélyhelyzet) – Előterjesztés közterület elnevezésekről – Vasúti villasor",
+      "datum": "2021-01-11",
+      "hatarozat": "hatarozat-2021-vh-002",
+      "hrsz": [
+        "11185/1"
+      ],
+      "nev": "Vasúti villasor",
+      "url": "/dokumentum/hatarozat-2021-vh-002"
+    },
+    {
+      "cim": "13/2021. polgármesteri döntés (veszélyhelyzet) – Előterjesztés a 6749/3 és a 6753/4 hrsz-ú névtelen közút elnevezéséről",
+      "datum": "2021-01-20",
+      "hatarozat": "hatarozat-2021-vh-013",
+      "hrsz": [
+        "6749/3",
+        "6753/4"
+      ],
+      "nev": "Farkasles utca",
+      "url": "/dokumentum/hatarozat-2021-vh-013"
+    },
+    {
+      "cim": "58/2021. polgármesteri döntés (veszélyhelyzet) – Előterjesztés a 7225 hrsz-ú névtelen közterület és a 0363/87 hrsz-ú névtelen út elnevezéséről",
+      "datum": "2021-03-10",
+      "hatarozat": "hatarozat-2021-vh-058",
+      "hrsz": [
+        "7225"
+      ],
+      "nev": "Vakond köz",
+      "url": "/dokumentum/hatarozat-2021-vh-058"
+    },
+    {
+      "cim": "59/2021. polgármesteri döntés (veszélyhelyzet) – Előterjesztés a 7225 hrsz-ú névtelen közterület és a 0363/87 hrsz-ú névtelen út elnevezéséről",
+      "datum": "2021-03-10",
+      "hatarozat": "hatarozat-2021-vh-059",
+      "hrsz": [
+        "0363/87"
+      ],
+      "nev": "Vihar utca",
+      "url": "/dokumentum/hatarozat-2021-vh-059"
+    },
+    {
+      "cim": "92/2021. polgármesteri döntés (veszélyhelyzet) – Előterjesztés dr. Dragon Pál tér elnevezésről",
+      "datum": "2021-04-14",
+      "hatarozat": "hatarozat-2021-vh-092",
+      "hrsz": [
+        "6359/6"
+      ],
+      "nev": "Dr. Dragon Pál tér",
+      "url": "/dokumentum/hatarozat-2021-vh-092"
+    },
+    {
+      "cim": "171/2021. Kt. határozat – Előterjesztés a 0213 hrsz-ú névtelen közút elnevezéséről",
+      "datum": "2021-06-16",
+      "hatarozat": "hatarozat-2021-171",
+      "hrsz": [
+        "0213"
+      ],
+      "nev": "Vetés utca",
+      "url": "/dokumentum/hatarozat-2021-171"
+    },
+    {
+      "cim": "72/2022. Kt. határozat – Előterjesztés a 898 hrsz-ú közterület elnevezéséről",
+      "datum": "2022-04-27",
+      "hatarozat": "hatarozat-2022-072",
+      "hrsz": [
+        "898"
+      ],
+      "nev": "Deim Pál tér",
+      "url": "/dokumentum/hatarozat-2022-072"
+    },
+    {
+      "cim": "250/2022. Kt. határozat – Előterjesztés a 9810/4 hrsz-ú névtelen közút elnevezéséről",
+      "datum": "2022-12-14",
+      "hatarozat": "hatarozat-2022-250",
+      "hrsz": [
+        "9810/4"
+      ],
+      "nev": "Csillagfürt utca",
+      "url": "/dokumentum/hatarozat-2022-250"
+    },
+    {
+      "cim": "251/2022. Kt. határozat – Előterjesztés a 096/2 névtelen közút elnevezéséről",
+      "datum": "2022-12-14",
+      "hatarozat": "hatarozat-2022-251",
+      "hrsz": [
+        "096/2"
+      ],
+      "nev": "Podkámen dűlő",
+      "url": "/dokumentum/hatarozat-2022-251"
+    },
+    {
+      "cim": "252/2022. Kt. határozat – Előterjesztés a 094/2 hrsz-ú névtelen közút elnevezéséről",
+      "datum": "2022-12-14",
+      "hatarozat": "hatarozat-2022-252",
+      "hrsz": [
+        "094/2"
+      ],
+      "nev": "Zsurló utca",
+      "url": "/dokumentum/hatarozat-2022-252"
+    },
+    {
+      "cim": "64/2023. Kt. határozat – Előterjesztés a 10175/1 hrsz-ú névtelen közút elnevezéséről",
+      "datum": "2023-03-22",
+      "hatarozat": "hatarozat-2023-064",
+      "hrsz": [
+        "10175/1"
+      ],
+      "nev": "Szilvafa utca",
+      "url": "/dokumentum/hatarozat-2023-064"
+    }
+  ],
+  "leiras": "Szentendre közterület-elnevezései és -átnevezései a város határozataiból, gépi kinyeréssel (pipeline/kozteruletek.py): az új név, a helyrajzi szám(ok), a határozat és a dátuma. Az irányadó mindig a határozat szövege.",
+  "licenc": "CC-BY-4.0"
+}
