@@ -8939,13 +8939,16 @@
     "cim": "Szentendre Város Önkormányzat Képviselő-testületének 19/2017. (V.15.) önkormányzati rendelete a szentendrei lokálpatriotizmus erősítéséről",
     "datum": "2017-05-15",
     "forras": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/2017-2/",
+    "hatalyba_lep": "2017-05-16",
     "id": "rendelet-2017-19",
     "mellekletek": [],
     "szam": "19/2017",
+    "szoveg_forras": "https://njt.jog.gov.hu/jogszabaly/2017-19-SP-5Y420.0",
+    "szoveg_idoallapot": "2017-09-16",
     "temak": [],
     "tipus": "rendelet",
     "url": "https://archiv.szentendre.hu/wp-content/uploads/2017/08/19.-szentendrei-lokálpatriotizmus-erősítésE.doc",
-    "van_szoveg": false
+    "van_szoveg": true
   },
   {
     "cim": "Szentendre Város Önkormányzat Képviselő-testületének 20/2017. (V.15.) önkormányzati rendelete Szentendre Város területén az üzletek éjszakai nyitvatartási rendjéről szóló 24/2007. (V.30.) Önk. rendeletének módosításáról",

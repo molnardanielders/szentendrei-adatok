@@ -20395,17 +20395,13 @@
   },
   "ules-testuleti-0ababfe5d8ad": {
     "dokumentumok": 9,
-    "feldolgozva": "2026-12-15",
-    "hibak": {},
-    "kinyero": 2,
-    "ocr_var": {
-      "01_zárszámadás mellékletei/Független könyvvizsgálói jelentés 2020 - zárszámadás - Szentendre.pdf": 1,
-      "01_zárszámadás mellékletei/Független könyvvizsgálói jelentés beszámoló 2020 - konszolidalt - Szente....pdf": 1,
-      "01_zárszámadás mellékletei/Kiegészítés a független könyvvizsgálói jelentéshez 2020 - Szentendre.pdf": 1,
-      "13_Postás tenisz szerződés hosszabbítás/2_melleklet_Dunakanyar Sport és Szabadidő Kereskedelmi és Szolgáltató Kft. - bérleti szerződés.pdf": 1,
-      "13_Postás tenisz szerződés hosszabbítás/térkép1végleges.png": 1,
-      "13_Postás tenisz szerződés hosszabbítás/térkép2 végleges.png": 1
+    "feldolgozva": "2026-12-30",
+    "hibak": {
+      "13_Postás tenisz szerződés hosszabbítás/térkép1végleges.png": "üres: a fájlban nincs kinyerhető szöveg (szövegfelismeréssel sem)",
+      "13_Postás tenisz szerződés hosszabbítás/térkép2 végleges.png": "üres: a fájlban nincs kinyerhető szöveg (szövegfelismeréssel sem)"
     },
+    "kinyero": 2,
+    "ocr_var": {},
     "sha256": "ebdcdda64d414b59e3dbe179acc449589773f3ce943d5490ad532d965aebdde1",
     "ut": "Testületi ülések/2021/05/TESTÜLETI STRUKTÚRA nyílt.ZIP"
   },
@@ -20738,14 +20734,10 @@
   },
   "ules-testuleti-14a62cfd0835": {
     "dokumentumok": 7,
-    "feldolgozva": "2026-12-15",
+    "feldolgozva": "2026-12-30",
     "hibak": {},
     "kinyero": 2,
-    "ocr_var": {
-      "10_napirendi_pont_TDM_eredménybeszámoló melléklete/FB jkv TDM.pdf": 1,
-      "6_napirendi_pont_VSZ_Zrt_eredménybeszámoló_melléklete/Kieg.melléklet 38.oldal javítás.pdf": 1,
-      "6_napirendi_pont_melléklete/8_2021_FB határozat.pdf": 1
-    },
+    "ocr_var": {},
     "sha256": "72aa4b949f6f3da7477993aac9cb5541be945ab9a39ae6426629378fca628c73",
     "ut": "Testületi ülések/2021/05/majus_nyilt.ZIP"
   },
@@ -21629,22 +21621,10 @@
   },
   "ules-testuleti-33f7de5b0eea": {
     "dokumentumok": 69,
-    "feldolgozva": "2026-12-15",
+    "feldolgozva": "2026-12-30",
     "hibak": {},
     "kinyero": 2,
-    "ocr_var": {
-      "TESTÜLETI 202103 nyílt/06_Kajak-kenu beszámoló/2_sz_melleklet_magyar-kajak-kenu-szövetség - együttműködési megállapodás.pdf": 1,
-      "TESTÜLETI 202103 nyílt/06_Kajak-kenu beszámoló/3_sz_melleklet_e.h.e. egy hajóban evezünk kh. egyesület - ingatlan hasznosítási szerződés  (Városi Csónakház).pdf": 1,
-      "TESTÜLETI 202103 nyílt/06_Kajak-kenu beszámoló/4_sz_melleklet_szentendrei kajak-kenu egyesület - bérleti szerződés - 4486-1 és 4491 hrsz.pdf": 1,
-      "TESTÜLETI 202103 nyílt/08_utcaelnevezések_Vakond köz_ Vihar utca/Vakond köz térképe.pdf": 1,
-      "TESTÜLETI 202103 nyílt/08_utcaelnevezések_Vakond köz_ Vihar utca/Vihar utca térképe.pdf": 1,
-      "TESTÜLETI 202103 nyílt/15_1+1 dontes_VKB/Egres ut/1+1 Adatlap.pdf": 1,
-      "TESTÜLETI 202103 nyílt/15_1+1 dontes_VKB/Egres ut/Ajánlat Pulzus.pdf": 1,
-      "TESTÜLETI 202103 nyílt/15_1+1 dontes_VKB/Egres ut/Nyilatkozat_Grilgép.pdf": 1,
-      "TESTÜLETI 202103 nyílt/19_KOCB_2_beszamolo_Kult Kft 2020 evi beszamolo/melleklet_Kult Kft_2020 evi szakmai beszamolo.pdf": 1,
-      "TESTÜLETI 202103 nyílt/26_PEB_Pénzügyi jelentések/KULT 2021.01.havi tájékoztató.pdf": 1,
-      "TESTÜLETI 202103 nyílt/26_PEB_Pénzügyi jelentések/TDM pénzügyi jelentés 202101.pdf": 1
-    },
+    "ocr_var": {},
     "sha256": "a79c60073c570f73ebe7b6fb2c55d8b5a69347c850a46fda0fd8d02cf5e4bb23",
     "ut": "Testületi ülések/2021/03/TESTÜLETI 202103 nyílt.zip"
   },
@@ -22388,40 +22368,12 @@
   },
   "ules-testuleti-47b327bf98bc": {
     "dokumentumok": 125,
-    "feldolgozva": "2026-12-15",
-    "hibak": {},
+    "feldolgozva": "2026-12-30",
+    "hibak": {
+      "TESTÜLETI 202106 nyílt/26-FMC_SZMSZ_módosítás/szervezeti_ábra_2021_1231-01.jpg": "üres: a fájlban nincs kinyerhető szöveg (szövegfelismeréssel sem)"
+    },
     "kinyero": 2,
     "ocr_var": {
-      "TESTÜLETI 202106 nyílt/02_Vasvári ovi tetőcsere/Melléklet_PM-149-2021.05.14-Vasvári óvoda tető.pdf": 1,
-      "TESTÜLETI 202106 nyílt/02_Vasvári ovi tetőcsere/Melléklet_VIII-2451-1-2021.pdf": 1,
-      "TESTÜLETI 202106 nyílt/11_Izbégi sporttelep_előterjesztés/2_melleklet_Szentendre Városi Sportegyesület - együttműködés.pdf": 1,
-      "TESTÜLETI 202106 nyílt/11_Izbégi sporttelep_előterjesztés/3_melleklet_Szentendre Városi Sportegyesület, VIssza a Vadonba Kft. - szerződés átruházás.pdf": 1,
-      "TESTÜLETI 202106 nyílt/22-Utca elnevezés_Vetés_utca/Vetés utca térképe.pdf": 1,
-      "TESTÜLETI 202106 nyílt/23-0272-12 hrsz vagyonkezelői jog törlése/1_kerelem_foldugyi_kozpont_levele.pdf": 1,
-      "TESTÜLETI 202106 nyílt/23-0272-12 hrsz vagyonkezelői jog törlése/2_kerelem_tulajdoni_lap.pdf": 1,
-      "TESTÜLETI 202106 nyílt/26-FMC_SZMSZ_módosítás/FMC SZMSZ fedlap.pdf": 1,
-      "TESTÜLETI 202106 nyílt/26-FMC_SZMSZ_módosítás/szervezeti_ábra_2021_1231-01.jpg": 1,
-      "TESTÜLETI 202106 nyílt/PEB/29_pénzügyi jelentés Kulturális Központ/Kulturális Központ pénzügyi jelentés.pdf": 1,
-      "TESTÜLETI 202106 nyílt/PEB/31_pénzügyi jelentés TDM/TDM pénzügyi jelentés.pdf": 1,
-      "TESTÜLETI 202106 nyílt/PEB/31_pénzügyi jelentés TDM/TDM pénzügyi jelentés_piac.pdf": 1,
-      "TESTÜLETI 202106 nyílt/PEB/33_Szentendréért Közalapítvány beszámoló/2020 évi beszámoló, Közhasznúsági jelentés.pdf": 1,
-      "TESTÜLETI 202106 nyílt/PEB/33_Szentendréért Közalapítvány beszámoló/Kiegészítő melléklet.pdf": 1,
-      "TESTÜLETI 202106 nyílt/VKB/19_eloterjesztes_1+1 támogatási kérelem_nyomtatvva/Berek pályázat/DMRV véleményezés 2020.10.02. Előzetes vízjogi engedély.pdf": 1,
-      "TESTÜLETI 202106 nyílt/VKB/19_eloterjesztes_1+1 támogatási kérelem_nyomtatvva/Berek pályázat/DMRV_006109_002_2020_UFU - Ventil-Trade Kft. - Szentendre Berek utca 7442 & 7444_1 hrsz. előzetes közműnyilatkozat.pdf": 1,
-      "TESTÜLETI 202106 nyílt/VKB/19_eloterjesztes_1+1 támogatási kérelem_nyomtatvva/Berek pályázat/Meghatalmazás szkennelt..jpg": 1,
-      "TESTÜLETI 202106 nyílt/VKB/19_eloterjesztes_1+1 támogatási kérelem_nyomtatvva/Berek pályázat/Nyilatkozat aláírt.pdf": 1,
-      "TESTÜLETI 202106 nyílt/VKB/19_eloterjesztes_1+1 támogatási kérelem_nyomtatvva/Berek pályázat/S_R-00-01_Atnezeti_helyszinrajz.pdf": 1,
-      "TESTÜLETI 202106 nyílt/VKB/19_eloterjesztes_1+1 támogatási kérelem_nyomtatvva/Berek pályázat/S_R-01-01_Helyszinrajz.pdf": 1,
-      "TESTÜLETI 202106 nyílt/VKB/19_eloterjesztes_1+1 támogatási kérelem_nyomtatvva/Berek pályázat/S_R-02-01_Hossz-szelveny.pdf": 1,
-      "TESTÜLETI 202106 nyílt/VKB/19_eloterjesztes_1+1 támogatási kérelem_nyomtatvva/Berek pályázat/S_R-02-02_Hossz-szelveny.pdf": 1,
-      "TESTÜLETI 202106 nyílt/VKB/19_eloterjesztes_1+1 támogatási kérelem_nyomtatvva/Berek pályázat/S_R-03-01_Keresztszelvenyek.pdf": 1,
-      "TESTÜLETI 202106 nyílt/VKB/19_eloterjesztes_1+1 támogatási kérelem_nyomtatvva/Berek pályázat/S_R-04-01_Munkaárok mintakeresztszelvénye.pdf": 1,
-      "TESTÜLETI 202106 nyílt/VKB/19_eloterjesztes_1+1 támogatási kérelem_nyomtatvva/Berek pályázat/S_R-04-02_Eloregyartott_betonakna_terve.pdf": 1,
-      "TESTÜLETI 202106 nyílt/VKB/19_eloterjesztes_1+1 támogatási kérelem_nyomtatvva/Berek pályázat/S_R-04-03_.pdf": 1,
-      "TESTÜLETI 202106 nyílt/VKB/19_eloterjesztes_1+1 támogatási kérelem_nyomtatvva/Berek pályázat/S_R-04-04_.pdf": 1,
-      "TESTÜLETI 202106 nyílt/VKB/19_eloterjesztes_1+1 támogatási kérelem_nyomtatvva/Berek pályázat/S_R-04-05_.pdf": 1,
-      "TESTÜLETI 202106 nyílt/VKB/19_eloterjesztes_1+1 támogatási kérelem_nyomtatvva/Berek pályázat/S_R-04-06_Nyomott bekotovezeték csatlakozása nyomóvezetékre.pdf": 1,
-      "TESTÜLETI 202106 nyílt/VKB/19_eloterjesztes_1+1 támogatási kérelem_nyomtatvva/Berek pályázat/S_R-04-07_Akna fedlap kialakítása meredek utcában - beton aknára.pdf": 1,
       "TESTÜLETI 202106 nyílt/VKB/22_tajekoztato_Szentendréért Közalapítvány beszámoló_nyomtatva/2020 évi beszámoló, Közhasznúsági jelentés.pdf": 1,
       "TESTÜLETI 202106 nyílt/VKB/22_tajekoztato_Szentendréért Közalapítvány beszámoló_nyomtatva/Kiegészítő melléklet.pdf": 1
     },
@@ -22701,34 +22653,13 @@
   },
   "ules-testuleti-4eb4d1fbc474": {
     "dokumentumok": 106,
-    "feldolgozva": "2026-12-15",
-    "hibak": {},
-    "kinyero": 2,
-    "ocr_var": {
-      "Testületi ules 202105/06_VSZ eredménybeszámoló/Könyvvizsgálói jelentés.pdf": 1,
-      "Testületi ules 202105/06_VSZ eredménybeszámoló/Merleg_eredmk_2020.pdf": 1,
-      "Testületi ules 202105/07_Kulturális Központ eredménybeszámoló/2-2021 V.04 FB határozat.pdf": 1,
-      "Testületi ules 202105/07_Kulturális Központ eredménybeszámoló/KULT 2020.évi beszámoló.pdf": 1,
-      "Testületi ules 202105/07_Kulturális Központ eredménybeszámoló/KULT 2020.évi független könyvvizsgálói jelentés.pdf": 1,
-      "Testületi ules 202105/07_Kulturális Központ eredménybeszámoló/KULT 2020.évi kieg.melléklet.pdf": 1,
-      "Testületi ules 202105/07_Kulturális Központ eredménybeszámoló/KULT 2020.évi közhasznúsági melléklet.pdf": 1,
-      "Testületi ules 202105/09_Pirk Múzeum eredménybeszámoló/001_Pirk_J_Muzeum_kisero_level.pdf": 1,
-      "Testületi ules 202105/09_Pirk Múzeum eredménybeszámoló/002_Pirk_J_Muzeum_beszamolo.pdf": 1,
-      "Testületi ules 202105/09_Pirk Múzeum eredménybeszámoló/003_Pirk_J_Muzeum_egyszerusitett_eves_beszamolojanak_merlege.pdf": 1,
-      "Testületi ules 202105/09_Pirk Múzeum eredménybeszámoló/004_Pirk_J_Muzeum_eredmenykimutatas.pdf": 1,
-      "Testületi ules 202105/09_Pirk Múzeum eredménybeszámoló/005_Pirk_J_Muzeum_kozhasznosagu_jelentes.pdf": 1,
-      "Testületi ules 202105/10_TDM eredménybeszámoló/KÖNYVVIZSGÁLÓI JELENTÉS (1).pdf": 1,
-      "Testületi ules 202105/12_9823, 9709 hrsz haszonbérlet/1_melleklet_kerelem 9823.pdf": 1,
-      "Testületi ules 202105/12_9823, 9709 hrsz haszonbérlet/2_melleklet_hatarozat 9823.pdf": 1,
-      "Testületi ules 202105/12_9823, 9709 hrsz haszonbérlet/3_melleklet_szerzodes_2015_9823.pdf": 1,
-      "Testületi ules 202105/12_9823, 9709 hrsz haszonbérlet/4_melleklet_terkep_9823.png": 1,
-      "Testületi ules 202105/12_9823, 9709 hrsz haszonbérlet/5_melleklet_tulajdoni lap_9823.jpg": 1,
-      "Testületi ules 202105/12_9823, 9709 hrsz haszonbérlet/7_melleklet_tulajdoni lap_9709.jpg": 1,
-      "Testületi ules 202105/12_9823, 9709 hrsz haszonbérlet/8_melleklet_9709 térkép.pdf": 1,
-      "Testületi ules 202105/20_Adótorony 6007 hrsz Vodafone/1_melléklet_szerzodes.pdf": 1,
-      "Testületi ules 202105/28_PEB_pénzügyi jelentések/Kulturális Központ pénzügyi jelentés.pdf": 1,
-      "Testületi ules 202105/28_PEB_pénzügyi jelentések/TDM pénzügyi jelentés.pdf": 1
+    "feldolgozva": "2026-12-30",
+    "hibak": {
+      "Testületi ules 202105/12_9823, 9709 hrsz haszonbérlet/4_melleklet_terkep_9823.png": "üres: a fájlban nincs kinyerhető szöveg (szövegfelismeréssel sem)",
+      "Testületi ules 202105/12_9823, 9709 hrsz haszonbérlet/8_melleklet_9709 térkép.pdf": "üres: a fájlban nincs kinyerhető szöveg (szövegfelismeréssel sem)"
     },
+    "kinyero": 2,
+    "ocr_var": {},
     "sha256": "eed2e8041245b80efb4d6e63f0b60e2f3cf7d1e1e70448b3686614aadf9f156a",
     "ut": "Testületi ülések/2021/05/Testületi ules 202105.zip"
   },
@@ -22743,18 +22674,10 @@
   },
   "ules-testuleti-501c182e4bfc": {
     "dokumentumok": 58,
-    "feldolgozva": "2026-12-15",
+    "feldolgozva": "2026-12-30",
     "hibak": {},
     "kinyero": 2,
-    "ocr_var": {
-      "TESTÜLETI 202101 nyílt/07_FMC_Modok_revízió_KOCB_202101/1.sz. melléklet.pdf": 1,
-      "TESTÜLETI 202101 nyílt/08_FMC_plakát_revízió_KOCB_2021/1.sz.melleklet_FMC revíziós jegyzőkönyv törtplakátok_202101.pdf": 1,
-      "TESTÜLETI 202101 nyílt/11_Közterület elnevezések/Farkasles utca térképe.pdf": 1,
-      "TESTÜLETI 202101 nyílt/17_TDM_pénzügyi_jelentés tájékoztató_PEB/PEB - TDM pénzügyi jelentés tájékoztató.pdf": 1,
-      "TESTÜLETI 202101 nyílt/20_FMC_pénzügyi_jelentés_PEB/pénzügyi jelentés.pdf": 1,
-      "TESTÜLETI 202101 nyílt/21_Kult_Kft_pénzügyi_jelentés_PEB/KULT 2020.11.havi tájékoztató - Önkormányzati pénzügyi jelentés.pdf": 1,
-      "TESTÜLETI 202101 nyílt/21_Kult_Kft_pénzügyi_jelentés_PEB/KULT 2020.11.havi tájékoztató kiegészítés - Önkormányzati pénzügyi jelentés.pdf": 1
-    },
+    "ocr_var": {},
     "sha256": "6a58d8ce61eaca63b3e5d6a6bdfc6a4c193377e9b017a256d79196adb6d78f8f",
     "ut": "Testületi ülések/2021/01/TESTÜLETI 202101 nyílt.zip"
   },
@@ -22801,13 +22724,10 @@
   },
   "ules-testuleti-52725ea17876": {
     "dokumentumok": 9,
-    "feldolgozva": "2026-12-15",
+    "feldolgozva": "2026-12-30",
     "hibak": {},
     "kinyero": 2,
-    "ocr_var": {
-      "TESTÜLETI 202106 nyílt/Sürgősségi indítvány_Törvényességi felhívás vagyonrendelet/1_melléklet_Szentendre_706_TF_vagyonrendelet.pdf": 1,
-      "TESTÜLETI 202106 nyílt/Sürgősségi_előterjesztés_Kajak_Kenu/2_melleklet_KSF 2020 - Szentendrei KKSE_támogatási szerz._aláírt.pdf": 1
-    },
+    "ocr_var": {},
     "sha256": "d9287d683b339d391150fba37a59a5d59ac9b0d8e3251a53922b653c65189c27",
     "ut": "Testületi ülések/2021/06/TESTÜLETI 202106 kieg nyílt.zip"
   },
@@ -23135,14 +23055,21 @@
   },
   "ules-testuleti-5ec29ed3ba17": {
     "dokumentumok": 1,
-    "feldolgozva": "2026-12-14",
+    "feldolgozva": "2026-12-30",
     "hibak": {},
     "kinyero": 2,
-    "ocr_var": {
-      "": 1
-    },
+    "ocr_var": {},
     "sha256": "3c690aaa11ed5a4e8b5b0ce2b0a0bdf9c372117a20097c2878c1ad9c4b563555",
     "ut": "Testületi ülések/2022/12/testuleti_meghivo.pdf"
+  },
+  "ules-testuleti-5ef31c257b9f": {
+    "dokumentumok": 2,
+    "feldolgozva": "2026-12-30",
+    "hibak": {},
+    "kinyero": 2,
+    "ocr_var": {},
+    "sha256": "0531936741c40bfe479257668ff9ee5689fe0aaeaf60cd7a6e6b72a86dbc2417",
+    "ut": "Testületi ülések/2020/03 márc/TESTÜLETI 202003 RK.EXE"
   },
   "ules-testuleti-5f48c769cec3": {
     "dokumentumok": 0,
@@ -24641,20 +24568,10 @@
   },
   "ules-testuleti-904f64c29b83": {
     "dokumentumok": 52,
-    "feldolgozva": "2026-12-15",
+    "feldolgozva": "2026-12-30",
     "hibak": {},
     "kinyero": 2,
-    "ocr_var": {
-      "TESTÜLETI 202102 nyílt/15_KOCB_2_eloterjesztes_FMC_neprajzi textil gyujtemeny revizioja/1.sz.melléklet_Jegyzőkönyv_néprajzi textil revízió.pdf": 1,
-      "TESTÜLETI 202102 nyílt/16_KOCB_3__eloterjesztes_FMC_neprajzi nepi művészet gyujtemenyenek revizioja KOCB/1.sz.melléklet_Jegyzőkönyv_népi naiv revízió_202102.pdf": 1,
-      "TESTÜLETI 202102 nyílt/20_KOCB_7_beszamolo_Szentendre Szabadteri Neprajzi Muzeum Kozalapitvany 2020. evi beszamoloja/melleklet_Szentendre Szabadteri Neprajzi Muzeum Kozalapitvany_2020. evi beszamolo.pdf": 1,
-      "TESTÜLETI 202102 nyílt/21_VKB_1_tajekoztato_2020 IV negyedevi parkolasi bevetelekrol/202101260846_aláírás nélkül.pdf": 1,
-      "TESTÜLETI 202102 nyílt/28_PEB_likviditási és pénzügyi tájékoztatók/Kulturális Központ pénzügyi jelentés.pdf": 1,
-      "TESTÜLETI 202102 nyílt/28_PEB_likviditási és pénzügyi tájékoztatók/Kulturális Központ pénzügyi jelentés_kiegészítés.pdf": 1,
-      "TESTÜLETI 202102 nyílt/28_PEB_likviditási és pénzügyi tájékoztatók/TDM pénzügyi jelentés.pdf": 1,
-      "TESTÜLETI 202102 nyílt/29_PEB_VKB_Sztaravodai úti köztemető 2020. évi üzemeltetéséről_beszámoló/20210202 Temető üzemeltetőjének nyilatkozata.pdf": 1,
-      "TESTÜLETI 202102 nyílt/29_PEB_VKB_Sztaravodai úti köztemető 2020. évi üzemeltetéséről_beszámoló/Beszamolo 2020 teljes.pdf": 1
-    },
+    "ocr_var": {},
     "sha256": "28f2f0a893333512acbbdc5c47667143551843ed8b12cd53fbb696a7eb8d9663",
     "ut": "Testületi ülések/2021/02/TESTÜLETI 202102 nyílt.zip"
   },
@@ -25107,12 +25024,10 @@
   },
   "ules-testuleti-9f2c6d45ead1": {
     "dokumentumok": 5,
-    "feldolgozva": "2026-12-15",
+    "feldolgozva": "2026-12-30",
     "hibak": {},
     "kinyero": 2,
-    "ocr_var": {
-      "02.23-án kerül megküldésre/VSZ. Üzleti Terv_módosítás/FB határozat 2_2021 VSz NZrt üzleti terv 2021 (3).pdf": 1
-    },
+    "ocr_var": {},
     "sha256": "f744093308861dfdd1a2c45952897d0dfd60d095589405b1309b2ca3a84b6a1e",
     "ut": "Testületi ülések/2021/02 RK/02.23-án kerül megküldésre.zip"
   },
@@ -25196,14 +25111,10 @@
   },
   "ules-testuleti-a177da883e04": {
     "dokumentumok": 24,
-    "feldolgozva": "2026-12-15",
+    "feldolgozva": "2026-12-30",
     "hibak": {},
     "kinyero": 2,
-    "ocr_var": {
-      "TESTÜLETI STRUKTÚRA nyílt/08_Aquapalace eredménybeszámoló/Aquapalace Kft FB ülés éves beszámoló 2020 2021 05 03.pdf": 1,
-      "TESTÜLETI STRUKTÚRA nyílt/08_Aquapalace eredménybeszámoló/Aquapalace Kft Komfortlevél 2021.pdf": 1,
-      "TESTÜLETI STRUKTÚRA nyílt/08_Aquapalace eredménybeszámoló/Aquapalace Könyvvizsgálói Jelentés 2020.pdf": 1
-    },
+    "ocr_var": {},
     "sha256": "a0e517469a3fa6e1550303af2d2ad05c921b29a872c8436285328433e1b62277",
     "ut": "Testületi ülések/2021/05/kieg202105nyílt.zip"
   },
@@ -26454,14 +26365,10 @@
   },
   "ules-testuleti-d5b4ee8cec70": {
     "dokumentumok": 7,
-    "feldolgozva": "2026-12-15",
+    "feldolgozva": "2026-12-30",
     "hibak": {},
     "kinyero": 2,
-    "ocr_var": {
-      "TESTÜLETI 202102 kieg/03_Mentálhigiénia elhelyezésének meghosszabbítása/Szentendre Város Egészségügyi Intézményei - használati szerződés.pdf": 1,
-      "TESTÜLETI 202102 kieg/03_Mentálhigiénia elhelyezésének meghosszabbítása/VSZN Zrt. - helyiségbérlet-2016.pdf": 1,
-      "TESTÜLETI 202102 kieg/03_Mentálhigiénia elhelyezésének meghosszabbítása/VSZN Zrt. Helyiségbérl. szer. mód.Szbadkai u.9..pdf": 1
-    },
+    "ocr_var": {},
     "sha256": "c0b5652efc8dd9c84b1860f6c3abee9c7360143fd3b003603bf18a1122e7bfc0",
     "ut": "Testületi ülések/2021/02/TESTÜLETI 202102 kieg.zip"
   },
@@ -27035,20 +26942,10 @@
   },
   "ules-testuleti-ed64237f4097": {
     "dokumentumok": 96,
-    "feldolgozva": "2026-12-15",
+    "feldolgozva": "2026-12-30",
     "hibak": {},
     "kinyero": 2,
-    "ocr_var": {
-      "TESTÜLETI 202104 nyílt/05_utcaelnevezések_Dr. Dragon Pál tér/1. számú melléklet.pdf": 1,
-      "TESTÜLETI 202104 nyílt/05_utcaelnevezések_Dr. Dragon Pál tér/2. számú melléklet.pdf": 1,
-      "TESTÜLETI 202104 nyílt/15_023_31 hrsz belterületbe vonása,Déli városkapu/2. melléklet 023_31 hrsz belter.vonás kérése.pdf": 1,
-      "TESTÜLETI 202104 nyílt/23_PEB - pénzügyi jelentések/KULT 2021.02.havi tájékoztató - Önkormányzati pénzügyi jelentés.pdf": 1,
-      "TESTÜLETI 202104 nyílt/23_PEB - pénzügyi jelentések/TDM.pdf": 1,
-      "TESTÜLETI 202104 nyílt/33_VKB_9_beszamolo_Polgarorseg Szentendre Egyesulet 2020 evi tevekenysegerol/2020 Számlaösszesítés.pdf": 1,
-      "TESTÜLETI 202104 nyílt/33_VKB_9_beszamolo_Polgarorseg Szentendre Egyesulet 2020 evi tevekenysegerol/2020 Önkormányzati elszámolás.pdf": 1,
-      "TESTÜLETI 202104 nyílt/33_VKB_9_beszamolo_Polgarorseg Szentendre Egyesulet 2020 evi tevekenysegerol/Polgárőrség beszámoló 2020.pdf": 1,
-      "TESTÜLETI 202104 nyílt/34_VKB_11_eloterjesztes_Dunakanyar_Sport_Kft_ berleti_hosszabbitas/3_melleklet_Dunakanyar Sport és Szabadidő Kereskedelmi és Szolgáltató Kft. - bérleti szerződés.pdf": 1
-    },
+    "ocr_var": {},
     "sha256": "66a4a37458d63df247b4398126872e21eb472619bd8c3b16ccb695bf28f43c2f",
     "ut": "Testületi ülések/2021/04/TESTÜLETI 202104 nyílt.zip"
   },
@@ -27107,28 +27004,10 @@
   },
   "ules-testuleti-eee4a0a5d0f8": {
     "dokumentumok": 73,
-    "feldolgozva": "2026-12-14",
+    "feldolgozva": "2026-12-30",
     "hibak": {},
     "kinyero": 2,
-    "ocr_var": {
-      "01_Interpellacio_kerdes/Spar_beremeles_kerdes_valasz.pdf": 1,
-      "01_Interpellacio_kerdes/interpellacio_valasz_novemberi_Laarne_Szaniszlo_Eva.pdf": 1,
-      "01_Interpellacio_kerdes/muzeumok_kerdes_valasz.pdf": 1,
-      "01_Interpellacio_kerdes/unnepek_kerdes_valasz.pdf": 1,
-      "08_Előterjesztés Péter-Pál alapítvány támogatás/Igazolás pénzügy -Péter-Pál alapítvány_kivonva.pdf": 1,
-      "08_Előterjesztés Péter-Pál alapítvány támogatás/Péter_Pál_Alapitvány 1.m._kivonva.pdf": 1,
-      "08_Előterjesztés Péter-Pál alapítvány támogatás/Péter_Pál_Alapitvány 2.m_kivonva.pdf": 1,
-      "10_Változtatási tilalom rendelet módosítása/1. melléklet_megállapodás_hrsz 1129_kivonva.pdf": 1,
-      "10_Változtatási tilalom rendelet módosítása/2. melléklet_megállapodás_hrsz 1134_1_kivonva.pdf": 1,
-      "10_Változtatási tilalom rendelet módosítása/3. melléklet_megállapodás hrsz 6790, 6791_2_kivonva.pdf": 1,
-      "10_Változtatási tilalom rendelet módosítása/4. melléklet_megállapodás hrsz 11222_1_kivonva.pdf": 1,
-      "12_Kope_Aquapalace_egyuttmukodesi_megallapodas/Aquapalace  2022 I-X és I-XII várható 2022 11 22.pdf": 1,
-      "16_Volán szerződés/Tájékoztatás a Szentendre Közlekedési Kártya - szerződések (1)_kivonva.pdf": 1,
-      "19_Előterjesztés 096 2 hrsz-ú névtelen közút elnevezésére/1. számú melléklet.pdf": 1,
-      "19_Előterjesztés 096 2 hrsz-ú névtelen közút elnevezésére/2. számú melléklet.pdf": 1,
-      "20_Előterjesztés 094 2 hrsz-ú névtelen közút elnevezésére/1. számú melléklet.pdf": 1,
-      "22_Folyékony hulladék rendelet és közszolg szerződés mód/melleklet_haztartasi_szennyviz.pdf": 1
-    },
+    "ocr_var": {},
     "sha256": "2ff74b30534b61f7d5a791d156b75a759540ff7f0d71ce2d5095a465fc09894d",
     "ut": "Testületi ülések/2022/12/testületi_2022.12.14_nyilt.zip"
   },

@@ -84311,6 +84311,44 @@
     "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Test%C3%BCleti%20%C3%BCl%C3%A9sek/2022/12/testuleti_meghivo.pdf"
   },
   {
+    "belso_ut": "TESTÜLETI 202003 RK/1_napirendi_pont_előterjesztés_EuroVelo 6.pdf",
+    "cim": "Képviselő-testület, 2020 – 1 napirendi pont előterjesztés EuroVelo 6",
+    "datum": "",
+    "fajl_id": "ules-testuleti-5ef31c257b9f",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "gyujtemeny": "testuleti",
+    "gyujtemeny_nev": "Testületi ülések – meghívók, előterjesztések",
+    "id": "ules-testuleti-5ef31c257b9f-0f2e433c",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Képviselő-testület",
+    "tipus": "ulesanyag",
+    "ules_honap": "",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Test%C3%BCleti%20%C3%BCl%C3%A9sek/2020/03%20m%C3%A1rc/TEST%C3%9CLETI%20202003%20RK.EXE"
+  },
+  {
+    "belso_ut": "TESTÜLETI 202003 RK/2020_márciusi_meghívó.xls",
+    "cim": "Képviselő-testület, 2020 – 2020 márciusi meghívó",
+    "datum": "",
+    "fajl_id": "ules-testuleti-5ef31c257b9f",
+    "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
+    "gyujtemeny": "testuleti",
+    "gyujtemeny_nev": "Testületi ülések – meghívók, előterjesztések",
+    "id": "ules-testuleti-5ef31c257b9f-dc10ee1e",
+    "mellekletek": [],
+    "szam": "",
+    "temak": [
+      "ülés"
+    ],
+    "testulet": "Képviselő-testület",
+    "tipus": "ulesanyag",
+    "ules_honap": "",
+    "url": "https://ph.szentendre.hu/nextcloud/public.php/dav/files/Toft69YoTzerPoJ/Test%C3%BCleti%20%C3%BCl%C3%A9sek/2020/03%20m%C3%A1rc/TEST%C3%9CLETI%20202003%20RK.EXE"
+  },
+  {
     "belso_ut": "Surgossegi_Izbegi_ovi/tobblettamogatasi_kerelem_elbiralas_kivonva.pdf",
     "cim": "Képviselő-testület, 2025-05 – tobblettamogatasi kerelem elbiralas kivonva",
     "datum": "",
