@@ -21077,14 +21077,10 @@
   },
   "ules-testuleti-1f6e07eaf2f3": {
     "dokumentumok": 14,
-    "feldolgozva": "2026-12-15",
+    "feldolgozva": "2026-12-31",
     "hibak": {},
     "kinyero": 2,
-    "ocr_var": {
-      "19-Ingatlanrész SZÉSZ szerinti értékesítése_nyomtatva/2. melleklet_F3 Felmérési Vázlat.pdf": 1,
-      "19-Ingatlanrész SZÉSZ szerinti értékesítése_nyomtatva/3759_2 hrsz. hosszabbított értékbecslés.pdf": 1,
-      "20-Vagyongazdálkodási Koncepció I. forduló/Vagyongazdálkodás_melléklet_kivonva.pdf": 1
-    },
+    "ocr_var": {},
     "sha256": "7285b8f06bfcb53814f907208d0f200f3af989473e3a7b2741ed57ade871a947",
     "ut": "Testületi ülések/2021/11/LAKOSSÁGNAK_2021_11_19.ZIP"
   },
@@ -22368,15 +22364,12 @@
   },
   "ules-testuleti-47b327bf98bc": {
     "dokumentumok": 125,
-    "feldolgozva": "2026-12-30",
+    "feldolgozva": "2026-12-31",
     "hibak": {
       "TESTÜLETI 202106 nyílt/26-FMC_SZMSZ_módosítás/szervezeti_ábra_2021_1231-01.jpg": "üres: a fájlban nincs kinyerhető szöveg (szövegfelismeréssel sem)"
     },
     "kinyero": 2,
-    "ocr_var": {
-      "TESTÜLETI 202106 nyílt/VKB/22_tajekoztato_Szentendréért Közalapítvány beszámoló_nyomtatva/2020 évi beszámoló, Közhasznúsági jelentés.pdf": 1,
-      "TESTÜLETI 202106 nyílt/VKB/22_tajekoztato_Szentendréért Közalapítvány beszámoló_nyomtatva/Kiegészítő melléklet.pdf": 1
-    },
+    "ocr_var": {},
     "sha256": "130777d81e66a7680c12956419b2cb55b321b9e4dbbc40b6b29bd5005c5acb7b",
     "ut": "Testületi ülések/2021/06/TESTÜLETI 202106 nyílt.zip"
   },
@@ -22576,26 +22569,10 @@
   },
   "ules-testuleti-4c3ace4ab6d1": {
     "dokumentumok": 51,
-    "feldolgozva": "2026-12-15",
+    "feldolgozva": "2026-12-31",
     "hibak": {},
     "kinyero": 2,
-    "ocr_var": {
-      "TESTÜLETI STRUKTÚRA nyílt/01_Interpelláció_2021_novemberi/interpelláció_novemberi.pdf": 1,
-      "TESTÜLETI STRUKTÚRA nyílt/01_Interpelláció_2021_oktoberi/1_melleklet_Varosreszi költsegvetes valasz.pdf": 1,
-      "TESTÜLETI STRUKTÚRA nyílt/01_Interpelláció_2021_oktoberi/2021. októberi interpelláció válasz.pdf": 1,
-      "TESTÜLETI STRUKTÚRA nyílt/01_Interpelláció_2021_oktoberi/2_melleklet_Pismanyi adotorony valasz.pdf": 1,
-      "TESTÜLETI STRUKTÚRA nyílt/01_Interpelláció_2021_oktoberi/3_melleklet_konyvvizsgalo_valasz.pdf": 1,
-      "TESTÜLETI STRUKTÚRA nyílt/01_Interpelláció_2021_oktoberi/4_melleklet_elektronikus_adatszolgaltatas.pdf": 1,
-      "TESTÜLETI STRUKTÚRA nyílt/01_Interpelláció_2021_oktoberi/5_hatarido_modositasi_kerelem_20210526_kivonva.pdf": 1,
-      "TESTÜLETI STRUKTÚRA nyílt/01_Interpelláció_2021_oktoberi/6_melleklet_meltanyossagi_kerelem.pdf": 1,
-      "TESTÜLETI STRUKTÚRA nyílt/01_Interpelláció_2021_oktoberi/7_melleklet_helyszini_szemle_jegyzokonyv.pdf": 1,
-      "TESTÜLETI STRUKTÚRA nyílt/01_Interpelláció_2021_oktoberi/8_melleklet_helyszini_szemle_kiegeszites.pdf": 1,
-      "TESTÜLETI STRUKTÚRA nyílt/01_Interpelláció_2021_oktoberi/interpelláció_kerdes.pdf": 1,
-      "TESTÜLETI STRUKTÚRA nyílt/07_behajtási rendelet módosítása/1 mell_Szentendre_1169_úthasználati díj.pdf": 1,
-      "TESTÜLETI STRUKTÚRA nyílt/10_Aquapalace Work Solar bérleti szerződés/1_Aquapalace Kft. - haszonbérlet.pdf": 1,
-      "TESTÜLETI STRUKTÚRA nyílt/10_Aquapalace Work Solar bérleti szerződés/3_Work Solar Bérleti szer. módosítás SZ101167 2035.pdf": 1,
-      "TESTÜLETI STRUKTÚRA nyílt/12_DCST megszuntetese/ELFOGADÁS.21.05.26.pdf": 1
-    },
+    "ocr_var": {},
     "sha256": "b6adb25bb7def2dd02aa7945b3027bc5fe57bcbe44faab515a0bd31eaf3ac9e3",
     "ut": "Testületi ülések/2021/11/TESTÜLETI 202111 nyílt.zip"
   },
@@ -23496,12 +23473,11 @@
   },
   "ules-testuleti-6b59e85a8501": {
     "dokumentumok": 17,
-    "feldolgozva": "2026-12-15",
+    "feldolgozva": "2026-12-31",
     "hibak": {},
     "kinyero": 2,
     "ocr_var": {
-      "CSUTORTOKON_KERUL_HONLAPRA_2021_12_16/01_Interpellaciok/interpellacio+valasz_Fulop_Zsolt.pdf": 1,
-      "CSUTORTOKON_KERUL_HONLAPRA_2021_12_16/01_Interpellaciok/interpellacio+valasz_Pilis_Daniel.pdf": 1,
+      "CSUTORTOKON_KERUL_HONLAPRA_2021_12_16/01_Interpellaciok/interpellacio+valasz_Pilis_Daniel.pdf": 2,
       "CSUTORTOKON_KERUL_HONLAPRA_2021_12_16/09_VSZ_NZrt_informatikai_kozszolgaltatas/TVI vélemény_kivonva.pdf": 1,
       "CSUTORTOKON_KERUL_HONLAPRA_2021_12_16/Surgossegi_ingatlan_ertekesites_kihirdetes/2. számú melléklet Kőzúzó 6. pályázat 12.14._kivonva.pdf": 1,
       "CSUTORTOKON_KERUL_HONLAPRA_2021_12_16/Surgossegi_ingatlan_ertekesites_kihirdetes/3. számú melléklet Pályázati adatlap, jegyzőkönyv_kivonva.pdf": 1
@@ -24508,13 +24484,10 @@
   },
   "ules-testuleti-8e7accd8e420": {
     "dokumentumok": 24,
-    "feldolgozva": "2026-12-15",
+    "feldolgozva": "2026-12-31",
     "hibak": {},
     "kinyero": 2,
-    "ocr_var": {
-      "TESTÜLETI 202110 nyílt/08_Budakalász elkerülő miatt TSZT és SZÉSZ módosítás_3.sz.melléklet később kerül kiküldésre/1. melléklet 2021.05.11 NIF-től SZT módosítás_HIÁNYOS.pdf": 1,
-      "TESTÜLETI 202110 nyílt/14_FAÖT Pécel kiválása/Melléklet.pdf": 1
-    },
+    "ocr_var": {},
     "sha256": "4a6aeeeddb173adce7adf429dc0ee71059215fda407e2640f321defd9c93132b",
     "ut": "Testületi ülések/2021/10/TESTÜLETI 202110 nyílt.zip"
   },
@@ -25537,12 +25510,10 @@
   },
   "ules-testuleti-b1c6546a9296": {
     "dokumentumok": 1,
-    "feldolgozva": "2026-12-15",
+    "feldolgozva": "2026-12-31",
     "hibak": {},
     "kinyero": 2,
-    "ocr_var": {
-      "": 1
-    },
+    "ocr_var": {},
     "sha256": "fc8b1b53f8d05fd3d652c32d4fca7577f458c87b431ddc31aab7a148d0d27e42",
     "ut": "Testületi ülések/2021/11/felügyelő bizottsági határozat.pdf"
   },
@@ -25663,17 +25634,10 @@
   },
   "ules-testuleti-b7d00bb8663e": {
     "dokumentumok": 10,
-    "feldolgozva": "2026-12-15",
+    "feldolgozva": "2026-12-31",
     "hibak": {},
     "kinyero": 2,
-    "ocr_var": {
-      "Interpellációk/Pismányi adótorony/Pismányi adótorony válasz20210915.pdf": 1,
-      "Interpellációk/Pismányi adótorony/Pismányi adótorony.pdf": 1,
-      "Interpellációk/Postás Strand/Postás Strand válasz20210915.pdf": 1,
-      "Interpellációk/Postás Strand/Postás Strand.pdf": 1,
-      "Interpellációk/Városrészi költségvetés/Városrészi költségvetés válasz20210915.pdf": 1,
-      "Interpellációk/Városrészi költségvetés/Városrészi költségvetés.pdf": 1
-    },
+    "ocr_var": {},
     "sha256": "2c1ef68257b767714b176020d6ec7e9aca611ba602b4d73f89d17ed4797450be",
     "ut": "Testületi ülések/2021/09/kieg_3.zip"
   },
@@ -26590,16 +26554,10 @@
   },
   "ules-testuleti-dce68113d8c1": {
     "dokumentumok": 16,
-    "feldolgozva": "2026-12-15",
+    "feldolgozva": "2026-12-31",
     "hibak": {},
     "kinyero": 2,
-    "ocr_var": {
-      "02_Dunakanyar SE szerz.mód/1. c. melléklet DKSE munkálatok részletezése_aláírt.pdf": 1,
-      "02_Dunakanyar SE szerz.mód/1. d. melléklet Épületrajz.pdf": 1,
-      "02_Dunakanyar SE szerz.mód/1. e. melléklet Költsévetés.pdf": 1,
-      "02_Dunakanyar SE szerz.mód/2. sz. melléklet  Dunakanyar SE bérleti szer. 4. sz. mód..pdf": 1,
-      "02_Dunakanyar SE szerz.mód/Dunakanyar SE aláírt házirend jelenlegi.pdf": 1
-    },
+    "ocr_var": {},
     "sha256": "b5ac42f1024b1703fe077a443f72fa23084f3c41d50d114b91b2961d17b2a4ca",
     "ut": "Testületi ülések/2021/11/RK/TESTÜLETI 20211124 RK nyílt.ZIP"
   },
@@ -26762,21 +26720,10 @@
   },
   "ules-testuleti-e54f1220e6c8": {
     "dokumentumok": 10,
-    "feldolgozva": "2026-12-15",
+    "feldolgozva": "2026-12-31",
     "hibak": {},
     "kinyero": 2,
-    "ocr_var": {
-      "Interpelláció honlapra/2021.októberi interpelláció/1_melleklet_Varosreszi költsegvetes valasz.pdf": 1,
-      "Interpelláció honlapra/2021.októberi interpelláció/2021. októberi interpelláció válasz.pdf": 1,
-      "Interpelláció honlapra/2021.októberi interpelláció/2_melleklet_Pismanyi adotorony valasz.pdf": 1,
-      "Interpelláció honlapra/2021.októberi interpelláció/3_melleklet_konyvvizsgalo_valasz.pdf": 1,
-      "Interpelláció honlapra/2021.októberi interpelláció/4_melleklet_elektronikus_adatszolgaltatas.pdf": 1,
-      "Interpelláció honlapra/2021.októberi interpelláció/5_hatarido_modositasi_kerelem_20210526_kivonva.pdf": 1,
-      "Interpelláció honlapra/2021.októberi interpelláció/6_melleklet_meltanyossagi_kerelem.pdf": 1,
-      "Interpelláció honlapra/2021.októberi interpelláció/7_melleklet_helyszini_szemle_jegyzokonyv.pdf": 1,
-      "Interpelláció honlapra/2021.októberi interpelláció/8_melleklet_helyszini_szemle_kiegeszites.pdf": 1,
-      "Interpelláció honlapra/interpelláció.pdf": 1
-    },
+    "ocr_var": {},
     "sha256": "7ece91aa72f71eb04e1106103ffe00a547b424afa3bea14569bcc073240bb2b1",
     "ut": "Testületi ülések/2021/10/Interpelláció honlapra.zip"
   },
@@ -27304,38 +27251,10 @@
   },
   "ules-testuleti-f69586cb8485": {
     "dokumentumok": 157,
-    "feldolgozva": "2026-12-15",
+    "feldolgozva": "2026-12-31",
     "hibak": {},
     "kinyero": 2,
-    "ocr_var": {
-      "TESTÜLETI 202109 nyílt/07_VSZ_NZrt_távfűtés_tájékoztató/tájékoztató_fűtőmű_2021_IIné_1 melléklet.pdf": 1,
-      "TESTÜLETI 202109 nyílt/09_VSZ_NZrt_kompenzációs_beszámoló/FB hat kompenzáció 2021 év I félév elfogadása.pdf": 1,
-      "TESTÜLETI 202109 nyílt/19_Belterületbe vonás 0305_31 hrsz/2. melléklet_06-182-1-2021_nyilatkozat.pdf": 1,
-      "TESTÜLETI 202109 nyílt/19_Belterületbe vonás 0305_31 hrsz/2. melléklet_Kérelem.pdf": 1,
-      "TESTÜLETI 202109 nyílt/21_Mobil wc elbontás/mobilbox-kontener-ker-kft-berleti-szer-mobil-wc.pdf": 1,
-      "TESTÜLETI 202109 nyílt/21_Mobil wc elbontás/szte-es-tersege-tdm-nonprofit-kft-iroda-projekt-kft-uzemeltetesi-nyilvanos-mosdo.pdf": 1,
-      "TESTÜLETI 202109 nyílt/21_Mobil wc elbontás/szte-es-tersege-tdm-nonprofit-kft-uzemeltetesi-nyilvanos-mosdo-1790-2-hrsz.pdf": 1,
-      "TESTÜLETI 202109 nyílt/21_Mobil wc elbontás/tdm-kft. - üzemeltetési szerződés - nyílvános mosdó 1.sz. mód.pdf": 1,
-      "TESTÜLETI 202109 nyílt/21_Mobil wc elbontás/tdm-kft. - üzemeltetési szerződés - nyílvános mosdó 2. sz. mód.pdf": 1,
-      "TESTÜLETI 202109 nyílt/KOCB/6_tajekoztato_FMC_2020 evi beszamolo es 2021 evi munkaterv ertekelese/melleklet_EMMI_FMC ertekeles.pdf": 1,
-      "TESTÜLETI 202109 nyílt/KOCB/7_tajekoztato_HBPMK_2020 evi beszamolo es 2021 evi munkaterv_velemenyezes/melleklet_EMMI_HBPMK velemenyezes.pdf": 1,
-      "TESTÜLETI 202109 nyílt/PEB/12_Kulturális Központ üzleti terv megvalósulásáról/1. sz. melléklet létszámgazdálkodás, bérkifizetések.pdf": 1,
-      "TESTÜLETI 202109 nyílt/PEB/13_Kulturális Központ pénzügyi jelentés/1. sz. melléklet kintlevőségek.pdf": 1,
-      "TESTÜLETI 202109 nyílt/PEB/13_Kulturális Központ pénzügyi jelentés/2. sz. melléklet kiegészítés.pdf": 1,
-      "TESTÜLETI 202109 nyílt/PEB/13_Kulturális Központ pénzügyi jelentés/Kulturális Központ_pénzügyi jelentés.pdf": 1,
-      "TESTÜLETI 202109 nyílt/VKB/15_eloterjesztes_1 plusz 1 palyazatok/Csalán utca/melleklet_1_a_Csalan u_adatlap_1old.jpg": 1,
-      "TESTÜLETI 202109 nyílt/VKB/15_eloterjesztes_1 plusz 1 palyazatok/Csalán utca/melleklet_1_b_Csalan u_adatlap_2old.jpg": 1,
-      "TESTÜLETI 202109 nyílt/VKB/15_eloterjesztes_1 plusz 1 palyazatok/Csalán utca/melleklet_1_c_Csalan u_ajanlat.jpg": 1,
-      "TESTÜLETI 202109 nyílt/VKB/15_eloterjesztes_1 plusz 1 palyazatok/Íjász utca/Terv/melleklet_2_b_Ijasz u_Szentendre Város Szabályozási Terve_reszlet.pdf": 1,
-      "TESTÜLETI 202109 nyílt/VKB/15_eloterjesztes_1 plusz 1 palyazatok/Íjász utca/Terv/melleklet_2_c_Ijasz u_Meghatalmazas.pdf": 1,
-      "TESTÜLETI 202109 nyílt/VKB/15_eloterjesztes_1 plusz 1 palyazatok/Íjász utca/Terv/melleklet_2_d_Ijasz u_Fenykepek_ meglevo allapot.pdf": 1,
-      "TESTÜLETI 202109 nyílt/VKB/15_eloterjesztes_1 plusz 1 palyazatok/Íjász utca/Terv/melleklet_2_g_Ijasz u_153 2020 XI 11 sz hatarozat.pdf": 1,
-      "TESTÜLETI 202109 nyílt/VKB/15_eloterjesztes_1 plusz 1 palyazatok/Íjász utca/melleklet_2_sz_Ijasz u_ajanlat 1_Multimat Pro kft.pdf": 1,
-      "TESTÜLETI 202109 nyílt/VKB/15_eloterjesztes_1 plusz 1 palyazatok/Íjász utca/melleklet_2_t_Ijasz u_ajanlat 2_Bola 95 Kft.pdf": 1,
-      "TESTÜLETI 202109 nyílt/VKB/15_eloterjesztes_1 plusz 1 palyazatok/Íjász utca/melleklet_2_v_Ijasz u_ajanlat 3b_kiegeszito_Maestro Road Kft.jpeg": 1,
-      "TESTÜLETI 202109 nyílt/VKB/15_eloterjesztes_1 plusz 1 palyazatok/Íjász utca/melleklet_2_x_Ijasz u_ajanlat 4_Pilis 2003 Kft.pdf": 1,
-      "TESTÜLETI 202109 nyílt/VKB/15_eloterjesztes_1 plusz 1 palyazatok/Íjász utca/melleklet_2_z_Ijasz u_alairt adatlap.pdf": 1
-    },
+    "ocr_var": {},
     "sha256": "9c43ccfeb284e57f3d603e47320a273fe3ee164d9166e35380d9508a790d6b62",
     "ut": "Testületi ülések/2021/09/TESTÜLETI 202109 nyílt.zip"
   },
