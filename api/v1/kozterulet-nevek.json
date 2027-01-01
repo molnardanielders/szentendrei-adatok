@@ -53,37 +53,6 @@
     },
     {
       "biztos": false,
-      "emberi": 0,
-      "eredeti": "Fürj Galamb utca",
-      "forrasok": [
-        {
-          "forras": "2026. évi hulladéknaptár, K1/K3 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        }
-      ],
-      "gepi": {
-        "forrasok": [
-          "NVI címjegyzék",
-          "városi jegyzék",
-          "tankerületi körzetlista",
-          "OpenStreetMap"
-        ],
-        "szabaly": "rövid és hosszú alak, de nem csak keresztnévben tér el; ember döntsön"
-      },
-      "id": "nev-furj-galamb-utca",
-      "indok": "rövid és hosszú alak, de nem csak keresztnévben tér el; ember döntsön",
-      "jeloltek": [
-        "Fürj utca"
-      ],
-      "kozep": [
-        47.66572,
-        19.06774
-      ],
-      "mod": "alak",
-      "nev": "Fürj utca"
-    },
-    {
-      "biztos": false,
       "dok": true,
       "eredeti": "György Aladár utca",
       "forrasok": [
@@ -138,33 +107,6 @@
       "kozep": null,
       "mod": "alak",
       "nev": "Pismány utca"
-    },
-    {
-      "biztos": false,
-      "emberi": 0,
-      "eredeti": "Réti utca/ sétány",
-      "forrasok": [
-        {
-          "forras": "2026. évi hulladéknaptár, kommunális, Kedd",
-          "url": "https://mohubudapest.hu/szentendre"
-        }
-      ],
-      "gepi": {
-        "forrasok": [
-          "NVI címjegyzék",
-          "városi jegyzék",
-          "tankerületi körzetlista"
-        ],
-        "szabaly": "rövid és hosszú alak, de nem csak keresztnévben tér el; ember döntsön"
-      },
-      "id": "nev-reti-utca-setany",
-      "indok": "rövid és hosszú alak, de nem csak keresztnévben tér el; ember döntsön",
-      "jeloltek": [
-        "Réti sétány"
-      ],
-      "kozep": null,
-      "mod": "alak",
-      "nev": "Réti sétány"
     },
     {
       "biztos": false,
@@ -661,10 +603,6 @@
       "eredeti": "Vadzsa utca",
       "forrasok": [
         {
-          "forras": "2026. évi hulladéknaptár, H1/H3 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
-        {
           "forras": "2027. évi hulladéknaptár, H1/H3 körzet",
           "url": "https://mohubudapest.hu/szentendre"
         }
@@ -685,8 +623,8 @@
         "Vadász utca"
       ],
       "kozep": [
-        47.6863,
-        19.06224
+        47.68632,
+        19.06228
       ],
       "mod": "elires",
       "nev": "Vadrózsa utca"
@@ -783,10 +721,6 @@
       "eredeti": "Kadacsúcs",
       "forrasok": [
         {
-          "forras": "2026. évi hulladéknaptár, H2/H4 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
-        {
           "forras": "2027. évi hulladéknaptár, H2/H4 körzet",
           "url": "https://mohubudapest.hu/szentendre"
         }
@@ -799,8 +733,8 @@
       "indok": "nincs hasonló név a listákban (legfeljebb 2 betű eltéréssel)",
       "jeloltek": [],
       "kozep": [
-        47.6882,
-        19.07644
+        47.68826,
+        19.07646
       ],
       "mod": "ismeretlen",
       "nev": null
@@ -810,10 +744,6 @@
       "emberi": 0,
       "eredeti": "Marx Károly tér",
       "forrasok": [
-        {
-          "forras": "2026. évi hulladéknaptár, K2/K4 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
         {
           "forras": "2027. évi hulladéknaptár, K2/K4 körzet",
           "url": "https://mohubudapest.hu/szentendre"
@@ -827,7 +757,7 @@
       "indok": "nincs hasonló név a listákban (legfeljebb 2 betű eltéréssel)",
       "jeloltek": [],
       "kozep": [
-        47.67653,
+        47.6765,
         19.07644
       ],
       "mod": "ismeretlen",
@@ -838,10 +768,6 @@
       "emberi": 0,
       "eredeti": "Papsziget",
       "forrasok": [
-        {
-          "forras": "2026. évi hulladéknaptár, H2/H4 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
         {
           "forras": "2027. évi hulladéknaptár, H2/H4 körzet",
           "url": "https://mohubudapest.hu/szentendre"
@@ -855,8 +781,8 @@
       "indok": "nincs hasonló név a listákban (legfeljebb 2 betű eltéréssel)",
       "jeloltek": [],
       "kozep": [
-        47.6882,
-        19.07644
+        47.68826,
+        19.07646
       ],
       "mod": "ismeretlen",
       "nev": null
@@ -866,10 +792,6 @@
       "emberi": 0,
       "eredeti": "Püspöksor utca",
       "forrasok": [
-        {
-          "forras": "2026. évi hulladéknaptár, kommunális, Kedd",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
         {
           "forras": "2027. évi hulladéknaptár, kommunális, Kedd",
           "url": "https://mohubudapest.hu/szentendre"
@@ -996,10 +918,6 @@
       "eredeti": "Annavölgyi lovastanya",
       "forrasok": [
         {
-          "forras": "2026. évi hulladéknaptár, SZ1/SZ3 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
-        {
           "forras": "2027. évi hulladéknaptár, SZ1/SZ3 körzet",
           "url": "https://mohubudapest.hu/szentendre"
         }
@@ -1019,8 +937,8 @@
         "Annavölgyi út"
       ],
       "kozep": [
-        47.68324,
-        19.06086
+        47.6831,
+        19.06111
       ],
       "mod": "jelleg",
       "nev": "Annavölgyi út"
@@ -1030,10 +948,6 @@
       "emberi": 0,
       "eredeti": "Attila",
       "forrasok": [
-        {
-          "forras": "2026. évi hulladéknaptár, H1/H3 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
         {
           "forras": "2027. évi hulladéknaptár, H1/H3 körzet",
           "url": "https://mohubudapest.hu/szentendre"
@@ -1054,8 +968,8 @@
         "Attila utca"
       ],
       "kozep": [
-        47.6863,
-        19.06224
+        47.68632,
+        19.06228
       ],
       "mod": "jelleg",
       "nev": "Attila utca"
@@ -1156,10 +1070,6 @@
       "eredeti": "Berkenye utca teteje",
       "forrasok": [
         {
-          "forras": "2026. évi hulladéknaptár, kommunális, Szerda",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
-        {
           "forras": "2027. évi hulladéknaptár, kommunális, Szerda",
           "url": "https://mohubudapest.hu/szentendre"
         }
@@ -1214,10 +1124,6 @@
       "eredeti": "Bükkös patak",
       "forrasok": [
         {
-          "forras": "2026. évi hulladéknaptár, kommunális, Kedd",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
-        {
           "forras": "2027. évi hulladéknaptár, kommunális, Kedd",
           "url": "https://mohubudapest.hu/szentendre"
         }
@@ -1247,10 +1153,6 @@
       "emberi": 0,
       "eredeti": "Cinke köz",
       "forrasok": [
-        {
-          "forras": "2026. évi hulladéknaptár, kommunális, Csütörtök",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
         {
           "forras": "2027. évi hulladéknaptár, kommunális, Csütörtök",
           "url": "https://mohubudapest.hu/szentendre"
@@ -1353,10 +1255,6 @@
       "eredeti": "Daru piac",
       "forrasok": [
         {
-          "forras": "2026. évi hulladéknaptár, K2/K4 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
-        {
           "forras": "2027. évi hulladéknaptár, K2/K4 körzet",
           "url": "https://mohubudapest.hu/szentendre"
         }
@@ -1378,7 +1276,7 @@
         "Daru utca"
       ],
       "kozep": [
-        47.67653,
+        47.6765,
         19.07644
       ],
       "mod": "jelleg",
@@ -1486,10 +1384,6 @@
       "eredeti": "Dömörkapu",
       "forrasok": [
         {
-          "forras": "2026. évi hulladéknaptár, kommunális, Szerda",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
-        {
           "forras": "2027. évi hulladéknaptár, kommunális, Szerda",
           "url": "https://mohubudapest.hu/szentendre"
         }
@@ -1518,14 +1412,6 @@
       "emberi": 0,
       "eredeti": "Egres utca",
       "forrasok": [
-        {
-          "forras": "2026. évi hulladéknaptár, kommunális, Hétfő",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
-        {
-          "forras": "2026. évi hulladéknaptár, kommunális, Csütörtök",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
         {
           "forras": "2027. évi hulladéknaptár, kommunális, Hétfő",
           "url": "https://mohubudapest.hu/szentendre"
@@ -1572,10 +1458,6 @@
       "eredeti": "Egres utca (belváros)",
       "forrasok": [
         {
-          "forras": "2026. évi hulladéknaptár, kommunális, Kedd",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
-        {
           "forras": "2027. évi hulladéknaptár, kommunális, Kedd",
           "url": "https://mohubudapest.hu/szentendre"
         }
@@ -1605,10 +1487,6 @@
       "eredeti": "Egres utca (belvárosi szakasz)",
       "forrasok": [
         {
-          "forras": "2026. évi hulladéknaptár, K2/K4 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
-        {
           "forras": "2027. évi hulladéknaptár, K2/K4 körzet",
           "url": "https://mohubudapest.hu/szentendre"
         }
@@ -1629,7 +1507,7 @@
         "Egres út"
       ],
       "kozep": [
-        47.67653,
+        47.6765,
         19.07644
       ],
       "mod": "jelleg",
@@ -1640,10 +1518,6 @@
       "emberi": 0,
       "eredeti": "Egres utca (pismányi szakasz)",
       "forrasok": [
-        {
-          "forras": "2026. évi hulladéknaptár, SZ2/SZ4 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
         {
           "forras": "2027. évi hulladéknaptár, SZ2/SZ4 körzet",
           "url": "https://mohubudapest.hu/szentendre"
@@ -1665,8 +1539,8 @@
         "Egres út"
       ],
       "kozep": [
-        47.69372,
-        19.0606
+        47.69363,
+        19.06036
       ],
       "mod": "jelleg",
       "nev": "Egres köz"
@@ -1695,10 +1569,6 @@
       "emberi": 0,
       "eredeti": "Felhő köz",
       "forrasok": [
-        {
-          "forras": "2026. évi hulladéknaptár, kommunális, Hétfő",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
         {
           "forras": "2027. évi hulladéknaptár, kommunális, Hétfő",
           "url": "https://mohubudapest.hu/szentendre"
@@ -1747,10 +1617,6 @@
       "eredeti": "Fácán köz",
       "forrasok": [
         {
-          "forras": "2026. évi hulladéknaptár, H2/H4 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
-        {
           "forras": "2027. évi hulladéknaptár, H2/H4 körzet",
           "url": "https://mohubudapest.hu/szentendre"
         }
@@ -1770,67 +1636,11 @@
         "Fácán utca"
       ],
       "kozep": [
-        47.6882,
-        19.07644
+        47.68826,
+        19.07646
       ],
       "mod": "jelleg",
       "nev": "Fácán utca"
-    },
-    {
-      "biztos": false,
-      "emberi": 0,
-      "eredeti": "Hamvas Béla Lakótelep",
-      "forrasok": [
-        {
-          "forras": "2026. évi hulladéknaptár, kommunális, Hétfő",
-          "url": "https://mohubudapest.hu/szentendre"
-        }
-      ],
-      "gepi": {
-        "forrasok": [
-          "NVI címjegyzék",
-          "városi jegyzék",
-          "tankerületi körzetlista",
-          "OpenStreetMap"
-        ],
-        "szabaly": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön"
-      },
-      "id": "nev-hamvas-bela-lakotelep",
-      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
-      "jeloltek": [
-        "Hamvas Béla utca"
-      ],
-      "kozep": null,
-      "mod": "jelleg",
-      "nev": "Hamvas Béla utca"
-    },
-    {
-      "biztos": false,
-      "emberi": 0,
-      "eredeti": "Hamvas Béla lakótelep(előfizetés szerint)",
-      "forrasok": [
-        {
-          "forras": "2026. évi hulladéknaptár, kommunális, Péntek",
-          "url": "https://mohubudapest.hu/szentendre"
-        }
-      ],
-      "gepi": {
-        "forrasok": [
-          "NVI címjegyzék",
-          "városi jegyzék",
-          "tankerületi körzetlista",
-          "OpenStreetMap"
-        ],
-        "szabaly": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön"
-      },
-      "id": "nev-hamvas-bela-lakotelep-elofizetes-szerint",
-      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
-      "jeloltek": [
-        "Hamvas Béla utca"
-      ],
-      "kozep": null,
-      "mod": "jelleg",
-      "nev": "Hamvas Béla utca"
     },
     {
       "biztos": false,
@@ -2034,10 +1844,6 @@
       "eredeti": "Kálvária utca",
       "forrasok": [
         {
-          "forras": "2026. évi hulladéknaptár, SZ2/SZ4 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
-        {
           "forras": "2027. évi hulladéknaptár, SZ2/SZ4 körzet",
           "url": "https://mohubudapest.hu/szentendre"
         },
@@ -2070,8 +1876,8 @@
         "Kálvária út"
       ],
       "kozep": [
-        47.69372,
-        19.0606
+        47.69363,
+        19.06036
       ],
       "mod": "jelleg",
       "nev": "Kálvária tér"
@@ -2101,10 +1907,6 @@
       "eredeti": "Kéki dűlő",
       "forrasok": [
         {
-          "forras": "2026. évi hulladéknaptár, SZ1/SZ3 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
-        {
           "forras": "2027. évi hulladéknaptár, SZ1/SZ3 körzet",
           "url": "https://mohubudapest.hu/szentendre"
         },
@@ -2128,8 +1930,8 @@
         "Kéki utca"
       ],
       "kozep": [
-        47.68324,
-        19.06086
+        47.6831,
+        19.06111
       ],
       "mod": "jelleg",
       "nev": "Kéki utca"
@@ -2139,10 +1941,6 @@
       "emberi": 0,
       "eredeti": "Kölcsey Ferenc",
       "forrasok": [
-        {
-          "forras": "2026. évi hulladéknaptár, K2/K4 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
         {
           "forras": "2027. évi hulladéknaptár, K2/K4 körzet",
           "url": "https://mohubudapest.hu/szentendre"
@@ -2163,7 +1961,7 @@
         "Kölcsey utca"
       ],
       "kozep": [
-        47.67653,
+        47.6765,
         19.07644
       ],
       "mod": "jelleg",
@@ -2218,10 +2016,6 @@
       "eredeti": "Kőhegy utca",
       "forrasok": [
         {
-          "forras": "2026. évi hulladéknaptár, SZ2/SZ4 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
-        {
           "forras": "2027. évi hulladéknaptár, SZ2/SZ4 körzet",
           "url": "https://mohubudapest.hu/szentendre"
         },
@@ -2243,8 +2037,8 @@
         "Kőhegy lejtő"
       ],
       "kozep": [
-        47.69372,
-        19.0606
+        47.69363,
+        19.06036
       ],
       "mod": "jelleg",
       "nev": "Kőhegy"
@@ -2254,10 +2048,6 @@
       "emberi": 0,
       "eredeti": "Kőris köz",
       "forrasok": [
-        {
-          "forras": "2026. évi hulladéknaptár, kommunális, Hétfő",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
         {
           "forras": "2027. évi hulladéknaptár, H2/H4 körzet",
           "url": "https://mohubudapest.hu/szentendre"
@@ -2293,7 +2083,10 @@
       "jeloltek": [
         "Kőris utca"
       ],
-      "kozep": null,
+      "kozep": [
+        47.68826,
+        19.07646
+      ],
       "mod": "jelleg",
       "nev": "Kőris utca"
     },
@@ -2350,10 +2143,6 @@
       "eredeti": "Meggy utca",
       "forrasok": [
         {
-          "forras": "2026. évi hulladéknaptár, H2/H4 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
-        {
           "forras": "2027. évi hulladéknaptár, H2/H4 körzet",
           "url": "https://mohubudapest.hu/szentendre"
         }
@@ -2373,8 +2162,8 @@
         "Meggy köz"
       ],
       "kozep": [
-        47.6882,
-        19.07644
+        47.68826,
+        19.07646
       ],
       "mod": "jelleg",
       "nev": "Meggy köz"
@@ -2384,10 +2173,6 @@
       "emberi": 0,
       "eredeti": "Moha köz",
       "forrasok": [
-        {
-          "forras": "2026. évi hulladéknaptár, H2/H4 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
         {
           "forras": "2027. évi hulladéknaptár, H2/H4 körzet",
           "url": "https://mohubudapest.hu/szentendre"
@@ -2416,8 +2201,8 @@
         "Moha utca"
       ],
       "kozep": [
-        47.6882,
-        19.07644
+        47.68826,
+        19.07646
       ],
       "mod": "jelleg",
       "nev": "Moha utca"
@@ -2487,10 +2272,6 @@
       "eredeti": "Napraforgó köz",
       "forrasok": [
         {
-          "forras": "2026. évi hulladéknaptár, H2/H4 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
-        {
           "forras": "2027. évi hulladéknaptár, H2/H4 körzet",
           "url": "https://mohubudapest.hu/szentendre"
         },
@@ -2522,8 +2303,8 @@
         "Napraforgó utca"
       ],
       "kozep": [
-        47.6882,
-        19.07644
+        47.68826,
+        19.07646
       ],
       "mod": "jelleg",
       "nev": "Napraforgó utca"
@@ -2572,10 +2353,6 @@
       "eredeti": "Otello köz",
       "forrasok": [
         {
-          "forras": "2026. évi hulladéknaptár, H1/H3 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
-        {
           "forras": "2027. évi hulladéknaptár, H1/H3 körzet",
           "url": "https://mohubudapest.hu/szentendre"
         }
@@ -2593,8 +2370,8 @@
         "Otelló utca"
       ],
       "kozep": [
-        47.6863,
-        19.06224
+        47.68632,
+        19.06228
       ],
       "mod": "jelleg",
       "nev": "Otelló utca"
@@ -2604,10 +2381,6 @@
       "emberi": 0,
       "eredeti": "Otelló köz",
       "forrasok": [
-        {
-          "forras": "2026. évi hulladéknaptár, kommunális, Hétfő",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
         {
           "forras": "2027. évi hulladéknaptár, kommunális, Hétfő",
           "url": "https://mohubudapest.hu/szentendre"
@@ -2910,10 +2683,6 @@
       "eredeti": "Római Sánc út",
       "forrasok": [
         {
-          "forras": "2026. évi hulladéknaptár, H1/H3 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
-        {
           "forras": "2027. évi hulladéknaptár, H1/H3 körzet",
           "url": "https://mohubudapest.hu/szentendre"
         },
@@ -2938,8 +2707,8 @@
         "Római sánc utca"
       ],
       "kozep": [
-        47.6863,
-        19.06224
+        47.68632,
+        19.06228
       ],
       "mod": "jelleg",
       "nev": "Római sánc köz"
@@ -3100,10 +2869,6 @@
       "eredeti": "Szilva fasor",
       "forrasok": [
         {
-          "forras": "2026. évi hulladéknaptár, SZ2/SZ4 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
-        {
           "forras": "2027. évi hulladéknaptár, SZ2/SZ4 körzet",
           "url": "https://mohubudapest.hu/szentendre"
         },
@@ -3135,39 +2900,11 @@
         "Szilva köz"
       ],
       "kozep": [
-        47.69372,
-        19.0606
+        47.69363,
+        19.06036
       ],
       "mod": "jelleg",
       "nev": "Szilva köz"
-    },
-    {
-      "biztos": false,
-      "emberi": 0,
-      "eredeti": "Szilvafa so r",
-      "forrasok": [
-        {
-          "forras": "2026. évi hulladéknaptár, kommunális, Szerda",
-          "url": "https://mohubudapest.hu/szentendre"
-        }
-      ],
-      "gepi": {
-        "forrasok": [
-          "elnevező határozat",
-          "NVI címjegyzék",
-          "tankerületi körzetlista",
-          "OpenStreetMap"
-        ],
-        "szabaly": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön"
-      },
-      "id": "nev-szilvafa-so-r",
-      "indok": "más jelleg (utca, út, köz…); nem egyértelmű, ember döntsön",
-      "jeloltek": [
-        "Szilvafa utca"
-      ],
-      "kozep": null,
-      "mod": "jelleg",
-      "nev": "Szilvafa utca"
     },
     {
       "biztos": false,
@@ -3310,10 +3047,6 @@
       "eredeti": "Törökvölgyi utca",
       "forrasok": [
         {
-          "forras": "2026. évi hulladéknaptár, H2/H4 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
-        {
           "forras": "2027. évi hulladéknaptár, H2/H4 körzet",
           "url": "https://mohubudapest.hu/szentendre"
         }
@@ -3331,8 +3064,8 @@
         "Törökvölgyi út"
       ],
       "kozep": [
-        47.6882,
-        19.07644
+        47.68826,
+        19.07646
       ],
       "mod": "jelleg",
       "nev": "Törökvölgyi köz"
@@ -3362,10 +3095,6 @@
       "eredeti": "Vak Bottyán köz",
       "forrasok": [
         {
-          "forras": "2026. évi hulladéknaptár, K2/K4 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
-        {
           "forras": "2027. évi hulladéknaptár, K2/K4 körzet",
           "url": "https://mohubudapest.hu/szentendre"
         }
@@ -3385,7 +3114,7 @@
         "Vak Bottyán utca"
       ],
       "kozep": [
-        47.67653,
+        47.6765,
         19.07644
       ],
       "mod": "jelleg",
@@ -3396,10 +3125,6 @@
       "emberi": 0,
       "eredeti": "Varjú utca",
       "forrasok": [
-        {
-          "forras": "2026. évi hulladéknaptár, K2/K4 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
         {
           "forras": "2027. évi hulladéknaptár, K2/K4 körzet",
           "url": "https://mohubudapest.hu/szentendre"
@@ -3420,7 +3145,7 @@
         "Varjú köz"
       ],
       "kozep": [
-        47.67653,
+        47.6765,
         19.07644
       ],
       "mod": "jelleg",
@@ -3577,10 +3302,6 @@
       "eredeti": "Áfonya köz",
       "forrasok": [
         {
-          "forras": "2026. évi hulladéknaptár, K2/K4 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
-        {
           "forras": "2027. évi hulladéknaptár, K2/K4 körzet",
           "url": "https://mohubudapest.hu/szentendre"
         }
@@ -3600,7 +3321,7 @@
         "Áfonya utca"
       ],
       "kozep": [
-        47.67653,
+        47.6765,
         19.07644
       ],
       "mod": "jelleg",
@@ -3611,10 +3332,6 @@
       "emberi": 0,
       "eredeti": "Bem József utca",
       "forrasok": [
-        {
-          "forras": "2026. évi hulladéknaptár, K2/K4 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
         {
           "forras": "2027. évi hulladéknaptár, K2/K4 körzet",
           "url": "https://mohubudapest.hu/szentendre"
@@ -3633,7 +3350,7 @@
       "indok": "rövid és hosszú alak",
       "jeloltek": [],
       "kozep": [
-        47.67653,
+        47.6765,
         19.07644
       ],
       "mod": "alak",
@@ -3644,10 +3361,6 @@
       "emberi": 0,
       "eredeti": "Bessenyei György utca",
       "forrasok": [
-        {
-          "forras": "2026. évi hulladéknaptár, SZ1/SZ3 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
         {
           "forras": "2027. évi hulladéknaptár, SZ1/SZ3 körzet",
           "url": "https://mohubudapest.hu/szentendre"
@@ -3664,8 +3377,8 @@
       "indok": "rövid és hosszú alak",
       "jeloltek": [],
       "kozep": [
-        47.68324,
-        19.06086
+        47.6831,
+        19.06111
       ],
       "mod": "alak",
       "nev": "Bessenyei utca"
@@ -3675,10 +3388,6 @@
       "emberi": 0,
       "eredeti": "Cséby Antal utca",
       "forrasok": [
-        {
-          "forras": "2026. évi hulladéknaptár, kommunális, Csütörtök",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
         {
           "forras": "2027. évi hulladéknaptár, kommunális, Csütörtök",
           "url": "https://mohubudapest.hu/szentendre"
@@ -3707,10 +3416,6 @@
       "eredeti": "Hunyadi János utca",
       "forrasok": [
         {
-          "forras": "2026. évi hulladéknaptár, K2/K4 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
-        {
           "forras": "2027. évi hulladéknaptár, K2/K4 körzet",
           "url": "https://mohubudapest.hu/szentendre"
         }
@@ -3728,7 +3433,7 @@
       "indok": "rövid és hosszú alak",
       "jeloltek": [],
       "kozep": [
-        47.67653,
+        47.6765,
         19.07644
       ],
       "mod": "alak",
@@ -3739,10 +3444,6 @@
       "emberi": 0,
       "eredeti": "Ilosvai Varga I. utca",
       "forrasok": [
-        {
-          "forras": "2026. évi hulladéknaptár, K2/K4 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
         {
           "forras": "2027. évi hulladéknaptár, K2/K4 körzet",
           "url": "https://mohubudapest.hu/szentendre"
@@ -3760,7 +3461,7 @@
       "indok": "rövidítés kiírva",
       "jeloltek": [],
       "kozep": [
-        47.67653,
+        47.6765,
         19.07644
       ],
       "mod": "alak",
@@ -3771,10 +3472,6 @@
       "emberi": 0,
       "eredeti": "Klapka György utca",
       "forrasok": [
-        {
-          "forras": "2026. évi hulladéknaptár, SZ2/SZ4 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
         {
           "forras": "2027. évi hulladéknaptár, SZ2/SZ4 körzet",
           "url": "https://mohubudapest.hu/szentendre"
@@ -3793,8 +3490,8 @@
       "indok": "rövid és hosszú alak",
       "jeloltek": [],
       "kozep": [
-        47.69372,
-        19.0606
+        47.69363,
+        19.06036
       ],
       "mod": "alak",
       "nev": "Klapka utca"
@@ -3804,10 +3501,6 @@
       "emberi": 0,
       "eredeti": "Kölcsey Ferenc utca",
       "forrasok": [
-        {
-          "forras": "2026. évi hulladéknaptár, kommunális, Kedd",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
         {
           "forras": "2027. évi hulladéknaptár, kommunális, Kedd",
           "url": "https://mohubudapest.hu/szentendre"
@@ -3835,10 +3528,6 @@
       "eredeti": "Ljubojevics utca",
       "forrasok": [
         {
-          "forras": "2026. évi hulladéknaptár, K1/K3 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
-        {
           "forras": "2027. évi hulladéknaptár, K1/K3 körzet",
           "url": "https://mohubudapest.hu/szentendre"
         }
@@ -3854,8 +3543,8 @@
       "indok": "rövid és hosszú alak",
       "jeloltek": [],
       "kozep": [
-        47.66572,
-        19.06774
+        47.66523,
+        19.06758
       ],
       "mod": "alak",
       "nev": "Ljubojevics Demeter utca"
@@ -3865,10 +3554,6 @@
       "emberi": 0,
       "eredeti": "Martinovics Ignác utca",
       "forrasok": [
-        {
-          "forras": "2026. évi hulladéknaptár, K2/K4 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
         {
           "forras": "2027. évi hulladéknaptár, K2/K4 körzet",
           "url": "https://mohubudapest.hu/szentendre"
@@ -3887,7 +3572,7 @@
       "indok": "rövid és hosszú alak",
       "jeloltek": [],
       "kozep": [
-        47.67653,
+        47.6765,
         19.07644
       ],
       "mod": "alak",
@@ -3898,10 +3583,6 @@
       "emberi": 0,
       "eredeti": "Radnóti Miklós sétány",
       "forrasok": [
-        {
-          "forras": "2026. évi hulladéknaptár, SZ2/SZ4 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
         {
           "forras": "2027. évi hulladéknaptár, SZ2/SZ4 körzet",
           "url": "https://mohubudapest.hu/szentendre"
@@ -3920,8 +3601,8 @@
       "indok": "rövid és hosszú alak",
       "jeloltek": [],
       "kozep": [
-        47.69372,
-        19.0606
+        47.69363,
+        19.06036
       ],
       "mod": "alak",
       "nev": "Radnóti sétány"
@@ -3931,10 +3612,6 @@
       "emberi": 0,
       "eredeti": "Toldi Miklós utca",
       "forrasok": [
-        {
-          "forras": "2026. évi hulladéknaptár, K2/K4 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
         {
           "forras": "2027. évi hulladéknaptár, K2/K4 körzet",
           "url": "https://mohubudapest.hu/szentendre"
@@ -3953,7 +3630,7 @@
       "indok": "rövid és hosszú alak",
       "jeloltek": [],
       "kozep": [
-        47.67653,
+        47.6765,
         19.07644
       ],
       "mod": "alak",
@@ -3964,10 +3641,6 @@
       "emberi": 0,
       "eredeti": "Barackis köz",
       "forrasok": [
-        {
-          "forras": "2026. évi hulladéknaptár, K2/K4 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
         {
           "forras": "2027. évi hulladéknaptár, K2/K4 körzet",
           "url": "https://mohubudapest.hu/szentendre"
@@ -3988,7 +3661,7 @@
         "Barackos köz"
       ],
       "kozep": [
-        47.67653,
+        47.6765,
         19.07644
       ],
       "mod": "elires",
@@ -3999,10 +3672,6 @@
       "emberi": 0,
       "eredeti": "Batthyányi utca",
       "forrasok": [
-        {
-          "forras": "2026. évi hulladéknaptár, kommunális, Kedd",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
         {
           "forras": "2027. évi hulladéknaptár, kommunális, Kedd",
           "url": "https://mohubudapest.hu/szentendre"
@@ -4032,10 +3701,6 @@
       "eredeti": "Bokréte utca",
       "forrasok": [
         {
-          "forras": "2026. évi hulladéknaptár, H1/H3 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
-        {
           "forras": "2027. évi hulladéknaptár, H1/H3 körzet",
           "url": "https://mohubudapest.hu/szentendre"
         }
@@ -4055,8 +3720,8 @@
         "Bokréta utca"
       ],
       "kozep": [
-        47.6863,
-        19.06224
+        47.68632,
+        19.06228
       ],
       "mod": "elires",
       "nev": "Bokréta utca"
@@ -4066,10 +3731,6 @@
       "emberi": 0,
       "eredeti": "Debreczeni utca",
       "forrasok": [
-        {
-          "forras": "2026. évi hulladéknaptár, H1/H3 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
         {
           "forras": "2027. évi hulladéknaptár, H1/H3 körzet",
           "url": "https://mohubudapest.hu/szentendre"
@@ -4090,8 +3751,8 @@
         "Debreceni utca"
       ],
       "kozep": [
-        47.6863,
-        19.06224
+        47.68632,
+        19.06228
       ],
       "mod": "elires",
       "nev": "Debreceni utca"
@@ -4101,10 +3762,6 @@
       "emberi": 0,
       "eredeti": "Forgács utca",
       "forrasok": [
-        {
-          "forras": "2026. évi hulladéknaptár, SZ1/SZ3 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
         {
           "forras": "2027. évi hulladéknaptár, SZ1/SZ3 körzet",
           "url": "https://mohubudapest.hu/szentendre"
@@ -4126,8 +3783,8 @@
         "Forrás utca"
       ],
       "kozep": [
-        47.68324,
-        19.06086
+        47.6831,
+        19.06111
       ],
       "mod": "elires",
       "nev": "Forgách utca"
@@ -4137,10 +3794,6 @@
       "emberi": 0,
       "eredeti": "Margeréta utca",
       "forrasok": [
-        {
-          "forras": "2026. évi hulladéknaptár, H2/H4 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
         {
           "forras": "2027. évi hulladéknaptár, H2/H4 körzet",
           "url": "https://mohubudapest.hu/szentendre"
@@ -4161,8 +3814,8 @@
         "Margaréta utca"
       ],
       "kozep": [
-        47.6882,
-        19.07644
+        47.68826,
+        19.07646
       ],
       "mod": "elires",
       "nev": "Margaréta utca"
@@ -4172,10 +3825,6 @@
       "emberi": 0,
       "eredeti": "Mukotály utca",
       "forrasok": [
-        {
-          "forras": "2026. évi hulladéknaptár, H1/H3 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
         {
           "forras": "2027. évi hulladéknaptár, H1/H3 körzet",
           "url": "https://mohubudapest.hu/szentendre"
@@ -4196,8 +3845,8 @@
         "Muskotály utca"
       ],
       "kozep": [
-        47.6863,
-        19.06224
+        47.68632,
+        19.06228
       ],
       "mod": "elires",
       "nev": "Muskotály utca"
@@ -4207,10 +3856,6 @@
       "emberi": 0,
       "eredeti": "Móricz Zsigmnd utca",
       "forrasok": [
-        {
-          "forras": "2026. évi hulladéknaptár, K1/K3 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
         {
           "forras": "2027. évi hulladéknaptár, K1/K3 körzet",
           "url": "https://mohubudapest.hu/szentendre"
@@ -4231,8 +3876,8 @@
         "Móricz Zsigmond utca"
       ],
       "kozep": [
-        47.66572,
-        19.06774
+        47.66523,
+        19.06758
       ],
       "mod": "elires",
       "nev": "Móricz Zsigmond utca"
@@ -4242,10 +3887,6 @@
       "emberi": 0,
       "eredeti": "Percel Mór utca",
       "forrasok": [
-        {
-          "forras": "2026. évi hulladéknaptár, K1/K3 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
         {
           "forras": "2027. évi hulladéknaptár, K1/K3 körzet",
           "url": "https://mohubudapest.hu/szentendre"
@@ -4266,8 +3907,8 @@
         "Perczel Mór utca"
       ],
       "kozep": [
-        47.66572,
-        19.06774
+        47.66523,
+        19.06758
       ],
       "mod": "elires",
       "nev": "Perczel Mór utca"
@@ -4277,10 +3918,6 @@
       "emberi": 0,
       "eredeti": "Piapcs utca",
       "forrasok": [
-        {
-          "forras": "2026. évi hulladéknaptár, H1/H3 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
         {
           "forras": "2027. évi hulladéknaptár, H1/H3 körzet",
           "url": "https://mohubudapest.hu/szentendre"
@@ -4301,8 +3938,8 @@
         "Pipacs utca"
       ],
       "kozep": [
-        47.6863,
-        19.06224
+        47.68632,
+        19.06228
       ],
       "mod": "elires",
       "nev": "Pipacs utca"
@@ -4312,10 +3949,6 @@
       "emberi": 0,
       "eredeti": "Rálóczi Ferenc utca",
       "forrasok": [
-        {
-          "forras": "2026. évi hulladéknaptár, K2/K4 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
         {
           "forras": "2027. évi hulladéknaptár, K2/K4 körzet",
           "url": "https://mohubudapest.hu/szentendre"
@@ -4336,7 +3969,7 @@
         "Rákóczi Ferenc utca"
       ],
       "kozep": [
-        47.67653,
+        47.6765,
         19.07644
       ],
       "mod": "elires",
@@ -4347,10 +3980,6 @@
       "emberi": 0,
       "eredeti": "Szavas utca",
       "forrasok": [
-        {
-          "forras": "2026. évi hulladéknaptár, kommunális, Szerda",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
         {
           "forras": "2027. évi hulladéknaptár, kommunális, Szerda",
           "url": "https://mohubudapest.hu/szentendre"
@@ -4381,10 +4010,6 @@
       "eredeti": "Sztravodai út",
       "forrasok": [
         {
-          "forras": "2026. évi hulladéknaptár, SZ1/SZ3 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
-        {
           "forras": "2027. évi hulladéknaptár, SZ1/SZ3 körzet",
           "url": "https://mohubudapest.hu/szentendre"
         },
@@ -4407,8 +4032,8 @@
         "Sztaravodai út"
       ],
       "kozep": [
-        47.68324,
-        19.06086
+        47.6831,
+        19.06111
       ],
       "mod": "elires",
       "nev": "Sztaravodai út"
@@ -4418,10 +4043,6 @@
       "emberi": 0,
       "eredeti": "Ungvár utca",
       "forrasok": [
-        {
-          "forras": "2026. évi hulladéknaptár, K1/K3 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
         {
           "forras": "2027. évi hulladéknaptár, K1/K3 körzet",
           "url": "https://mohubudapest.hu/szentendre"
@@ -4446,8 +4067,8 @@
         "Ungvári utca"
       ],
       "kozep": [
-        47.66572,
-        19.06774
+        47.66523,
+        19.06758
       ],
       "mod": "elires",
       "nev": "Ungvári utca"
@@ -4457,10 +4078,6 @@
       "emberi": 0,
       "eredeti": "Ábrány Emil utca",
       "forrasok": [
-        {
-          "forras": "2026. évi hulladéknaptár, K2/K4 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
         {
           "forras": "2027. évi hulladéknaptár, K2/K4 körzet",
           "url": "https://mohubudapest.hu/szentendre"
@@ -4480,7 +4097,7 @@
         "Ábrányi Emil utca"
       ],
       "kozep": [
-        47.67653,
+        47.6765,
         19.07644
       ],
       "mod": "elires",
@@ -4491,10 +4108,6 @@
       "emberi": 0,
       "eredeti": "Östökös utca",
       "forrasok": [
-        {
-          "forras": "2026. évi hulladéknaptár, SZ1/SZ3 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
         {
           "forras": "2027. évi hulladéknaptár, SZ1/SZ3 körzet",
           "url": "https://mohubudapest.hu/szentendre"
@@ -4515,8 +4128,8 @@
         "Üstökös utca"
       ],
       "kozep": [
-        47.68324,
-        19.06086
+        47.6831,
+        19.06111
       ],
       "mod": "elires",
       "nev": "Üstökös utca"
@@ -4526,10 +4139,6 @@
       "emberi": 0,
       "eredeti": "Balázs Árpád út",
       "forrasok": [
-        {
-          "forras": "2026. évi hulladéknaptár, H2/H4 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
         {
           "forras": "2027. évi hulladéknaptár, H2/H4 körzet",
           "url": "https://mohubudapest.hu/szentendre"
@@ -4550,8 +4159,8 @@
         "Balázs Árpád utca"
       ],
       "kozep": [
-        47.6882,
-        19.07644
+        47.68826,
+        19.07646
       ],
       "mod": "jelleg",
       "nev": "Balázs Árpád utca"
@@ -4561,14 +4170,6 @@
       "emberi": 0,
       "eredeti": "Dombtető utca",
       "forrasok": [
-        {
-          "forras": "2026. évi hulladéknaptár, SZ2/SZ4 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
-        {
-          "forras": "2026. évi hulladéknaptár, kommunális, Szerda",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
         {
           "forras": "2027. évi hulladéknaptár, SZ2/SZ4 körzet",
           "url": "https://mohubudapest.hu/szentendre"
@@ -4597,8 +4198,8 @@
         "Dombtető út"
       ],
       "kozep": [
-        47.69372,
-        19.0606
+        47.69363,
+        19.06036
       ],
       "mod": "jelleg",
       "nev": "Dombtető út"
@@ -4608,10 +4209,6 @@
       "emberi": 0,
       "eredeti": "Dózsa György utca",
       "forrasok": [
-        {
-          "forras": "2026. évi hulladéknaptár, K1/K3 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
         {
           "forras": "2027. évi hulladéknaptár, K1/K3 körzet",
           "url": "https://mohubudapest.hu/szentendre"
@@ -4632,8 +4229,8 @@
         "Dózsa György út"
       ],
       "kozep": [
-        47.66572,
-        19.06774
+        47.66523,
+        19.06758
       ],
       "mod": "jelleg",
       "nev": "Dózsa György út"
@@ -4643,10 +4240,6 @@
       "emberi": 0,
       "eredeti": "Panoráma utca",
       "forrasok": [
-        {
-          "forras": "2026. évi hulladéknaptár, H1/H3 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
         {
           "forras": "2027. évi hulladéknaptár, H1/H3 körzet",
           "url": "https://mohubudapest.hu/szentendre"
@@ -4679,8 +4272,8 @@
         "Panoráma út"
       ],
       "kozep": [
-        47.6863,
-        19.06224
+        47.68632,
+        19.06228
       ],
       "mod": "jelleg",
       "nev": "Panoráma út"
@@ -4690,10 +4283,6 @@
       "emberi": 0,
       "eredeti": "Páfrány út",
       "forrasok": [
-        {
-          "forras": "2026. évi hulladéknaptár, H1/H3 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
         {
           "forras": "2027. évi hulladéknaptár, H1/H3 körzet",
           "url": "https://mohubudapest.hu/szentendre"
@@ -4714,8 +4303,8 @@
         "Páfrány utca"
       ],
       "kozep": [
-        47.6863,
-        19.06224
+        47.68632,
+        19.06228
       ],
       "mod": "jelleg",
       "nev": "Páfrány utca"
@@ -4725,10 +4314,6 @@
       "emberi": 0,
       "eredeti": "Toboz út",
       "forrasok": [
-        {
-          "forras": "2026. évi hulladéknaptár, H2/H4 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
         {
           "forras": "2027. évi hulladéknaptár, H2/H4 körzet",
           "url": "https://mohubudapest.hu/szentendre"
@@ -4749,8 +4334,8 @@
         "Toboz utca"
       ],
       "kozep": [
-        47.6882,
-        19.07644
+        47.68826,
+        19.07646
       ],
       "mod": "jelleg",
       "nev": "Toboz utca"
@@ -4760,10 +4345,6 @@
       "emberi": 1,
       "eredeti": "Apáti Abrakovics utca",
       "forrasok": [
-        {
-          "forras": "2026. évi hulladéknaptár, SZ2/SZ4 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
         {
           "forras": "2027. évi hulladéknaptár, SZ2/SZ4 körzet",
           "url": "https://mohubudapest.hu/szentendre"
@@ -4782,8 +4363,8 @@
       "indok": "elírás (1 emberi javítás)",
       "jeloltek": [],
       "kozep": [
-        47.69372,
-        19.0606
+        47.69363,
+        19.06036
       ],
       "mod": "kezi",
       "nev": "Apáti Abkarovics Béla utca"
@@ -4852,10 +4433,6 @@
       "eredeti": "Annavölgy",
       "forrasok": [
         {
-          "forras": "2026. évi hulladéknaptár, SZ1/SZ3 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
-        {
           "forras": "2027. évi hulladéknaptár, SZ1/SZ3 körzet",
           "url": "https://mohubudapest.hu/szentendre"
         }
@@ -4868,8 +4445,8 @@
       "indok": "településrész (Annavölgy) a KSH helységnévtára szerint; nem közterület",
       "jeloltek": [],
       "kozep": [
-        47.68324,
-        19.06086
+        47.6831,
+        19.06111
       ],
       "mod": "telepulesresz",
       "nev": null
@@ -4879,10 +4456,6 @@
       "emberi": 0,
       "eredeti": "Külterület (Kőhegy)",
       "forrasok": [
-        {
-          "forras": "2026. évi hulladéknaptár, SZ2/SZ4 körzet",
-          "url": "https://mohubudapest.hu/szentendre"
-        },
         {
           "forras": "2027. évi hulladéknaptár, SZ2/SZ4 körzet",
           "url": "https://mohubudapest.hu/szentendre"
@@ -4896,8 +4469,8 @@
       "indok": "településrész (Kőhegy) a KSH helységnévtára szerint; nem közterület",
       "jeloltek": [],
       "kozep": [
-        47.69372,
-        19.0606
+        47.69363,
+        19.06036
       ],
       "mod": "telepulesresz",
       "nev": null
