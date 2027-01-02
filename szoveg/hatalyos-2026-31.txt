@@ -1,6 +1,6 @@
 Szentendre Város Önkormányzata Képviselő-testületének 31/2026. (XI. 30.) önkormányzati rendelete
 a járművel történő behajtás és várakozás rendjéről
-2027.01.01.
+2027.01.02.
 [1] Szentendre Város Önkormányzat a település korlátozott várakozási területeire és az ezeken a területeken megjelenő intenzív parkolási igényre tekintettel forgalomszervezési és településképvédelmi okokból szabályozni kívánja a járművel közlekedőkre vonatkozó várakozási szabályokat.
 [2] A fentiekre figyelemmel Szentendre Város Önkormányzat Képviselő-testülete a közúti közlekedésről szóló 1988. évi I. törvény 33/F. §, 48. § (5), (5c) és (5d) bekezdésében kapott felhatalmazás alapján, az Alaptörvény 32. cikk (1) bekezdés a) pontjában, a Magyarország helyi önkormányzatairól szóló 2011. évi CLXXXIX. törvény 13. § (1) bekezdés 2. pontjában és a közúti közlekedésről szóló 1988. évi I. törvény 8. § (1) bekezdés c) pontjában meghatározott feladatkörében eljárva a következőket rendeli el:
 I. Fejezet
@@ -347,10 +347,10 @@ b) a 43. § (5) bekezdés a) és b) pontja alapján kiadott hozzájárulás eset
 (3) Mentesül a behajtási díj alól az üzembentartó arra a járművére, abban az övezetben, amelynek a tárolásra engedélyezett telephelye a korlátozott forgalmú övezetben található.
 IX. Fejezet
 Záró rendelkezések
-47. § Hatályát veszti a járművel történő várakozás rendjéről és a várakozási díjakról szóló 29/2018. (XII.17.) önkormányzati rendelet.
-48. § Hatályát veszti a Szentendre védett és korlátozott forgalmú övezeteibe történő behajtás rendjéről szóló 2/2019. (I.22.) önkormányzati rendelet.
-49. § Hatályát veszti a Szentendre védett és korlátozott forgalmú övezeteibe történő behajtás rendjéről szóló 2/2019. (I.22.) önkormányzati rendelet módosításáról szóló 2/2021. (II.1) önkormányzati rendelet egyes rendelkezéseinek a hatályba nem lépéséről szóló 17/2021. (IV.29.) önkormányzati rendelet.
-50. § A Szentendre Város Önkormányzat Szervezeti és Működési Szabályzatáról szóló 15/2025. (VI. 3.) önkormányzati rendelet 7. melléklete a 6. melléklet szerint módosul.
+47. §[1]
+48. §[2]
+49. §[3]
+50. §[4]
 51. § Ez a rendelet 2027. január 1-jén lép hatályba.
 52. § A rendelet rendelkezéseit a hatályba lépését követően azzal kell alkalmazni, hogy a rendelet hatályba lépése előtt vásárolt bérletek és kiadott hozzájárulások a rajtuk feltüntetett időtartam végéig a 2026. december 31-én rájuk vonatkozó feltételekkel érvényesek maradnak.
 1. melléklet a 31/2026. (XI. 30.) önkormányzati rendelethez
@@ -757,10 +757,15 @@ az engedélyezhető legnagyobb össztömegig
 166 000 Ft
 399 000 Ft
 675 000 Ft
-6. melléklet a 31/2026. (XI. 30.) önkormányzati rendelethez
-1. A Szentendre Város Önkormányzat Szervezeti és Működési Szabályzatáról szóló 15/2025. (VI. 3.) önkormányzati rendelet 7. melléklet 2. pontjában foglalt táblázat 5. sora helyébe a következő rendelkezés lép:
-„
-(A)
+6. melléklet a 31/2026. (XI. 30.) önkormányzati rendelethez[5]
+Lábjegyzetek
+1
+A 47. § a 2010. évi CXXX. törvény 12. § (2) bekezdése alapján hatályát vesztette.
+2
+A 48. § a 2010. évi CXXX. törvény 12. § (2) bekezdése alapján hatályát vesztette.
+3
+A 49. § a 2010. évi CXXX. törvény 12. § (2) bekezdése alapján hatályát vesztette.
+4
+Az 50. § a 2010. évi CXXX. törvény 12. § (2) bekezdése alapján hatályát vesztette.
 5
-Dönt a helyi közutak közútkezelői és ezekhez kapcsolódó felügyeleti ügyeiben, amennyiben azok nem tartoznak más szerv hatáskörébe, így különösen – ha jogszabály másként nem rendelkezik – kialakítja a közút forgalmi rendjét, továbbá a forgalmi körülmények, vagy baleseti helyzet jelentősebb változása esetén, de legalább ötévente a forgalmi rendet felülvizsgálja, szükség esetén módosítja, dönt a járművel történő behajtás és várakozás rendjéről szóló rendeletben meghatározott kvótáról.
-”
+A 6. melléklet a 2010. évi CXXX. törvény 12. § (2) bekezdése alapján hatályát vesztette.

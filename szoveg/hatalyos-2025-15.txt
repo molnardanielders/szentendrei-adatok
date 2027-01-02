@@ -1,6 +1,6 @@
 Szentendre Város Önkormányzata Képviselő-testületének 15/2025. (VI. 3.) önkormányzati rendelete
 Szentendre Város Önkormányzat Szervezeti és Működési Szabályzatáról
-2026.11.04.
+2027.01.01.
 [1] Szentendre Város Önkormányzat Képviselő-testülete a szentendrei választópolgárok közösségének önkormányzáshoz való jogát a választópolgárok szabad elhatározásból fakadó, demokratikus választáson leadott szavazata alapján Szentendre város egész közössége érdekében közvetetten gyakorolja. A helyi közügyek intézése és a helyi közhatalom gyakorlása érdekében a helyi önkormányzás szervezeti és működési kereteit az Alaptörvényben és a jogszabályokban meghatározott jogaival és kötelezettségeivel összhangban, a demokratikus működés feltételeinek megteremtése, a település önfenntartó képességének biztosítása és a helyi közösség öngondoskodásra való képességeinek erősítése érdekében állapítja meg.
 [2] Szentendre Város Önkormányzat Képviselő-testülete az Alaptörvény 32. cikk (2) bekezdésében meghatározott eredeti jogalkotói hatáskörében, az Alaptörvény 32. cikk (1) bekezdés d) pontjában meghatározott feladatkörében eljárva a következőket rendeli el:
 I. Fejezet
@@ -892,8 +892,8 @@ Előterjesztést készít a Képviselő-testület elé az építészeti és term
 Dönt a védett építmény használati módjának megváltoztatásáról.
 4
 Meghatározza a város köztisztaságáról szóló önkormányzati rendelet szerinti, a köztisztasági közszolgáltatás ellátására megkötendő szerződés magasabb szintű jogszabályban meghatározott tartalmi elemein túli további szakmai feltételeit.
-5
-Dönt a helyi közutak közútkezelői és ezekhez kapcsolódó felügyeleti ügyeiben, amennyiben azok nem tartoznak más szerv hatáskörébe, így különösen – ha jogszabály másként nem rendelkezik – kialakítja a közút forgalmi rendjét, továbbá a forgalmi körülmények, vagy baleseti helyzet jelentősebb változása esetén, de legalább ötévente a forgalmi rendet felülvizsgálja, szükség esetén módosítja.
+5[11]
+Dönt a helyi közutak közútkezelői és ezekhez kapcsolódó felügyeleti ügyeiben, amennyiben azok nem tartoznak más szerv hatáskörébe, így különösen – ha jogszabály másként nem rendelkezik – kialakítja a közút forgalmi rendjét, továbbá a forgalmi körülmények, vagy baleseti helyzet jelentősebb változása esetén, de legalább ötévente a forgalmi rendet felülvizsgálja, szükség esetén módosítja, dönt a járművel történő behajtás és várakozás rendjéről szóló rendeletben meghatározott kvótáról.
 6
 Dönt időszaki vásárok megtartásáról, asztalok kihelyezéséről.
 7
@@ -1016,7 +1016,7 @@ Jóváhagyja a Ferenczy Múzeumi Centrum és a Hamvas Béla Pest Megyei Könyvt�
 Különös méltánylást érdemlő esetben dönt a belvárosban történő filmforgatás jóváhagyásáról, amennyiben az közterület kizárólagos használatú lezárásával jár.
 15
 Meghatározza nevelési intézményekben a beiratkozások időpontját a nevelési-oktatási intézmények működéséről és a köznevelési intézmények névhasználatáról szóló 20/2012. (VIII.31.) EMMI rendelet 20. §-a alapján.
-16[11]
+16[12]
 17
 Kiírja Talentum Ösztöndíj pályázatot és dönt annak odaítéléséről.
 18
@@ -1177,4 +1177,6 @@ A 65. § a 2010. évi CXXX. törvény 12. § (2) bekezdése alapján hatályát 
 10
 A 4. melléklet a Szentendre Város Önkormányzata Képviselő-testületének 30/2026. (XI. 3.) önkormányzati rendelete 2. §-ával megállapított szöveg.
 11
+A 7. melléklet 2. pontjában foglalt táblázat 5. sora a Szentendre Város Önkormányzata Képviselő-testületének 31/2026. (XI. 30.) önkormányzati rendelete 50. §-ával megállapított szöveg.
+12
 A 8. melléklet 2. pontjában foglalt táblázat 16. sorát a Szentendre Város Önkormányzata Képviselő-testületének 30/2026. (XI. 3.) önkormányzati rendelete 3. §-a hatályon kívül helyezte.

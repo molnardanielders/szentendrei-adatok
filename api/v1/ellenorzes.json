@@ -1,81 +1,81 @@
 {
-  "ceg-vsz": "2027-01-01",
-  "forrasfigyelo": "2027-01-01",
+  "ceg-vsz": "2027-01-02",
+  "forrasfigyelo": "2027-01-02",
   "forrasok": {
     "ceg-vsz": {
       "besorolatlan": 0,
-      "ellenorizve": "2027-01-01",
+      "ellenorizve": "2027-01-02",
       "forras": "https://www.vszzrt.hu",
       "osszes": 281
     },
     "forrasfigyelo": {
       "dokumentumok": 500,
       "elerhetetlen": 0,
-      "ellenorizve": "2027-01-01",
+      "ellenorizve": "2027-01-02",
       "oldalak": 21
     },
     "hatalyos": {
-      "ellenorizve": "2027-01-01",
+      "ellenorizve": "2027-01-02",
       "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/hatalyos-rendeletek",
       "hibas": 0,
-      "osszes": 63
+      "osszes": 62
     },
     "hatarozatok": {
-      "ellenorizve": "2027-01-01",
+      "ellenorizve": "2027-01-02",
       "forras": "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok",
       "link_nelkul": 42,
       "osszes": 8504
     },
     "hev": {
-      "ellenorizve": "2027-01-01",
+      "ellenorizve": "2027-01-02",
       "hirek": 0,
-      "menetrend": "2932.20270101"
+      "menetrend": "2934.20270102"
     },
     "hulladek_terkep": {
       "2027": 616,
-      "ellenorizve": "2027-01-01",
+      "ellenorizve": "2027-01-02",
       "forras": "hulladéknaptár + OpenStreetMap"
     },
     "hulladeknaptar": {
-      "ellenorizve": "2027-01-01",
+      "ellenorizve": "2027-01-02",
       "forras": "https://mohubudapest.hu/szentendre",
       "naptarak": 4,
       "uj": 0
     },
     "idojaras": {
-      "ellenorizve": "2027-01-01",
+      "ellenorizve": "2027-01-02",
       "gondok": 0
     },
     "kozterulet_oldalak": {
-      "ellenorizve": "2027-01-01",
+      "ellenorizve": "2027-01-02",
       "forras": "OpenStreetMap + adattár",
       "oldalak": 749
     },
     "kozteruletek": {
-      "ellenorizve": "2027-01-01",
+      "ellenorizve": "2027-01-02",
       "forras": "OpenStreetMap; 2/2019. (I.22.) rendelet 1. melléklete; NVI címjegyzék; tankerületi felvételi körzetek; elnevező határozatok",
       "osm_letoltve": "2026-12-28",
       "osszes": 814
     },
     "parkolasi_zonak": {
       "31/2026.": 79,
-      "ellenorizve": "2027-01-01",
+      "ellenorizve": "2027-01-02",
       "forras": "parkolási rendelet 1. melléklete + OpenStreetMap"
     },
     "rendeletek": {
-      "ellenorizve": "2027-01-01",
+      "ellenorizve": "2027-01-02",
       "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/2026-os-rendeletek",
       "osszes": 989,
       "regi_honlap": "https://archiv.szentendre.hu/varoshaza/hivatali-kozerdeku-adatok/tevekenysegre-mukodesre-vonatkozo-adatok/kepviselo-testuleti-ulesek/rendeletek-eves-bontasban/",
       "regi_honlap_ures": []
     },
     "tajekoztatok": {
-      "ellenorizve": "2027-01-01",
+      "ellenorizve": "2027-01-02",
       "szakaszok": 9
     },
     "terkepalap": {
       "automata": 15,
-      "ellenorizve": "2027-01-01",
+      "ellenorizve": "2027-01-02",
       "epulet": 12348,
       "forras": "OpenStreetMap",
       "hatar": 1,
@@ -87,47 +87,47 @@
       "zold": 681
     },
     "tervezetek": {
-      "ellenorizve": "2027-01-01",
+      "ellenorizve": "2027-01-02",
       "forras": "https://szentendre.hu/varoshaza/onkormanyzat/rendeletek/tarsadalmi-vitara-bocsatott-rendelettervezetek",
       "oldalon": 1,
       "osszes": 2
     },
     "ugyintezes": {
-      "ellenorizve": "2027-01-01",
+      "ellenorizve": "2027-01-02",
       "frissult": 23,
       "hibas": 0
     },
     "ulesanyagok": {
       "archivalva": 2654,
-      "ellenorizve": "2027-01-01",
+      "ellenorizve": "2027-01-02",
       "forras": "https://szentendre.hu/varoshaza/onkormanyzat/kepviselo-testulet/testuleti-ulesek",
       "hatravan": 0
     },
     "ulesdokumentumok": {
       "dokumentum": 17520,
-      "ellenorizve": "2027-01-01",
+      "ellenorizve": "2027-01-02",
       "hatravan": 0,
-      "ocr_var": 2575
+      "ocr_var": 2550
     }
   },
-  "hatalyos": "2027-01-01",
-  "hatarozatok": "2027-01-01",
+  "hatalyos": "2027-01-02",
+  "hatarozatok": "2027-01-02",
   "hatarozatok_forras": [
     "https://szentendre.hu/varoshaza/onkormanyzat/hatarozatok/2026-os-hatarozatok"
   ],
   "hatarozatok_link_nelkul": 113,
-  "hev": "2027-01-01",
-  "hulladek_terkep": "2027-01-01",
-  "hulladeknaptar": "2027-01-01",
-  "idojaras": "2027-01-01",
-  "kozterulet_oldalak": "2027-01-01",
-  "kozteruletek": "2027-01-01",
-  "parkolasi_zonak": "2027-01-01",
-  "rendeletek": "2027-01-01",
-  "tajekoztatok": "2027-01-01",
-  "terkepalap": "2027-01-01",
-  "tervezetek": "2027-01-01",
-  "ugyintezes": "2027-01-01",
-  "ulesanyagok": "2027-01-01",
-  "ulesdokumentumok": "2027-01-01"
+  "hev": "2027-01-02",
+  "hulladek_terkep": "2027-01-02",
+  "hulladeknaptar": "2027-01-02",
+  "idojaras": "2027-01-02",
+  "kozterulet_oldalak": "2027-01-02",
+  "kozteruletek": "2027-01-02",
+  "parkolasi_zonak": "2027-01-02",
+  "rendeletek": "2027-01-02",
+  "tajekoztatok": "2027-01-02",
+  "terkepalap": "2027-01-02",
+  "tervezetek": "2027-01-02",
+  "ugyintezes": "2027-01-02",
+  "ulesanyagok": "2027-01-02",
+  "ulesdokumentumok": "2027-01-02"
 }
